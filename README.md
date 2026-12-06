@@ -1,0 +1,31 @@
+# MOON — MUN Morocco
+
+A responsive static website starter for MOON, an independent community platform for Morocco's Model United Nations ecosystem.
+
+## Run it locally
+No Java, Node.js, or build tools are required.
+
+1. Extract the ZIP.
+2. Open `index.html` in a browser.
+
+## Publish for free with GitHub Pages
+1. Create or sign in to a GitHub account.
+2. Create a **public** repository named `YOURUSERNAME.github.io` (replace `YOURUSERNAME` with your GitHub username).
+3. Upload the contents of this folder to the repository root: `index.html`, `styles.css`, and `script.js`.
+4. In the repository, open **Settings → Pages**.
+5. Under Build and deployment, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
+6. Wait a few minutes. Your site should appear at `https://YOURUSERNAME.github.io`.
+
+Official guide: https://docs.github.com/en/pages/quickstart
+
+## Important current limitations
+- This is a front-end starter. It does not yet have member accounts, a database, organizer submissions, private messaging, or an admin dashboard.
+- Conference cards are sample placeholders. They are explicitly marked as unverified and should be replaced with verified listings before launch.
+- The language selector is a placeholder; the site is currently in English.
+- The contact link uses a placeholder email address. Replace it with an address you control.
+- External fonts are loaded from Google Fonts; the page still works if they cannot load.
+
+## Customize
+- Colors and layout: `styles.css`
+- Text, sections, links and cards: `index.html`
+- Search filters, mobile menu and timer: `script.js`

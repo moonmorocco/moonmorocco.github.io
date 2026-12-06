@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08050f">
+  <meta name="description" content="MOON — Morocco's community platform for Model United Nations. Discover conferences, develop your skills, and connect through diplomacy.">
+  <title>MOON — MUN Morocco</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="MOON home">
+      <span class="brand-mark">M</span>
+      <span class="brand-copy"><strong>MOON</strong><small>MUN MOROCCO</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#conferences">Conferences</a><a href="#academy">Academy</a><a href="#toolkit">Toolkit</a><a href="#resources">Resources</a><a href="#opportunities">Opportunities</a>
+    </nav>
+    <div class="header-actions"><button class="language-btn" id="languageBtn">EN <span>⌄</span></button><a class="button button-small button-outline" href="#join">Join the community</a></div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> THE HOME OF MOROCCAN MUN</div>
+        <h1>Diplomacy<br>starts <span>here.</span></h1>
+        <p class="hero-lede">One place for Morocco’s Model United Nations community to discover conferences, sharpen skills, find opportunities, and connect through diplomacy.</p>
+        <div class="hero-buttons"><a class="button button-primary" href="#conferences">Explore conferences <span>↗</span></a><a class="button button-ghost" href="#academy">Discover the academy <span>→</span></a></div>
+        <div class="hero-proof"><div class="proof-avatars"><i>M</i><i>U</i><i>N</i></div><span>Built for delegates, dais members &amp; organizers</span></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract purple orbital graphic">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+        <div class="planet"><span>مُون</span><small>MUN MOROCCO</small></div>
+        <div class="orbit-dot dot-a"></div><div class="orbit-dot dot-b"></div><div class="orbit-dot dot-c"></div>
+        <div class="art-caption"><span class="caption-line"></span><span>DISCOVER · CONNECT · DEBATE · LEAD</span></div>
+      </div>
+    </section>
+
+    <section class="ticker"><div>THE MOROCCAN MUN COMMUNITY <b>✦</b> LEARN WITH PURPOSE <b>✦</b> LEAD WITH IMPACT <b>✦</b> THE MOROCCAN MUN COMMUNITY <b>✦</b></div></section>
+
+    <section class="section-wrap section-block" id="conferences">
+      <div class="section-heading"><div><div class="eyebrow">FIND YOUR NEXT ROOM</div><h2>Conferences <span>to discover.</span></h2></div><a class="text-link" href="#submit">Submit a conference <span>↗</span></a></div>
+      <div class="filter-bar"><div class="search-box"><span>⌕</span><input id="conferenceSearch" type="search" placeholder="Search conferences, cities or committees..." aria-label="Search conferences"></div><select id="cityFilter" aria-label="Filter by city"><option value="">All cities</option><option>Rabat</option><option>Casablanca</option><option>Marrakech</option><option>Tangier</option><option>Fes</option></select><select id="statusFilter" aria-label="Filter by status"><option value="">All statuses</option><option value="upcoming">Upcoming</option><option value="open">Applications open</option></select></div>
+      <div class="conference-grid" id="conferenceGrid">
+        <article class="conference-card" data-city="Rabat" data-status="upcoming" data-search="atlasmun rabat general assembly diplomacy"><div class="card-top"><span class="card-tag">FEATURED</span><span class="card-year">2027</span></div><div class="conference-symbol symbol-one">A</div><h3>AtlasMUN</h3><p class="card-location">⌖ Rabat, Morocco</p><p class="card-desc">A space for ambitious young diplomats to debate the issues shaping our world.</p><div class="card-bottom"><span class="status status-soon">Coming soon</span><span class="card-arrow">↗</span></div></article>
+        <article class="conference-card" data-city="Casablanca" data-status="open" data-search="casamun casablanca security council economic social"><div class="card-top"><span class="card-tag">APPLICATIONS OPEN</span><span class="card-year">2027</span></div><div class="conference-symbol symbol-two">C</div><h3>CasaMUN</h3><p class="card-location">⌖ Casablanca, Morocco</p><p class="card-desc">Bring your perspective to the table and collaborate on global challenges.</p><div class="card-bottom"><span class="status status-open">Open · Verify dates</span><span class="card-arrow">↗</span></div></article>
+        <article class="conference-card" data-city="Tangier" data-status="upcoming" data-search="tangier international mun tangier youth diplomacy"><div class="card-top"><span class="card-tag">COMMUNITY PICK</span><span class="card-year">2027</span></div><div class="conference-symbol symbol-three">T</div><h3>Tangier International MUN</h3><p class="card-location">⌖ Tangier, Morocco</p><p class="card-desc">Meet new voices, exchange ideas, and experience international debate.</p><div class="card-bottom"><span class="status status-soon">Details to come</span><span class="card-arrow">↗</span></div></article>
+      </div>
+      <p class="demo-note">Preview listings only — conference names and statuses are sample content, not verified event announcements.</p>
+    </section>
+
+    <section class="academy-section" id="academy"><div class="section-wrap academy-layout">
+      <div><div class="eyebrow">YOUR NEXT STEP STARTS HERE</div><h2>From first speech<br>to <span>front of the room.</span></h2><p class="section-lede">Whether you are preparing for your first committee or building your chairing skills, learn at your own pace with practical guides made for MUN participants.</p><a class="button button-primary" href="#join">Explore MUN Academy <span>↗</span></a></div>
+      <div class="learning-paths">
+        <a class="path-card" href="#resources"><span class="path-number">01</span><span><strong>MUN Fundamentals</strong><small>Rules, roles &amp; how committees work</small></span><b>↗</b></a>
+        <a class="path-card" href="#resources"><span class="path-number">02</span><span><strong>Research &amp; Position Papers</strong><small>Build a clear, credible country position</small></span><b>↗</b></a>
+        <a class="path-card" href="#resources"><span class="path-number">03</span><span><strong>Public Speaking &amp; Debate</strong><small>Make your arguments count</small></span><b>↗</b></a>
+        <a class="path-card" href="#resources"><span class="path-number">04</span><span><strong>Chairing &amp; Dais Skills</strong><small>Lead a fair and engaging committee</small></span><b>↗</b></a>
+      </div>
+    </div></section>
+
+    <section class="section-wrap section-block" id="toolkit">
+      <div class="section-heading"><div><div class="eyebrow">TOOLS FOR THE COMMITTEE ROOM</div><h2>Your MUN <span>toolkit.</span></h2></div><p class="heading-note">Small tools. Smoother simulations.</p></div>
+      <div class="tool-grid">
+        <article class="tool-card"><div class="tool-icon">◷</div><h3>Speech timer</h3><p>Practice concise, confident speeches.</p><div class="timer-display" id="timerDisplay">01:00</div><div class="timer-controls"><button id="timerStart">Start</button><button id="timerReset">Reset</button></div></article>
+        <article class="tool-card"><div class="tool-icon">☷</div><h3>Motion guide</h3><p>A quick reference to common procedural motions.</p><a class="text-link" href="#resources">View guide <span>→</span></a></article>
+        <article class="tool-card"><div class="tool-icon">✎</div><h3>Position paper planner</h3><p>Organize your research before you write.</p><a class="text-link" href="#resources">Explore resources <span>→</span></a></article>
+      </div>
+    </section>
+
+    <section class="resource-section" id="resources"><div class="section-wrap resource-layout">
+      <div><div class="eyebrow">RESEARCH WITH CONFIDENCE</div><h2>Good diplomacy<br>begins with <span>good research.</span></h2><p class="section-lede">A curated starting point for credible research, official documents, country positions, and international law.</p></div>
+      <div class="resource-list">
+        <a href="https://www.un.org/en/" target="_blank" rel="noreferrer"><span class="resource-index">01</span><span><strong>United Nations</strong><small>Official UN news, documents &amp; information</small></span><b>↗</b></a>
+        <a href="https://digitallibrary.un.org/" target="_blank" rel="noreferrer"><span class="resource-index">02</span><span><strong>UN Digital Library</strong><small>Resolutions, voting records &amp; documents</small></span><b>↗</b></a>
+        <a href="https://www.icj-cij.org/" target="_blank" rel="noreferrer"><span class="resource-index">03</span><span><strong>International Court of Justice</strong><small>Cases, judgments &amp; advisory opinions</small></span><b>↗</b></a>
+        <a href="https://www.un.org/securitycouncil/" target="_blank" rel="noreferrer"><span class="resource-index">04</span><span><strong>UN Security Council</strong><small>Mandates, meetings &amp; resolutions</small></span><b>↗</b></a>
+      </div>
+    </div></section>
+
+    <section class="section-wrap section-block" id="opportunities"><div class="section-heading"><div><div class="eyebrow">MAKE YOUR NEXT MOVE</div><h2>Opportunities <span>await.</span></h2></div><a class="text-link" href="#submit">Share an opportunity <span>↗</span></a></div>
+      <div class="opportunity-grid">
+        <article class="opportunity-card"><span class="opportunity-type">DAIS RECRUITMENT</span><h3>Find your next chairing opportunity</h3><p>Discover calls for chairs, co-chairs, and secretariat teams.</p><a href="#join">Explore opportunities ↗</a></article>
+        <article class="opportunity-card"><span class="opportunity-type">LEARNING &amp; EXCHANGE</span><h3>Take diplomacy beyond your campus</h3><p>Find youth forums, debate events, and international experiences.</p><a href="#join">Explore opportunities ↗</a></article>
+        <article class="opportunity-card"><span class="opportunity-type">COMMUNITY</span><h3>Meet people who share your drive</h3><p>Connect with delegates, dais members, and MUN organizers.</p><a href="#join">Join the community ↗</a></article>
+      </div>
+    </section>
+
+    <section class="join-section" id="join"><div class="section-wrap join-inner"><div class="eyebrow">A COMMUNITY, NOT JUST A DIRECTORY</div><h2>There is a seat<br><span>for your voice.</span></h2><p>MOON is an independent community initiative for Morocco’s MUN ecosystem. Help us make opportunities and knowledge easier to find.</p><a class="button button-primary" href="mailto:hello@moonmunmorocco.org?subject=Joining%20MOON">Get involved <span>↗</span></a></div></section>
+  </main>
+
+  <footer class="site-footer" id="submit"><div class="footer-top"><a class="brand" href="#home"><span class="brand-mark">M</span><span class="brand-copy"><strong>MOON</strong><small>MUN MOROCCO</small></span></a><p>Discover. Connect. Debate. Lead.</p></div><div class="footer-bottom"><span>© <span id="year"></span> MOON — MUN Morocco. Independent community project.</span><span>Built for the next generation of diplomats.</span></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
