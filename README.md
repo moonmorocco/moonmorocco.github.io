@@ -29,3 +29,13 @@ Official guide: https://docs.github.com/en/pages/quickstart
 - Colors and layout: `styles.css`
 - Text, sections, links and cards: `index.html`
 - Search filters, mobile menu and timer: `script.js`
+
+## Pages
+- `index.html` — home
+- `calendar.html` + `calendar.js` — MUN calendar (edit the `EVENTS` list at the top of `calendar.js` to add conferences)
+- `academy.html` — committee hub, with one page per committee: `committee-unsc.html`, `committee-mps.html` (Moroccan Parliament Simulation), `committee-unga.html`, `committee-unhrc.html`, `committee-who.html`, `committee-unwomen.html`, `committee-au.html`, `committee-eu.html`, `committee-unesco.html`, `committee-unep.html`
+- `toolkit.html` + `toolkit.js` — speech timer, motion guide, position paper planner
+- `resources.html` — curated research links
+- `opportunities.html` — opportunities and a submission link
+
+Upload all files to the repository root, keeping them in the same folder.
