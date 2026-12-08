@@ -33,8 +33,8 @@ Official guide: https://docs.github.com/en/pages/quickstart
 ## Pages
 - `index.html` — home
 - `calendar.html` + `calendar.js` — MUN calendar (edit the `EVENTS` list at the top of `calendar.js` to add conferences)
-- `academy.html` — committee hub, with one page per committee: `committee-unsc.html`, `committee-mps.html` (Moroccan Parliament Simulation), `committee-unga.html`, `committee-unhrc.html`, `committee-who.html`, `committee-unwomen.html`, `committee-au.html`, `committee-eu.html`, `committee-unesco.html`, `committee-unep.html`
-- `toolkit.html` + `toolkit.js` — speech timer, motion guide, position paper planner
+- `academy.html` — committee hub, with one page per committee: `committee-unsc.html`, `committee-mps.html` (Moroccan Parliament Simulation, in Arabic; English version: `committee-mps-en.html`), `committee-unga.html`, `committee-unhrc.html`, `committee-who.html`, `committee-unwomen.html`, `committee-au.html`, `committee-eu.html`, `committee-unesco.html`, `committee-unep.html`
+- `toolkit.html` + `toolkit.js` + `toolkit-data.js` — MUN command console (setup, roll call, speakers list and delegate timer with yielding, motions, voting, session log) plus a motion guide and position paper planner
 - `resources.html` — curated research links
 - `opportunities.html` — opportunities and a submission link
 

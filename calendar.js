@@ -1,10 +1,13 @@
 (function () {
   const EVENTS = [
     { id: 'lmun', name: 'LMUN', start: '2026-12-11', end: '2026-12-13', cls: 'ev-lmun',
+      city: 'Fes', venue: 'EUROMED',
       note: 'Three days of committee sessions, Friday to Sunday.' },
     { id: 'voxmun', name: 'VOXMUN', start: '2027-01-29', end: '2027-01-31', cls: 'ev-vox',
+      city: 'Rabat', venue: 'UIR',
       note: 'Runs the same weekend as PULSEMUN.' },
     { id: 'pulsemun', name: 'PULSEMUN', start: '2027-01-29', end: '2027-01-31', cls: 'ev-pulse',
+      city: 'Rabat', venue: null,
       note: 'Runs the same weekend as VOXMUN.' }
   ];
   const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
@@ -18,6 +21,7 @@
   const todayIso = now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' + pad(now.getDate());
   const fmt = s => { const d = parse(s); return DAYS[d.getUTCDay()] + ' ' + d.getUTCDate() + ' ' + MONTHS[d.getUTCMonth()].slice(0, 3) + ' ' + d.getUTCFullYear(); };
   const range = e => fmt(e.start) + ' – ' + fmt(e.end);
+  const place = e => e.city + ' \u00b7 ' + (e.venue || 'venue to be confirmed');
   const daysUntil = s => Math.round((parse(s) - parse(todayIso)) / 86400000);
 
   let view = { y: now.getFullYear(), m: now.getMonth() };
@@ -69,7 +73,7 @@
     upcoming.innerHTML = list.map(e => {
       const du = daysUntil(e.start);
       const when = e.end < todayIso ? 'Finished' : (du <= 0 ? 'Happening now' : (du === 1 ? 'Tomorrow' : 'In ' + du + ' days'));
-      return '<button type="button" class="up-item" data-id="' + e.id + '"><i class="' + e.cls + '"></i><span><strong>' + e.name + '</strong><small>' + range(e) + '</small></span><em>' + when + '</em></button>';
+      return '<button type="button" class="up-item" data-id="' + e.id + '"><i class="' + e.cls + '"></i><span><strong>' + e.name + '</strong><small>' + range(e) + '</small><small>\u2316 ' + place(e) + '</small></span><em>' + when + '</em></button>';
     }).join('');
     upcoming.querySelectorAll('button').forEach(b => b.addEventListener('click', () => select(b.dataset.id, true)));
   }
@@ -82,8 +86,8 @@
     }
     const nights = daysUntil(e.end) - daysUntil(e.start) + 1;
     detail.innerHTML = '<div class="eyebrow">EVENT DETAILS</div><h3 class="detail-name">' + e.name + '</h3>' +
-      '<p class="detail-dates">' + range(e) + '</p><p class="detail-note">' + e.note + ' ' + nights + ' days in total.</p>' +
-      '<p class="detail-note muted">City, venue and registration are not confirmed here. Check the organizers\u2019 official channels.</p>' +
+      '<p class="detail-dates">' + range(e) + '</p><p class="detail-place">\u2316 ' + place(e) + '</p><p class="detail-note">' + e.note + ' ' + nights + ' days in total.</p>' +
+      '<p class="detail-note muted">' + (e.venue ? '' : 'The venue is not confirmed yet. ') + 'Schedule, fees and registration: check the organizers\u2019 official channels.</p>' +
       '<button type="button" class="button button-ghost button-small" id="icsBtn">Add to my calendar (.ics)</button>';
     document.getElementById('icsBtn').addEventListener('click', () => downloadIcs(e));
   }
@@ -94,7 +98,7 @@
     const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//MOON MUN Morocco//Calendar//EN', 'BEGIN:VEVENT',
       'UID:' + e.id + '-' + e.start + '@moon-mun', 'DTSTAMP:' + ymd(todayIso) + 'T000000Z',
       'DTSTART;VALUE=DATE:' + ymd(e.start), 'DTEND;VALUE=DATE:' + ymd(iso(end)),
-      'SUMMARY:' + e.name + ' (MUN conference)', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+      'SUMMARY:' + e.name + ' (MUN conference)', 'LOCATION:' + e.city + (e.venue ? ', ' + e.venue : ''), 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
     const a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' }));
     a.download = e.id + '.ics';
