@@ -39,3 +39,6 @@ Official guide: https://docs.github.com/en/pages/quickstart
 - `opportunities.html` — opportunities and a submission link
 
 Upload all files to the repository root, keeping them in the same folder.
+
+## Themes
+`theme.js` adds the theme picker (dark, light and seasonal themes). The choice is saved in the visitor's browser. `styles.css` already contains every theme, so just upload all files together.

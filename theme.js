@@ -1,0 +1,69 @@
+(function () {
+  'use strict';
+  var KEY = 'moonTheme', html = document.documentElement, AR = html.lang === 'ar';
+  var THEMES = [
+    { id: 'violet', g: 'dark', m: 'dark', en: 'Violet night', ar: 'بنفسجي ليلي', bg: '#0b0714', ac: '#8d37e7', meta: '#08050f' },
+    { id: 'blue', g: 'dark', m: 'dark', en: 'Midnight blue', ar: 'أزرق منتصف الليل', bg: '#060d1a', ac: '#2f8cf0', meta: '#050b16' },
+    { id: 'red', g: 'dark', m: 'dark', en: 'Red & black', ar: 'أحمر وأسود', bg: '#120707', ac: '#e5333f', meta: '#0e0505' },
+    { id: 'green', g: 'dark', m: 'dark', en: 'Emerald & black', ar: 'أخضر وأسود', bg: '#06120c', ac: '#18b86a', meta: '#050f09' },
+    { id: 'gold', g: 'dark', m: 'dark', en: 'Gold & black', ar: 'ذهبي وأسود', bg: '#0f0c05', ac: '#e0a62b', meta: '#0b0904' },
+    { id: 'mono', g: 'dark', m: 'dark', en: 'Black & white', ar: 'أسود وأبيض', bg: '#000', ac: '#ffffff', meta: '#000000' },
+    { id: 'lviolet', g: 'light', m: 'light', en: 'White & violet', ar: 'أبيض وبنفسجي', bg: '#f6f2fc', ac: '#7019e8', meta: '#f6f2fc' },
+    { id: 'lblue', g: 'light', m: 'light', en: 'Light blue & white', ar: 'أزرق فاتح وأبيض', bg: '#f1f7fd', ac: '#2f8cf0', meta: '#f1f7fd' },
+    { id: 'lred', g: 'light', m: 'light', en: 'White & red', ar: 'أبيض وأحمر', bg: '#fdf3f3', ac: '#d92b3a', meta: '#fdf3f3' },
+    { id: 'lgreen', g: 'light', m: 'light', en: 'White & green', ar: 'أبيض وأخضر', bg: '#f1faf5', ac: '#14a05c', meta: '#f1faf5' },
+    { id: 'lmono', g: 'light', m: 'light', en: 'White & black', ar: 'أبيض وأسود', bg: '#ffffff', ac: '#111111', meta: '#ffffff' },
+    { id: 'christmas', g: 'seasonal', m: 'dark', en: 'Christmas', ar: 'عيد الميلاد', bg: '#0a1a10', ac: '#d42a2a', meta: '#08140d' },
+    { id: 'ramadan', g: 'seasonal', m: 'dark', en: 'Ramadan', ar: 'رمضان', bg: '#0a1330', ac: '#e8b830', meta: '#08102a' },
+    { id: 'eid', g: 'seasonal', m: 'light', en: 'Eid', ar: 'العيد', bg: '#faf6e8', ac: '#1f9d63', meta: '#faf6e8' },
+    { id: 'morocco', g: 'seasonal', m: 'dark', en: 'Morocco', ar: 'المغرب', bg: '#1a0709', ac: '#1b9e55', meta: '#150608' }
+  ];
+  var GROUPS = [['dark', 'Dark', 'داكنة'], ['light', 'Light', 'فاتحة'], ['seasonal', 'Seasonal', 'مناسبات']];
+  function find(id) { for (var i = 0; i < THEMES.length; i++) if (THEMES[i].id === id) return THEMES[i]; return null; }
+  function stored() { try { return localStorage.getItem(KEY) || 'violet'; } catch (e) { return 'violet'; } }
+  function resolve(id) {
+    if (id === 'auto') return (window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches) ? 'lviolet' : 'violet';
+    return find(id) ? id : 'violet';
+  }
+  function apply(id) {
+    var t = find(resolve(id));
+    html.setAttribute('data-theme', t.id); html.setAttribute('data-mode', t.m);
+    var meta = document.querySelector('meta[name="theme-color"]'); if (meta) meta.setAttribute('content', t.meta);
+    return t;
+  }
+  var current = stored(); apply(current);
+
+  document.addEventListener('DOMContentLoaded', function () {
+    var host = document.querySelector('.header-actions'); if (!host) return;
+    var wrap = document.createElement('div'); wrap.className = 'theme-wrap';
+    var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'theme-btn'; btn.id = 'themeBtn';
+    btn.setAttribute('aria-haspopup', 'true'); btn.setAttribute('aria-expanded', 'false');
+    var panel = document.createElement('div'); panel.className = 'theme-panel'; panel.id = 'themePanel'; panel.hidden = true;
+    function swatch(t) { return 'background:linear-gradient(135deg,' + t.bg + ' 50%,' + t.ac + ' 50%)'; }
+    function label(t) { return AR ? t.ar : t.en; }
+    function optHtml(id, name, style) { return '<button type="button" class="theme-opt" data-id="' + id + '" aria-pressed="false"><i style="' + style + '"></i><span>' + name + '</span></button>'; }
+    var h = '<h4>' + (AR ? 'تلقائي' : 'Automatic') + '</h4><div class="theme-grid">' + optHtml('auto', AR ? 'حسب الجهاز' : 'Match my device', 'background:linear-gradient(135deg,#0b0714 50%,#f6f2fc 50%)') + '</div>';
+    GROUPS.forEach(function (g) {
+      h += '<h4>' + (AR ? g[2] : g[1]) + '</h4><div class="theme-grid">' + THEMES.filter(function (t) { return t.g === g[0]; }).map(function (t) { return optHtml(t.id, label(t), swatch(t)); }).join('') + '</div>';
+    });
+    panel.innerHTML = h;
+    function refresh() {
+      var t = find(resolve(current));
+      btn.innerHTML = '<i style="' + swatch(t) + '"></i><span>' + (AR ? 'المظهر' : 'Theme') + '</span>';
+      btn.setAttribute('aria-label', (AR ? 'المظهر: ' : 'Theme: ') + label(t));
+      panel.querySelectorAll('.theme-opt').forEach(function (o) { o.setAttribute('aria-pressed', String(o.dataset.id === current)); });
+    }
+    function close() { panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); }
+    btn.addEventListener('click', function (e) { e.stopPropagation(); var open = panel.hidden; panel.hidden = !open; btn.setAttribute('aria-expanded', String(open)); });
+    panel.addEventListener('click', function (e) {
+      var o = e.target.closest('.theme-opt'); if (!o) return;
+      current = o.dataset.id; try { localStorage.setItem(KEY, current); } catch (err) { /* ignore */ }
+      apply(current); refresh();
+      if (window.showToast) window.showToast((AR ? 'تم تغيير المظهر: ' : 'Theme: ') + (current === 'auto' ? (AR ? 'حسب الجهاز' : 'match my device') : label(find(current))), 1600);
+    });
+    document.addEventListener('click', function (e) { if (!wrap.contains(e.target)) close(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+    if (window.matchMedia) { try { matchMedia('(prefers-color-scheme: light)').addEventListener('change', function () { if (current === 'auto') { apply('auto'); refresh(); } }); } catch (e) { /* older browsers */ } }
+    wrap.appendChild(btn); wrap.appendChild(panel); host.insertBefore(wrap, host.firstChild); refresh();
+  });
+})();
