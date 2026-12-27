@@ -39,3 +39,14 @@ Official guide: https://docs.github.com/en/pages/quickstart
 - `opportunities.html` — opportunities and a submission link
 
 Upload all files to the repository root, keeping them in the same folder.
+
+## Themes
+`theme.js` adds the theme picker (dark, light and seasonal themes). The choice is saved in the visitor's browser. `styles.css` already contains every theme, so just upload all files together.
+
+## Accounts (demo mode)
+`login.html`, `profile.html`, `auth.js`, `login.js` and `profile.js` add sign-up, log-in and member profiles (username, photo, bio, MUN experience). Accounts are stored in each visitor's own browser, with passwords hashed, so they are not shared between devices or visitors. To make shared accounts, connect a hosted backend (for example Supabase or Firebase) by replacing the `Store` functions in `auth.js`.
+
+## Connecting Supabase (shared accounts)
+1. Run `supabase-setup.sql`, then `supabase-delete-account.sql`, in Supabase > SQL Editor.
+2. Open `supabase-config.js` and paste your Project URL (Project Settings > Data API) between the quotes after `url:`. The publishable key is already filled in. Never put a secret or service_role key in this file.
+3. Upload the files to GitHub. While `url` is empty, the site stays in local demo mode.
