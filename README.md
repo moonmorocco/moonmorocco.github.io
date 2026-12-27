@@ -50,3 +50,6 @@ Upload all files to the repository root, keeping them in the same folder.
 1. Run `supabase-setup.sql`, then `supabase-delete-account.sql`, in Supabase > SQL Editor.
 2. Open `supabase-config.js` and paste your Project URL (Project Settings > Data API) between the quotes after `url:`. The publishable key is already filled in. Never put a secret or service_role key in this file.
 3. Upload the files to GitHub. While `url` is empty, the site stays in local demo mode.
+
+## Articles
+`articles.html` (list), `article.html` (reader) and `write.html` (editor, admin only) with `md.js`, `articles.js`, `article.js` and `write.js`. In Supabase, run `supabase-articles.sql`, create your account on the site, then run `supabase-make-me-admin.sql` with your email to become the admin.
