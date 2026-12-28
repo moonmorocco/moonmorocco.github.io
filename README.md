@@ -53,3 +53,9 @@ Upload all files to the repository root, keeping them in the same folder.
 
 ## Articles
 `articles.html` (list), `article.html` (reader) and `write.html` (editor, admin only) with `md.js`, `articles.js`, `article.js` and `write.js`. In Supabase, run `supabase-articles.sql`, create your account on the site, then run `supabase-make-me-admin.sql` with your email to become the admin.
+
+## Conference calendar from the database
+Run `supabase-conferences.sql` in Supabase. Members submit conferences at `submit-conference.html`; the admin approves them at `review-conferences.html`. `calendar.js` and `home-events.js` read approved conferences from Supabase.
+
+## Easter egg
+`egg.js`: press and hold the logo, type "moon", or enter the Konami code. Edit FOUNDER_NAME and FOUNDER_LINE at the top of the file.
