@@ -12,7 +12,7 @@
     /* stickers down each page. 0 turns them off. */
     stickers: 10,
     /* of her lines pinned on each page. 0 turns them off. */
-    notes: 4,
+    notes: 5,
     /* no margin to spare below this width, so nothing is drawn there */
     minWidth: 1000,
     /* the largest a margin sticker gets, in px (it shrinks to fit the margin) */
@@ -21,42 +21,71 @@
        block of the page is empty (the seams between sections). 0 turns the
        big ones off and leaves only the margin stickers. */
     bigSize: 128,
-    /* which stickers to use, in order. Add a shape name to repeat it. */
-    shapes: ['wheel', 'wedge', 'knife', 'slice', 'round', 'wedge', 'wheel', 'knife', 'slice', 'round', 'wedge', 'wheel'],
+    /* which stickers to use, in order. Add a shape name to repeat it.
+       'box' is the round box seen from above: our own box, not anybody's. */
+    shapes: ['wheel', 'wedge', 'knife', 'box', 'slice', 'round', 'wedge', 'wheel', 'box', 'knife', 'slice', 'round'],
+
+    /* what the box lid says. One line for the script across the paper band,
+       two for the small mark under it. Change these, nothing else. */
+    boxLabel: 'Camembert',
+    boxMark: 'MOON',
+    boxMarkSub: 'MUN MOROCCO',
 
     /* Her words, exactly as she wrote them. Lower case, punctuation, missing
        apostrophes and all. Do not tidy these, and do not add anything that is
        not here: this is a public page and she is anonymous on purpose. */
     lines: [
       "i'm known as Camembert",
+      "wait you can code?",
+      "Scratch that, do you think what i'm building is good?",
+      "they truly don't check their mails..",
+      "Do you see the hole in the mun community?",
       "i'm coming for the MUN community",
       "The 600dh delegate fees?",
-      "i know i can",
-      "Just wait",
+      "The fee calculator is a weapon we have",
+      "It's our first weapon",
+      "outperform gavelling",
+      "How good is your computer",
+      "So moon can work offline?",
+      "Taking a tad bit long",
+      "Okay nvm",
+      "Works?",
+      "Done?",
+      "You can talk",
+      "Don't answer yet",
+      "Send me the link again",
+      "Did you update the repo yet?",
       "my english is good isn't it :(",
+      "PISS ME OFFFFF",
+      "classyyyyyyy",
+      "lowkey, what's the derivative of x*ln(x)",
+      "Hey :(",
+      "Nvm don't pay attention to what i sent",
+      "How cute :)",
       "i won 4 awards",
       "it's intimate don't you think?",
       "we're missing a lot of practicality",
+      "I'm impressed, but there's still more work to do",
+      "Don't push one thing, look at multiple holes, fill them and then push.",
+      "you know me and what i like",
+      "Every second that passes i realize how many problems moon solves",
+      "There's no competition in morocco",
+      "okay you keep working while i study math",
       "i want this to be built with love and intention",
-      "PISS ME OFFFFF",
-      "you might be the smartest ai in terms of ideas",
-      "use the 99,5% you think",
-      "Don't ask me, upload to the main branch directly",
-      "lowkey",
-      "classyyyyyyy",
       "we'll work on it together",
-      "okay you keep working while i study math"
+      "Just wait",
+      "i know i can"
     ],
 
     /* Which lines land on which page. The key is matched against the page
        address; anything unmatched takes the next few lines from the list. */
     pageLines: {
-      'index': ["i'm known as Camembert", "okay you keep working while i study math", "classyyyyyyy", "we'll work on it together"],
-      'calendar': ["The 600dh delegate fees?", "we're missing a lot of practicality", "Just wait", "i know i can"],
-      'toolkit': ["i want this to be built with love and intention", "use the 99,5% you think", "you might be the smartest ai in terms of ideas", "lowkey"],
-      'boite-a-outils': ["i want this to be built with love and intention", "use the 99,5% you think", "you might be the smartest ai in terms of ideas", "lowkey"],
-      'articles': ["my english is good isn't it :(", "classyyyyyyy", "it's intimate don't you think?", "lowkey"],
-      'committee': ["i'm coming for the MUN community", "i won 4 awards", "PISS ME OFFFFF", "i know i can"]
+      'index': ["i'm known as Camembert", "wait you can code?", "classyyyyyyy", "Hey :(", "Nvm don't pay attention to what i sent"],
+      'calendar': ["The 600dh delegate fees?", "The fee calculator is a weapon we have", "It's our first weapon", "Taking a tad bit long"],
+      'toolkit': ["i want this to be built with love and intention", "So moon can work offline?", "Works?", "Done?", "You can talk"],
+      'boite-a-outils': ["How good is your computer", "Don't answer yet", "Send me the link again", "Did you update the repo yet?"],
+      'articles': ["my english is good isn't it :(", "it's intimate don't you think?", "lowkey, what's the derivative of x*ln(x)", "How cute :)"],
+      'committee': ["i'm coming for the MUN community", "i won 4 awards", "PISS ME OFFFFF", "outperform gavelling", "Do you see the hole in the mun community?"]
     }
   };
 
@@ -86,6 +115,32 @@
       '<rect x="16" y="31.5" width="29" height="12" rx="6" fill="' + HANDLE + '"/>' +
       '<circle cx="25" cy="37.5" r="2.4" fill="' + BRONZE + '"/>' +
       '<circle cx="34" cy="37.5" r="2.4" fill="' + BRONZE + '"/></g>';
+    if (name === 'box') {
+      /* a script face where the device has one (Brush Script / Segoe Script on
+         Windows, Apple Chancery / Snell on Apple, Z003 chancery on Linux), and
+         a plain serif italic where it does not */
+      var script = "'Brush Script MT','Segoe Script','Apple Chancery','Snell Roundhand','URW Chancery L',cursive";
+      var serif = "Georgia,'Times New Roman',serif";
+      var sans = "Helvetica,Arial,sans-serif";
+      return '<circle cx="50" cy="50" r="41" fill="' + RIND + '"/>' +
+        '<circle cx="50" cy="50" r="36.5" fill="' + STRAW + '"/>' +
+        '<circle cx="50" cy="50" r="36.5" fill="none" stroke="' + GOLD + '" stroke-width="1" opacity=".5"/>' +
+        '<circle cx="50" cy="50" r="33.8" fill="none" stroke="' + BRONZE + '" stroke-width=".6" opacity=".3"/>' +
+        '<path d="M21 41 q9 -8 20 -9" fill="none" stroke="' + BRONZE + '" stroke-width=".5" opacity=".25"/>' +
+        '<path d="M79 41 q-9 -8 -20 -9" fill="none" stroke="' + BRONZE + '" stroke-width=".5" opacity=".25"/>' +
+        '<rect x="11" y="37" width="78" height="26" fill="' + CREAM + '"/>' +
+        '<rect x="11" y="37" width="78" height="1.3" fill="' + GOLD + '" opacity=".7"/>' +
+        '<rect x="11" y="61.7" width="78" height="1.3" fill="' + GOLD + '" opacity=".7"/>' +
+        '<path d="M19 58 q-5 -7 -1 -15" fill="none" stroke="' + BRONZE + '" stroke-width=".8" opacity=".55"/>' +
+        '<path d="M81 58 q5 -7 1 -15" fill="none" stroke="' + BRONZE + '" stroke-width=".8" opacity=".55"/>' +
+        '<ellipse cx="17.5" cy="50" rx="1.9" ry="1" fill="' + BRONZE + '" opacity=".45" transform="rotate(-28 17.5 50)"/>' +
+        '<ellipse cx="18.6" cy="45.5" rx="1.9" ry="1" fill="' + BRONZE + '" opacity=".45" transform="rotate(-18 18.6 45.5)"/>' +
+        '<ellipse cx="82.5" cy="50" rx="1.9" ry="1" fill="' + BRONZE + '" opacity=".45" transform="rotate(28 82.5 50)"/>' +
+        '<ellipse cx="81.4" cy="45.5" rx="1.9" ry="1" fill="' + BRONZE + '" opacity=".45" transform="rotate(18 81.4 45.5)"/>' +
+        '<text x="50" y="53" text-anchor="middle" font-family="' + script + '" font-size="13.5" textLength="62" lengthAdjust="spacingAndGlyphs" fill="' + INK + '">' + esc(CONFIG.boxLabel) + '</text>' +
+        '<text x="50" y="73.5" text-anchor="middle" font-family="' + sans + '" font-size="4.6" letter-spacing="1.2" fill="' + BRONZE + '">' + esc(CONFIG.boxMark) + '</text>' +
+        '<text x="50" y="79" text-anchor="middle" font-family="' + sans + '" font-size="3.2" letter-spacing=".9" fill="' + BRONZE + '" opacity=".8">' + esc(CONFIG.boxMarkSub) + '</text>';
+    }
     /* the wrapped round */
     return '<circle cx="50" cy="50" r="38" fill="' + RIND + '"/>' +
       '<circle cx="50" cy="50" r="34" fill="none" stroke="' + STRAW + '" stroke-width="1" opacity=".7"/>' +
@@ -168,6 +223,7 @@
   function addSticker(layer, x, y, sz, rot, shape) {
     var el = document.createElement('div');
     el.className = 'cmb-sticker';
+    el.setAttribute('data-shape', shape);
     el.style.cssText = 'left:' + Math.round(x) + 'px;top:' + Math.round(y) + 'px;width:' + Math.round(sz) + 'px;height:' + Math.round(sz) + 'px;transform:rotate(' + rot + 'deg)';
     el.innerHTML = '<svg viewBox="0 0 100 100" focusable="false">' + art(shape) + '</svg>';
     layer.appendChild(el);
@@ -255,14 +311,14 @@
         var text = lines[q];
         var noteW = Math.min(228, Math.max(168, (R - L) * 0.28));
         var first = (q + (seed % 2)) % 2 === 0 ? 'l' : 'r';
-        var sides = first === 'l' ? ['l', 'r'] : ['r', 'l'];
+        var sides = first === 'l' ? ['l', 'r', 'm'] : ['r', 'l', 'm'];
         var done = false;
-        for (var sIdx = 0; sIdx < 2 && !done; sIdx++) {
+        for (var sIdx = 0; sIdx < 3 && !done; sIdx++) {
           var side2 = sides[sIdx];
           var widths = [noteW, Math.round(noteW * 0.82), Math.round(noteW * 0.7)];
           for (var wIdx = 0; wIdx < widths.length && !done; wIdx++) {
             var nw = widths[wIdx];
-            var nx = side2 === 'l' ? L + 6 : R - nw - 6;
+            var nx = side2 === 'l' ? L + 6 : side2 === 'r' ? R - nw - 6 : Math.round(L + (R - L) / 2 - nw / 2);
             for (var k2 = 0; k2 < 40 && !done; k2++) {
               var ny = nTop + q * step + k2 * 28;
               if (ny + 110 > pageH - 110) break;
@@ -272,7 +328,7 @@
               if (!isFree(taken, nbox, 18)) continue;
               var note = document.createElement('div');
               note.className = 'cmb-note';
-              note.style.cssText = 'left:' + Math.round(nx) + 'px;top:' + Math.round(ny) + 'px;width:' + Math.round(nw) + 'px;transform:rotate(' + (side2 === 'l' ? -1.6 : 1.4) + 'deg)';
+              note.style.cssText = 'left:' + Math.round(nx) + 'px;top:' + Math.round(ny) + 'px;width:' + Math.round(nw) + 'px;transform:rotate(' + (side2 === 'l' ? -1.6 : side2 === 'r' ? 1.4 : 0.6) + 'deg)';
               note.innerHTML = '<p>' + esc(text) + '</p><span>Camembert</span>';
               layer.appendChild(note);
               taken.push(nbox);
