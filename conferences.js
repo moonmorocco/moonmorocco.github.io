@@ -71,18 +71,34 @@
   }
 
   /* What an organiser published, in the same shape the static base uses, so
-     every label on the site reads it the same way. */
+     every label on the site reads it the same way. The static base says a
+     conference with no entry fee is `published` with amount 0, which feeLabel
+     and feeShort print as "Free", and a fee only a listing site carries is
+     `third-party` with low and high. The organiser form has its own name for
+     the first ('free') and the table has its own columns for the range, so
+     both are mapped onto the shape the labels already know. */
   function factsFee(f) {
     if (!f) return null;
-    if (f.fee_state === 'published') {
+    var cur = f.fee_currency || 'MAD';
+    if (f.fee_state === 'published' || f.fee_state === 'free') {
       return {
         state: 'published',
-        amount: f.fee_amount == null ? null : Number(f.fee_amount),
-        currency: f.fee_currency || 'MAD',
+        amount: f.fee_state === 'free' ? 0 : (f.fee_amount == null ? null : Number(f.fee_amount)),
+        currency: cur,
         unit: f.fee_unit || '',
         note: f.fee_note || '',
         by_organiser: true
       };
+    }
+    if (f.fee_state === 'third-party') {
+      var low = f.fee_low == null ? null : Number(f.fee_low);
+      var high = f.fee_high == null ? null : Number(f.fee_high);
+      /* A range with neither end is not a range. Say the fee was not published
+         rather than print "0-0". */
+      if (low == null && high == null) return { state: 'not-published', note: f.fee_note || '', by_organiser: true };
+      if (low == null) low = high;
+      if (high == null) high = low;
+      return { state: 'third-party', low: low, high: high, currency: cur, note: f.fee_note || '', by_organiser: true };
     }
     if (f.fee_state === 'not-published') return { state: 'not-published', note: f.fee_note || '', by_organiser: true };
     return null;
