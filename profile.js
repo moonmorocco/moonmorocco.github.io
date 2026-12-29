@@ -17,6 +17,12 @@
       var seen = {};
       (out[0].data || []).forEach(function (r) { if (r.name) seen[r.name] = 1; });
       (out[1].data || []).forEach(function (r) { if (r.conference) seen[r.conference] = 1; });
+      /* The static calendar list too, so a member can tag a conference that is
+         on the calendar but not yet in the table. */
+      if (window.MoonConferences) {
+        var base = await window.MoonConferences.loadBase();
+        base.rows.forEach(function (r) { if (r.name) seen[r.name] = 1; });
+      }
       CONF_NAMES = Object.keys(seen).sort(function (a, b) { return a.localeCompare(b); });
       if (editing) render();
     } catch (e) { /* suggestions are optional */ }

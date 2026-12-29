@@ -1,0 +1,397 @@
+{
+  "checked": "2026-12-29",
+  "about": "Moroccan MUN conferences for the 2026-27 season. Every row was checked on 29 December 2026 against the organiser's own page where one exists, and otherwise against the listings that carry it. dates_state says who confirmed the dates: the organiser, a listing site, nobody. fee.state says whether the organiser published a fee. registration.state says whether you can apply today and through whom. Rows in the conferences table on Supabase still win where they exist; this file fills in the rest and supplies the state of every fact.",
+  "conferences": [
+    {
+      "id": "lmun",
+      "name": "LMUN",
+      "full": "LMUN, Fes",
+      "city": "Fes",
+      "venue": "Euromed University of Fes",
+      "venue_state": "reported",
+      "organizer": null,
+      "audience": "Not confirmed",
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "dates_state": "held",
+      "dates_note": "Held 11–13 December 2026. Reported by a delegate who was there; no page for this edition was published.",
+      "fee": {
+        "state": "not-published"
+      },
+      "registration": {
+        "state": "over"
+      },
+      "website": null,
+      "sources": [
+        {
+          "label": "Delegate report on LinkedIn, 13 December 2026",
+          "url": "https://www.linkedin.com/posts/mouna-mahmouh-01b054333_lmun-mun-ecosoc-activity-7538013144107905025-HZ4f"
+        }
+      ],
+      "note": "Over. LMUN ran 11–13 December 2026 at Euromed University of Fes. The organiser is not confirmed: MUN Fez Global and Legacy Diplomats Club are the recurring organisers in Fes, but neither is verified for this edition. No fee, delegate count or committee list was published."
+    },
+    {
+      "id": "lfiamun",
+      "name": "LFIAMUN",
+      "full": "Lycée français international d'Agadir MUN",
+      "aliases": [
+        "Lycée français international d'Agadir Modèle des Nations Unies"
+      ],
+      "city": "Agadir",
+      "venue": "Lycée français international d'Agadir",
+      "venue_state": "reported",
+      "organizer": "Club LFIA MUN, the school's MUN club",
+      "audience": "High-school delegations. A school conference, not an open one.",
+      "start": "2027-01-08",
+      "end": "2027-01-10",
+      "dates_state": "listing",
+      "dates_note": "From the mymun listing. The school publishes no page of its own for the conference.",
+      "fee": {
+        "state": "not-published",
+        "note": "One aggregator calls it free. The organiser publishes nothing."
+      },
+      "registration": {
+        "state": "closed",
+        "closes": "2026-12-15",
+        "note": "Applications ran from 6 November to 15 December 2026."
+      },
+      "website": "https://mymun.com/conferences/lfiamun-2027",
+      "sources": [
+        {
+          "label": "mymun, LFIAMUN 2027",
+          "url": "https://mymun.com/conferences/lfiamun-2027"
+        }
+      ],
+      "note": "The Agadir lycée's own conference, about 300 delegates. Applications closed on 15 December 2026, so this edition is not open to anyone new. No fee is published by the organiser.",
+      "website_label": "mymun listing"
+    },
+    {
+      "id": "cermun",
+      "name": "CERMUN",
+      "full": "Colegio Español de Rabat MUN, fourth edition",
+      "city": "Rabat",
+      "venue": "Université Internationale Abulcasis des Sciences de la Santé",
+      "venue_state": "reported",
+      "organizer": "Colegio Español de Rabat",
+      "audience": "High-school and university students. School-organised, with no public individual registration published.",
+      "start": "2027-01-28",
+      "end": "2027-01-30",
+      "dates_state": "listing",
+      "dates_note": "Two listing sites give 28–30 January 2027. The school's own site still promotes the third edition, 29–31 January 2026, and has no page for 2027.",
+      "fee": {
+        "state": "not-published"
+      },
+      "registration": {
+        "state": "not-open"
+      },
+      "website": "https://cermuniii.com/",
+      "sources": [
+        {
+          "label": "mymun, CERMUN 2027",
+          "url": "https://mymun.com/conferences/cermun-2027"
+        },
+        {
+          "label": "Gavelling, CERMUN 2027",
+          "url": "https://gavelling.com/conferences/cermun2027"
+        },
+        {
+          "label": "The school's own site, still on the 2026 edition",
+          "url": "https://cermuniii.com/"
+        }
+      ],
+      "note": "About 330 delegates, committees in Spanish, French, English and Arabic. The venue above is the one the school published for its third edition; the 2027 venue is not stated. Anyone comparing this row with the school's own site will find last year's dates on it.",
+      "website_label": "The school's site"
+    },
+    {
+      "id": "voxmun",
+      "name": "VOXMUN",
+      "city": "Rabat",
+      "venue": null,
+      "venue_state": "unconfirmed",
+      "organizer": null,
+      "audience": "Unknown",
+      "start": "2027-01-29",
+      "end": "2027-01-31",
+      "dates_state": "unverified",
+      "dates_note": "No organiser page, listing or announcement for a January 2027 edition was found on 29 December 2026.",
+      "fee": {
+        "state": "not-published"
+      },
+      "registration": {
+        "state": "unknown"
+      },
+      "website": null,
+      "sources": [],
+      "note": "The only VOXMUN that exists is the first edition, 13–15 February 2026 in Rabat, at Mohammed V University and UIR. Same-name events in Athens (February 2025) and Punjab (July 2025) are unrelated. Nothing ties VOXMUN to 29–31 January 2027, so those dates are not on the calendar."
+    },
+    {
+      "id": "pulsemun",
+      "name": "PULSEMUN",
+      "full": "PULSE Conference",
+      "aliases": [
+        "PULSE Conference",
+        "PULSE"
+      ],
+      "city": "Rabat",
+      "venue": null,
+      "venue_state": "not-stated",
+      "organizer": "Pulse Collective, per the listing",
+      "audience": "Not stated. The listing suggests it is open.",
+      "start": "2027-01-29",
+      "end": "2027-01-31",
+      "dates_state": "listing",
+      "dates_note": "One third-party events listing gives 29–31 January. No organiser page was found.",
+      "fee": {
+        "state": "third-party",
+        "low": 550,
+        "high": 1550,
+        "currency": "MAD",
+        "note": "A range on byn.app only. The organiser publishes no fee."
+      },
+      "registration": {
+        "state": "open",
+        "note": "Listed as taking registrations on byn.app. No organiser form or page was found."
+      },
+      "website": "https://byn.app/c/conferences/l/rabat",
+      "sources": [
+        {
+          "label": "byn.app, conferences in Rabat",
+          "url": "https://byn.app/c/conferences/l/rabat"
+        }
+      ],
+      "note": "Pulse Collective runs youth and diplomacy events in Rabat, but the conference itself has no public page: its dates, its fee range and its registration all come from one events listing.",
+      "website_label": "byn.app listing"
+    },
+    {
+      "id": "jcmun",
+      "name": "JCMUN",
+      "full": "Jacques Chirac Model United Nations",
+      "aliases": [
+        "Jacques Chirac Model United Nations",
+        "JC MUN"
+      ],
+      "city": "Rabat",
+      "venue": "Groupe Scolaire Jacques Chirac",
+      "venue_state": "confirmed",
+      "organizer": "Groupe Scolaire Jacques Chirac",
+      "audience": "Secondary-school delegations from five named schools and the Fondation Lalla Asmaa. No individual route.",
+      "start": "2027-02-04",
+      "end": "2027-02-06",
+      "dates_state": "confirmed",
+      "dates_note": "The host school's own page gives 4–6 February 2027 with a full programme. tikitino still says 12–14 January, and a duplicate mymun entry says 18–20 March.",
+      "fee": {
+        "state": "published",
+        "amount": 850,
+        "currency": "MAD",
+        "unit": "per participant",
+        "note": "Sessions, catering and conference materials included."
+      },
+      "registration": {
+        "state": "restricted",
+        "who": "Schools only",
+        "closes": "2026-12-30",
+        "note": "Registration runs through the five participating schools and the Fondation Lalla Asmaa, not through mymun. Each student fills in the form sent by their school by Wednesday 30 December 2026."
+      },
+      "website": "https://mymun.com/conferences/jcmun-2027",
+      "sources": [
+        {
+          "label": "The host school's page on mymun",
+          "url": "https://mymun.com/conferences/jcmun-2027"
+        },
+        {
+          "label": "tikitino, with the older January dates",
+          "url": "https://tikitino.ma/en/events/jacques-chirac-model-united-nations-jcmun-2027-rabat-c68617"
+        }
+      ],
+      "note": "Six committees in French, English, Spanish and Arabic, about 100 delegates. If you are not at one of the participating schools or the foundation, there is no route in this year.",
+      "website_label": "The host school's page"
+    },
+    {
+      "id": "vimun",
+      "name": "VIMUN",
+      "full": "VIMUN, Voices for Impact",
+      "city": "Marrakech",
+      "venue": null,
+      "venue_state": "not-stated",
+      "organizer": "Associazione Alternativa, Voices for Impact",
+      "audience": "Open application. University students and young professionals.",
+      "start": "2027-03-15",
+      "end": "2027-03-20",
+      "dates_state": "confirmed",
+      "dates_note": "The organiser's own conference page gives 15–20 March 2027. A partner university's notice of October 2026 says 14–20.",
+      "fee": {
+        "state": "not-published"
+      },
+      "registration": {
+        "state": "not-open",
+        "note": "The organiser's site says the next edition is in the making and asks people to create an account to be notified when applications open (checked 29 December 2026). An October partner notice said applications ran until 20 February 2027."
+      },
+      "website": "https://voicesforimpact.eu/",
+      "sources": [
+        {
+          "label": "Voices for Impact",
+          "url": "https://voicesforimpact.eu/"
+        },
+        {
+          "label": "mymun, VIMUN 2027",
+          "url": "https://mymun.com/conferences/vimun-2027"
+        },
+        {
+          "label": "University of Insubria notice, October 2026 (14–20 March)",
+          "url": "https://www.uninsubria.it/sites/default/files/2026-10/VIMUN_2027_Comunicazione_Insubria-3.pdf"
+        }
+      ],
+      "note": "The second edition, in Marrakech, with seven committees still to be announced. Delegates apply on the organiser's own platform, not on mymun. The two documents above disagree by one day at the start and on whether applications are open, so ask the organiser before you book anything.",
+      "website_label": "The organiser's site"
+    },
+    {
+      "id": "mnrabat",
+      "name": "Model NATO Rabat",
+      "full": "Model NATO Rabat (MNRABAT)",
+      "aliases": [
+        "MNRABAT",
+        "Model NATO Rabat"
+      ],
+      "city": "Rabat",
+      "venue": null,
+      "venue_state": "not-stated",
+      "organizer": "Not named on the listing",
+      "audience": "Open to high-school and university students from Morocco and abroad.",
+      "start": "2027-03-19",
+      "end": "2027-03-21",
+      "dates_state": "listing",
+      "dates_note": "From the mymun listing, which appeared and disappeared on mymun's Morocco page during December 2026.",
+      "fee": {
+        "state": "not-published"
+      },
+      "registration": {
+        "state": "not-open"
+      },
+      "website": "https://mymun.com/conferences/mnrabat-2027",
+      "sources": [
+        {
+          "label": "mymun, Model NATO Rabat",
+          "url": "https://mymun.com/conferences/mnrabat-2027"
+        }
+      ],
+      "note": "A NATO-format simulation, the first of its kind in Morocco according to its listing, with about 300 delegates expected and committees on political affairs, Interpol, CERN, the North Atlantic Council and humanitarian affairs.",
+      "website_label": "mymun listing"
+    },
+    {
+      "id": "mismun",
+      "name": "MISMUN",
+      "full": "Marrakech International Summit MUN",
+      "aliases": [
+        "Marrakech International Summit Model of United Nations"
+      ],
+      "city": "Marrakech",
+      "venue": "Lycée Victor Hugo",
+      "venue_state": "reported",
+      "organizer": "Organiser contact: Sophie Villaume",
+      "audience": "School-hosted. High-school and university students.",
+      "start": "2027-03-19",
+      "end": "2027-03-21",
+      "dates_state": "listing",
+      "dates_note": "From the mymun listing. No page of its own was found.",
+      "fee": {
+        "state": "not-published"
+      },
+      "registration": {
+        "state": "not-open"
+      },
+      "website": "https://mymun.com/conferences/mismun-2027",
+      "sources": [
+        {
+          "label": "mymun, MISMUN 2027",
+          "url": "https://mymun.com/conferences/mismun-2027"
+        }
+      ],
+      "note": "The venue comes from the organiser-side delegate guide, not from a public conference page. Committees and topics are not published.",
+      "website_label": "mymun listing"
+    },
+    {
+      "id": "odpmun",
+      "name": "ODPMUN",
+      "full": "Odette Du Puigaudeau MUN",
+      "aliases": [
+        "Odette Du Puigaudeau Model United Nations"
+      ],
+      "city": "Dakhla",
+      "venue": "École OSUI Odette du Puigaudeau, Dakhla",
+      "venue_state": "reported",
+      "organizer": "The school's MUN club. Contact: Israe Mostamsik",
+      "audience": "Ages 13 to 21.",
+      "start": "2027-03-19",
+      "end": "2027-03-21",
+      "dates_state": "listing",
+      "dates_note": "mymun and Gavelling both give 19–21 March 2027. The school publishes no page of its own that could be reached.",
+      "fee": {
+        "state": "published",
+        "amount": 0,
+        "currency": "MAD",
+        "note": "Free to attend, per its mymun listing."
+      },
+      "registration": {
+        "state": "opens",
+        "opens": "2026-12-29",
+        "note": "Its mymun listing says applications open on 29 December 2026; at 14:00 that day mymun still showed them as opening rather than open. The school runs the applications itself, not mymun."
+      },
+      "website": "https://mymun.com/conferences/odpmun-2027",
+      "sources": [
+        {
+          "label": "mymun, ODPMUN 2027",
+          "url": "https://mymun.com/conferences/odpmun-2027"
+        },
+        {
+          "label": "Gavelling, ODPMUN 2027",
+          "url": "https://gavelling.com/conferences/odpmun2027"
+        }
+      ],
+      "note": "The only conference in the country that publishes a free delegate fee. It is in Dakhla, so the travel is the real cost.",
+      "website_label": "mymun listing"
+    },
+    {
+      "id": "immun",
+      "name": "IMMUN",
+      "full": "International Moroccan MUN, IMMUN IV",
+      "aliases": [
+        "International Moroccan Model United Nations",
+        "IMMUN IV"
+      ],
+      "city": "Rabat",
+      "venue": "Parliament of Morocco for the opening; sessions at partner institutions",
+      "venue_state": "reported",
+      "organizer": "Association IMMUN, from the GERMUN club at Lycée Français Sophie Germain",
+      "audience": "Institutional delegations of 15 to 30 students. No individual route.",
+      "start": "2027-03-31",
+      "end": "2027-04-03",
+      "dates_state": "confirmed",
+      "dates_note": "From the association's own site, which counts down to the opening.",
+      "fee": {
+        "state": "published",
+        "amount": 1500,
+        "currency": "MAD",
+        "unit": "per participant",
+        "note": "Delegation size cannot be changed once confirmed, and no refund is guaranteed on cancellation, per the invitation form."
+      },
+      "registration": {
+        "state": "open",
+        "who": "Institutions only",
+        "note": "The invitation form on the association's site holds a delegation's place."
+      },
+      "website": "https://associationimmun.com/immun-iv",
+      "sources": [
+        {
+          "label": "Association IMMUN, IMMUN IV",
+          "url": "https://associationimmun.com/immun-iv"
+        },
+        {
+          "label": "mymun, IMMUN 2027",
+          "url": "https://mymun.com/conferences/immun-2027"
+        }
+      ],
+      "note": "Four days in four working languages, hosted by the Parliament of Morocco. A school or university sends the delegation; students do not apply on their own.",
+      "website_label": "The association's site"
+    }
+  ]
+}

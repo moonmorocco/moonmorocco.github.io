@@ -11,8 +11,6 @@
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var open = false, lastFocus = null;
 
-  function daysTo(y, m, d) { var n = new Date(); return Math.ceil((Date.UTC(y, m - 1, d) - Date.UTC(n.getFullYear(), n.getMonth(), n.getDate())) / 86400000); }
-  function vox() { var n = daysTo(2027, 1, 29); return n > 1 ? n + ' days' : n === 1 ? 'Tomorrow' : n === 0 ? 'Today' : 'Done'; }
 
   var COLORS = { violet: '#8d37e7', blue: '#2f8cf0', red: '#e5333f', green: '#18b86a', gold: '#e0a62b', mono: '#ffffff', lviolet: '#7019e8', lblue: '#2f8cf0', lred: '#d92b3a', lgreen: '#14a05c', lmono: '#111111', christmas: '#d42a2a', ramadan: '#e8b830', eid: '#1f9d63', morocco: '#1b9e55' };
   function confetti() {
@@ -44,7 +42,7 @@
       '<p class="egg-sub">The Chair recognizes the delegate for one minute. Will the delegate yield the floor?</p>' +
       '<p class="egg-ar" dir="rtl" lang="ar">مُون — صُنع بشغف في المغرب</p>' +
       (FOUNDER_LINE ? '<p class="egg-line">“' + esc(FOUNDER_LINE) + '”</p>' : '') +
-      '<div class="egg-stats"><div><strong>10</strong><small>COMMITTEE GUIDES</small></div><div><strong>15</strong><small>THEMES</small></div><div><strong>193</strong><small>DELEGATIONS IN THE TOOLKIT</small></div><div><strong>' + vox() + '</strong><small>UNTIL VOXMUN</small></div></div>' +
+      '<div class="egg-stats"><div><strong>10</strong><small>COMMITTEE GUIDES</small></div><div><strong>15</strong><small>THEMES</small></div><div><strong>193</strong><small>DELEGATIONS IN THE TOOLKIT</small></div><div><strong>11</strong><small>CONFERENCES TRACKED</small></div></div>' +
       '<div class="art-tags">' + TRAITS.map(function (t) { return '<span class="tag-chip">' + esc(t) + '</span>'; }).join('') + '</div>' +
       '<div class="btn-row"><button type="button" class="button button-primary" data-egg="yield">Yield to the community</button><button type="button" class="button button-ghost" data-egg="close">Close</button></div>' +
       '<p class="egg-hint">You found it by holding the logo, typing “moon”, or the Konami code.</p></div>';

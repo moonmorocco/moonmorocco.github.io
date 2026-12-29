@@ -5,14 +5,14 @@
    fallback, which is what keeps the site working in a room with no connection.
 
    The version below still matters: bump it to drop every older cache at once. */
-var VERSION = 'moon-v4';
+var VERSION = 'moon-v5';
 var CACHE = VERSION + '-all';
 var SHELL = [
   './', 'index.html', 'calendar.html', 'academy.html', 'toolkit.html',
   'resources.html', 'articles.html', 'article.html', 'opportunities.html', 'chair.html',
   'people.html', 'conference.html', 'profile.html', 'login.html', 'submit-conference.html',
   '404.html', 'guides.js', 'md.js', 'articles.js', 'article.js', 'styles.css', 'theme.js',
-  'nav.js', 'people.js', 'conference.js', 'profile.js', 'auth.js', 'login.js',
+  'nav.js', 'people.js', 'conference.js', 'conferences.js', 'conferences-2026-27.json', 'profile.js', 'auth.js', 'login.js',
   'submit-conference.js', 'supabase-config.js', 'script.js',
   'home-events.js', 'calendar.js', 'chair.js', 'manifest.json', 'icon-192.png', 'icon-512.png',
   'unsc-stances.html', 'unga-stances.html', 'unhrc-stances.html', 'who-stances.html',
