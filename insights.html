@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08050f">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Visitor numbers for the MOON site.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MOON - MUN Morocco">
+  <meta property="og:title" content="Page views — MOON MUN Morocco">
+  <meta property="og:description" content="Visitor numbers for the MOON site.">
+  <meta property="og:url" content="https://moonmorocco.github.io/insights.html">
+  <meta property="og:image" content="https://moonmorocco.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://moonmorocco.github.io/insights.html">
+  <title>Page views — MOON MUN Morocco</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js"></script>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    /* Only this page needs a bar chart, so its few rules live here rather than
+       in styles.css. Colours come from the theme variables, so every theme
+       repaints it the way it repaints the rest of the site. */
+    .pv-stats{grid-template-columns:repeat(3,1fr)}
+    .pv-chart{display:flex;align-items:flex-end;gap:3px;height:170px;margin-top:16px;padding-bottom:2px;border-bottom:1px solid var(--line)}
+    .pv-col{flex:1;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:5px}
+    .pv-bar{width:100%;max-width:48px;border-radius:3px 3px 0 0;background:linear-gradient(180deg,var(--violet),var(--purple));min-height:2px}
+    .pv-bar.zero{background:var(--line)}
+    .pv-x{font-size:8px;letter-spacing:.4px;color:var(--muted);white-space:nowrap}
+    .pv-max{font-size:9px;color:var(--muted);margin:8px 0 0}
+    .pv-lists{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+    .pv-lists .eyebrow{margin-bottom:12px}
+    .pv-name{font-size:11px;word-break:break-all}
+    @media(max-width:700px){
+      .pv-lists{grid-template-columns:1fr}
+      .pv-stats{grid-template-columns:repeat(2,1fr)}
+      .pv-x{font-size:7px}
+      /* thirty labels do not fit on a phone, so keep every fifth one */
+      .pv-col:not(:nth-child(5n+1)) .pv-x{visibility:hidden}
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="MOON home"><span class="brand-mark" aria-hidden="true"><svg viewBox="6 2 60 60" xmlns="http://www.w3.org/2000/svg" focusable="false"><circle class="lg" cx="30" cy="36" r="22" fill="none" stroke-width="2.5"/><ellipse class="lg" cx="30" cy="36" rx="9" ry="22" fill="none" stroke-width="2.5"/><line class="lg" x1="8" y1="36" x2="52" y2="36" stroke-width="2.5"/><path class="lg2" d="M12,27 Q30,32 48,27 M12,45 Q30,40 48,45" fill="none" stroke-width="2"/><g transform="translate(10.5,-2.6) scale(0.3)"><path class="lm" d="M155,29 A34 34 0 1 0 155,95 A40 40 0 0 1 155,29 Z"/></g></svg></span><span class="brand-copy"><strong>MOON</strong><small>MUN MOROCCO</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <div class="header-actions"><a class="button button-small button-outline" href="index.html#join">Join the community</a></div>
+  </header>
+  <main>
+<section class="section-wrap page-hero"><div class="eyebrow">ADMIN</div><h1 class="page-title">Page <span>views.</span></h1><p class="section-lede">How many people opened the site, which pages they read and where they came from. Counted without cookies, and only for the admin.</p></section>
+    <section class="section-wrap section-block tight-top"><div class="write-wrap wide" id="pvRoot"><div class="c-card"><p class="empty">Loading…</p></div></div><div class="btn-row"><a class="button button-ghost button-small" href="review-conferences.html">Review conferences</a><a class="button button-ghost button-small" href="index.html">Back to the site</a></div></section>
+  </main>
+  <footer class="site-footer"><div class="footer-top"><a class="brand" href="index.html" aria-label="MOON home"><span class="brand-mark" aria-hidden="true"><svg viewBox="6 2 60 60" xmlns="http://www.w3.org/2000/svg" focusable="false"><circle class="lg" cx="30" cy="36" r="22" fill="none" stroke-width="2.5"/><ellipse class="lg" cx="30" cy="36" rx="9" ry="22" fill="none" stroke-width="2.5"/><line class="lg" x1="8" y1="36" x2="52" y2="36" stroke-width="2.5"/><path class="lg2" d="M12,27 Q30,32 48,27 M12,45 Q30,40 48,45" fill="none" stroke-width="2"/><g transform="translate(10.5,-2.6) scale(0.3)"><path class="lm" d="M155,29 A34 34 0 1 0 155,95 A40 40 0 0 1 155,29 Z"/></g></svg></span><span class="brand-copy"><strong>MOON</strong><small>MUN MOROCCO</small></span></a></div><div class="footer-bottom"><span>© <span id="year"></span> MOON — MUN Morocco. Independent community project.</span></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="nav.js"></script>
+  <script src="script.js"></script><script src="supabase-config.js"></script><script src="auth.js"></script><script src="insights.js"></script>
+  <script src="views.js"></script>
+</body>
+</html>

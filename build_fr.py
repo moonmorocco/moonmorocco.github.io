@@ -86,7 +86,11 @@ def footer():
 
 
 def scripts(*names):
-    return '\n'.join('  <script src="%s"></script>' % n for n in ('fr-nav.js',) + names)
+    # ../views.js last: it counts the visit and must never hold up the page. It
+    # is written here so a rebuild of the French edition never drops it, and
+    # ../supabase-config.js comes with it because the counter reads its key.
+    tags = ('fr-nav.js',) + names + ('../supabase-config.js', '../views.js')
+    return '\n'.join('  <script src="%s"></script>' % n for n in tags)
 
 
 def page(fr_slug, en_slug, title, desc, body, extra_scripts=(), extra_head='', join=None):
