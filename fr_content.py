@@ -127,22 +127,187 @@ ACADEMIE = '''  <main>
     </div></section>
   </main>'''
 
-OUTILS = '''  <main>
+OUTILS = '''
+  <main>
     <section class="section-wrap page-hero">
-      <div class="eyebrow">BOÎTE À OUTILS · GUIDES ET PRÉPARATION</div>
-      <h1 class="page-title">Connaître les règles. <span>Préparer sa position.</span></h1>
-      <p class="section-lede">Deux choses qu’un délégué utilise toute la séance : un guide des motions et des points que vous entendez en comité, et un planificateur pour la note de position que vous devez écrire. Cherchez ce que fait une motion et quand l’utiliser, puis construisez votre plan. Rien de ce que vous tapez ne quitte ce navigateur.</p>
-      <div class="c-card chair-link">
-        <p>Vous présidez la séance ? La console de présidence a sa propre page.</p>
-        <a class="button button-outline button-small" href="../chair.html" hreflang="en">Ouvrir la console de présidence (en anglais)</a>
-      </div>
+      <div class="eyebrow">BOÎTE À OUTILS · LA PAGE DE LA SÉANCE</div>
+      <h1 class="page-title">Connaître les règles. <span>Mener votre séance.</span></h1>
+      <p class="section-lede">Un minuteur de parole, le guide des motions, un constructeur de résolution qui gère la ponctuation et la numérotation, les termes que vous entendez dans les dix premières minutes, une liste de contrôle pour la veille et le planificateur de note de position. Tout fonctionne dans ce navigateur. Pas de compte, rien n’est envoyé, rien de ce que vous tapez ne quitte l’appareil.</p>
     </section>
+    <div class="section-wrap"><nav class="topic-toc" aria-label="Sections de la boîte à outils"><a href="#timer">Minuteur de parole</a><a href="#motions">Motions</a><a href="#resolution">Constructeur de résolution</a><a href="#glossary">Glossaire</a><a href="#checklist">Liste de contrôle</a><a href="#planner">Note de position</a></nav></div>
     <section class="section-wrap toolkit-body">
+
+      <div class="c-card tt-timer" id="timer">
+        <h2 class="eyebrow">MINUTEUR DE PAROLE</h2>
+        <p class="section-lede guide-lede">Réglez le temps de parole et lancez. Les chiffres virent à l’ambre à 15 secondes et au rouge à 5.</p>
+        <div class="tt-clock-wrap">
+          <div class="timer-big tt-clock" id="ttClock" role="timer" aria-label="Temps restant">1:00</div>
+          <div class="timer-bar tt-bar"><div id="ttBar" style="width:100%"></div></div>
+          <p class="tt-status" id="ttStatus" aria-live="polite">Prêt</p>
+        </div>
+        <div class="tt-controls">
+          <button type="button" class="button button-primary" id="ttStart">Démarrer</button>
+          <button type="button" class="button button-ghost" id="ttReset">Réinitialiser</button>
+          <button type="button" class="button button-ghost" id="ttPlus">+30 s</button>
+          <button type="button" class="button button-ghost" id="ttFull">Plein écran</button>
+        </div>
+        <div class="tt-set">
+          <label class="tt-len" for="ttLen">Temps de parole
+            <input id="ttLen" type="number" min="5" max="3600" step="5" value="60" inputmode="numeric" aria-label="Temps de parole en secondes">
+            <span>secondes</span>
+          </label>
+          <div class="preset-row tt-presets" id="ttPresets" role="group" aria-label="Durées de parole courantes">
+            <button type="button" data-sec="30">0:30</button>
+            <button type="button" data-sec="45">0:45</button>
+            <button type="button" data-sec="60">1:00</button>
+            <button type="button" data-sec="90">1:30</button>
+            <button type="button" data-sec="120">2:00</button>
+            <button type="button" data-sec="180">3:00</button>
+          </div>
+          <label class="tt-sound" for="ttSound"><input type="checkbox" id="ttSound" checked> Son</label>
+        </div>
+        <p class="demo-note">La barre d’espace lance et met en pause, R réinitialise, tant que le minuteur est à l’écran. Fonctionne sans connexion une fois la page chargée.</p>
+      </div>
+
       <div class="c-card" id="motions">
         <h2 class="eyebrow">GUIDE DES MOTIONS</h2>
         <p class="section-lede guide-lede">Les motions et les points les plus courants. La formulation et l’ordre varient selon la conférence : suivez votre règlement intérieur.</p>
         <div class="table-wrap"><table class="motion-table"><thead><tr><th>Motion ou point</th><th>Ce qu’elle fait</th><th>Quand l’utiliser</th></tr></thead><tbody><tr><th scope="row">Fixer l’ordre du jour</th><td>Choisit le sujet que le comité débat en premier.</td><td>Au tout début de la séance.</td></tr><tr><th scope="row">Ouvrir la liste des orateurs</th><td>Lance le débat formel, avec des orateurs dans l’ordre.</td><td>Une fois l’ordre du jour fixé.</td></tr><tr><th scope="row">Caucus modéré</th><td>Des discours courts et chronométrés sur un sous-sujet précis. Précisez le sujet, la durée totale et le temps de parole.</td><td>Pendant le débat, pour concentrer la discussion.</td></tr><tr><th scope="row">Caucus non modéré</th><td>Un temps libre pour discuter, négocier et rédiger des textes. Précisez la durée.</td><td>Quand les délégués doivent former des blocs et rédiger.</td></tr><tr><th scope="row">Présenter un document de travail ou un projet de résolution</th><td>Présente des propositions écrites que le comité examine.</td><td>Une fois assez de parrains et de signataires inscrits.</td></tr><tr><th scope="row">Rappel au règlement</th><td>Corrige une erreur de procédure ou un écart aux règles.</td><td>À tout moment, mais seulement sur la procédure.</td></tr><tr><th scope="row">Point de privilège personnel</th><td>Demande un confort matériel : parler plus fort, changer de salle.</td><td>À tout moment ; ne peut pas interrompre un orateur sauf urgence.</td></tr><tr><th scope="row">Question de procédure</th><td>Pose au président une question sur les règles ou sur la suite.</td><td>Quand la parole est ouverte.</td></tr><tr><th scope="row">Point d’information</th><td>Pose une question à l’orateur après son discours.</td><td>Quand l’orateur a cédé son temps aux questions.</td></tr><tr><th scope="row">Droit de réponse</th><td>Répond à une remarque qui a insulté votre pays.</td><td>Juste après la remarque ; le président décide.</td></tr><tr><th scope="row">Clore le débat</th><td>Met fin au débat sur le point en cours et passe au vote.</td><td>Quand la plupart des délégués sont prêts à voter.</td></tr><tr><th scope="row">Lever la séance</th><td>Met fin à la séance jusqu’à la prochaine réunion prévue.</td><td>À la fin d’une séance.</td></tr></tbody></table></div>
       </div>
+
+      <div class="c-card tt-res" id="resolution">
+        <h2 class="eyebrow">PROJET DE RÉSOLUTION ET DOCUMENT DE TRAVAIL</h2>
+        <p class="section-lede guide-lede">Écrivez chaque clause une seule fois. Le constructeur pose la ponctuation, numérote les clauses du dispositif et lettre les sous-clauses (a, b, c). Collez le texte dans un document : les mots d’attaque arrivent en italique.</p>
+        <div class="tt-build">
+          <div class="tt-editor">
+            <div class="planner-grid">
+              <label>Comité<input id="rs-committee" placeholder="Conseil des droits de l’homme" autocomplete="off"></label>
+              <label>Sujet<input id="rs-topic" placeholder="Liberté d’expression et droits numériques" autocomplete="off"></label>
+              <label>Parrains<input id="rs-sponsors" placeholder="Maroc, Chili, Indonésie" autocomplete="off"></label>
+              <label>Signataires<input id="rs-signatories" placeholder="12 délégations" autocomplete="off"></label>
+            </div>
+            <div class="tt-clause-head">
+              <h3>Clauses du préambule</h3>
+              <button type="button" class="tt-add" id="rsAddPre">Ajouter une clause</button>
+            </div>
+            <ol class="tt-clauses" id="rsPre"></ol>
+            <div class="tt-clause-head">
+              <h3>Clauses du dispositif</h3>
+              <button type="button" class="tt-add" id="rsAddOp">Ajouter une clause</button>
+            </div>
+            <ol class="tt-clauses" id="rsOp"></ol>
+            <div class="timer-actions tt-res-actions">
+              <button type="button" class="button button-primary" id="rsCopy">Copier la résolution</button>
+              <button type="button" class="button button-ghost" id="rsDownload">Télécharger en .txt</button>
+            </div>
+          </div>
+          <div class="tt-preview">
+            <h3 class="tt-preview-head">Aperçu</h3>
+            <div class="tt-paper" id="rsPreview"></div>
+            <p class="demo-note">Style onusien : une virgule après chaque clause du préambule, un point-virgule après chaque clause du dispositif, un point final à la fin. Un projet qui n’a qu’une seule clause du dispositif n’est pas numéroté. Certaines conférences soulignent les mots d’attaque au lieu de les mettre en italique. Dans d’autres guides, les clauses du dispositif s’appellent clauses opératives.</p>
+          </div>
+        </div>
+        <datalist id="ttPreVerbs"><option>Affirmant</option><option>Alarmé par</option><option>Approuvant</option><option>Ayant adopté</option><option>Ayant entendu</option><option>Ayant examiné</option><option>Ayant reçu</option><option>Ayant étudié</option><option>Cherchant à</option><option>Conscient de</option><option>Considérant</option><option>Convaincu</option><option>Croyant</option><option>Déclarant</option><option>Déplorant</option><option>Désireux de</option><option>Exprimant sa reconnaissance</option><option>Gardant à l’esprit</option><option>Gardant présent à l’esprit</option><option>Guidé par</option><option>Insistant sur</option><option>Mettant l’accent sur</option><option>Notant</option><option>Notant avec préoccupation</option><option>Notant avec reconnaissance</option><option>Notant avec regret</option><option>Notant avec satisfaction</option><option>Observant</option><option>Pleinement conscient</option><option>Prenant conscience de</option><option>Prenant en compte</option><option>Prenant note</option><option>Profondément préoccupé</option><option>Profondément regrettant</option><option>Rappelant</option><option>Reconnaissant</option><option>Regrettant</option><option>Remplissant</option><option>Réaffirmant</option><option>Sachant</option><option>Se félicitant de</option><option>Se référant à</option><option>Soucieux de</option><option>Soulignant</option></datalist>
+        <datalist id="ttOpVerbs"><option>Accepte</option><option>Affirme</option><option>Appelle</option><option>Appelle instamment</option><option>Approuve</option><option>Arrête</option><option>Attire l’attention sur</option><option>Autorise</option><option>Cherche à</option><option>Condamne</option><option>Condamne fermement</option><option>Confirme</option><option>Considère</option><option>Décide</option><option>Déclare</option><option>Déplore</option><option>Désigne</option><option>Encourage</option><option>Entérine</option><option>Exhorte</option><option>Exhorte instamment</option><option>Exprime l’espoir</option><option>Exprime sa reconnaissance</option><option>Félicite</option><option>Invite</option><option>Invite en outre</option><option>Prend note</option><option>Prend note de</option><option>Proclame</option><option>Prie</option><option>Prie en outre</option><option>Rappelle</option><option>Recommande</option><option>Recommande en outre</option><option>Regrette</option><option>Réaffirme</option><option>Souligne</option><option>Soutient</option><option>Suggère</option><option>Transmet</option></datalist>
+      </div>
+
+      <div class="c-card" id="glossary">
+        <h2 class="eyebrow">GLOSSAIRE</h2>
+        <p class="section-lede guide-lede">Ce que vous entendez dans les dix premières minutes, et ce qu’il faut faire quand vous l’entendez.</p>
+        <dl class="tt-gloss">
+          <div class="tt-gloss-item">
+            <dt>Caucus modéré</dt>
+            <dd><p>Un temps de séance découpé en discours courts sur un seul sous-sujet précis. La motion précise le sujet, la durée totale et le temps de parole.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Levez votre pancarte quand le président ouvre la parole, et faites un seul point sur le sous-sujet au lieu de reprendre toute votre position.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Caucus non modéré</dt>
+            <dd><p>Un temps libre, sans liste d’orateurs. Les délégués circulent dans la salle pour négocier et rédiger.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Allez d’abord vers les délégations les plus proches de votre position. Repartez avec le nom de votre pays sur un projet ou sur une clause.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Rappel au règlement</dt>
+            <dd><p>Vous dites que le président ou le comité a enfreint une règle de procédure.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Dites « Rappel au règlement » pour interrompre, puis attendez d’avoir la parole. Nommez la règle en une phrase. Ce n’est pas un moyen de contester ce qu’un orateur a dit.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Question de procédure</dt>
+            <dd><p>Une question posée au président sur les règles, ou sur ce qui va suivre.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Levez votre pancarte et posez une question courte : « Cette motion doit-elle être appuyée ? »</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Motion de prolongation</dt>
+            <dd><p>Demande plus de temps pour un caucus, ou un temps de parole plus long, avant la fin du temps imparti.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Dites quoi et combien de temps : « Motion de prolongation du caucus modéré de cinq minutes. » La plupart des règlements exigent la majorité simple, et certains limitent la prolongation à la durée du caucus d’origine.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Signataire</dt>
+            <dd><p>Une délégation qui signe un projet pour qu’il puisse être présenté. Signer ne veut pas dire soutenir.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Signez les projets que vous voulez voir débattus, même ceux contre lesquels vous voterez. Le président annonce combien de signatures un texte doit réunir pour être présenté.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Parrain</dt>
+            <dd><p>Un auteur du projet. Un parrain est censé le défendre et voter pour.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Ne parrainez que ce que vous défendrez à la tribune. Quand un texte est présenté, le président lit la liste des parrains à voix haute.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Division de la question</dt>
+            <dd><p>Une motion pour voter séparément sur des parties d’un projet, plutôt que sur le texte entier.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Le délégué qui la présente dit comment découper le texte, clause par clause. Si elle passe, chaque partie est votée et les parties rejetées sont retirées du projet.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Vote par appel nominal</dt>
+            <dd><p>Le président appelle le rôle et chaque délégation répond à son nom, au lieu de lever la pancarte.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Répondez oui, non, abstention, ou « passage ». Si vous passez, vous votez au second tour et vous ne pouvez pas vous abstenir. Si vous votez contre la position annoncée de votre pays, demandez à expliquer votre vote, puis faites-le.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Pancarte</dt>
+            <dd><p>La carte au nom de votre pays, parfois appelée carton. C’est en la levant que vous obtenez la parole, soulevez un point ou votez.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Gardez-la face visible devant vous. Levez-la haut et tenez-la immobile jusqu’à ce que le président la voie.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Bureau</dt>
+            <dd><p>La table à l’avant du comité, où siègent le président, le vice-président et le secrétariat.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Adressez-vous au président, pas à la salle. Les notes, les projets et les demandes vont au bureau, pas au délégué d’à côté.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Bloc</dt>
+            <dd><p>Un groupe de délégations aux positions proches, qui se concertent et rédigent ensemble.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Rejoignez le bloc le plus proche de la position de votre pays dès le premier caucus non modéré. Arrivez avec une clause que vous savez défendre : c’est ainsi qu’on entre sur une liste de parrains.</p></dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="c-card" id="checklist">
+        <h2 class="eyebrow">LISTE DE CONTRÔLE DE LA PREMIÈRE CONFÉRENCE</h2>
+        <p class="section-lede guide-lede">Les cases cochées restent dans ce navigateur. Vous retrouvez la liste là où vous l’avez laissée.</p>
+        <div class="tt-check">
+          <div class="tt-check-group">
+            <h3>Ce qu’il faut apporter</h3>
+            <ul>
+              <li><label><input type="checkbox" data-k="bring-rules"> Votre règlement intérieur, imprimé ou enregistré hors ligne.</label></li>
+              <li><label><input type="checkbox" data-k="bring-paper"> Votre note de position et vos recherches, lisibles sans connexion.</label></li>
+              <li><label><input type="checkbox" data-k="bring-notes"> Un carnet et deux stylos.</label></li>
+              <li><label><input type="checkbox" data-k="bring-laptop"> Un ordinateur portable ou une tablette avec son chargeur, et un adaptateur si vous voyagez.</label></li>
+              <li><label><input type="checkbox" data-k="bring-schedule"> Le programme de la conférence et la salle de votre comité.</label></li>
+              <li><label><input type="checkbox" data-k="bring-water"> De l’eau et de quoi manger entre les séances.</label></li>
+              <li><label><input type="checkbox" data-k="bring-clothes"> Des vêtements conformes au code vestimentaire, et une couche que vous pouvez retirer.</label></li>
+            </ul>
+          </div>
+          <div class="tt-check-group">
+            <h3>La veille</h3>
+            <ul>
+              <li><label><input type="checkbox" data-k="night-read"> Lisez votre note de position à voix haute une fois, en vous chronométrant. Ramenez-la au temps de parole de votre comité.</label></li>
+              <li><label><input type="checkbox" data-k="night-speech"> Écrivez le discours d’ouverture : une accroche, la position de votre pays, une proposition concrète, une demande d’appui.</label></li>
+              <li><label><input type="checkbox" data-k="night-clauses"> Rédigez deux ou trois clauses que vous pouvez poser sur la table dès le premier caucus non modéré.</label></li>
+              <li><label><input type="checkbox" data-k="night-redlines"> Fixez vos lignes rouges : ce que vous n’accepterez pas dans un texte, et ce que vous pouvez négocier.</label></li>
+              <li><label><input type="checkbox" data-k="night-allies"> Listez les cinq délégations à qui parler en premier, et pourquoi chacune.</label></li>
+              <li><label><input type="checkbox" data-k="night-agenda"> Sachez quel sujet votre pays veut débattre en premier, pour savoir comment voter sur l’ordre du jour.</label></li>
+              <li><label><input type="checkbox" data-k="night-charge"> Chargez tout et téléchargez ce qu’il vous faut. Partez du principe qu’il n’y aura pas de wifi.</label></li>
+            </ul>
+          </div>
+          <div class="tt-check-group">
+            <h3>Les cinq premières minutes</h3>
+            <ul>
+              <li><label><input type="checkbox" data-k="five-seat"> Asseyez-vous là où vous voyez le bureau et l’écran, et posez votre pancarte avant l’appel.</label></li>
+              <li><label><input type="checkbox" data-k="five-roll"> Répondez clairement à l’appel : « présent », ou « présent et votant » si vous ne comptez vous abstenir sur aucun vote de fond.</label></li>
+              <li><label><input type="checkbox" data-k="five-times"> Notez le temps de parole et les règles de caucus annoncés par le président. Ils changent d’une conférence à l’autre.</label></li>
+              <li><label><input type="checkbox" data-k="five-agenda"> Notez l’ordre du jour proposé par le président, et comment vous allez voter.</label></li>
+              <li><label><input type="checkbox" data-k="five-list"> Levez votre pancarte à l’ouverture de la liste des orateurs. Parler tôt donne le ton pour votre délégation.</label></li>
+              <li><label><input type="checkbox" data-k="five-allies"> Avant le premier caucus non modéré, trouvez les deux délégations les plus proches de votre position.</label></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
       <div class="c-card planner" id="planner">
         <h2 class="eyebrow">PLANIFICATEUR DE NOTE DE POSITION</h2>
         <p class="section-lede guide-lede">Remplissez chaque partie, puis copiez ou téléchargez votre plan. Tout reste dans votre navigateur.</p>
@@ -158,8 +323,14 @@ OUTILS = '''  <main>
         </div>
         <div class="timer-actions"><button type="button" class="button button-primary" id="ppCopy">Copier le plan</button><button type="button" class="button button-ghost" id="ppDownload">Télécharger en .txt</button><button type="button" class="button button-ghost" id="ppClear">Effacer</button></div>
       </div>
+
+      <div class="c-card chair-link">
+        <p>Vous présidez la séance ? La console de présidence a sa propre page.</p>
+        <a class="button button-outline button-small" href="../chair.html" hreflang="en">Ouvrir la console de présidence (en anglais)</a>
+      </div>
     </section>
-  </main>'''
+  </main>
+'''
 
 ARTICLES = '''  <main>
 <section class="section-wrap page-hero"><div class="eyebrow">ARTICLES</div><h1 class="page-title">Lire, apprendre <span>et débattre.</span></h1><p class="section-lede">Guides, analyses et récits de la communauté MUN marocaine.</p></section>
@@ -192,10 +363,11 @@ PAGES = {
     ),
     'boite-a-outils.html': dict(
         en_slug='toolkit.html',
-        title='Boîte à outils MUN : guide des motions et planificateur de note de position — MOON MUN Maroc',
-        desc='Un guide des motions et un planificateur de note de position pour les délégués MUN : ce que fait chaque motion courante, quand l’utiliser, et un planificateur qui transforme vos recherches en plan. Fonctionne hors ligne.',
+        title='Boîte à outils MUN : minuteur, motions, résolution, glossaire, liste de contrôle — MOON MUN Maroc',
+        desc='La boîte à outils du délégué en comité : un minuteur de parole avec signaux à 15 et 5 secondes, un constructeur de résolution et de document de travail, un glossaire des termes de procédure, une liste de contrôle pour la première conférence, un guide des motions et un planificateur de note de position. Fonctionne hors ligne.',
         body=OUTILS,
         extra_scripts=('fr-toolkit.js',),
+        extra_head='\n  <link rel="stylesheet" href="../toolkit-tools.css">',
     ),
     'articles.html': dict(
         en_slug='articles.html',

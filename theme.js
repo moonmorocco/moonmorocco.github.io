@@ -68,9 +68,14 @@
     wrap.appendChild(btn); wrap.appendChild(panel); host.insertBefore(wrap, host.firstChild); refresh();
   });
 
+  /* The service worker lives at the site root. A relative 'sw.js' resolved to
+     /fr/sw.js on every French page, which does not exist, so the French edition
+     never got a cache and never worked offline. Resolve it from the file that
+     declares it instead: theme.js sits next to sw.js on every page. */
+  var swBase = (document.currentScript && document.currentScript.src) || location.href;
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () {
-      navigator.serviceWorker.register('sw.js').catch(function () {});
+      navigator.serviceWorker.register(new URL('sw.js', swBase).href).catch(function () {});
     });
   }
 })();

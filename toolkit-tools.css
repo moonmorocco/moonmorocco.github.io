@@ -1,5 +1,6 @@
 /* Toolkit tools: speech timer, resolution builder, glossary, checklist.
-   Only toolkit.html loads this file. Shared site styles stay in styles.css. */
+   Loaded by toolkit.html and by the French edition of the same page,
+   fr/boite-a-outils.html. Shared site styles stay in styles.css. */
 
 /* ---------- speech timer ---------- */
 .tt-timer{max-width:760px;width:100%;margin:0 auto;text-align:center}

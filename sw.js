@@ -5,7 +5,7 @@
    fallback, which is what keeps the site working in a room with no connection.
 
    The version below still matters: bump it to drop every older cache at once. */
-var VERSION = 'moon-v7';
+var VERSION = 'moon-v8';
 var CACHE = VERSION + '-all';
 var SHELL = [
   './', 'index.html', '404.html',
@@ -24,7 +24,10 @@ var SHELL = [
   'articles.js', 'article.js', 'guides.js', 'md.js', 'toolkit.js', 'submit-conference.js',
   'review-conferences.js', 'write.js', 'profile.js', 'login.js', 'home-events.js', 'egg.js',
   'conferences-2026-27.json', 'academy-topics-2026-27.json',
-  'manifest.json', 'favicon.png', 'icon-192.png', 'icon-512.png'
+  'manifest.json', 'favicon.png', 'icon-192.png', 'icon-512.png',
+  /* the French toolkit: the page and its tools have to work in a room with no
+     connection, the same as the English page */
+  'fr/boite-a-outils.html', 'fr/fr-toolkit.js', 'fr/fr.css', 'fr/fr-nav.js'
 ];
 
 self.addEventListener('install', function (e) {
