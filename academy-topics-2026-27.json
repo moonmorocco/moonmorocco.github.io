@@ -1,0 +1,837 @@
+{
+  "season": "2026-27",
+  "updated": "2026-12-29",
+  "summary": "Proposed Academy topics for ten committees. Each topic names where it runs and the sources to check it against. UNSC topics are accepted; the rest are proposals.",
+  "notes": [
+    "Aggregator counts come from mymun, an aggregator of self-published conference agendas. They are counts, not an authority.",
+    "MPS rests on the Moroccan parliamentary and government record, not on conference agendas, because the committee is not simulated outside Morocco.",
+    "The Academy roster for UNSC is the 2026-27 Council: Bahrain, Colombia, DRC, Latvia and Liberia replaced Algeria, Guyana, the Republic of Korea, Sierra Leone and Slovenia on 1 January 2026.",
+    "The chair console's Load sample committee button still seeds the 2025 roster and needs the same fix."
+  ],
+  "roster_2026_27": [
+    "China",
+    "France",
+    "Russia",
+    "United Kingdom",
+    "United States",
+    "Bahrain",
+    "Colombia",
+    "Democratic Republic of the Congo",
+    "Denmark",
+    "Greece",
+    "Latvia",
+    "Liberia",
+    "Pakistan",
+    "Panama",
+    "Somalia"
+  ],
+  "roster_2025": [
+    "China",
+    "France",
+    "Russia",
+    "United Kingdom",
+    "United States",
+    "Algeria",
+    "Denmark",
+    "Greece",
+    "Guyana",
+    "Pakistan",
+    "Panama",
+    "Republic of Korea",
+    "Sierra Leone",
+    "Slovenia",
+    "Somalia"
+  ],
+  "roster_source": {
+    "label": "General Assembly elects the 2026-27 members, 3 June 2025",
+    "url": "https://press.un.org/en/2025/ga12686.doc.htm"
+  },
+  "sources": {
+    "thimun": {
+      "label": "THIMUN The Hague 2027, issues on the agenda",
+      "url": "https://thehague.thimun.org/wp-content/uploads/2026/09/THIMUN-2027-Conference-Info-Handbook-final-1.pdf"
+    },
+    "lemun": {
+      "label": "LEMUN 2026, committees and issues",
+      "url": "https://www.lemun.org/committees-and-issues-2026/"
+    },
+    "csmun": {
+      "label": "CSMUN 2026, agenda",
+      "url": "https://mun.campion.edu.gr/agenda-2026/"
+    },
+    "qfmun": {
+      "label": "THIMUN Qatar 2026, issues on the agenda",
+      "url": "https://qfmun.org/conference/issues-on-the-agenda/"
+    },
+    "amun": {
+      "label": "AMUN 2026, topics",
+      "url": "https://amun.org/topics/"
+    },
+    "mymun": {
+      "label": "mymun, MUN topics 2026-27, counted 21 December 2026 (aggregator count, not an authority)",
+      "url": "https://mymun.com/committees/topics"
+    },
+    "olmun_au": {
+      "label": "OLMUN 2026, AU committee guide",
+      "url": "https://www.olmun.org/uploads/2026/Downloads/Committee/CG_AU.pdf"
+    },
+    "techmun_au": {
+      "label": "TechMUN, AU background guide",
+      "url": "https://gtmun.gatech.edu/wp-content/uploads/2026/TECHMUN-BGG/African%20Union.pdf"
+    },
+    "namun_unesco": {
+      "label": "NAMUN 2027, UNESCO",
+      "url": "https://www.namun.org/unesco"
+    },
+    "wcmeu": {
+      "label": "West Coast Model EU 2027, topics",
+      "url": "https://jsis.washington.edu/euwesteurope/wp-content/uploads/sites/11/2026/10/WCMEU-2027-Topics-FINAL.pdf"
+    },
+    "gomun_eu": {
+      "label": "GOMUN, Council of the European Union",
+      "url": "https://gomun.cz/european-union/"
+    },
+    "jamun_eu": {
+      "label": "JAMUN, EU border security and refugee management",
+      "url": "https://jamun.org/modelun/background-guides/european-union-border-security"
+    },
+    "csw70": {
+      "label": "CSW70 (2026), priority theme",
+      "url": "https://www.unwomen.org/en/how-we-work/commission-on-the-status-of-women/csw70-2026"
+    },
+    "res2817": {
+      "label": "S/RES/2817 (2026)",
+      "url": "https://mandates.un.org/mandate/S/RES/2817%20(2026)"
+    },
+    "sc16330": {
+      "label": "UN Meetings Coverage, SC/16330, 7 April 2026 (Strait of Hormuz veto)",
+      "url": "https://press.un.org/en/2026/sc16330.doc.htm"
+    },
+    "res2803": {
+      "label": "S/RES/2803 (2025)",
+      "url": "https://www.un.org/unispal/en/document/security-council-resolution-on-president-donald-j-trumps-comprehensive-plan-to-end-the-gaza-conflict-s-res-2803-2025"
+    },
+    "sc16520": {
+      "label": "UN Meetings Coverage, SC/16520, 30 November 2026 (Gaza)",
+      "url": "https://press.un.org/en/2026/sc16520.doc.htm"
+    },
+    "sc15728": {
+      "label": "UN Meetings Coverage, SC/15728, 13 June 2024 (S/RES/2736)",
+      "url": "https://press.un.org/en/2024/sc15728.doc.htm"
+    },
+    "sc16536": {
+      "label": "UN Meetings Coverage, SC/16536, 11 December 2026 (S/RES/2841)",
+      "url": "https://press.un.org/en/2026/sc16536.doc.htm"
+    },
+    "sc16552": {
+      "label": "UN Meetings Coverage, SC/16552, 21 December 2026 (Sudan)",
+      "url": "https://press.un.org/en/2026/sc16552.doc.htm"
+    },
+    "sc16550": {
+      "label": "UN Meetings Coverage, SC/16550, 18 December 2026 (S/RES/2845)",
+      "url": "https://press.un.org/en/2026/sc16550.doc.htm"
+    },
+    "unep_inc": {
+      "label": "UNEP, INC on plastic pollution",
+      "url": "https://www.unep.org/inc-plastic-pollution"
+    },
+    "scr2719": {
+      "label": "Security Council Report, resolution 2719 three years on, December 2026",
+      "url": "https://www.securitycouncilreport.org/monthly-forecast/2026-12/resolution-2719-three-years-on-where-to-from-here.php"
+    },
+    "rfi_moudawana": {
+      "label": "RFI, family code in Parliament, 7 November 2026",
+      "url": "https://www.rfi.fr/fr/afrique/20261107-maroc-la-d%C3%A9licate-question-de-la-r%C3%A9forme-du-code-de-la-famille-discut%C3%A9e-au-parlement"
+    },
+    "hcp_q3": {
+      "label": "HCP, labour market third quarter 2026",
+      "url": "https://www.hcp.ma/Situation-du-marche-du-travail-au-Maroc-au-troisieme-trimestre-2026-selon-l-enquete-sur-la-main-d-oeuvre-EMO2026_a4364.html"
+    },
+    "le360_water": {
+      "label": "le360, government water programme, 21 October 2026",
+      "url": "https://en.le360.ma/economy/desalination-plants-dams-and-water-transfers-what-moroccos-new-govt-program-proposes_VL7WAMW5CJF5HPMAIR44UQYMWM/"
+    },
+    "le360_health": {
+      "label": "le360, health reform, 22 October 2026",
+      "url": "https://en.le360.ma/politics/four-new-university-hospitals-1600-health-centers-government-sets-out-health-reforms_KTESSPEWGVGAPPOZ73QF5POZAA/"
+    },
+    "chambre_5921": {
+      "label": "House of Representatives, Bill 59.21 adopted 27 January 2026",
+      "url": "https://www.chambredesrepresentants.ma/en/SeanceL27126"
+    },
+    "ga12686": {
+      "label": "General Assembly elects the 2026-27 members, 3 June 2025",
+      "url": "https://press.un.org/en/2025/ga12686.doc.htm"
+    },
+    "le360_wc2030": {
+      "label": "le360, 2030 World Cup stadium spending in the 2027 budget",
+      "url": "https://en.le360.ma/sports/world-cup-2030-nearly-mad-2-billion-earmarked-for-moroccos-six-stadiums-in-2027-budget_Z3UADD43H5BULBY73X7Y556OXU/"
+    },
+    "elpais_moudawana": {
+      "label": "El Pais, family code reform stalled, 11 December 2026",
+      "url": "https://elpais.com/internacional/2026-12-11/la-reforma-del-codigo-de-familia-para-las-marroquies-se-estanca-dos-anos-despues-de-haber-sido-avalada-por-mohamed-vi.html"
+    }
+  },
+  "committees": [
+    {
+      "id": "unsc",
+      "name": "United Nations Security Council",
+      "basis": "conference",
+      "note": "Accepted. The country-position sample is built on these four.",
+      "topics": [
+        {
+          "n": "01",
+          "title": "Iran, the Strait of Hormuz and freedom of navigation",
+          "status": "accepted",
+          "runs": "THIMUN 2027 SC maritime strategic passages; LEMUN 2026 SC Persian Gulf and energy supply; mymun 19 conferences; live Council file S/RES/2817 (2026)",
+          "sources": [
+            "thimun",
+            "lemun",
+            "mymun",
+            "res2817",
+            "sc16330"
+          ]
+        },
+        {
+          "n": "02",
+          "title": "The Middle East and the Palestinian question: implementing resolution 2803",
+          "status": "accepted",
+          "runs": "THIMUN 2027 SC Middle East; THIMUN Qatar 2026 SC humanitarian aid in Gaza; mymun 58 conferences; live file S/RES/2803 (2025)",
+          "sources": [
+            "thimun",
+            "qfmun",
+            "mymun",
+            "res2803",
+            "sc16520"
+          ]
+        },
+        {
+          "n": "03",
+          "title": "Sudan and the protection of civilians",
+          "status": "accepted",
+          "runs": "LEMUN 2026 SC; mymun most-debated UNSC issues; live file S/RES/2736 (2024), S/RES/2841 (2026)",
+          "sources": [
+            "lemun",
+            "mymun",
+            "sc15728",
+            "sc16536",
+            "sc16552"
+          ]
+        },
+        {
+          "n": "04",
+          "title": "The situation in the eastern Democratic Republic of the Congo",
+          "status": "accepted",
+          "runs": "THIMUN 2027 SC Eastern DRC; live file S/RES/2845 (2026)",
+          "sources": [
+            "thimun",
+            "sc16550"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "n": "a1",
+          "title": "Afghanistan under the Taliban",
+          "status": "alternate",
+          "runs": "CSMUN 2026 SC",
+          "sources": [
+            "csmun"
+          ]
+        },
+        {
+          "n": "a2",
+          "title": "The DPRK's nuclear and missile programmes",
+          "status": "alternate",
+          "runs": "CSMUN 2026 SC",
+          "sources": [
+            "csmun"
+          ]
+        },
+        {
+          "n": "a3",
+          "title": "Somalia and al-Shabaab",
+          "status": "alternate",
+          "runs": "mymun UNSC topics",
+          "sources": [
+            "mymun"
+          ]
+        },
+        {
+          "n": "a4",
+          "title": "Ukraine and European security",
+          "status": "alternate",
+          "runs": "live Council file, 14 December 2026; no conference in the sample schedules it",
+          "sources": [
+            "sc16539"
+          ]
+        }
+      ],
+      "dropped": [
+        {
+          "title": "Counter-terrorism and security in the Sahel",
+          "reason": "No conference in the sample runs it as a Council topic; terrorism's share fell from 10 to 7 per cent; the Sahel sits at THIMUN GA4 instead."
+        }
+      ]
+    },
+    {
+      "id": "unga",
+      "name": "General Assembly",
+      "basis": "conference",
+      "topics": [
+        {
+          "n": "01",
+          "title": "Governing artificial intelligence and digital cooperation",
+          "status": "proposed",
+          "runs": "mymun 227 of 765 conferences (30 per cent, up from 19); NAMUN UNESCO; LEMUN HRC",
+          "sources": [
+            "mymun",
+            "namun_unesco",
+            "lemun"
+          ]
+        },
+        {
+          "n": "02",
+          "title": "Reform of the Security Council",
+          "status": "proposed",
+          "runs": "LEMUN 2026 GA1 first issue",
+          "sources": [
+            "lemun"
+          ]
+        },
+        {
+          "n": "03",
+          "title": "Financing for development, debt and the least developed countries",
+          "status": "proposed",
+          "runs": "THIMUN 2027 ECOSOC; AMUN 2026 GA2",
+          "sources": [
+            "thimun",
+            "amun"
+          ]
+        },
+        {
+          "n": "04",
+          "title": "Lethal autonomous weapons systems",
+          "status": "proposed",
+          "runs": "AMUN 2026 GA1; LEMUN 2026 GA1; mymun 8 per cent, up from 6",
+          "sources": [
+            "amun",
+            "lemun",
+            "mymun"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "n": "a1",
+          "title": "Strategy for security and development in the Sahel",
+          "status": "alternate",
+          "runs": "THIMUN 2027 GA4",
+          "sources": [
+            "thimun"
+          ]
+        },
+        {
+          "n": "a2",
+          "title": "Maritime insecurity and piracy",
+          "status": "alternate",
+          "runs": "THIMUN 2027 GA1 and GA6",
+          "sources": [
+            "thimun"
+          ]
+        }
+      ],
+      "dropped": [
+        {
+          "title": "Accelerating the Sustainable Development Goals",
+          "reason": "Too broad for a resolution; no negotiable question."
+        }
+      ]
+    },
+    {
+      "id": "mps",
+      "name": "Moroccan Parliament (MPS)",
+      "basis": "moroccan-record",
+      "note": "Rest on the Moroccan parliamentary and government record, not on conference agendas. That is the right basis for a parliament simulation; the two-conference test does not apply.",
+      "topics": [
+        {
+          "n": "01",
+          "title": "Family code (Moudawana) reform",
+          "status": "proposed",
+          "runs": "Live in Parliament, November 2026; stalled as of 11 December 2026",
+          "sources": [
+            "rfi_moudawana",
+            "elpais_moudawana"
+          ]
+        },
+        {
+          "n": "02",
+          "title": "Youth unemployment and employment policy",
+          "status": "proposed",
+          "runs": "HCP third quarter 2026: 10.5 per cent overall, youth around 30.5",
+          "sources": [
+            "hcp_q3"
+          ]
+        },
+        {
+          "n": "03",
+          "title": "Water: drought, dams and desalination",
+          "status": "proposed",
+          "runs": "Government programme, October 2026: 400 projects, 1.8bn m3 by 2031, dam fill 65.7 per cent",
+          "sources": [
+            "le360_water"
+          ]
+        },
+        {
+          "n": "04",
+          "title": "Health system and compulsory health insurance (AMO)",
+          "status": "proposed",
+          "runs": "October 2026 programme: four university hospitals, 1,600 centres, AMO public share 10 to 50 per cent by 2031",
+          "sources": [
+            "le360_health"
+          ]
+        },
+        {
+          "n": "05",
+          "title": "Schooling bill and school quality",
+          "status": "proposed",
+          "runs": "Bill 59.21 adopted 27 January 2026; education spending up 89 per cent",
+          "sources": [
+            "chambre_5921"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "n": "a1",
+          "title": "2030 World Cup spending and its returns",
+          "status": "alternate",
+          "runs": "MAD 24bn stadiums; MAD 2bn in the 2027 budget",
+          "sources": [
+            "le360_wc2030"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unhrc",
+      "name": "Human Rights Council",
+      "basis": "conference",
+      "topics": [
+        {
+          "n": "01",
+          "title": "AI, surveillance and digital rights",
+          "status": "proposed",
+          "runs": "LEMUN 2026 HRC; mymun AI 30 per cent",
+          "sources": [
+            "lemun",
+            "mymun"
+          ]
+        },
+        {
+          "n": "02",
+          "title": "Migrants and refugees, including long-term displacement",
+          "status": "proposed",
+          "runs": "LEMUN 2026 HRC; AMUN 2026 GA3; THIMUN Qatar 2026 HRC",
+          "sources": [
+            "lemun",
+            "amun",
+            "qfmun"
+          ]
+        },
+        {
+          "n": "03",
+          "title": "The human rights situation in Iran",
+          "status": "proposed",
+          "runs": "THIMUN 2027 HRC2",
+          "sources": [
+            "thimun"
+          ]
+        },
+        {
+          "n": "04",
+          "title": "Climate change and the right to a healthy environment",
+          "status": "proposed",
+          "runs": "mymun climate 16 per cent of conferences",
+          "sources": [
+            "mymun"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "n": "a1",
+          "title": "The death penalty",
+          "status": "alternate",
+          "runs": "CSMUN 2026 HRC",
+          "sources": [
+            "csmun"
+          ]
+        },
+        {
+          "n": "a2",
+          "title": "Rights of LGBTQ+ people in theocratic states",
+          "status": "alternate",
+          "runs": "CSMUN 2026 HRC",
+          "sources": [
+            "csmun"
+          ]
+        }
+      ],
+      "dropped": [
+        {
+          "title": "Freedom of expression, media and digital rights; civic space",
+          "reason": "Fold into AI-surveillance and the Iran situation; three overlapping rights topics dilute the committee."
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "name": "World Health Organization",
+      "basis": "conference",
+      "topics": [
+        {
+          "n": "01",
+          "title": "Pandemic preparedness and health emergencies",
+          "status": "proposed",
+          "runs": "mymun pandemics 7 per cent up from 4; AMUN GA plenary; CSMUN on Ebola and MERS-CoV",
+          "sources": [
+            "mymun",
+            "amun",
+            "csmun"
+          ]
+        },
+        {
+          "n": "02",
+          "title": "Access to medicines and health financing",
+          "status": "proposed",
+          "runs": "LEMUN 2026 WHA; mymun on GLP-1 misuse",
+          "sources": [
+            "lemun",
+            "mymun"
+          ]
+        },
+        {
+          "n": "03",
+          "title": "AI in public health and patient data",
+          "status": "proposed",
+          "runs": "CSMUN 2026 WHO; mymun patient data",
+          "sources": [
+            "csmun",
+            "mymun"
+          ]
+        },
+        {
+          "n": "04",
+          "title": "Health workforce and universal health coverage",
+          "status": "proposed",
+          "runs": "AMUN GA plenary; mymun access to treatment; Moroccan hook 35 per 10,000 by 2031",
+          "sources": [
+            "amun",
+            "mymun",
+            "le360_health"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "n": "a1",
+          "title": "Antimicrobial resistance",
+          "status": "alternate",
+          "runs": "On none of the five agendas; technical and source-thin",
+          "sources": []
+        },
+        {
+          "n": "a2",
+          "title": "Mental health and overmedication",
+          "status": "alternate",
+          "runs": "mymun overmedication and GLP-1 topics",
+          "sources": [
+            "mymun"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unwomen",
+      "name": "UN Women / CSW",
+      "basis": "conference",
+      "topics": [
+        {
+          "n": "01",
+          "title": "Access to justice for women and girls",
+          "status": "proposed",
+          "runs": "CSW70, March 2026, priority theme",
+          "sources": [
+            "csw70"
+          ]
+        },
+        {
+          "n": "02",
+          "title": "Ending violence against women and girls, including online abuse and deepfakes",
+          "status": "proposed",
+          "runs": "mymun deepfakes and safety topics",
+          "sources": [
+            "mymun"
+          ]
+        },
+        {
+          "n": "03",
+          "title": "Women's economic empowerment and the care economy",
+          "status": "proposed",
+          "runs": "mymun economic empowerment and leadership topics",
+          "sources": [
+            "mymun"
+          ]
+        },
+        {
+          "n": "04",
+          "title": "Women, peace and security: hostages, detention, conflict-related sexual violence",
+          "status": "proposed",
+          "runs": "AMUN 2026 CSW",
+          "sources": [
+            "amun"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "n": "a1",
+          "title": "Women in leadership and political participation",
+          "status": "alternate",
+          "runs": "LEMUN 2026 GA3; mymun",
+          "sources": [
+            "lemun",
+            "mymun"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "au",
+      "name": "African Union",
+      "basis": "conference",
+      "topics": [
+        {
+          "n": "01",
+          "title": "Coups, unconstitutional change of government and democratic backsliding",
+          "status": "proposed",
+          "runs": "OLMUN 2026 AU sole topic; TechMUN AU legitimacy gap",
+          "sources": [
+            "olmun_au",
+            "techmun_au"
+          ]
+        },
+        {
+          "n": "02",
+          "title": "AU-led peace operations and who pays for them",
+          "status": "proposed",
+          "runs": "TechMUN AU topic B; SCR on resolution 2719",
+          "sources": [
+            "techmun_au",
+            "scr2719"
+          ]
+        },
+        {
+          "n": "03",
+          "title": "The AES-ECOWAS split and continental integration",
+          "status": "proposed",
+          "runs": "TechMUN AU case study; LEMUN 2026 AU; AfCFTA",
+          "sources": [
+            "techmun_au",
+            "lemun"
+          ]
+        },
+        {
+          "n": "04",
+          "title": "Water scarcity and food security in Africa",
+          "status": "proposed",
+          "runs": "LEMUN 2026 AU access to fresh water",
+          "sources": [
+            "lemun"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "n": "a1",
+          "title": "Agenda 2063 and Africa's voice in global governance",
+          "status": "alternate",
+          "runs": "Too abstract to debate; folded into 02 and 03",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "eu",
+      "name": "European Union",
+      "basis": "conference",
+      "topics": [
+        {
+          "n": "01",
+          "title": "Enlargement and decision-making reform before it",
+          "status": "proposed",
+          "runs": "WCMEU 2027; LEMUN 2026 ECf",
+          "sources": [
+            "wcmeu",
+            "lemun"
+          ]
+        },
+        {
+          "n": "02",
+          "title": "European defence and Article 42.7",
+          "status": "proposed",
+          "runs": "LEMUN 2026 ECf mutual defence clause",
+          "sources": [
+            "lemun"
+          ]
+        },
+        {
+          "n": "03",
+          "title": "Migration, asylum and border security",
+          "status": "proposed",
+          "runs": "GOMUN Council of the EU; JAMUN EU border security",
+          "sources": [
+            "gomun_eu",
+            "jamun_eu"
+          ]
+        },
+        {
+          "n": "04",
+          "title": "AI, digital markets and platform regulation",
+          "status": "proposed",
+          "runs": "LEMUN 2026 ECe; WCMEU sovereign technology fund; mymun AI 30 per cent",
+          "sources": [
+            "lemun",
+            "wcmeu",
+            "mymun"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "n": "a1",
+          "title": "European Green Deal and climate neutrality",
+          "status": "alternate",
+          "runs": "Climate sits in UNEP and UNGA this season; no EU agenda in the sample carries it",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "unesco",
+      "name": "UNESCO",
+      "basis": "conference",
+      "topics": [
+        {
+          "n": "01",
+          "title": "AI ethics and AI in education",
+          "status": "proposed",
+          "runs": "NAMUN 2027 UNESCO subtopic B; mymun AI 30 per cent",
+          "sources": [
+            "namun_unesco",
+            "mymun"
+          ]
+        },
+        {
+          "n": "02",
+          "title": "Cultural heritage in conflict",
+          "status": "proposed",
+          "runs": "CSMUN 2026 UNESCO on Syria",
+          "sources": [
+            "csmun"
+          ]
+        },
+        {
+          "n": "03",
+          "title": "Endangered languages and indigenous knowledge",
+          "status": "proposed",
+          "runs": "NAMUN 2027 UNESCO subtopic A",
+          "sources": [
+            "namun_unesco"
+          ]
+        },
+        {
+          "n": "04",
+          "title": "Access to education and the digital divide",
+          "status": "proposed",
+          "runs": "CSMUN 2026 ECOSOC; mymun education 21 per cent",
+          "sources": [
+            "csmun",
+            "mymun"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "n": "a1",
+          "title": "Freedom of the press and the safety of journalists",
+          "status": "alternate",
+          "runs": "UNESCO's own standing programme",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "unep",
+      "name": "UN Environment Programme",
+      "basis": "conference",
+      "topics": [
+        {
+          "n": "01",
+          "title": "A global treaty on plastic pollution",
+          "status": "proposed",
+          "runs": "AMUN 2026 UNEA; mymun; INC-5.4 still open",
+          "sources": [
+            "amun",
+            "mymun",
+            "unep_inc"
+          ]
+        },
+        {
+          "n": "02",
+          "title": "Water scarcity, drought and desalination",
+          "status": "proposed",
+          "runs": "mymun water scarcity; THIMUN 2027 EVC2; Moroccan desalination programme",
+          "sources": [
+            "mymun",
+            "thimun",
+            "le360_water"
+          ]
+        },
+        {
+          "n": "03",
+          "title": "Biodiversity and nature protection",
+          "status": "proposed",
+          "runs": "THIMUN 2027 EVC2 Global Goal for Nature; mymun marine species",
+          "sources": [
+            "thimun",
+            "mymun"
+          ]
+        },
+        {
+          "n": "04",
+          "title": "Critical minerals and the environmental cost of the digital transition",
+          "status": "proposed",
+          "runs": "LEMUN 2026 UNEA rare earths and data centres; THIMUN 2027 ECOSOC illegal mining",
+          "sources": [
+            "lemun",
+            "thimun"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "n": "a1",
+          "title": "Deep-sea mining and planned obsolescence",
+          "status": "alternate",
+          "runs": "CSMUN 2026 Environmental Commission; LEMUN 2026 UNEA",
+          "sources": [
+            "csmun",
+            "lemun"
+          ]
+        }
+      ]
+    }
+  ]
+}
