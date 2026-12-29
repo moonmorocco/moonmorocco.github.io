@@ -326,6 +326,10 @@ html[data-theme="christmas"]{--hs:-120;--ha:90;--ss:.7;--sa:.95}
 html[data-theme="ramadan"]{--hs:-50;--ha:135;--ss:.8;--sa:.9;--la:6%;--on-accent:#1a1200}
 html[data-theme="eid"]{--lm:-1;--lb:100%;--hs:135;--ha:-120;--ss:.5;--sa:.9}
 html[data-theme="morocco"]{--hs:90;--ha:-120;--ss:.6}
+/* Camembert: a light theme, so the same inversion the other light themes use, with
+   the surface ramp shifted warmer and a little deeper than white. The ink and the
+   accent are set by hand further down, where the theme's own block explains why. */
+html[data-theme="camembert"]{--lm:-1;--lb:96%;--hs:136;--ha:132;--ss:.7;--sa:.55;--la:3%;--on-accent:#2b2013}
 /* text on accent-coloured surfaces */
 .button-primary,button.button-primary,.cal-day.today .cal-num{color:var(--on-accent)}
 .cal-event{color:#fff}
@@ -1236,3 +1240,164 @@ html[data-theme="uwu"] body::after{
   html[data-theme="uwu"] .button-primary:hover{animation:uwu-pulse 2.4s ease-in-out infinite,uwu-wobble .75s ease-in-out}
   html[data-theme="uwu"] .main-nav a:hover,html[data-theme="uwu"] .text-link:hover,html[data-theme="uwu"] .ticker div span:hover{animation:uwu-bounce .6s ease-in-out}
 }
+
+/* ===== Camembert (hidden theme) =====
+   Unlocked through the easter egg, and only then does it appear in the switcher.
+   Ivory and cream for the page, straw and pale gold for the light, a warm Normandy
+   cellar brown for the ink and for the deep surfaces. No props and no props copy:
+   the one picture is the moon, which becomes the wheel.
+
+   The shared ramp gives this theme its whole component set for free. What is left
+   here is only what the ramp cannot say: the ink, which the violet-derived greys
+   would render cold, the small print the ramp leaves too pale on cream, the six
+   event colours, and the moon. */
+html[data-theme="camembert"]{
+  /* ink and lines. A warm brown rather than near-black, and darker than the ramp's
+     greys so the small print still clears 4.5:1 on cream. */
+  --white:#2b2013;--lav:#4a3a24;--muted:#5d5343;
+  --violet:#8a6320;--purple:#96692a;
+  --line:rgba(90,68,40,.16);
+}
+/* Small print the shared ramp renders too pale against cream: the fine print under
+   the cards, the captions, the counters and the muted lines. One tone for the lot,
+   dark enough to clear 4.5:1 on the deepest card as well as on the page. */
+html[data-theme="camembert"] .demo-note,
+html[data-theme="camembert"] .ticker,
+html[data-theme="camembert"] .art-caption,
+html[data-theme="camembert"] .art-meta,
+html[data-theme="camembert"] .art-cover-empty,
+html[data-theme="camembert"] .topic-toc span,
+html[data-theme="camembert"] .other-committees span,
+html[data-theme="camembert"] .heading-note,
+html[data-theme="camembert"] .detail-empty,
+html[data-theme="camembert"] .card-desc,
+html[data-theme="camembert"] .tool-card p,
+html[data-theme="camembert"] .opportunity-card p,
+html[data-theme="camembert"] .res-card small,
+html[data-theme="camembert"] .path-card small,
+html[data-theme="camembert"] .resource-list small,
+html[data-theme="camembert"] .hero-proof,
+html[data-theme="camembert"] .up-item small,
+html[data-theme="camembert"] .exp-main span,
+html[data-theme="camembert"] .person-exp li,
+html[data-theme="camembert"] .person-head small,
+html[data-theme="camembert"] .roster-row .r-main small,
+html[data-theme="camembert"] .season-main small,
+html[data-theme="camembert"] .season-side small,
+html[data-theme="camembert"] .season-btn,
+html[data-theme="camembert"] .verdict small,
+html[data-theme="camembert"] .motion-row small,
+html[data-theme="camembert"] .conf-card p,
+html[data-theme="camembert"] .c-note,
+html[data-theme="camembert"] .filed span,
+html[data-theme="camembert"] .prof-since,
+html[data-theme="camembert"] .calc-cap,
+html[data-theme="camembert"] .calc-label,
+html[data-theme="camembert"] .calc-in em,
+html[data-theme="camembert"] .card-facts dd.muted,
+html[data-theme="camembert"] .log-list time,
+html[data-theme="camembert"] .footer-top p,
+html[data-theme="camembert"] .footer-bottom,
+html[data-theme="camembert"] .side-foot a,
+html[data-theme="camembert"] .counter,
+html[data-theme="camembert"] .egg-hint,
+html[data-theme="camembert"] .empty,
+html[data-theme="camembert"] .muted{color:#665d4e}
+/* Index numbers and years keep their bronze instead of turning grey. */
+html[data-theme="camembert"] .path-number,
+html[data-theme="camembert"] .resource-index,
+html[data-theme="camembert"] .topic-num,
+html[data-theme="camembert"] .exp-year,
+html[data-theme="camembert"] .q-num,
+html[data-theme="camembert"] .card-year{color:#6d5820}
+/* The two-tone headings. The ramp's second stop is a pale gold that disappears on
+   ivory, so both stops stay in the bronze-to-brown range here. background-clip has
+   to be repeated: the shorthand above would reset it and paint a solid block. */
+html[data-theme="camembert"] .hero h1 span,
+html[data-theme="camembert"] h2 span,
+html[data-theme="camembert"] .tool-h2 span,
+html[data-theme="camembert"] .egg-card h2 span{background:linear-gradient(100deg,#4a3410,#82642a);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* The calendar's six event colours, in the theme's own tones so the grid still
+   separates one conference from the next, with white type on all six. A hairline
+   inside each legend dot keeps every one of them visible on cream. */
+html[data-theme="camembert"] .legend-item i,
+html[data-theme="camembert"] .up-item i{box-shadow:inset 0 0 0 1px rgba(90,68,40,.32)}
+html[data-theme="camembert"] .ev-lmun,html[data-theme="camembert"] .ev-c1,
+html[data-theme="camembert"] .legend-item .ev-lmun,html[data-theme="camembert"] .up-item .ev-lmun,
+html[data-theme="camembert"] .legend-item .ev-c1,html[data-theme="camembert"] .up-item .ev-c1{background:#3f3020}
+html[data-theme="camembert"] .ev-vox,html[data-theme="camembert"] .ev-c2,
+html[data-theme="camembert"] .legend-item .ev-vox,html[data-theme="camembert"] .up-item .ev-vox,
+html[data-theme="camembert"] .legend-item .ev-c2,html[data-theme="camembert"] .up-item .ev-c2{background:#6b4a26}
+html[data-theme="camembert"] .ev-pulse,html[data-theme="camembert"] .ev-c3,
+html[data-theme="camembert"] .legend-item .ev-pulse,html[data-theme="camembert"] .up-item .ev-pulse,
+html[data-theme="camembert"] .legend-item .ev-c3,html[data-theme="camembert"] .up-item .ev-c3{background:#8a6a2f}
+html[data-theme="camembert"] .ev-c4,html[data-theme="camembert"] .legend-item .ev-c4,html[data-theme="camembert"] .up-item .ev-c4{background:#7c3f21}
+html[data-theme="camembert"] .ev-c5,html[data-theme="camembert"] .legend-item .ev-c5,html[data-theme="camembert"] .up-item .ev-c5{background:#4a5340}
+html[data-theme="camembert"] .ev-c6,html[data-theme="camembert"] .legend-item .ev-c6,html[data-theme="camembert"] .up-item .ev-c6{background:#5e2a33}
+/* The closing band is the deep surface: the board the wheel sits on, with the
+   light of the page above it. */
+html[data-theme="camembert"] .join-section{
+  background:radial-gradient(ellipse at 50% 100%, #4b3624 0%, #3a2a1c 46%, #2e2216 82%);
+  border-top:1px solid rgba(201,163,74,.32)}
+html[data-theme="camembert"] .join-section .eyebrow{color:#d9be79}
+html[data-theme="camembert"] .join-section h2{color:#f8f2e3}
+html[data-theme="camembert"] .join-section h2 span{background:linear-gradient(100deg,#f6ebcc,#d8b366);-webkit-background-clip:text;background-clip:text;color:transparent}
+html[data-theme="camembert"] .join-section p{color:#ded2b8}
+/* The primary action is pale gold with cellar-brown ink, so it reads as a button
+   rather than as another piece of paper. */
+html[data-theme="camembert"] .button-primary{background:linear-gradient(100deg,#c9a34a,#b98a3c);box-shadow:0 9px 26px rgba(120,86,32,.22)}
+html[data-theme="camembert"] .button-primary:hover{box-shadow:0 12px 30px rgba(120,86,32,.34)}
+/* Today's date sits on bronze, so its number is rind, not ink. */
+html[data-theme="camembert"] .cal-day.today .cal-num{color:#fffdf6}
+/* A green rule in the resolution calculator is the one colour no camembert page
+   should carry. */
+html[data-theme="camembert"] .calc-note{border-left-color:#b98a3c}
+/* The three monogram tiles on a conference card stay a straw, a clay and a sage
+   rather than a rose that belongs to no board. */
+html[data-theme="camembert"] .symbol-two{background:#e6d2bd}
+/* The moon: cream paste, a pale rind at the light side, a warm shadow on the far
+   side, straw at the edge. The craters become the mottling of a rind. */
+html[data-theme="camembert"] .planet{
+  background:
+    radial-gradient(circle at 76% 74%, rgba(255,252,242,.75) 0%, rgba(255,252,242,0) 40%),
+    radial-gradient(circle at 33% 27%, #fffdf6 0%, #f8f0da 22%, #ecdfbd 48%, #d3bb90 74%, #ab8a55 100%);
+  box-shadow:
+    inset -30px -24px 70px rgba(74,52,26,.50),
+    inset 10px 8px 40px rgba(255,253,247,.75),
+    0 0 150px rgba(201,163,74,.30),
+    0 0 50px rgba(201,163,74,.22);
+  border:1px solid rgba(255,253,247,.85)}
+html[data-theme="camembert"] .planet::before{opacity:.42;
+  background-image:
+    radial-gradient(ellipse 16% 13% at 30% 60%, rgba(150,118,74,.30), transparent 70%),
+    radial-gradient(ellipse 12% 10% at 56% 34%, rgba(150,118,74,.24), transparent 70%),
+    radial-gradient(ellipse 10% 9% at 42% 78%, rgba(150,118,74,.22), transparent 70%),
+    radial-gradient(ellipse 9% 8% at 66% 56%, rgba(150,118,74,.18), transparent 70%),
+    radial-gradient(ellipse 7% 6% at 24% 40%, rgba(150,118,74,.16), transparent 70%)}
+html[data-theme="camembert"] .planet::after{background:radial-gradient(circle at 80% 78%, rgba(255,255,250,.85) 0%, rgba(255,255,250,0) 30%)}
+html[data-theme="camembert"] .planet span{color:#2b2013;text-shadow:0 1px 0 rgba(255,255,255,.75),0 0 26px rgba(255,250,235,.85)}
+html[data-theme="camembert"] .planet small{color:rgba(74,52,26,.78)}
+/* The stars around the moon are dust in the light rather than sparks of violet. */
+html[data-theme="camembert"] .star{
+  background:radial-gradient(circle,#fffdf4 0%,#f4e6bf 22%,rgba(214,182,116,.6) 46%,rgba(201,163,74,0) 76%);
+  filter:drop-shadow(0 0 6px rgba(224,192,120,.85)) drop-shadow(0 0 16px rgba(201,163,74,.45))}
+html[data-theme="camembert"] .star.big::before,
+html[data-theme="camembert"] .star.big::after{background:linear-gradient(90deg,transparent,rgba(186,148,84,.75),transparent)}
+/* The wordmark keeps its shape; only its colour joins the palette. */
+html[data-theme="camembert"] .brand-mark .lg{stroke:#8a6320}
+html[data-theme="camembert"] .brand-mark .lg2{stroke:#a5854f}
+
+/* ===== Camembert layer: the stickers and her lines =====
+   Built by camembert.js, and only in the camembert theme. Nothing here moves or
+   blinks, so there is nothing to switch off for reduced motion; the layer is not
+   built at all on a narrow screen, and it never prints. */
+.cmb-layer{position:absolute;top:0;left:0;width:100%;pointer-events:none;z-index:1;overflow:hidden}
+.cmb-sticker{position:absolute;pointer-events:none;
+  filter:drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff) drop-shadow(0 5px 8px rgba(60,40,20,.18))}
+.cmb-sticker svg{display:block;width:100%;height:100%}
+.cmb-note{position:absolute;pointer-events:none;background:#fffdf6;border:1px solid #dccba0;border-radius:9px;padding:11px 13px 9px;
+  box-shadow:0 6px 16px rgba(60,40,20,.14),0 1px 0 rgba(255,255,255,.9) inset}
+.cmb-note p{margin:0 0 7px;font-size:13px;line-height:1.45;color:#2b2013}
+.cmb-note span{display:block;font:700 8px 'Manrope',sans-serif;letter-spacing:1.9px;text-transform:uppercase;color:#8a6320}
+@media(max-width:999px){.cmb-layer{display:none!important}}
+@media print{.cmb-layer{display:none!important}}

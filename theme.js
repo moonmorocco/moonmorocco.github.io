@@ -19,7 +19,10 @@
     { id: 'morocco', g: 'seasonal', m: 'dark', en: 'Morocco', ar: 'المغرب', bg: '#120809', ac: '#c1272d', meta: '#0e0607', sw: ['#120809', '#c1272d', '#006233'] },
     { id: 'ecology', g: 'partners', m: 'dark', en: 'Ecology', ar: 'البيئة', bg: '#04120a', ac: '#22c55e', meta: '#04120a', sw: ['#04120a', '#22c55e'] },
     /* UwU: bubblegum, hot pink, magenta, lilac, cream. A joke taken seriously. */
-    { id: 'uwu', g: 'unhinged', m: 'light', en: 'UwU', ar: 'UwU', bg: '#ffd9ec', ac: '#ff2d95', meta: '#ffd9ec', sw: ['#ffd9ec', '#ff2d95', '#d6006e', '#c9a7ff', '#fff7ec'] }
+    { id: 'uwu', g: 'unhinged', m: 'light', en: 'UwU', ar: 'UwU', bg: '#ffd9ec', ac: '#ff2d95', meta: '#ffd9ec', sw: ['#ffd9ec', '#ff2d95', '#d6006e', '#c9a7ff', '#fff7ec'] },
+    /* Camembert: a secret, hidden from the switcher until the easter egg finds it.
+       Ivory page, bloomy rind, straw and pale gold, warm cellar brown. */
+    { id: 'camembert', g: 'unhinged', m: 'light', en: 'Camembert', ar: 'كامامبير', bg: '#f4efe2', ac: '#96692a', meta: '#f4efe2', secret: true, sw: ['#f2ece4', '#fffdf6', '#d8bf8c', '#c9a34a', '#2e2216'] }
   ];
   var GROUPS = [['dark', 'Dark', 'داكنة'], ['light', 'Light', 'فاتحة'], ['seasonal', 'Seasonal', 'مناسبات'], ['partners', 'Partners', 'شركاء'], ['unhinged', 'Unhinged', 'غير متزنة']];
   function find(id) { for (var i = 0; i < THEMES.length; i++) if (THEMES[i].id === id) return THEMES[i]; return null; }
@@ -81,6 +84,13 @@
      never got a cache and never worked offline. Resolve it from the file that
      declares it instead: theme.js sits next to sw.js on every page. */
   var swBase = (document.currentScript && document.currentScript.src) || location.href;
+
+  /* The camembert layer (its stickers and her lines) sits next to this file, so it
+     is fetched from the same place on every page, English or French, without a
+     script tag on fifty-five pages. It does nothing unless the theme is on. */
+  var cmb = document.createElement('script');
+  cmb.src = new URL('camembert.js', swBase).href;
+  document.head.appendChild(cmb);
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () {
       navigator.serviceWorker.register(new URL('sw.js', swBase).href).catch(function () {});

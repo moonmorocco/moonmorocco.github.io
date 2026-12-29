@@ -12,12 +12,17 @@
   var open = false, lastFocus = null;
 
 
-  var COLORS = { violet: '#8d37e7', blue: '#2f8cf0', red: '#e5333f', green: '#18b86a', gold: '#e0a62b', mono: '#ffffff', lviolet: '#7019e8', lblue: '#2f8cf0', lred: '#d92b3a', lgreen: '#14a05c', lmono: '#111111', christmas: '#d42a2a', ramadan: '#e8b830', eid: '#1f9d63', morocco: '#1b9e55' };
+  var COLORS = { violet: '#8d37e7', blue: '#2f8cf0', red: '#e5333f', green: '#18b86a', gold: '#e0a62b', mono: '#ffffff', lviolet: '#7019e8', lblue: '#2f8cf0', lred: '#d92b3a', lgreen: '#14a05c', lmono: '#111111', christmas: '#d42a2a', ramadan: '#e8b830', eid: '#1f9d63', morocco: '#1b9e55', camembert: '#b98a3c' };
+  /* A theme can bring its own confetti instead of the default fall of paper.
+     Camembert does: straw, pale gold, rind and ivory, with the two browns to hold
+     it down, so the confetti matches the theme it was found in. */
+  var PALETTES = { camembert: ['#c9a34a', '#b98a3c', '#f4efe2', '#fffdf6', '#6b4a26', '#8a6a2f'] };
   function confetti() {
     if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     var c = document.createElement('canvas'), x = c.getContext('2d'), W = c.width = innerWidth, H = c.height = innerHeight;
     c.className = 'egg-confetti'; document.body.appendChild(c);
-    var base = COLORS[document.documentElement.dataset.theme] || COLORS.violet, pal = [base, '#f2c14e', '#ffffff', '#c1272d', '#006233', '#c9b5e8'];
+    var theme = document.documentElement.dataset.theme, base = COLORS[theme] || COLORS.violet;
+    var pal = PALETTES[theme] || [base, '#f2c14e', '#ffffff', '#c1272d', '#006233', '#c9b5e8'];
     var ps = []; for (var i = 0; i < 150; i++) ps.push({ x: W / 2 + (Math.random() - 0.5) * 120, y: H * 0.6, vx: (Math.random() - 0.5) * 16, vy: -Math.random() * 17 - 5, s: 4 + Math.random() * 6, r: Math.random() * 6, vr: (Math.random() - 0.5) * 0.4, c: pal[i % pal.length], t: i % 5 });
     var t0 = performance.now();
     (function frame(t) {
@@ -32,6 +37,16 @@
   }
 
   function close() { var m = $('.egg-modal'); if (m) m.remove(); open = false; document.removeEventListener('keydown', onKey, true); if (lastFocus && lastFocus.focus) lastFocus.focus(); }
+
+  /* The hidden theme. theme.js owns the switch and the list; this only asks for it,
+     then throws confetti in the colours of the theme it just turned on. */
+  function unlockCamembert() {
+    if (!window.moonTheme || !window.moonTheme.unlock) return;
+    if (!window.moonTheme.unlock('camembert')) return;
+    confetti();
+    if (window.showToast) window.showToast('Camembert unlocked. It is in your theme menu from now on.', 4600);
+  }
+
   function onKey(e) { if (e.key === 'Escape') { e.stopPropagation(); close(); } }
   function show() {
     if (open) return; open = true; lastFocus = document.activeElement;
@@ -44,13 +59,14 @@
       (FOUNDER_LINE ? '<p class="egg-line">“' + esc(FOUNDER_LINE) + '”</p>' : '') +
       '<div class="egg-stats"><div><strong>10</strong><small>COMMITTEE GUIDES</small></div><div><strong>15</strong><small>THEMES</small></div><div><strong>193</strong><small>DELEGATIONS IN THE TOOLKIT</small></div><div><strong>11</strong><small>CONFERENCES TRACKED</small></div></div>' +
       '<div class="art-tags">' + TRAITS.map(function (t) { return '<span class="tag-chip">' + esc(t) + '</span>'; }).join('') + '</div>' +
-      '<div class="btn-row"><button type="button" class="button button-primary" data-egg="yield">Yield to the community</button><button type="button" class="button button-ghost" data-egg="close">Close</button></div>' +
+      '<div class="btn-row"><button type="button" class="button button-primary" data-egg="yield">Yield to the community</button><button type="button" class="button button-ghost" data-egg="camembert">Camembert theme</button><button type="button" class="button button-ghost" data-egg="close">Close</button></div>' +
       '<p class="egg-hint">You found it by holding the logo, typing “moon”, or the Konami code.</p></div>';
     document.body.appendChild(m);
     m.addEventListener('click', function (e) {
       var a = e.target.closest('[data-egg]');
       if (e.target === m || (a && a.dataset.egg === 'close')) close();
       else if (a && a.dataset.egg === 'yield') { confetti(); window.showToast && window.showToast('The Chair thanks the Founder. The floor is yielded to the community.', 3600); setTimeout(close, 700); }
+      else if (a && a.dataset.egg === 'camembert') { unlockCamembert(); setTimeout(close, 600); }
     });
     document.addEventListener('keydown', onKey, true);
     var b = $('[data-egg=yield]', m); if (b) b.focus();
@@ -58,10 +74,13 @@
   }
 
   // Trigger 1: type "moon" (not while typing in a field)
-  var typed = '', KON = 'ArrowUp,ArrowUp,ArrowDown,ArrowDown,ArrowLeft,ArrowRight,ArrowLeft,ArrowRight,b,a', kbuf = [];
+  var typed = '', word = '', KON = 'ArrowUp,ArrowUp,ArrowDown,ArrowDown,ArrowLeft,ArrowRight,ArrowLeft,ArrowRight,b,a', kbuf = [];
   document.addEventListener('keydown', function (e) {
     var tag = (e.target.tagName || '').toUpperCase(); if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || e.target.isContentEditable) return;
-    if (e.key && e.key.length === 1) { typed = (typed + e.key.toLowerCase()).slice(-4); if (typed === 'moon') { typed = ''; show(); } }
+    if (e.key && e.key.length === 1) {
+      typed = (typed + e.key.toLowerCase()).slice(-4); if (typed === 'moon') { typed = ''; show(); }
+      word = (word + e.key.toLowerCase()).slice(-9); if (word === 'camembert') { word = ''; unlockCamembert(); }
+    }
     kbuf.push(e.key); kbuf = kbuf.slice(-10); if (kbuf.join(',') === KON) { kbuf = []; show(); }
   });
   // Trigger 2: press and hold the logo (works on phones too)
