@@ -51,7 +51,7 @@ HOME = '''  <main>
     <section class="section-wrap section-block" id="toolkit">
       <div class="section-heading"><div><div class="eyebrow">LES OUTILS DE LA SALLE DE COMITÉ</div><h2>Votre <span>boîte à outils</span> MUN.</h2></div><p class="heading-note">De petits outils. Des simulations plus fluides.</p></div>
       <div class="tool-grid">
-        <article class="tool-card"><div class="tool-icon">◷</div><h3>Minuteur de discours</h3><p>Entraînez-vous à des discours courts et assurés.</p><div class="timer-display" id="timerDisplay">01:00</div><div class="timer-controls"><button id="timerStart">Démarrer</button><button id="timerReset">Réinitialiser</button></div></article>
+        <article class="tool-card"><div class="tool-icon">◷</div><h3>Minuteur de parole</h3><p>Entraînez-vous à des discours courts et assurés.</p><div class="timer-display" id="timerDisplay">01:00</div><div class="timer-controls"><button id="timerStart">Démarrer</button><button id="timerReset">Réinitialiser</button></div></article>
         <article class="tool-card"><div class="tool-icon">☷</div><h3>Guide des motions</h3><p>Un aide-mémoire des motions de procédure courantes.</p><a class="text-link" href="boite-a-outils.html#motions">Voir le guide</a></article>
         <article class="tool-card"><div class="tool-icon">✎</div><h3>Planificateur de note de position</h3><p>Organisez vos recherches avant d’écrire.</p><a class="text-link" href="boite-a-outils.html#planner">Ouvrir le planificateur</a></article>
       </div>
