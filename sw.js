@@ -9,8 +9,9 @@ var VERSION = 'moon-v2';
 var CACHE = VERSION + '-all';
 var SHELL = [
   './', 'index.html', 'calendar.html', 'academy.html', 'toolkit.html',
-  'resources.html', 'articles.html', 'opportunities.html', 'chair.html',
-  '404.html', 'styles.css', 'theme.js', 'home-events.js', 'calendar.js', 'chair.js'
+  'resources.html', 'articles.html', 'article.html', 'opportunities.html', 'chair.html',
+  '404.html', 'guides.js', 'md.js', 'articles.js', 'article.js', 'styles.css', 'theme.js',
+  'home-events.js', 'calendar.js', 'chair.js', 'manifest.json', 'icon-192.png', 'icon-512.png'
 ];
 
 self.addEventListener('install', function (e) {
