@@ -6,24 +6,25 @@
   <meta name="theme-color" content="#08050f">
   <link rel="icon" href="favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="icon-192.png">
-  <meta name="description" content="A motion guide and a position paper planner for MUN delegates: what each common motion and point does, when to use it, and a planner that turns your research into an outline. Works offline.">
+  <meta name="description" content="A delegate's toolkit for committee: a speech timer with 15 and 5 second warnings, a clause builder for resolutions and working papers, a glossary of procedural terms, a first-conference checklist, a motion guide and a position paper planner. Works offline.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MOON - MUN Morocco">
-  <meta property="og:title" content="MUN Toolkit: motion guide and position paper planner — MOON MUN Morocco">
-  <meta property="og:description" content="A motion guide and a position paper planner for MUN delegates: what each common motion and point does, when to use it, and a planner that turns your research into an outline. Works offline.">
+  <meta property="og:title" content="MUN Toolkit: speech timer, resolution builder, glossary and checklist — MOON MUN Morocco">
+  <meta property="og:description" content="A delegate's toolkit for committee: a speech timer with 15 and 5 second warnings, a clause builder for resolutions and working papers, a glossary of procedural terms, a first-conference checklist, a motion guide and a position paper planner. Works offline.">
   <meta property="og:url" content="https://moonmorocco.github.io/toolkit.html">
   <meta property="og:image" content="https://moonmorocco.github.io/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://moonmorocco.github.io/toolkit.html">
-  <title>MUN Toolkit: motion guide and position paper planner — MOON MUN Morocco</title>
+  <title>MUN Toolkit: speech timer, resolution builder, glossary and checklist — MOON MUN Morocco</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap">
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="toolkit-tools.css">
   <script src="theme.js"></script>
   <link rel="manifest" href="manifest.json">
 </head>
@@ -35,20 +36,184 @@
   </header>
   <main>
     <section class="section-wrap page-hero">
-      <div class="eyebrow">TOOLKIT · GUIDES AND PLANNING</div>
-      <h1 class="page-title">Know the rules. <span>Plan your position.</span></h1>
-      <p class="section-lede">Two things a delegate uses all session: a guide to the motions and points you hear in committee, and a planner for the position paper you have to write. Look up what a motion does and when to use it, then build your outline. Nothing you type leaves this browser.</p>
-      <div class="c-card chair-link">
-        <p>Chairing the session? The chair console has its own page.</p>
-        <a class="button button-outline button-small" href="chair.html">Open the chair console</a>
-      </div>
+      <div class="eyebrow">TOOLKIT · THE SESSION PAGE</div>
+      <h1 class="page-title">Know the rules. <span>Run your session.</span></h1>
+      <p class="section-lede">A speech timer, the motion guide, a clause builder that gets the punctuation and numbering right, the terms you hear in the first ten minutes, a checklist for the night before, and the position paper planner. Everything runs in this browser. No account, nothing uploaded, nothing you type leaves the device.</p>
     </section>
+    <div class="section-wrap"><nav class="topic-toc" aria-label="Toolkit sections"><a href="#timer">Speech timer</a><a href="#motions">Motions</a><a href="#resolution">Resolution builder</a><a href="#glossary">Glossary</a><a href="#checklist">Checklist</a><a href="#planner">Position paper</a></nav></div>
     <section class="section-wrap toolkit-body">
+
+      <div class="c-card tt-timer" id="timer">
+        <h2 class="eyebrow">SPEECH TIMER</h2>
+        <p class="section-lede guide-lede">Set the speaking time and start. The digits turn amber at 15 seconds and red at 5.</p>
+        <div class="tt-clock-wrap">
+          <div class="timer-big tt-clock" id="ttClock" role="timer" aria-label="Time remaining">1:00</div>
+          <div class="timer-bar tt-bar"><div id="ttBar" style="width:100%"></div></div>
+          <p class="tt-status" id="ttStatus" aria-live="polite">Ready</p>
+        </div>
+        <div class="tt-controls">
+          <button type="button" class="button button-primary" id="ttStart">Start</button>
+          <button type="button" class="button button-ghost" id="ttReset">Reset</button>
+          <button type="button" class="button button-ghost" id="ttPlus">+30s</button>
+          <button type="button" class="button button-ghost" id="ttFull">Full screen</button>
+        </div>
+        <div class="tt-set">
+          <label class="tt-len" for="ttLen">Speaking time
+            <input id="ttLen" type="number" min="5" max="3600" step="5" value="60" inputmode="numeric" aria-label="Speaking time in seconds">
+            <span>seconds</span>
+          </label>
+          <div class="preset-row tt-presets" id="ttPresets" role="group" aria-label="Speaking time presets">
+            <button type="button" data-sec="30">0:30</button>
+            <button type="button" data-sec="45">0:45</button>
+            <button type="button" data-sec="60">1:00</button>
+            <button type="button" data-sec="90">1:30</button>
+            <button type="button" data-sec="120">2:00</button>
+            <button type="button" data-sec="180">3:00</button>
+          </div>
+          <label class="tt-sound" for="ttSound"><input type="checkbox" id="ttSound" checked> Sound</label>
+        </div>
+        <p class="demo-note">Space starts and pauses, R resets, while the timer is on screen. Works with no connection once the page has loaded.</p>
+      </div>
+
       <div class="c-card" id="motions">
         <h2 class="eyebrow">MOTION GUIDE</h2>
         <p class="section-lede guide-lede">Common motions and points. Wording and order vary by conference, so follow your rules of procedure.</p>
         <div class="table-wrap"><table class="motion-table"><thead><tr><th>Motion / point</th><th>What it does</th><th>When to use it</th></tr></thead><tbody><tr><th scope="row">Set the agenda</th><td>Chooses which topic the committee debates first.</td><td>At the very start of the session.</td></tr><tr><th scope="row">Open the speakers&#x27; list</th><td>Starts formal debate with speakers in order.</td><td>After the agenda is set.</td></tr><tr><th scope="row">Moderated caucus</th><td>Short, timed speeches on a narrow sub-topic. State the topic, total time and speaking time.</td><td>During debate, to focus discussion.</td></tr><tr><th scope="row">Unmoderated caucus</th><td>Free-form time to talk, negotiate and write papers. State the duration.</td><td>When delegates need to form blocs and draft.</td></tr><tr><th scope="row">Introduce a working paper or draft resolution</th><td>Presents written proposals for the committee to consider.</td><td>After enough sponsors and signatories have signed on.</td></tr><tr><th scope="row">Point of order</th><td>Corrects a procedural error or a break from the rules.</td><td>Any time, but only about procedure.</td></tr><tr><th scope="row">Point of personal privilege</th><td>Asks for a comfort fix, such as louder speaking or a room change.</td><td>Any time; may not interrupt a speaker unless urgent.</td></tr><tr><th scope="row">Point of parliamentary inquiry</th><td>Asks the Chair a question about the rules or what comes next.</td><td>When the floor is open.</td></tr><tr><th scope="row">Point of information</th><td>Asks the speaker a question after their speech.</td><td>When the speaker has yielded to questions.</td></tr><tr><th scope="row">Right of reply</th><td>Responds to a remark that insulted your country.</td><td>Straight after the remark; the Chair decides.</td></tr><tr><th scope="row">Close debate</th><td>Ends debate on the current item and moves to voting.</td><td>When most delegates are ready to vote.</td></tr><tr><th scope="row">Adjourn the meeting</th><td>Ends the session until the next scheduled meeting.</td><td>At the end of a session.</td></tr></tbody></table></div>
       </div>
+
+      <div class="c-card tt-res" id="resolution">
+        <h2 class="eyebrow">RESOLUTION AND WORKING PAPER</h2>
+        <p class="section-lede guide-lede">Write the clause once. The builder sets the punctuation, numbers the operative clauses and letters the sub-clauses. Copy it into a document and the opening words paste in italic.</p>
+        <div class="tt-build">
+          <div class="tt-editor">
+            <div class="planner-grid">
+              <label>Committee<input id="rs-committee" placeholder="United Nations Human Rights Council" autocomplete="off"></label>
+              <label>Topic<input id="rs-topic" placeholder="Freedom of expression and digital rights" autocomplete="off"></label>
+              <label>Sponsors<input id="rs-sponsors" placeholder="Morocco, Chile, Indonesia" autocomplete="off"></label>
+              <label>Signatories<input id="rs-signatories" placeholder="12 delegations" autocomplete="off"></label>
+            </div>
+            <div class="tt-clause-head">
+              <h3>Preambular clauses</h3>
+              <button type="button" class="tt-add" id="rsAddPre">Add clause</button>
+            </div>
+            <ol class="tt-clauses" id="rsPre"></ol>
+            <div class="tt-clause-head">
+              <h3>Operative clauses</h3>
+              <button type="button" class="tt-add" id="rsAddOp">Add clause</button>
+            </div>
+            <ol class="tt-clauses" id="rsOp"></ol>
+            <div class="timer-actions tt-res-actions">
+              <button type="button" class="button button-primary" id="rsCopy">Copy resolution</button>
+              <button type="button" class="button button-ghost" id="rsDownload">Download .txt</button>
+            </div>
+          </div>
+          <div class="tt-preview">
+            <h3 class="tt-preview-head">Preview</h3>
+            <div class="tt-paper" id="rsPreview"></div>
+            <p class="demo-note">UN style: a comma after every preambular clause, a semicolon after every operative clause, one full stop at the end. A draft with a single operative clause is not numbered. Some conferences underline the opening words instead of italicising them.</p>
+          </div>
+        </div>
+        <datalist id="ttPreVerbs"><option>Affirming</option><option>Alarmed by</option><option>Approving</option><option>Aware of</option><option>Bearing in mind</option><option>Believing</option><option>Cognizant of</option><option>Concerned by</option><option>Confident</option><option>Conscious of</option><option>Considering</option><option>Convinced</option><option>Declaring</option><option>Deeply concerned</option><option>Deeply regretting</option><option>Deploring</option><option>Desiring</option><option>Emphasizing</option><option>Expressing its appreciation</option><option>Fulfilling</option><option>Fully aware</option><option>Guided by</option><option>Having adopted</option><option>Having considered</option><option>Having examined</option><option>Having heard</option><option>Having received</option><option>Keeping in mind</option><option>Mindful of</option><option>Noting</option><option>Noting with appreciation</option><option>Noting with concern</option><option>Noting with regret</option><option>Noting with satisfaction</option><option>Observing</option><option>Reaffirming</option><option>Realizing</option><option>Recalling</option><option>Recognizing</option><option>Referring</option><option>Regretting</option><option>Seeking</option><option>Stressing</option><option>Taking into account</option><option>Taking note</option><option>Underlining</option><option>Welcoming</option></datalist>
+        <datalist id="ttOpVerbs"><option>Accepts</option><option>Affirms</option><option>Approves</option><option>Authorizes</option><option>Calls</option><option>Calls upon</option><option>Condemns</option><option>Confirms</option><option>Congratulates</option><option>Considers</option><option>Decides</option><option>Declares accordingly</option><option>Deplores</option><option>Designates</option><option>Draws the attention</option><option>Emphasizes</option><option>Encourages</option><option>Endorses</option><option>Expresses its appreciation</option><option>Expresses its hope</option><option>Further invites</option><option>Further recommends</option><option>Further requests</option><option>Invites</option><option>Notes</option><option>Proclaims</option><option>Reaffirms</option><option>Recommends</option><option>Regrets</option><option>Reminds</option><option>Requests</option><option>Resolves</option><option>Seeks</option><option>Strongly condemns</option><option>Strongly urges</option><option>Suggests</option><option>Supports</option><option>Takes note of</option><option>Transmits</option><option>Urges</option></datalist>
+      </div>
+
+      <div class="c-card" id="glossary">
+        <h2 class="eyebrow">GLOSSARY</h2>
+        <p class="section-lede guide-lede">What you will hear in the first ten minutes, and what to do when you hear it.</p>
+        <dl class="tt-gloss">
+          <div class="tt-gloss-item">
+            <dt>Moderated caucus</dt>
+            <dd><p>A block of time cut into short speeches on one narrow sub-topic. The motion names the topic, the total time and the speaking time.</p><p class="tt-do"><strong>When you hear it</strong>Raise your placard when the chair takes speakers, and make one point on the sub-topic rather than restating your whole position.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Unmoderated caucus</dt>
+            <dd><p>Free time with no speakers' list. Delegates walk the room to negotiate and draft.</p><p class="tt-do"><strong>When you hear it</strong>Go to the delegations closest to your position first. Leave with your country's name on a draft or on a clause.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Point of order</dt>
+            <dd><p>You are saying that the chair or the committee has broken a rule of procedure.</p><p class="tt-do"><strong>When you hear it</strong>Say "Point of order" to interrupt, and wait to be recognised. Name the rule in one sentence. It is not a way to argue with what a speaker said.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Point of parliamentary inquiry</dt>
+            <dd><p>A question to the chair about the rules, or about what happens next.</p><p class="tt-do"><strong>When you hear it</strong>Raise your placard and ask one short question: "Is a second required for this motion?"</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Motion to extend</dt>
+            <dd><p>Asks for more time on a caucus, or more speaking time, before it runs out.</p><p class="tt-do"><strong>When you hear it</strong>Say what and how long: "Motion to extend the moderated caucus by five minutes." Most rules need a simple majority, and some cap an extension at the length of the original caucus.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Signatory</dt>
+            <dd><p>A delegation that signs a draft so it can be introduced. Signing does not mean you support it.</p><p class="tt-do"><strong>When you hear it</strong>Sign the drafts you want debated, even the ones you will vote against. The chair announces how many signatures a paper needs to be introduced.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Sponsor</dt>
+            <dd><p>An author of the draft. Sponsors are expected to defend it and vote for it.</p><p class="tt-do"><strong>When you hear it</strong>Sponsor only what you will defend from the floor. When a paper is introduced, the chair reads the sponsor list aloud.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Division of the question</dt>
+            <dd><p>A motion to vote on parts of a draft separately, instead of as one whole.</p><p class="tt-do"><strong>When you hear it</strong>The delegate who moves it says how to split it, by operative clause. If it passes, each part is voted on, and the parts that fail are removed from the draft.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Roll-call vote</dt>
+            <dd><p>The chair reads the roll and each delegation answers by name, instead of raising a placard.</p><p class="tt-do"><strong>When you hear it</strong>Answer yes, no, abstain, or pass. If you pass, you vote in the second round and cannot abstain. If you vote against your country's stated policy, ask to vote "with rights" and explain why.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Placard</dt>
+            <dd><p>The card with your country's name on it. Raising it is how you get the floor, raise a point or vote.</p><p class="tt-do"><strong>When you hear it</strong>Keep it face up in front of you. Raise it high and hold it still until the chair sees it.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Dais</dt>
+            <dd><p>The table at the front where the chair, the co-chair and the committee staff sit.</p><p class="tt-do"><strong>When you hear it</strong>Address the chair, not the room. Notes, drafts and requests go to the dais, not to the delegate beside you.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Bloc</dt>
+            <dd><p>A group of delegations with similar positions that caucus and draft together.</p><p class="tt-do"><strong>When you hear it</strong>Join the bloc nearest your country's position in the first unmoderated caucus. Bring a clause you can defend; that is how you get onto a sponsor list.</p></dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="c-card" id="checklist">
+        <h2 class="eyebrow">FIRST CONFERENCE CHECKLIST</h2>
+        <p class="section-lede guide-lede">Ticks stay in this browser, so the list is where you left it.</p>
+        <div class="tt-check">
+          <div class="tt-check-group">
+            <h3>What to bring</h3>
+            <ul>
+              <li><label><input type="checkbox" data-k="bring-rules"> Your rules of procedure, printed or saved offline.</label></li>
+              <li><label><input type="checkbox" data-k="bring-paper"> Your position paper and your research, readable with no connection.</label></li>
+              <li><label><input type="checkbox" data-k="bring-notes"> A notebook and two pens.</label></li>
+              <li><label><input type="checkbox" data-k="bring-laptop"> A laptop or tablet with its charger, and a plug adapter if you are travelling.</label></li>
+              <li><label><input type="checkbox" data-k="bring-schedule"> The conference schedule and your committee room.</label></li>
+              <li><label><input type="checkbox" data-k="bring-water"> Water and something to eat between sessions.</label></li>
+              <li><label><input type="checkbox" data-k="bring-clothes"> Clothes that meet the dress code, plus a layer you can take off.</label></li>
+            </ul>
+          </div>
+          <div class="tt-check-group">
+            <h3>The night before</h3>
+            <ul>
+              <li><label><input type="checkbox" data-k="night-read"> Read your position paper aloud once, timed. Cut it to the speaking time your committee uses.</label></li>
+              <li><label><input type="checkbox" data-k="night-speech"> Write the opening speech: a hook, your country's position, one concrete proposal, one ask for support.</label></li>
+              <li><label><input type="checkbox" data-k="night-clauses"> Draft two or three clauses you can put on the table in the first unmoderated caucus.</label></li>
+              <li><label><input type="checkbox" data-k="night-redlines"> Decide your red lines: what you will not accept in a draft, and what you can trade.</label></li>
+              <li><label><input type="checkbox" data-k="night-allies"> List the five delegations you want to talk to first, and why each one.</label></li>
+              <li><label><input type="checkbox" data-k="night-agenda"> Know which topic your country wants debated first, so you know how to vote on setting the agenda.</label></li>
+              <li><label><input type="checkbox" data-k="night-charge"> Charge everything and download what you need. Assume the room has no wifi.</label></li>
+            </ul>
+          </div>
+          <div class="tt-check-group">
+            <h3>The first five minutes</h3>
+            <ul>
+              <li><label><input type="checkbox" data-k="five-seat"> Sit where you can see the dais and the screen, and put your placard up before roll call.</label></li>
+              <li><label><input type="checkbox" data-k="five-roll"> Answer roll call clearly: "present", or "present and voting" if you will not abstain on any substantive vote.</label></li>
+              <li><label><input type="checkbox" data-k="five-times"> Write down the speaking time and the caucus rules the chair announces. They differ between conferences.</label></li>
+              <li><label><input type="checkbox" data-k="five-agenda"> Note the agenda order the chair proposes, and how you will vote on it.</label></li>
+              <li><label><input type="checkbox" data-k="five-list"> Raise your placard when the speakers' list opens. Speaking early sets the tone for your delegation.</label></li>
+              <li><label><input type="checkbox" data-k="five-allies"> Before the first unmoderated caucus, find the two delegations closest to your position.</label></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
       <div class="c-card planner" id="planner">
         <h2 class="eyebrow">POSITION PAPER PLANNER</h2>
         <p class="section-lede guide-lede">Fill in each part, then copy or download your outline. Everything stays in your browser.</p>
@@ -63,6 +228,11 @@
           <label class="wide">5. Sources: links and documents you used<textarea id="pp-src" rows="3"></textarea></label>
         </div>
         <div class="timer-actions"><button type="button" class="button button-primary" id="ppCopy">Copy outline</button><button type="button" class="button button-ghost" id="ppDownload">Download .txt</button><button type="button" class="button button-ghost" id="ppClear">Clear</button></div>
+      </div>
+
+      <div class="c-card chair-link">
+        <p>Chairing the session? The chair console has its own page.</p>
+        <a class="button button-outline button-small" href="chair.html">Open the chair console</a>
       </div>
     </section>
   </main>

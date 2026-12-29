@@ -18,7 +18,7 @@ var SHELL = [
   'committee-unsc.html', 'committee-unwomen.html', 'committee-who.html',
   'au-stances.html', 'eu-stances.html', 'mps-stances.html', 'unep-stances.html', 'unesco-stances.html',
   'unga-stances.html', 'unhrc-stances.html', 'unsc-stances.html', 'unwomen-stances.html', 'who-stances.html',
-  'styles.css', 'stances.css',
+  'styles.css', 'stances.css', 'toolkit-tools.css',
   'theme.js', 'nav.js', 'script.js', 'auth.js', 'supabase-config.js',
   'people.js', 'conference.js', 'conferences.js', 'season.js', 'calendar.js', 'chair.js',
   'articles.js', 'article.js', 'guides.js', 'md.js', 'toolkit.js', 'submit-conference.js',
