@@ -336,8 +336,12 @@ ARTICLES = '''  <main>
 <section class="section-wrap page-hero"><div class="eyebrow">ARTICLES</div><h1 class="page-title">Lire, apprendre <span>et débattre.</span></h1><p class="section-lede">Guides, analyses et récits de la communauté MUN marocaine.</p></section>
     <section class="section-wrap section-block tight-top">
       <h2 class="sr-only">Tous les articles</h2><div id="artRoot"><noscript><p class="empty">Activez JavaScript pour lire les guides et les articles de la communauté MOON.</p></noscript></div>
-      <p class="fr-note"><strong>Les articles sont écrits en anglais pour l’instant.</strong> Cette page les liste en français, mais les titres et les résumés restent dans leur langue d’origine : une version française d’un article serait une autre lecture de son auteur, pas une traduction. <a href="../articles.html" hreflang="en">Ouvrir l’index anglais</a>.</p>
+      <p class="fr-note"><strong>Les quatorze guides MOON sont écrits en français.</strong> Ce sont des textes français, pas des traductions mot à mot : même structure, même fond, écrits pour un délégué qui débat en français. Les articles de la communauté, eux, restent dans leur langue d’origine et ne figurent pas sur cette page. <a href="../articles.html" hreflang="en">Ouvrir l’index anglais</a>.</p>
     </section>
+  </main>'''
+
+ARTICLE = '''  <main>
+    <section class="section-wrap section-block page-hero" style="padding-top:50px"><div id="artView"><noscript><p class="empty">Activez JavaScript pour lire les guides MOON.</p></noscript></div></section>
   </main>'''
 
 PAGES = {
@@ -374,6 +378,13 @@ PAGES = {
         title='Articles — MOON MUN Maroc',
         desc='Articles sur les Model United Nations, la diplomatie et la communauté MUN marocaine.',
         body=ARTICLES,
-        extra_scripts=('../md.js', '../guides.js', 'fr-articles.js'),
+        extra_scripts=('../md.js', '../guides.js', 'fr-guides.js', 'fr-articles.js'),
+    ),
+    'article.html': dict(
+        en_slug='article.html',
+        title='Article — MOON MUN Maroc',
+        desc='Lire un guide MOON en français : recherche, note de position, procédure, caucus, présidence.',
+        body=ARTICLE,
+        extra_scripts=('../md.js', '../guides.js', 'fr-guides.js', 'fr-article.js'),
     ),
 }
