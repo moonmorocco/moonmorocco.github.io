@@ -22,7 +22,7 @@ var SHELL = [
   'theme.js', 'nav.js', 'script.js', 'auth.js', 'supabase-config.js',
   'people.js', 'conference.js', 'conferences.js', 'season.js', 'calendar.js', 'chair.js',
   'articles.js', 'article.js', 'guides.js', 'md.js', 'toolkit.js', 'submit-conference.js',
-  'review-conferences.js', 'write.js', 'profile.js', 'login.js', 'home-events.js', 'egg.js',
+  'review-conferences.js', 'write.js', 'profile.js', 'login.js', 'home-events.js', 'egg.js', 'camembert.js',
   'conferences-2026-27.json', 'academy-topics-2026-27.json',
   'manifest.json', 'favicon.png', 'icon-192.png', 'icon-512.png',
   /* the French toolkit: the page and its tools have to work in a room with no
