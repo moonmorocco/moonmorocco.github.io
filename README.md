@@ -35,6 +35,7 @@ Official guide: https://docs.github.com/en/pages/quickstart
 - `calendar.html` + `calendar.js` — MUN calendar (edit the `EVENTS` list at the top of `calendar.js` to add conferences)
 - `people.html` + `people.js` — member directory: search and filter delegates, chairs and dais members
 - `conference.html` + `conference.js` — one profile per conference, with its dates, committees and everyone who listed it
+- `season.html` + `season.js` — the conferences a visitor marked, in date order: what they cost together, where two of them land on the same days, and how long each registration has left
 - `academy.html` — committee hub, with one page per committee: `committee-unsc.html`, `committee-mps.html` (Moroccan Parliament Simulation, in Arabic; English version: `committee-mps-en.html`), `committee-unga.html`, `committee-unhrc.html`, `committee-who.html`, `committee-unwomen.html`, `committee-au.html`, `committee-eu.html`, `committee-unesco.html`, `committee-unep.html`
 - `toolkit.html` + `toolkit.js` + `toolkit-data.js` — MUN command console (setup, roll call, speakers list and delegate timer with yielding, motions, voting, session log) plus a motion guide and position paper planner
 - `resources.html` — curated research links
@@ -72,6 +73,24 @@ Both pages read the account tables, so nothing extra needs to be set up:
 
 ## Conference calendar from the database
 Run `supabase-conferences.sql` in Supabase. Members submit conferences at `submit-conference.html`; the admin approves them at `review-conferences.html`. `calendar.js` and `home-events.js` read approved conferences from Supabase.
+
+## Registration deadlines
+Every conference knows its registration state, so the site counts the days for you: "Registration closes in 3 days", "Registration opens tomorrow", "Registration closed 14 days ago". The line comes from `registration.opens` and `registration.closes` in `conferences-2026-27.json`, or from the dates an organiser publishes, and it appears on the conference cards, on the profile above the fold, in the calendar's upcoming list, and on the home page when a deadline is within a week or has passed. Where no date is published there is no countdown: "open" with no closing date is not a number of days, and inventing one would be worse than saying nothing.
+
+## The season
+`season.html` puts the conferences one visitor is considering side by side. A visitor marks them with "Add to season" on a conference card or profile; the list lives in that browser (`localStorage`, key `moonSeason.v1`), not in an account, so it works without signing up and does not follow anyone to another device. The page adds up the fees the organisers actually published, names every conference it could not count and why, and groups the marked conferences into runs of overlapping dates so a clash reads once instead of once per pair. A fee nobody published is never counted as zero.
+
+## Organiser claims
+An organiser can take over the facts on their own conference page instead of emailing a correction:
+
+1. Run `supabase-conference-claims.sql` in Supabase, after `supabase-articles.sql`. This creates `conference_claims` (the request, private) and `conference_facts` (what an approved organiser publishes, public).
+2. A logged-in member opens a conference profile and chooses "Claim this page", giving their role and something MOON can check them against.
+3. The site admin approves or rejects it at `review-conferences.html`, in the claims list, after comparing the contact with the organiser's own page. One conference can have one approved claim at a time.
+4. The approved organiser then edits the dates, city, venue, fee and registration state on that page. Those facts win over the static list and the `conferences` table, and the page says they came from the organiser and when.
+
+The check is a human one, and that is the honest limit of a static site: nothing in the browser can prove control of an organiser's inbox or Instagram account. What the site does provide is a named account behind every claim, a person looking at the evidence before it unlocks, one approved claim per conference, and a dated, public record of every fact the claimant then publishes.
+
+Until the SQL has been run, the profile page says so in one line and points at `hello@moonmunmorocco.org`, rather than offering a form that cannot save.
 
 ## Easter egg
 `egg.js`: press and hold the logo, type "moon", or enter the Konami code. Edit FOUNDER_NAME and FOUNDER_LINE at the top of the file.

@@ -5,11 +5,11 @@
    fallback, which is what keeps the site working in a room with no connection.
 
    The version below still matters: bump it to drop every older cache at once. */
-var VERSION = 'moon-v6';
+var VERSION = 'moon-v7';
 var CACHE = VERSION + '-all';
 var SHELL = [
   './', 'index.html', '404.html',
-  'calendar.html', 'conference.html', 'people.html',
+  'calendar.html', 'conference.html', 'season.html', 'people.html',
   'academy.html', 'toolkit.html', 'resources.html', 'articles.html', 'article.html',
   'opportunities.html', 'chair.html', 'login.html', 'profile.html', 'submit-conference.html',
   'review-conferences.html', 'write.html',
@@ -20,7 +20,7 @@ var SHELL = [
   'unga-stances.html', 'unhrc-stances.html', 'unsc-stances.html', 'unwomen-stances.html', 'who-stances.html',
   'styles.css', 'stances.css',
   'theme.js', 'nav.js', 'script.js', 'auth.js', 'supabase-config.js',
-  'people.js', 'conference.js', 'conferences.js', 'calendar.js', 'chair.js',
+  'people.js', 'conference.js', 'conferences.js', 'season.js', 'calendar.js', 'chair.js',
   'articles.js', 'article.js', 'guides.js', 'md.js', 'toolkit.js', 'submit-conference.js',
   'review-conferences.js', 'write.js', 'profile.js', 'login.js', 'home-events.js', 'egg.js',
   'conferences-2026-27.json', 'academy-topics-2026-27.json',

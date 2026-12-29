@@ -64,7 +64,8 @@
     if (!list.length) { upcoming.innerHTML = '<p class="detail-empty">No upcoming conferences listed yet. <a class="text-link" href="submit-conference.html">Submit one</a>.</p>'; return; }
     upcoming.innerHTML = list.map(function (e) {
       var du = daysUntil(e.start), when = du <= 0 ? 'Happening now' : (du === 1 ? 'Tomorrow' : 'In ' + du + ' days');
-      return '<button type="button" class="up-item" data-id="' + esc(e.id) + '"><i class="' + e.cls + '"></i><span><strong>' + esc(e.name) + '</strong><small>' + esc(range(e)) + '</small><small>\u2316 ' + esc(place(e)) + '</small><small class="up-fee">' + esc(C.feeShort(e)) + ' \u00b7 ' + esc(C.regShort(e)) + '</small></span><em>' + when + '</em></button>';
+      var dl = C.deadline(e);
+      return '<button type="button" class="up-item" data-id="' + esc(e.id) + '"><i class="' + e.cls + '"></i><span><strong>' + esc(e.name) + '</strong><small>' + esc(range(e)) + '</small><small>\u2316 ' + esc(place(e)) + '</small><small class="up-fee">' + esc(C.feeShort(e)) + ' \u00b7 ' + esc(C.regShort(e)) + '</small>' + (dl ? '<small class="deadline deadline-' + dl.tone + '">' + esc(dl.text) + '</small>' : '') + '</span><em>' + when + '</em></button>';
     }).join('');
     upcoming.querySelectorAll('button').forEach(function (b) { b.addEventListener('click', function () { select(b.dataset.id, true); }); });
   }
@@ -80,8 +81,10 @@
     var sources = (e.sources || []).length ? '<p class="detail-note muted">Sources: ' + e.sources.map(function (s) {
       return '<a class="text-link" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.label) + '</a>';
     }).join(' \u00b7 ') + '</p>' : '';
+    var dl = C.deadline(e);
     detail.innerHTML = '<div class="eyebrow">EVENT DETAILS</div><h3 class="detail-name">' + esc(e.name) + '</h3>' +
       '<p class="detail-dates">' + esc(range(e)) + '</p><p class="detail-place">\u2316 ' + esc(place(e)) + '</p>' +
+      (dl ? '<p class="deadline deadline-' + dl.tone + '">' + esc(dl.text) + '</p>' : '') +
       '<dl class="detail-facts">' +
         '<div><dt>Dates</dt><dd' + (e.dates_state === 'confirmed' ? '' : ' class="muted"') + '>' + esc(C.datesStateLabel(e)) + '</dd></div>' +
         '<div><dt>Fee</dt><dd' + (e.fee && (e.fee.state === 'published' || e.fee.state === 'third-party') ? '' : ' class="muted"') + '>' + esc(C.feeLabel(e)) + '</dd></div>' +

@@ -1054,6 +1054,54 @@ h2.eyebrow { margin: 0; }
   .src-row, .res-card, .path-card, .conf-card, .person-card, .opportunity-card { min-height: 44px; }
 }
 
+/* ---------- Registration deadlines ----------
+   A delegate finds out too late that registration closed. The countdown is a
+   line of text, not a badge: it says the number of days and nothing else, and
+   the accent colour is the only thing that changes when it gets close. */
+.deadline{font-size:11px;line-height:1.7;margin:6px 0 0;color:hsl(calc(268.8 + var(--ha)) calc(26.3% * var(--sa)) calc(var(--lm) * 81.4% + var(--lb) + var(--la)))}
+.deadline-soon{color:hsl(calc(263.5 + var(--ha)) calc(52.6% * var(--sa)) calc(var(--lm) * 81% + var(--lb) + var(--la)));font-weight:700}
+.conf-card .deadline{font-size:10px;margin:0}
+.page-hero .deadline{font-size:13px;margin:10px 0 0}
+.up-item .deadline{font-size:9px;letter-spacing:.3px;margin:2px 0 0}
+.season-row .deadline{margin:2px 0 0}
+
+/* ---------- The season button ----------
+   A card is no longer one link, because a card cannot hold a link and a button
+   that do different things. The title and the facts link to the profile; the
+   button adds the conference to the season. */
+.conf-card-link{display:flex;flex-direction:column;gap:9px;flex:1;color:inherit}
+.conf-card-link:hover h3{color:hsl(calc(263.5 + var(--ha)) calc(52.6% * var(--sa)) calc(var(--lm) * 81% + var(--lb) + var(--la)))}
+.season-btn{display:inline-flex;align-items:center;justify-content:center;padding:8px 11px;border:1px solid var(--line);border-radius:8px;background:none;color:hsl(calc(272.7 + var(--ha)) calc(10.2% * var(--sa)) calc(var(--lm) * 57.6% + var(--lb) + var(--la)));font:700 10px var(--font);letter-spacing:.4px;cursor:pointer;transition:.2s;white-space:nowrap;flex:none}
+.season-btn:hover{border-color:var(--violet);color:hsl(0 0% calc(var(--lm) * 100% + var(--lb)))}
+.season-btn.on{border-color:hsl(calc(270.5 + var(--ha)) calc(51.8% * var(--sa)) calc(var(--lm) * 43.1% + var(--lb) + var(--la)));color:hsl(calc(263.5 + var(--ha)) calc(52.6% * var(--sa)) calc(var(--lm) * 81% + var(--lb) + var(--la)))}
+.btn-row .season-btn{padding:10px 14px;font-size:12px;font-weight:700;letter-spacing:0}
+
+/* ---------- The season page ---------- */
+.season-summary .detail-facts{margin-top:12px}
+.season-list{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.season-row{display:grid;grid-template-columns:minmax(0,1fr) max-content max-content;align-items:start;gap:10px 14px;background:hsl(calc(270 + var(--hs)) calc(44.4% * var(--ss)) calc(var(--lm) * 7.1% + var(--lb)));border:1px solid var(--line);border-radius:9px;padding:12px 14px}
+.season-main{min-width:0;display:flex;flex-direction:column;gap:3px}
+.season-main strong{font:800 14px var(--font)}
+.season-main strong a:hover{color:hsl(calc(263.5 + var(--ha)) calc(52.6% * var(--sa)) calc(var(--lm) * 81% + var(--lb) + var(--la)))}
+.season-main small{font-size:11px;line-height:1.6;color:hsl(calc(272.7 + var(--ha)) calc(10.2% * var(--sa)) calc(var(--lm) * 57.6% + var(--lb) + var(--la)))}
+.season-side{display:flex;flex-direction:column;align-items:flex-end;gap:2px;text-align:right;flex:none}
+.season-side b{font:700 12px var(--font);color:hsl(0 0% calc(var(--lm) * 100% + var(--lb)))}
+.season-side small{font-size:10px;color:hsl(calc(272.7 + var(--ha)) calc(10.2% * var(--sa)) calc(var(--lm) * 57.6% + var(--lb) + var(--la)))}
+.season-row .x-btn{align-self:flex-start}
+.clash{border-left:2px solid hsl(calc(270.5 + var(--ha)) calc(51.8% * var(--sa)) calc(var(--lm) * 43.1% + var(--lb) + var(--la)));padding:2px 0 2px 12px;margin:14px 0}
+.clash:first-of-type{margin-top:12px}
+.clash b{font:700 12px var(--font);letter-spacing:.2px}
+.clash p{margin:4px 0 0;font-size:11px;line-height:1.7;color:hsl(calc(268.8 + var(--ha)) calc(26.3% * var(--sa)) calc(var(--lm) * 81.4% + var(--lb) + var(--la)))}
+.conf-side .two-inputs{grid-template-columns:1fr}
+
+@media(max-width:640px){
+  .season-row{grid-template-columns:minmax(0,1fr) auto}
+  .season-main{grid-column:1/-1}
+  .season-side{grid-column:1;grid-row:2;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:8px 10px;text-align:left;max-width:100%}
+  .season-row .x-btn{grid-column:2;grid-row:2;align-self:center}
+  .page-hero .deadline{font-size:12px}
+}
+
 /* MOON wordmark: the two O's are eyes. The pupils drift and the letters blink,
    so the mark is alive without moving anything else on the page. */
 .brand-copy strong.moon-word,.side-brand strong.moon-word{display:inline-flex;align-items:baseline}

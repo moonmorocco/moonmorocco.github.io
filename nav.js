@@ -8,13 +8,13 @@
   'use strict';
   var AR = document.documentElement.lang === 'ar';
   var T = AR ? {
-    home: 'الرئيسية', calendar: 'تقويم MUN', conferences: 'ملفات المؤتمرات', people: 'الأعضاء',
+    home: 'الرئيسية', calendar: 'تقويم MUN', conferences: 'ملفات المؤتمرات', season: 'موسمي', people: 'الأعضاء',
     academy: 'الأكاديمية', toolkit: 'الأدوات', resources: 'المصادر', articles: 'المقالات', opportunities: 'الفرص',
     community: 'المجتمع', learn: 'التعلّم', more: 'المزيد',
     search: 'ابحث عن مندوب أو رئيس لجنة', close: 'إغلاق القائمة', open: 'فتح القائمة',
     searchBtn: 'بحث عن الأعضاء', login: 'تسجيل الدخول', profile: 'ملفي', nav: 'التنقل الرئيسي'
   } : {
-    home: 'Home', calendar: 'MUN Calendar', conferences: 'Conference profiles', people: 'People',
+    home: 'Home', calendar: 'MUN Calendar', conferences: 'Conference profiles', season: 'My season', people: 'People',
     academy: 'Academy', toolkit: 'Toolkit', resources: 'Resources', articles: 'Articles', opportunities: 'Opportunities',
     community: 'Community', learn: 'Learn', more: 'More',
     search: 'Search delegates & chairs', close: 'Close menu', open: 'Open navigation',
@@ -26,6 +26,7 @@
       { href: 'index.html', label: T.home },
       { href: 'calendar.html', label: T.calendar },
       { href: 'conference.html', label: T.conferences },
+      { href: 'season.html', label: T.season },
       { href: 'people.html', label: T.people }
     ] },
     { label: T.learn, items: [

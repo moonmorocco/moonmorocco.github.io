@@ -3,6 +3,13 @@
   var A = window.MoonAuth, $ = function (id) { return document.getElementById(id); };
   if (!A || !$('authRoot')) return;
   var mode = location.hash === '#signup' ? 'signup' : 'login', remote = false, recovery = false;
+  /* Where to go after logging in. A conference page that asked for a claim
+     sends the visitor back to itself; anything that is not a plain page on
+     this site is ignored. */
+  var next = (function () {
+    var n = new URLSearchParams(location.search).get('next') || '';
+    return /^[a-z0-9._-]+\.html(\?[^#]*)?$/i.test(n) ? n : '';
+  })();
 
   function msg(t, ok) { var m = $('aMsg'); if (!m) return; m.textContent = t || ''; m.className = 'form-msg' + (ok ? ' ok' : ''); }
 
@@ -47,7 +54,7 @@
     var r = su ? await A.signup(o) : await A.login(o);
     if (!r.ok) { msg(r.error); btn.disabled = false; btn.textContent = su ? 'Create my account' : 'Log in'; return; }
     if (r.needsConfirm) { $('authRoot').innerHTML = '<div class="eyebrow">CHECK YOUR EMAIL</div><p class="prof-bio">We sent a confirmation link to <strong>' + A.esc(o.email) + '</strong>. Click it to activate your account, then come back and log in.</p>'; return; }
-    location.href = su ? 'profile.html?edit=1' : 'profile.html';
+    location.href = next || (su ? 'profile.html?edit=1' : 'profile.html');
   }
 
   (async function () {
@@ -56,7 +63,7 @@
     var banner = $('demoBanner'); if (banner && remote) banner.remove();
     A.onRecovery(function () { recovery = true; render(); });
     if (A.isRecovery()) { recovery = true; render(); return; }
-    if (await A.current()) { location.replace('profile.html'); return; }
+    if (await A.current()) { location.replace(next || 'profile.html'); return; }
     window.addEventListener('hashchange', function () { var m = location.hash === '#signup' ? 'signup' : 'login'; if (m !== mode) { mode = m; render(); } });
     render();
   })();

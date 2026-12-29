@@ -1,12 +1,16 @@
 /* MOON conference data.
    One list for the calendar, the homepage and the conference profiles, built
-   from two layers:
+   from three layers:
 
      - conferences-2026-27.json, the static base. Every row carries the state
        of each fact: who confirmed the dates (the organiser, a listing site,
        nobody), whether a fee was published, and whether registration is open.
      - the `conferences` table in Supabase, written by organisers through
        submit-conference.html and reviewed by the MOON team.
+     - `conference_facts` in Supabase: the dates, fee, registration state and
+       venue an organiser published after claiming the conference page. An
+       organiser is the one who knows these, so this layer wins over the other
+       two on every field it holds, and the page says the organiser supplied it.
 
    A database row wins on the fields it holds (name, dates, city, venue,
    website, description), so the calendar keeps what the site already has.
@@ -17,7 +21,8 @@
 
    A row the static base marks `unverified` stays out of the calendar: it is
    not a conference anyone can plan around, and its venue is not repeated
-   either. The calendar lists it separately as an unconfirmed claim. */
+   either. The calendar lists it separately as an unconfirmed claim. An
+   organiser who publishes its dates makes it a confirmed conference. */
 (function () {
   'use strict';
   var DATA_URL = 'conferences-2026-27.json';
@@ -65,11 +70,37 @@
     return m;
   }
 
-  function resolve(row, base) {
-    row = row || {}; base = base || null;
+  /* What an organiser published, in the same shape the static base uses, so
+     every label on the site reads it the same way. */
+  function factsFee(f) {
+    if (!f) return null;
+    if (f.fee_state === 'published') {
+      return {
+        state: 'published',
+        amount: f.fee_amount == null ? null : Number(f.fee_amount),
+        currency: f.fee_currency || 'MAD',
+        unit: f.fee_unit || '',
+        note: f.fee_note || '',
+        by_organiser: true
+      };
+    }
+    if (f.fee_state === 'not-published') return { state: 'not-published', note: f.fee_note || '', by_organiser: true };
+    return null;
+  }
+  function factsReg(f) {
+    if (!f || !f.reg_state) return null;
+    var r = { state: f.reg_state, note: f.reg_note || '', by_organiser: true };
+    if (f.reg_opens) r.opens = f.reg_opens;
+    if (f.reg_closes) r.closes = f.reg_closes;
+    if (f.reg_who) r.who = f.reg_who;
+    return r;
+  }
+
+  function resolve(row, base, facts) {
+    row = row || {}; base = base || null; facts = facts || null;
     var e = {
       dbId: row.id || null,
-      name: row.name || (base && base.name) || 'Conference',
+      name: row.name || (base && base.name) || (facts && facts.conference_name) || 'Conference',
       start: row.start_date || row.start || (base && base.start) || '',
       end: row.end_date || row.end || (base && base.end) || '',
       city: row.city || (base && base.city) || '',
@@ -87,30 +118,50 @@
       fee: (base && base.fee) || { state: 'unknown' },
       registration: (base && base.registration) || { state: 'unknown' },
       sources: (base && base.sources) || [],
-      note: base ? (base.note || '') : ''
+      note: base ? (base.note || '') : '',
+      facts: facts || null,
+      facts_updated: (facts && facts.updated_at) || ''
     };
     if (base && base.dates_state === 'unverified') e.venue = '';
+
+    /* The organiser layer. Only the fields it actually holds change; the rest
+       keeps whatever the other two layers said. */
+    if (facts) {
+      if (facts.start_date) e.start = facts.start_date;
+      if (facts.end_date) e.end = facts.end_date;
+      if (facts.city) e.city = facts.city;
+      if (facts.venue) e.venue = facts.venue;
+      if (facts.start_date || facts.end_date) {
+        e.dates_state = 'confirmed';
+        e.dates_note = '';
+      }
+      if (facts.venue) e.venue_state = 'confirmed';
+      var ff = factsFee(facts), fr = factsReg(facts);
+      if (ff) e.fee = ff;
+      if (fr) e.registration = fr;
+    }
+
     e.id = (base && base.id) || e.dbId || key(e.name);
     e.listed = e.dates_state !== 'unverified';
     return e;
   }
 
-  function merge(rows) {
+  function merge(rows, facts) {
     return loadBase().then(function (b) {
       var idx = indexBase(b.rows), used = {}, out = [];
       (rows || []).forEach(function (r) {
         var base = idx[key(r.name)] || null;
         if (base) used[key(base.name)] = true;
-        out.push(resolve(r, base));
+        out.push(resolve(r, base, facts ? facts[key(base ? base.name : r.name)] : null));
       });
-      b.rows.forEach(function (x) { if (!used[key(x.name)]) out.push(resolve(null, x)); });
+      b.rows.forEach(function (x) { if (!used[key(x.name)]) out.push(resolve(null, x, facts ? facts[key(x.name)] : null)); });
       out.sort(function (a, c) { return String(a.start).localeCompare(String(c.start)) || a.name.localeCompare(c.name); });
       return out;
     });
   }
 
   async function load() {
-    var rows = null;
+    var rows = null, facts = null;
     try {
       var A = window.MoonAuth;
       if (A) {
@@ -120,13 +171,19 @@
         var q = (async function () {
           var db = await A.db();
           if (!db) return null;
-          var r = await db.from('conferences').select('id,name,start_date,end_date,city,venue,website,description').eq('status', 'approved').order('start_date', { ascending: true });
-          return (!r.error && r.data) ? r.data : null;
+          var out = await Promise.all([
+            db.from('conferences').select('id,name,start_date,end_date,city,venue,website,description').eq('status', 'approved').order('start_date', { ascending: true }),
+            db.from('conference_facts').select('*').limit(2000)
+          ]);
+          var c = out[0], f = out[1], m = {};
+          if (!f.error) (f.data || []).forEach(function (x) { if (x && x.conference_key) m[x.conference_key] = x; });
+          return { rows: (!c.error && c.data) ? c.data : null, facts: m };
         })();
-        rows = await Promise.race([q, new Promise(function (res) { setTimeout(function () { res(null); }, 4000); })]);
+        var got = await Promise.race([q, new Promise(function (res) { setTimeout(function () { res(null); }, 4000); })]);
+        if (got) { rows = got.rows; facts = got.facts; }
       }
-    } catch (e) { rows = null; }
-    return merge(rows);
+    } catch (e) { rows = null; facts = null; }
+    return merge(rows, facts);
   }
 
   /* ---------- how each fact is said ---------- */
@@ -188,6 +245,66 @@
     return e.venue;
   }
 
+  /* ---------- the deadline, in days ---------- */
+  function daysBetween(a, b) { return Math.round((parse(a) - parse(b || todayIso())) / 86400000); }
+
+  /* Registration closing is the thing a delegate finds out about too late, so
+     every card says how long is left without being opened. Returns null when
+     no date is published: "open" with no closing date is not a countdown, and
+     inventing one would be worse than saying nothing. */
+  function deadline(e, today) {
+    var t = today || todayIso(), r = e.registration || {}, d;
+    function inDays(n) { return n === 1 ? 'tomorrow' : 'in ' + n + ' days'; }
+    if (r.state === 'over') return null;
+    if (r.opens && r.opens > t && (r.state === 'open' || r.state === 'opens' || r.state === 'restricted')) {
+      d = daysBetween(r.opens, t);
+      return { tone: d <= 7 ? 'soon' : 'wait', days: d, text: 'Registration opens ' + inDays(d) };
+    }
+    if (r.opens && r.opens === t && r.state === 'opens') return { tone: 'soon', days: 0, text: 'Registration opens today' };
+    if (r.closes) {
+      d = daysBetween(r.closes, t);
+      if (d > 0) return { tone: d <= 7 ? 'soon' : 'open', days: d, text: 'Registration closes ' + inDays(d) };
+      if (d === 0) return { tone: 'soon', days: 0, text: 'Registration closes today' };
+      if (r.state === 'closed' || r.state === 'open' || r.state === 'restricted') {
+        return { tone: 'past', days: d, text: 'Registration closed ' + (d === -1 ? 'yesterday' : Math.abs(d) + ' days ago') };
+      }
+    }
+    return null;
+  }
+
+  /* ---------- what a fee can be counted as ---------- */
+  /* A total that treated an unpublished fee as zero would understate the cost
+     of going, so the season view asks this instead of reading a number. */
+  function feeCount(e) {
+    var f = e.fee || {};
+    if (f.state === 'published' && f.amount != null) {
+      return { kind: f.amount === 0 ? 'free' : 'amount', amount: Number(f.amount), currency: f.currency || 'MAD' };
+    }
+    if (f.state === 'third-party') return { kind: 'range', low: Number(f.low), high: Number(f.high), currency: f.currency || 'MAD' };
+    if (f.state === 'not-published') return { kind: 'unpublished' };
+    return { kind: 'unlisted' };
+  }
+
+  /* ---------- the season: conferences one visitor is considering ---------- */
+  /* Kept in this browser, not in an account: it is a shortlist, not a profile,
+     and asking a delegate to sign up before they can compare three dates would
+     lose more than it keeps. */
+  var SEASON = 'moonSeason.v1';
+  function seasonList() {
+    try {
+      var a = JSON.parse(localStorage.getItem(SEASON));
+      return Array.isArray(a) ? a.filter(function (x) { return typeof x === 'string' && x; }) : [];
+    } catch (e) { return []; }
+  }
+  function seasonSave(a) { try { localStorage.setItem(SEASON, JSON.stringify(a)); } catch (e) { /* private mode */ } }
+  function seasonHas(k) { return seasonList().indexOf(k) > -1; }
+  function seasonToggle(k) {
+    var a = seasonList(), i = a.indexOf(k);
+    if (i > -1) a.splice(i, 1); else a.push(k);
+    seasonSave(a); return i === -1;
+  }
+  function seasonRemove(k) { seasonSave(seasonList().filter(function (x) { return x !== k; })); }
+
   window.MoonConferences = {
     load: load,
     merge: merge,
@@ -204,9 +321,18 @@
     regLabel: regLabel,
     regShort: regShort,
     venueLabel: venueLabel,
+    deadline: deadline,
+    daysBetween: daysBetween,
+    feeCount: feeCount,
     money: money,
     todayIso: todayIso,
     parse: parse,
-    iso: iso
+    iso: iso,
+    season: {
+      list: seasonList,
+      has: seasonHas,
+      toggle: seasonToggle,
+      remove: seasonRemove
+    }
   };
 })();
