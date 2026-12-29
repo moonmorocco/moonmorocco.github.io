@@ -1,0 +1,465 @@
+{
+  "slug": "unga",
+  "file": "unga-stances.html",
+  "committee": "committee-unga.html",
+  "committee_label": "UNGA",
+  "title": "UNGA country positions - MOON MUN Morocco",
+  "meta": "Where delegations stand on the four 2026-27 General Assembly topics: AI governance, Security Council reform, financing for development and lethal autonomous weapons, with one source per entry.",
+  "eyebrow": "GENERAL ASSEMBLY - COUNTRY BY COUNTRY",
+  "h1": "Where the assembly <span>divides.</span>",
+  "lede": "The four 2026-27 General Assembly topics, delegation by delegation, with each stance in two or three sentences you can speak and one source you can open. Filter by topic, then by delegation.",
+  "facts": [
+    [
+      "Delegations",
+      "26 covered, of 193 member states"
+    ],
+    [
+      "Entries",
+      "32 (26 delegations across 4 topics)"
+    ],
+    [
+      "Sources",
+      "GA meeting records, recorded votes, national statements"
+    ],
+    [
+      "Session",
+      "81st session, opened 16 September 2026"
+    ]
+  ],
+  "topics_word": "four",
+  "roster": "Roster: every UN member sits in the General Assembly, so this page follows the delegations that spoke, sponsored or voted on each file rather than all 193. Votes quoted are recorded votes of the 81st session. Two structural facts shape all four topics: the Assembly has no veto, and resolutions it adopts are recommendations, not binding law.",
+  "topics": [
+    {
+      "id": "topic-1",
+      "n": "01",
+      "short": "AI governance",
+      "title": "Governing artificial intelligence and digital cooperation",
+      "desc": "AI was the most-scheduled General Assembly topic of the 2026-27 season. On 17 December 2026 the Assembly adopted the text supporting the Independent International Scientific Panel on Artificial Intelligence and the Global Dialogue on AI Governance by a recorded vote of 80 in favour to 58 against, with 39 abstentions: a narrow win for the UN-centred approach, with the United States in the minority. Earlier, on 26 September 2026, AI dominated the fifth day of the general debate.",
+      "stances": [
+        {
+          "country": "china",
+          "name": "China",
+          "bloc": "P5 · G77+China · BRICS",
+          "text": "Vice-President Han Zheng opened the general debate with the line that the world wants peace, not war, and rejected what he called a cold-war mindset and bloc confrontation. On AI his formula is development-first: AI should be developed for the positive and for good, and the effort should go into narrowing the digital divide. China will support capacity-building and technology transfer language, and resist anything that reads as a technology containment regime.",
+          "src": "https://press.un.org/en/2026/ga12790.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/12790, 26 September 2026"
+        },
+        {
+          "country": "india",
+          "name": "India",
+          "bloc": "G4 · G77 · BRICS",
+          "text": "External Affairs Minister Jaishankar argued that misuse of AI is sharpening bias and eroding mutual respect, while AI itself can be a transformational driver of empowerment and prosperity. His operative claim is a right: every nation should be free to develop its own models consistent with national goals. Expect India to back capacity-building and to oppose any text that constrains national model development.",
+          "src": "https://press.un.org/en/2026/ga12790.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/12790, 26 September 2026"
+        },
+        {
+          "country": "germany",
+          "name": "Germany",
+          "bloc": "EU · G4-adjacent · NATO",
+          "text": "Foreign Minister Wadephul noted that most global AI patents are held by companies in only two countries, and drew the conclusion that whenever power becomes global, responsibility must become global too. Germany wants guardrails and shared rules rather than a race, and it is comfortable with UN machinery as long as it is not the only forum. It voted for the December text.",
+          "src": "https://press.un.org/en/2026/ga12790.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/12790, 26 September 2026"
+        },
+        {
+          "country": "saudi-arabia",
+          "name": "Saudi Arabia",
+          "bloc": "Arab Group · GCC · OIC",
+          "text": "Foreign Minister Prince Faisal bin Farhan Al Saud put capacity-building at the centre: Riyadh hosts the International Center for AI Research and Ethics under UNESCO and has taken a leading role in the International Network of AI Capacity-Building Centres. The Saudi line is that governance should be built through institutions that train and certify, not only through rules that restrict.",
+          "src": "https://press.un.org/en/2026/ga12790.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/12790, 26 September 2026"
+        },
+        {
+          "country": "malaysia",
+          "name": "Malaysia",
+          "bloc": "ASEAN · OIC · NAM",
+          "text": "Foreign Minister Mohamad Haji Hasan made the sharpest Global South point of the debate: the Global South cannot simply become a destination for data centres while decisions about AI are made elsewhere. Malaysia wants to be a partner in innovation, not merely a customer and a market. That translates into demands for compute, data and skills transfer written into any governance text.",
+          "src": "https://press.un.org/en/2026/ga12790.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/12790, 26 September 2026"
+        },
+        {
+          "country": "singapore",
+          "name": "Singapore",
+          "bloc": "ASEAN · small state · tech hub",
+          "text": "Foreign Minister Balakrishnan called AI the most urgent frontier and argued that human beings must remain in control and accountable. His distinctive point is institutional: existing institutions need reform and new rules and institutions are needed for new technology. Singapore is a bridge delegation here, credible with both the US and the Global South on AI.",
+          "src": "https://press.un.org/en/2026/ga12790.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/12790, 26 September 2026"
+        },
+        {
+          "country": "jamaica",
+          "name": "Jamaica",
+          "bloc": "CARICOM · AOSIS · SIDS",
+          "text": "Foreign Minister Kamina Johnson Smith asked for governance frameworks that safeguard privacy and intellectual property, ensure data integrity and promote ethical use, without stifling innovation. She tied that to investment in infrastructure, skills and capacity for developing states. Jamaica is the delegation to cite when you want AI rules that are pro-development rather than only pro-safety.",
+          "src": "https://press.un.org/en/2026/ga12790.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/12790, 26 September 2026"
+        },
+        {
+          "country": "us",
+          "name": "United States",
+          "bloc": "P5 · veto · largest AI industry",
+          "text": "Washington voted against the resolution supporting the AI Panel and the Global Dialogue, one of 58 votes against to 80 in favour, with 39 abstentions. That is the largest organised opposition bloc on any AI text this session, and it signals that the United States will resist new UN-centred AI machinery even as it accepts the scientific panel. Treat the US as the delegation to negotiate with before assuming a consensus text will pass.",
+          "src": "https://press.un.org/en/2026/ga12820.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/12820, 17 December 2026",
+          "flag": "voted no"
+        }
+      ]
+    },
+    {
+      "id": "topic-2",
+      "n": "02",
+      "short": "Security Council reform",
+      "title": "Reform of the Security Council",
+      "desc": "The intergovernmental negotiations on Council reform have run for 17 cycles without text-based talks. On 28 July 2026 the Assembly decided to continue negotiations immediately and set terms for the coming high-level meetings, with the African model on the table and a consolidated model as the next procedural step. The fault line is not whether to reform but whether to move to text before the models converge.",
+      "stances": [
+        {
+          "country": "japan",
+          "name": "Japan",
+          "bloc": "G4 · also speaking for Brazil, Germany, India",
+          "text": "Japan welcomed the African model as a significant step forward, then said the process has not met the widespread expectations for reform for yet another year. It wants a consolidated model and the start of text-based negotiations. Japan speaks for the G4 here, so its statement is also the position of Brazil, Germany and India.",
+          "src": "https://press.un.org/en/2026/ga12774.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/12774, 28 July 2026",
+          "flag": "joint"
+        },
+        {
+          "country": "italy",
+          "name": "Italy",
+          "bloc": "Uniting for Consensus · EU · NATO",
+          "text": "Italy, speaking for Uniting for Consensus, welcomed positive forward movement but set the test: reform must produce an organ that better corresponds to the interests of all member states and is truly representative of the twenty-first century. UfC's model adds elected seats rather than new permanent ones, so Italy will slow any move to text that presupposes new permanent members.",
+          "src": "https://press.un.org/en/2026/ga12774.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/12774, 28 July 2026"
+        },
+        {
+          "country": "pakistan",
+          "name": "Pakistan",
+          "bloc": "Uniting for Consensus · OIC · G77",
+          "text": "Pakistan argued that convergence must lead to consolidation and not the other way around, and that text-based negotiations cannot begin until convergence is achieved. That sequencing argument is the core UfC procedural defence. If you want to delay text, Pakistan's formulation is the one to borrow.",
+          "src": "https://press.un.org/en/2026/ga12774.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/12774, 28 July 2026"
+        },
+        {
+          "country": "russia",
+          "name": "Russia",
+          "bloc": "P5 · veto · BRICS",
+          "text": "Russia warned that trying to satisfy some states or groups by presenting the desirable as possible is very dangerous and could undermine the reform effort. Moscow is not against enlargement in principle but will not accept a text that treats an aspirational model as agreed. Read this as a warning that a premature draft invites a Russian objection rather than a Russian proposal.",
+          "src": "https://press.un.org/en/2026/ga12774.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/12774, 28 July 2026"
+        },
+        {
+          "country": "china",
+          "name": "China",
+          "bloc": "P5 · veto · G77+China",
+          "text": "China urged the process to move in what it called the only correct direction: enhancing the representation and voice of developing countries. Beijing's emphasis is on developing-country representation as a category, not on specific candidates. That keeps China aligned with the Africa Group and the G4 on principle while leaving room to oppose any particular seat allocation.",
+          "src": "https://press.un.org/en/2026/ga12774.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/12774, 28 July 2026"
+        },
+        {
+          "country": "india",
+          "name": "India",
+          "bloc": "G4 · BRICS · G77",
+          "text": "India's delegate observed that in Indian philosophy the soul passes through cycles of births and deaths before attaining liberation, then noted that the negotiations have been through 17 cycles with no liberation in sight. He pointed to a palpable sense of disappointment about the Council's inability to intervene in conflicts. This is the strongest rhetorical case for moving to text now.",
+          "src": "https://press.un.org/en/2026/ga12774.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/12774, 28 July 2026"
+        },
+        {
+          "country": "saint-lucia",
+          "name": "Saint Lucia",
+          "bloc": "CARICOM · L.69 Group · SIDS",
+          "text": "Speaking for the L.69 Group, Ambassador Menissa Rambally said a consolidated model built on models already presented is the necessary precursor to text-based negotiations, and called it a mandate for the eighty-first session, not an aspiration to be deferred indefinitely. The L.69 Group is the cross-regional bloc that makes the procedural case for movement.",
+          "src": "https://press.un.org/en/2026/ga12774.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/12774, 28 July 2026",
+          "flag": "joint"
+        },
+        {
+          "country": "bahrain",
+          "name": "Bahrain",
+          "bloc": "Arab Group · GCC · OIC",
+          "text": "Speaking for the Arab Group, Bahrain said reform must reflect the modern geopolitical position and must address imbalances in representation. If Council membership is to expand, it must include a permanent Arab presence as well as adequate Arab representation among non-permanent members. That is a concrete claim that any enlargement text will have to answer.",
+          "src": "https://press.un.org/en/2026/ga12774.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/12774, 28 July 2026",
+          "flag": "joint"
+        }
+      ]
+    },
+    {
+      "id": "topic-3",
+      "n": "03",
+      "short": "Financing and debt",
+      "title": "Financing for development, debt and the least developed countries",
+      "desc": "The Second Committee's 2026 general debate ran against a four-trillion-dollar annual SDG financing gap, record debt service and a 21 per cent fall in development assistance for health between 2024 and 2025. On 17 December 2026 the Assembly adopted external debt sustainability by 134 votes to 2, with 49 abstentions, and international trade and development by 135 to 3, with 47 abstentions. The least developed countries' follow-up text passed without a vote.",
+      "stances": [
+        {
+          "country": "ghana",
+          "name": "Ghana",
+          "bloc": "African Group · ECOWAS · G77",
+          "text": "Ghana put numbers on the debt trap: developing countries' external debt reached an estimated 12.3 trillion dollars in 2025, and in sub-Saharan Africa public external debt service absorbs almost 16 per cent of government revenue. Its answer is a paradigm shift from raw material exports to domestic processing. Use Ghana when you need the African case for debt relief and value addition in one sentence.",
+          "src": "https://press.un.org/en/2026/gaef3620.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/EF/3620, 6 October 2026"
+        },
+        {
+          "country": "morocco",
+          "name": "Morocco",
+          "bloc": "African Group · Arab Group · middle-income",
+          "text": "Morocco argued that middle-income countries are the forgotten category: they account for a large share of world population and output but face limited access to concessional finance, high borrowing costs and growing debt-service pressure. Rabat wants the vulnerability criteria rewritten so that graduation does not cut a country off from support. That is the position most MUN delegations miss.",
+          "src": "https://press.un.org/en/2026/gaef3620.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/EF/3620, 6 October 2026"
+        },
+        {
+          "country": "france",
+          "name": "France",
+          "bloc": "EU · P5 · OECD donor",
+          "text": "France called for changing the traditional model of official development assistance to emphasise mutually beneficial international partnerships. That is a donor's reframing of aid as investment, and it sets France against delegations that want ODA commitments kept as grants at 0.7 per cent. Expect Paris to back reform of the financing architecture and to resist language that treats ODA as an obligation in arrears.",
+          "src": "https://press.un.org/en/2026/gaef3620.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/EF/3620, 6 October 2026"
+        },
+        {
+          "country": "uae",
+          "name": "United Arab Emirates",
+          "bloc": "Arab Group · GCC · emerging donor",
+          "text": "The UAE defended its record rather than the architecture: it reported distributing 12.6 billion dollars in official development assistance between 2022 and 2025. Its argument is that Gulf donors deliver and should be recognised as development partners, not treated as an exception. That positions the UAE between the traditional donors and the recipients on financing language.",
+          "src": "https://press.un.org/en/2026/gaef3620.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/EF/3620, 6 October 2026"
+        },
+        {
+          "country": "cambodia",
+          "name": "Cambodia",
+          "bloc": "LDC · ASEAN · graduating country",
+          "text": "Cambodia is preparing to graduate from least developed country status by 2029 and described the transition first-hand: structural changes in concessional financing, trade preferences and ODA that bite before the new status pays off. It asked for targeted support for a smooth transition. This is the delegation that can speak concretely to the graduation cliff.",
+          "src": "https://press.un.org/en/2026/gaef3620.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/EF/3620, 6 October 2026"
+        },
+        {
+          "country": "gambia",
+          "name": "Gambia",
+          "bloc": "LDC Group chair · African Group · OIC",
+          "text": "Speaking for the Least Developed Countries, Gambia warned that 42 per cent of LDC populations still live in extreme poverty, that their share of global goods and commercial services exports is 1.03 per cent, and that only 33.7 per cent of their people used the internet in 2025. It called on partners to meet ODA commitments of 0.15 to 0.20 per cent of gross national income. This is the group statement to quote on LDC financing.",
+          "src": "https://press.un.org/en/2026/gaef3619.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/EF/3619, 5 October 2026",
+          "flag": "joint"
+        },
+        {
+          "country": "cuba",
+          "name": "Cuba",
+          "bloc": "GRULAC · NAM · sanctioned state",
+          "text": "Cuba linked the financing debate to coercion: it cited record global military spending of 2.9 trillion dollars in 2025 against 1.6 trillion dollars of external debt service for developing countries, and described the United States economic siege and an inhuman energy blockade hitting electricity, hospitals, water and food. Havana will support any text on unilateral coercive measures and oppose anything that conditions finance on political reform.",
+          "src": "https://press.un.org/en/2026/gaef3620.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/EF/3620, 6 October 2026"
+        },
+        {
+          "country": "us",
+          "name": "United States",
+          "bloc": "P5 · veto · largest shareholder in the Bretton Woods institutions",
+          "text": "Washington voted against both the external debt sustainability text, 134 to 2, and international trade and development, 135 to 3, and joined the majority only on the least developed countries follow-up, which passed without a vote. The pattern is a refusal to endorse debt-relief and trade language it reads as pre-judging reform. Expect the US to accept humanitarian and LDC texts while opposing anything that creates financial commitments.",
+          "src": "https://press.un.org/en/2026/ga12820.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/12820, 17 December 2026",
+          "flag": "voted no"
+        }
+      ]
+    },
+    {
+      "id": "topic-4",
+      "n": "04",
+      "short": "Autonomous weapons",
+      "title": "Lethal autonomous weapons systems",
+      "desc": "On 3 December 2026 the Assembly adopted the First Committee's text on lethal autonomous weapons systems by 168 votes to 5, with 9 abstentions, expressing concern about an emerging arms race in autonomous weapons. A companion text on AI in the military domain passed 171 to 4, with 5 abstentions. The Group of Governmental Experts agreed a set of elements for a possible future instrument in September 2026, which is the hook for a negotiating mandate.",
+      "stances": [
+        {
+          "country": "uk",
+          "name": "United Kingdom",
+          "bloc": "P5 · veto · NATO · GGE member",
+          "text": "The UK told the First Committee that after more than a decade of debate, the Group of Governmental Experts agreed in September 2026 on a set of elements for a possible future instrument to regulate autonomous weapons. London presents that as progress and as the basis for a mandate. It will resist a legally binding instrument negotiated outside the Convention on Certain Conventional Weapons.",
+          "src": "https://press.un.org/en/2026/gadis3767.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/DIS/3767, 12 October 2026"
+        },
+        {
+          "country": "italy",
+          "name": "Italy",
+          "bloc": "EU · NATO · GGE participant",
+          "text": "Italy argued that human beings must remain responsible for decisions concerning the use of force and that international humanitarian law must remain fully applicable regardless of the technology employed. It welcomed the GGE consensus as the place to build the instrument. That is the mainstream European position: regulate, but through the existing expert track.",
+          "src": "https://press.un.org/en/2026/gadis3767.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/DIS/3767, 12 October 2026"
+        },
+        {
+          "country": "colombia",
+          "name": "Colombia",
+          "bloc": "GRULAC · NAM · elected UNSC member",
+          "text": "Colombia widened the frame: the Conference on Disarmament has gone years without negotiating a treaty, the Non-Proliferation Treaty review ended without an outcome document for the third consecutive time, and the First Committee had to adopt its programme of work by vote. It called this a deeper crisis of strategic mistrust and a growing gap between the ability to use force and the limits on it. Colombia is a strong voice for a binding instrument.",
+          "src": "https://press.un.org/en/2026/gadis3767.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/DIS/3767, 12 October 2026"
+        },
+        {
+          "country": "russia",
+          "name": "Russia",
+          "bloc": "P5 · veto · BRICS",
+          "text": "Russia voted against the autonomous weapons text, one of only five no votes alongside Belarus, the Democratic People's Republic of Korea, Israel and the United States. Moscow's line in the First Committee is that the security environment, not weapons technology, is the problem. Expect Russia to reject any mandate that could constrain its own systems and to demand parity with the United States first.",
+          "src": "https://press.un.org/en/2026/ga12813.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/12813, 3 December 2026",
+          "flag": "voted no"
+        },
+        {
+          "country": "china",
+          "name": "China",
+          "bloc": "P5 · veto · BRICS",
+          "text": "China abstained on the autonomous weapons resolution, one of nine abstentions, having earlier abstained on the AI in the military domain text. Beijing supports the principle of human control but resists binding constraints on military AI while the United States is outside them. Read China as a potential yes if the text is framed around human control and against an arms race rather than around prohibitions.",
+          "src": "https://press.un.org/en/2026/ga12813.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/12813, 3 December 2026",
+          "flag": "abstained"
+        },
+        {
+          "country": "turkiye",
+          "name": "Türkiye",
+          "bloc": "NATO · OIC · drone producer",
+          "text": "Türkiye abstained on the autonomous weapons text and on the AI in the military domain text. As one of the world's largest exporters of armed drones, Ankara's abstention is a producer's caution rather than an objection in principle: it wants the technology governed without its own programmes being named. Türkiye is the delegation to watch if the draft starts listing categories of systems.",
+          "src": "https://press.un.org/en/2026/ga12813.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/12813, 3 December 2026",
+          "flag": "abstained"
+        },
+        {
+          "country": "ukraine",
+          "name": "Ukraine",
+          "bloc": "Eastern Europe · EU candidate · at war",
+          "text": "Ukraine abstained on the autonomous weapons text, having argued through the session that it is field-testing ground for new weapons. Kyiv's concern is that a prohibition written now could constrain the defences it needs against Russian drones and glide bombs. That makes Ukraine one of the hardest votes to win for a binding instrument, and one of the most instructive.",
+          "src": "https://press.un.org/en/2026/ga12813.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/12813, 3 December 2026",
+          "flag": "abstained"
+        },
+        {
+          "country": "senegal",
+          "name": "Senegal",
+          "bloc": "African Group · ECOWAS · NAM",
+          "text": "Senegal condemned the inaction of the disarmament bodies: more than 110 armed conflicts are raging while states spend nearly three trillion dollars on militaries, an increase for the eleventh consecutive year. It called for replacing bloc logic with cooperation and warned that trust in disarmament instruments is crumbling. Senegal is a reliable voice for the humanitarian framing of the autonomous weapons debate.",
+          "src": "https://press.un.org/en/2026/gadis3767.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/DIS/3767, 12 October 2026"
+        }
+      ]
+    }
+  ],
+  "countries": [
+    [
+      "bahrain",
+      "Bahrain"
+    ],
+    [
+      "cambodia",
+      "Cambodia"
+    ],
+    [
+      "china",
+      "China"
+    ],
+    [
+      "colombia",
+      "Colombia"
+    ],
+    [
+      "cuba",
+      "Cuba"
+    ],
+    [
+      "france",
+      "France"
+    ],
+    [
+      "gambia",
+      "Gambia"
+    ],
+    [
+      "germany",
+      "Germany"
+    ],
+    [
+      "ghana",
+      "Ghana"
+    ],
+    [
+      "india",
+      "India"
+    ],
+    [
+      "italy",
+      "Italy"
+    ],
+    [
+      "jamaica",
+      "Jamaica"
+    ],
+    [
+      "japan",
+      "Japan"
+    ],
+    [
+      "malaysia",
+      "Malaysia"
+    ],
+    [
+      "morocco",
+      "Morocco"
+    ],
+    [
+      "pakistan",
+      "Pakistan"
+    ],
+    [
+      "russia",
+      "Russia"
+    ],
+    [
+      "saint-lucia",
+      "Saint Lucia"
+    ],
+    [
+      "saudi-arabia",
+      "Saudi Arabia"
+    ],
+    [
+      "senegal",
+      "Senegal"
+    ],
+    [
+      "singapore",
+      "Singapore"
+    ],
+    [
+      "turkiye",
+      "Türkiye"
+    ],
+    [
+      "uae",
+      "United Arab Emirates"
+    ],
+    [
+      "uk",
+      "United Kingdom"
+    ],
+    [
+      "ukraine",
+      "Ukraine"
+    ],
+    [
+      "us",
+      "United States"
+    ]
+  ],
+  "legend": [
+    [
+      "voted no",
+      "voted against the text named"
+    ],
+    [
+      "abstained",
+      "abstained on the text named"
+    ],
+    [
+      "joint",
+      "delivered in a joint or group statement"
+    ],
+    [
+      "thin",
+      "public record is thin; read with care"
+    ]
+  ],
+  "method": [
+    "Each entry is anchored to a dated record: a General Assembly meeting, a recorded vote, or a national statement delivered in the chamber. Where a delegation voted without explaining, the entry says only what the vote was and what it means procedurally.",
+    "The four topics are the ones the Academy lists for UNGA in 2026-27 and are carried over unchanged: AI governance, Security Council reform, financing for development and debt, and lethal autonomous weapons systems. None of them is invented for this page.",
+    "Votes are reported as the meeting records report them. Where a count appears, it is the count in the record: 80 to 58 with 39 abstentions on the AI panel text, 134 to 2 with 49 abstentions on external debt sustainability, 168 to 5 with 9 abstentions on autonomous weapons.",
+    "Coverage is selective by design. The General Assembly has 193 members and most of them did not speak on these files; the 26 delegations here are the ones with a statement, a sponsorship or a vote that carries weight. Where a delegation has no clear public position, it is left out rather than filled in."
+  ]
+}

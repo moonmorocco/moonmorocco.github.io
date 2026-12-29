@@ -1,0 +1,392 @@
+{
+  "slug": "who",
+  "file": "who-stances.html",
+  "committee": "committee-who.html",
+  "committee_label": "WHO",
+  "title": "WHO country positions - MOON MUN Morocco",
+  "meta": "Where delegations stand on the four 2026-27 World Health Assembly topics: pandemic preparedness, access to medicines, AI in public health and the health workforce, with one source per entry.",
+  "eyebrow": "WORLD HEALTH ORGANIZATION - COUNTRY BY COUNTRY",
+  "h1": "Where the health room <span>divides.</span>",
+  "lede": "The four 2026-27 World Health Assembly topics, delegation by delegation, with each stance in two or three sentences you can speak and one source you can open. Filter by topic, then by delegation.",
+  "facts": [
+    [
+      "Delegations",
+      "21 covered, of 194 member states"
+    ],
+    [
+      "Entries",
+      "25 (21 delegations across 4 topics)"
+    ],
+    [
+      "Sources",
+      "WHA79 records, Executive Board coverage, treaty negotiations"
+    ],
+    [
+      "Assembly",
+      "79th World Health Assembly, 18-23 May 2026"
+    ]
+  ],
+  "topics_word": "four",
+  "roster": "Roster: WHO has 194 member states, and decisions are taken by the Assembly, usually by consensus, with the Director-General setting the frame. This page follows the delegations that negotiated the pandemic agreement annex, spoke on access and financing, or put a position on record at the 158th Executive Board and the 79th Assembly.",
+  "topics": [
+    {
+      "id": "topic-1",
+      "n": "01",
+      "short": "Pandemic preparedness",
+      "title": "Pandemic preparedness and health emergencies",
+      "desc": "The Pandemic Agreement was adopted in May 2025; its pathogen access and benefit-sharing annex is still open, with an eighth negotiating round in September 2026 and no closing text. Two models divide the room: an African-led federated system of sovereign national nodes with binding benefit contracts, and a European hybrid of mandatory and voluntary measures with open databases. Until the annex lands, the agreement cannot operate.",
+      "stances": [
+        {
+          "country": "algeria",
+          "name": "Algeria",
+          "bloc": "African Group · Africa Plus · Arab Group",
+          "text": "Algeria speaks for the African region plus Egypt, Somalia and Sudan, and argues for a federated model: sovereign national and regional nodes, connected through a WHO-hosted index, with access conditioned on binding benefit-sharing commitments at the point of use. It says this is not a regional scheme but a common architecture, and that models which dilute access conditionalities perpetuate the system that failed during COVID. Algeria is the delegation to quote when you need the African position in one sentence.",
+          "src": "https://healthpolicy-watch.news/pandemic-talks-consider-two-opposing-models-for-pathogen-sharing/",
+          "src_label": "Health Policy Watch, IGWG7 close, 17 July 2026",
+          "flag": "bloc"
+        },
+        {
+          "country": "namibia",
+          "name": "Namibia",
+          "bloc": "African Group · southern Africa",
+          "text": "Namibia made the technical case for the federated model by pointing at Europe: the EU's own Genomic Data Infrastructure holds data at national level with controlled access, which is exactly the design Africa proposes. Its line was that delegations are not asking to build something new, only to start from what already exists. That argument is the strongest answer to the claim that a federated system is impractical.",
+          "src": "https://healthpolicy-watch.news/developing-countries-unite-over-need-for-binding-contracts-with-pharma-at-pandemic-talks/",
+          "src_label": "Health Policy Watch, IGWG8 opening, 14 September 2026"
+        },
+        {
+          "country": "guyana",
+          "name": "Guyana",
+          "bloc": "CARICOM · SIDS · also for Bahamas, Barbados, Dominica, Belize",
+          "text": "Speaking for the Caribbean states, Guyana argued that benefit sharing must be predictable, timely and effective during a pandemic rather than renegotiated ad hoc when certainty matters most. It wants standardised contracts to provide the legal foundation, with enforceable obligations along the whole access chain, and benefits that reach small economies regardless of size. This is the small-state version of the African argument and it lands well in a room of 194.",
+          "src": "https://healthpolicy-watch.news/developing-countries-unite-over-need-for-binding-contracts-with-pharma-at-pandemic-talks/",
+          "src_label": "Health Policy Watch, IGWG8 opening, 14 September 2026",
+          "flag": "joint"
+        },
+        {
+          "country": "pakistan",
+          "name": "Pakistan",
+          "bloc": "EMRO · OIC · G77",
+          "text": "Pakistan spoke for the Eastern Mediterranean region and was blunt: replacing the link between access and benefit sharing with voluntary contributions or goodwill cannot be the way forward, and legal certainty for providers and users can only come through legally binding contracts. It is the clearest statement of the red line that any annex must hold. Expect Pakistan to reject a text built on voluntary measures.",
+          "src": "https://healthpolicy-watch.news/developing-countries-unite-over-need-for-binding-contracts-with-pharma-at-pandemic-talks/",
+          "src_label": "Health Policy Watch, IGWG8 opening, 14 September 2026",
+          "flag": "joint"
+        },
+        {
+          "country": "nepal",
+          "name": "Nepal",
+          "bloc": "SEARO · LDC · G77",
+          "text": "Nepal, for the South-East Asia region, accepted that states must share pathogens and sequence information rapidly, but argued the system must return meaningful, equitable and predictable benefits anchored in legal certainty. It supports clear, predictable and legally binding contractual arrangements. That makes Nepal a bridge between the African bloc and the middle-income states that worry about the cost of compliance.",
+          "src": "https://healthpolicy-watch.news/developing-countries-unite-over-need-for-binding-contracts-with-pharma-at-pandemic-talks/",
+          "src_label": "Health Policy Watch, IGWG8 opening, 14 September 2026",
+          "flag": "joint"
+        },
+        {
+          "country": "indonesia",
+          "name": "Indonesia",
+          "bloc": "Group of Equity · ASEAN · G77",
+          "text": "Indonesia speaks for the Group of Equity, an alliance of developing countries, and answered the charge that contracts are transactional: there is nothing unusual about wanting to know what each side has committed to, and that is what makes a system fair and workable. It wants access and benefit obligations to be equally clear and agreed in advance. Indonesia is the delegation that can defend the contracts model in language a sceptical chair will accept.",
+          "src": "https://healthpolicy-watch.news/developing-countries-unite-over-need-for-binding-contracts-with-pharma-at-pandemic-talks/",
+          "src_label": "Health Policy Watch, IGWG8 opening, 14 September 2026",
+          "flag": "joint"
+        },
+        {
+          "country": "eu",
+          "name": "European Union",
+          "bloc": "27 member states · bloc negotiator",
+          "text": "The EU put forward the hybrid model: a WHO-controlled system working through the laboratory network with some benefit-sharing commitments, alongside national processes where countries share material with groups outside the formal system on mutually agreed terms. Its negotiator rejects what he calls a transactional approach to access. The EU is the principal opponent of binding contracts, and the delegation that will insist on interoperability and open databases.",
+          "src": "https://healthpolicy-watch.news/pandemic-talks-consider-two-opposing-models-for-pathogen-sharing/",
+          "src_label": "Health Policy Watch, IGWG7 close, 17 July 2026"
+        }
+      ]
+    },
+    {
+      "id": "topic-2",
+      "n": "02",
+      "short": "Medicines and financing",
+      "title": "Access to medicines and health financing",
+      "desc": "The 79th Assembly met against what WHO calls a global health financing emergency: development assistance for health fell 21 per cent between 2024 and 2025, driven almost entirely by a 67 per cent drop in United States financing. On access, the fight is over technology transfer and intellectual property: the antimicrobial resistance strategy adopted in May 2026 was softened to the promotion of knowledge sharing and voluntary, mutually agreed transfer after a fight over compulsory licensing.",
+      "stances": [
+        {
+          "country": "nigeria",
+          "name": "Nigeria",
+          "bloc": "African Group · ECOWAS · G77",
+          "text": "Nigeria put the financing emergency in numbers: around 4.5 billion people still lack access to essential health services, and official development assistance fell by about 23 per cent in 2025, the largest annual decline on record. It also flagged contaminated excipients and unsafe online sales as concrete threats to medicine quality. Nigeria is the delegation that can hold together both halves of this topic, money and medicines.",
+          "src": "https://healthpolicy-watch.news/wha-member-states-approve-who-antimicrobial-resistance-strategy-after-resolving-tech-transfer-debate/",
+          "src_label": "Health Policy Watch, WHA79, May 2026"
+        },
+        {
+          "country": "colombia",
+          "name": "Colombia",
+          "bloc": "GRULAC · G77 · middle-income",
+          "text": "Colombia argued that voluntary-only language on technology transfer sets an unwanted precedent and ignores the TRIPS route that lets countries issue compulsory licences in an emergency. Its line was that a threat of this kind cannot be dealt with by mechanisms that are voluntary in nature. Colombia is the clearest voice in the room for binding access obligations on intellectual property.",
+          "src": "https://healthpolicy-watch.news/wha-member-states-approve-who-antimicrobial-resistance-strategy-after-resolving-tech-transfer-debate/",
+          "src_label": "Health Policy Watch, WHA79, May 2026"
+        },
+        {
+          "country": "uk",
+          "name": "United Kingdom",
+          "bloc": "OECD donor · P5 · WHO founding member",
+          "text": "The UK accepted the compromise but put its interpretation on the record: it will read the strategy as encouraging the promotion of voluntary, mutually agreed technology transfer to build trusted relationships. That is a reservation in substance if not in form, and it matters because the UK is also a major research base. Expect London to support financing reform and to resist anything that looks like a compulsory licence by another name.",
+          "src": "https://healthpolicy-watch.news/wha-member-states-approve-who-antimicrobial-resistance-strategy-after-resolving-tech-transfer-debate/",
+          "src_label": "Health Policy Watch, WHA79, May 2026"
+        },
+        {
+          "country": "brazil",
+          "name": "Brazil",
+          "bloc": "BRICS · GRULAC · generics producer",
+          "text": "Brazil framed the regulatory question precisely: eradicating falsified products must not stifle legitimate, affordable generic medicines, so the framework has to be risk-proportionate, globally harmonised and aimed at illicit networks while keeping pathways open for quality-assured generics. Brazil speaks as a country with both a public health system and a generics industry. It is the delegation to use when the debate collapses into enforcement versus access.",
+          "src": "https://healthpolicy-watch.news/wha-member-states-approve-who-antimicrobial-resistance-strategy-after-resolving-tech-transfer-debate/",
+          "src_label": "Health Policy Watch, WHA79, May 2026"
+        },
+        {
+          "country": "argentina",
+          "name": "Argentina",
+          "bloc": "GRULAC · former WHO member",
+          "text": "Argentina withdrew from the World Health Organization, and its delegation was absent from the 79th Assembly as a member. For a country-position exercise the fact matters more than the rhetoric: a founding-order withdrawal signals that membership and assessed contributions are now live bargaining chips. Argentina's exit, with the United States absent and its voting rights suspended over arrears, is the context for every financing paragraph in this committee.",
+          "src": "https://healthpolicy-watch.news/the-forgotten-decisions-of-the-79th-world-health-assembly/",
+          "src_label": "Health Policy Watch, WHA79 wrap, May 2026",
+          "flag": "withdrew"
+        },
+        {
+          "country": "us",
+          "name": "United States",
+          "bloc": "Largest single funder · voting rights suspended",
+          "text": "The United States did not attend the 79th Assembly as a voting member: its voting rights were formally suspended for the 2027 Assembly over unpaid dues. Its financing withdrawal is the single biggest fact in the room, a 67 per cent drop that drove a 21 per cent fall in global development assistance for health. Any resolution on financing has to be written around the absence of the largest contributor.",
+          "src": "https://healthpolicy-watch.news/the-forgotten-decisions-of-the-79th-world-health-assembly/",
+          "src_label": "Health Policy Watch, WHA79 wrap, May 2026",
+          "flag": "absent"
+        }
+      ]
+    },
+    {
+      "id": "topic-3",
+      "n": "03",
+      "short": "AI in public health",
+      "title": "AI in public health and patient data",
+      "desc": "At the 158th Executive Board in February 2026 the fight was over data sovereignty in the digital transformation strategy for 2028-2033: low and middle-income states warned that AI deployment without governance becomes data extraction. At the Assembly in May the item closed with no resolution at all, only a note of the Director-General's reports, while states reported national strategies and the EU's AI Act remained the only substantive AI law in force anywhere.",
+      "stances": [
+        {
+          "country": "cameroon",
+          "name": "Cameroon",
+          "bloc": "African Group · Central Africa",
+          "text": "Cameroon, speaking for the African region, moved the debate from technical standards to ownership and called for rigorous ethical governance of AI in health. The region's stated fear is that international companies harvest data from the Global South to train models and develop products sold back for profit. Cameroon is the delegation that will insist any WHO strategy starts from data sovereignty rather than interoperability.",
+          "src": "https://healthpolicy-watch.news/who-debates-global-ai-rules/",
+          "src_label": "Health Policy Watch, WHO Executive Board 158, 5 February 2026",
+          "flag": "bloc"
+        },
+        {
+          "country": "barbados",
+          "name": "Barbados",
+          "bloc": "CARICOM · SIDS · small state",
+          "text": "Barbados rejected the model of donor-funded surveys and argued that health data must be treated as a national asset under local control. It positioned itself as a living laboratory for digital innovation but demanded sustainable financing rather than short-term extraction, tying AI to universal health coverage. That combination, data sovereignty plus financing, is the small-state position that middle-income delegations can rally to.",
+          "src": "https://healthpolicy-watch.news/who-debates-global-ai-rules/",
+          "src_label": "Health Policy Watch, WHO Executive Board 158, 5 February 2026"
+        },
+        {
+          "country": "eu",
+          "name": "European Union",
+          "bloc": "27 member states · regulator",
+          "text": "The EU, represented by Bulgaria in the debate, called health data and information systems the essential foundation and asked WHO to lead harmonisation, with autonomy, safety and the well-being of patients and health professionals as the tests. The EU's AI Act is the only substantive AI legislation in force anywhere, and it is not health-specific. That gap is the EU's leverage and its vulnerability in this committee.",
+          "src": "https://healthpolicy-watch.news/who-debates-global-ai-rules/",
+          "src_label": "Health Policy Watch, WHO Executive Board 158, 5 February 2026"
+        },
+        {
+          "country": "india",
+          "name": "India",
+          "bloc": "SEARO · G77 · BRICS",
+          "text": "India reported a national AI in health strategy, one of the few states at the Assembly able to point to a policy rather than a principle. Its wider argument is that AI capacity, like vaccine capacity, should be built where the patients are. India is the delegation to press on technology transfer in AI, not only in medicines.",
+          "src": "https://healthpolicy-watch.news/wha-member-states-approve-who-antimicrobial-resistance-strategy-after-resolving-tech-transfer-debate/",
+          "src_label": "Health Policy Watch, WHA79, May 2026"
+        },
+        {
+          "country": "singapore",
+          "name": "Singapore",
+          "bloc": "ASEAN · high-income · digital health pioneer",
+          "text": "Singapore passed a Health Information Bill in January 2026 and is using regulatory sandboxes to test AI tools safely before scaling them. Its model is governance through law plus controlled experimentation, which sits between the EU's regulation-first approach and the lighter-touch positions elsewhere. Singapore is the delegation to cite when you want a middle path that is already in force somewhere.",
+          "src": "https://healthpolicy-watch.news/wha-member-states-approve-who-antimicrobial-resistance-strategy-after-resolving-tech-transfer-debate/",
+          "src_label": "Health Policy Watch, WHA79, May 2026"
+        },
+        {
+          "country": "switzerland",
+          "name": "Switzerland",
+          "bloc": "Western Europe · host state · Geneva",
+          "text": "Switzerland announced it will host the Global AI Summit in Geneva in 2027 and framed it as a concrete impetus for globally sustainable AI governance that is also critical to public health. As the host of the Geneva health and tech ecosystem, it is positioning itself as the convener between WHO, ITU and WIPO. Expect Bern to favour process and standards over new binding rules.",
+          "src": "https://healthpolicy-watch.news/wha-member-states-approve-who-antimicrobial-resistance-strategy-after-resolving-tech-transfer-debate/",
+          "src_label": "Health Policy Watch, WHA79, May 2026"
+        },
+        {
+          "country": "colombia",
+          "name": "Colombia",
+          "bloc": "GRULAC · G77 · middle-income",
+          "text": "Colombia pushed back on the Director-General's framing of the financing crisis as an opportunity for digital transformation, warning that without equity at the centre digital transformation risks entrenching the inequalities it promises to solve. Its line was that the future of health cannot consist in replacing old-fashioned inequalities with digital inequalities. That is the equity argument this committee needs against technology-led solutions.",
+          "src": "https://healthpolicy-watch.news/wha-member-states-approve-who-antimicrobial-resistance-strategy-after-resolving-tech-transfer-debate/",
+          "src_label": "Health Policy Watch, WHA79, May 2026"
+        }
+      ]
+    },
+    {
+      "id": "topic-4",
+      "n": "04",
+      "short": "Workforce and UHC",
+      "title": "Health workforce and universal health coverage",
+      "desc": "The 79th Assembly amended the WHO Global Code of Practice on the international recruitment of health personnel, extending it to care workers and adding co-investment in source countries. The argument behind it is arithmetic: the European region alone faces a shortfall of 1.8 million health workers, projected to reach four million by 2030, while source countries lose the staff they trained.",
+      "stances": [
+        {
+          "country": "zimbabwe",
+          "name": "Zimbabwe",
+          "bloc": "African Group · SADC · source country",
+          "text": "Zimbabwe, speaking for the African region, said targeted recruitment continues to strain fragile health systems and demanded that development banks and donor agencies move beyond rhetoric to co-invest in the education and retention of the workforce in source countries. That is the core claim of the source-country bloc: recruitment is not a neutral labour market, it is a transfer of public investment. Zimbabwe is the delegation to quote on it.",
+          "src": "https://healthpolicy-watch.news/who-debates-global-ai-rules/",
+          "src_label": "Health Policy Watch, WHO Executive Board 158, 5 February 2026",
+          "flag": "bloc"
+        },
+        {
+          "country": "eswatini",
+          "name": "Eswatini",
+          "bloc": "African Group · SADC · source country",
+          "text": "Eswatini told the Assembly that the continuous migration of skilled health workers from source countries like its own directly weakens the primary health system and the path to universal health coverage, and called on destination countries to uphold ethical recruitment standards on bilateral commitments. It is a small state making the case in the language of UHC rather than of loss. Use it when a destination country claims the Code is sufficient.",
+          "src": "https://healthpolicy-watch.news/the-forgotten-decisions-of-the-79th-world-health-assembly/",
+          "src_label": "Health Policy Watch, WHA79 wrap, May 2026"
+        },
+        {
+          "country": "pakistan",
+          "name": "Pakistan",
+          "bloc": "EMRO · OIC · G77",
+          "text": "Pakistan amplified the source-country case by arguing that although the principle of co-investment is recognised, there is no binding commitment to deliver it. That gap between recognition and obligation is exactly what the amended Code leaves open. Pakistan is the delegation to support if you want a financing mechanism written into the Code rather than a voluntary pledge.",
+          "src": "https://healthpolicy-watch.news/who-debates-global-ai-rules/",
+          "src_label": "Health Policy Watch, WHO Executive Board 158, 5 February 2026"
+        },
+        {
+          "country": "uk",
+          "name": "United Kingdom",
+          "bloc": "Destination country · OECD · Code architect",
+          "text": "The UK, a major destination country, maintained that the Global Code of Practice remains central to ethical international recruitment while accepting that guidance on safeguards needs to be clearer and supporting a process to refine how the Code applies. That is a careful position: defend the instrument, concede the implementation gap. The UK is the delegation to test any co-investment proposal against.",
+          "src": "https://healthpolicy-watch.news/who-debates-global-ai-rules/",
+          "src_label": "Health Policy Watch, WHO Executive Board 158, 5 February 2026"
+        },
+        {
+          "country": "egypt",
+          "name": "Egypt",
+          "bloc": "EMRO · Arab Group · African Group",
+          "text": "Egypt led the Assembly's stroke resolution, arguing for integrated national responses across prevention, early detection, acute care, rehabilitation and long-term support, particularly in low and middle-income countries where the burden keeps rising. It also insisted that precision medicine and AI-driven diagnostics must stay accessible and affordable so they become a tool for equity rather than a source of widening disparities. Egypt is the delegation that connects UHC to specific disease outcomes.",
+          "src": "https://healthpolicy-watch.news/the-forgotten-decisions-of-the-79th-world-health-assembly/",
+          "src_label": "Health Policy Watch, WHA79 wrap, May 2026"
+        }
+      ]
+    }
+  ],
+  "countries": [
+    [
+      "algeria",
+      "Algeria"
+    ],
+    [
+      "argentina",
+      "Argentina"
+    ],
+    [
+      "barbados",
+      "Barbados"
+    ],
+    [
+      "brazil",
+      "Brazil"
+    ],
+    [
+      "cameroon",
+      "Cameroon"
+    ],
+    [
+      "colombia",
+      "Colombia"
+    ],
+    [
+      "egypt",
+      "Egypt"
+    ],
+    [
+      "eswatini",
+      "Eswatini"
+    ],
+    [
+      "eu",
+      "European Union"
+    ],
+    [
+      "guyana",
+      "Guyana"
+    ],
+    [
+      "india",
+      "India"
+    ],
+    [
+      "indonesia",
+      "Indonesia"
+    ],
+    [
+      "namibia",
+      "Namibia"
+    ],
+    [
+      "nepal",
+      "Nepal"
+    ],
+    [
+      "nigeria",
+      "Nigeria"
+    ],
+    [
+      "pakistan",
+      "Pakistan"
+    ],
+    [
+      "singapore",
+      "Singapore"
+    ],
+    [
+      "switzerland",
+      "Switzerland"
+    ],
+    [
+      "uk",
+      "United Kingdom"
+    ],
+    [
+      "us",
+      "United States"
+    ],
+    [
+      "zimbabwe",
+      "Zimbabwe"
+    ]
+  ],
+  "legend": [
+    [
+      "bloc",
+      "statement delivered for a regional or negotiating bloc"
+    ],
+    [
+      "joint",
+      "delivered in a joint or group statement"
+    ],
+    [
+      "withdrew",
+      "withdrew from the organisation"
+    ],
+    [
+      "absent",
+      "not participating as a voting member"
+    ],
+    [
+      "thin",
+      "public record is thin; read with care"
+    ]
+  ],
+  "method": [
+    "Each entry is anchored to a dated record: an Assembly or Executive Board statement reported by the trade press, a resolution's submitting state, or a formal negotiating position. WHO publishes resolutions but not verbatim records in the way the General Assembly does, so several entries rest on Health Policy Watch's on-the-record reporting of named delegates, which quotes them directly.",
+    "The four topics are the Academy's 2026-27 WHO topics, unchanged: pandemic preparedness, access to medicines and financing, AI in public health and patient data, and the health workforce with universal health coverage.",
+    "Two absences shape the page. Argentina withdrew from WHO and the United States was absent with voting rights suspended, so neither is described from its own statements at the Assembly; the entries record the fact and its effect on the financing debate.",
+    "Where a delegation has no clear public position on a topic it is left out. The pandemic annex file is where the record is richest, which is why it carries the most entries."
+  ]
+}

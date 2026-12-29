@@ -1,0 +1,279 @@
+{
+  "slug": "unesco",
+  "file": "unesco-stances.html",
+  "committee": "committee-unesco.html",
+  "committee_label": "UNESCO",
+  "title": "UNESCO country positions - MOON MUN Morocco",
+  "meta": "Where member states stand on the four 2026-27 UNESCO topics: AI ethics and education, heritage in conflict, indigenous languages and the digital divide, with one source per entry.",
+  "eyebrow": "UNESCO - COUNTRY BY COUNTRY",
+  "h1": "Where the table <span>agrees, and where it does not.</span>",
+  "lede": "The four 2026-27 UNESCO topics, member state by member state, with each stance in two or three sentences you can speak and one source you can open. Filter by topic, then by delegation.",
+  "facts": [
+    [
+      "Delegations",
+      "14 covered, of 194 member states"
+    ],
+    [
+      "Entries",
+      "15 (14 delegations across 4 topics)"
+    ],
+    [
+      "Sources",
+      "Ministerial statement, decade action plans, national statements"
+    ],
+    [
+      "Bodies",
+      "General Conference (43rd), Executive Board, Digital Learning Week 2026"
+    ]
+  ],
+  "topics_word": "four",
+  "roster": "Roster: UNESCO has 194 member states and decides by consensus or simple majority in a General Conference that meets every two years, with an Executive Board of 58 running the programme in between. That structure produces few recorded national positions and many joint texts, which is why this page is shorter than the others and says so.",
+  "topics": [
+    {
+      "id": "topic-1",
+      "n": "01",
+      "short": "AI ethics and education",
+      "title": "AI ethics and AI in education",
+      "desc": "On 8 September 2026, at Digital Learning Week in Paris, ministers and designated representatives from 23 states adopted a ministerial statement, Sustaining education as a common good in the age of AI. It builds on UNESCO's 2021 Recommendation on the Ethics of AI and the 2019 Beijing Consensus on AI in education, and commits signatories to eight priorities, from human-centred governance to counting the full cost of ownership before adopting a system.",
+      "stances": [
+        {
+          "country": "nigeria",
+          "name": "Nigeria",
+          "bloc": "African Group · ECOWAS · signatory",
+          "text": "Nigeria's education minister told the roundtable that the question is not theoretical at home: some Nigerian learners use AI every day while others lack a reliable device or connection, so any solution has to close that gap rather than widen it. She pointed to the National AI Strategy and the Data Protection Act as the foundation, and to the AskFME initiative and the Naija Teacher AI pilot, which has put 50,000 teachers on tools built for mobile and offline use. Every tool used in a Nigerian classroom, she said, must be assessed for accuracy, curriculum alignment, age suitability and data protection, and corrected or withdrawn if it keeps failing.",
+          "src": "https://newpostafrica.com/nigerias-education-minister-of-state-joins-unesco-roundtable-on-ai-in-education/",
+          "src_label": "New Post Africa, 9 September 2026"
+        },
+        {
+          "country": "netherlands",
+          "name": "Netherlands",
+          "bloc": "EU · signatory",
+          "text": "The Netherlands is one of the 23 states that adopted the statement, and its commitment under it is to build and pool the governance capacity to evaluate, monitor and, where necessary, withdraw the AI systems education relies on. That is the operational core of the text: procurement grounded in trust, participation and equity, with interoperability and exit routes written in. For a delegate, the Netherlands is the signatory to press on how the capacity clause is actually delivered.",
+          "src": "https://cdn.edupedu.ro/wp-content/uploads/2026/09/399360eng.pdf",
+          "src_label": "Ministerial statement, UNESCO Digital Learning Week, 8 September 2026",
+          "flag": "signatory"
+        },
+        {
+          "country": "brazil",
+          "name": "Brazil",
+          "bloc": "GRULAC · signatory · Portuguese-speaking",
+          "text": "Brazil signed the statement, which commits signatories to favour open-source and openly licensed systems where these allow greater adaptation and public control, and to weigh educational value, governance implications and environmental footprint rather than acquisition cost alone. That language suits a state with a large public education system and its own technology industry. Brazil is the delegation to cite when the argument is about public control rather than procurement speed.",
+          "src": "https://cdn.edupedu.ro/wp-content/uploads/2026/09/399360eng.pdf",
+          "src_label": "Ministerial statement, UNESCO Digital Learning Week, 8 September 2026",
+          "flag": "signatory"
+        },
+        {
+          "country": "egypt",
+          "name": "Egypt",
+          "bloc": "Arab Group · African Group · signatory",
+          "text": "Egypt adopted the statement, including its commitment to providers of AI systems: they must show evidence of safety and educational benefit before deployment, make their systems explainable and auditable, and accept accountability for harm. That is the strongest sentence in the text, because it puts obligations on companies rather than states. Egypt is a signatory to quote when you want the burden shifted to vendors.",
+          "src": "https://cdn.edupedu.ro/wp-content/uploads/2026/09/399360eng.pdf",
+          "src_label": "Ministerial statement, UNESCO Digital Learning Week, 8 September 2026",
+          "flag": "signatory"
+        },
+        {
+          "country": "turkiye",
+          "name": "Türkiye",
+          "bloc": "Western Europe and Others group in UNESCO · signatory",
+          "text": "Türkiye signed the statement, which treats the terms on which AI enters education as a matter of public decision and public accountability rather than vendor choice. Signatories committed to sustaining teacher agency and critical understanding, and to deliberative governance of how AI changes how learners think and how learning is assessed. Türkiye is one of the larger education systems in the group and a useful co-sponsor for capacity language.",
+          "src": "https://cdn.edupedu.ro/wp-content/uploads/2026/09/399360eng.pdf",
+          "src_label": "Ministerial statement, UNESCO Digital Learning Week, 8 September 2026",
+          "flag": "signatory"
+        }
+      ]
+    },
+    {
+      "id": "topic-2",
+      "n": "02",
+      "short": "Heritage in conflict",
+      "title": "Cultural heritage in conflict",
+      "desc": "UNESCO records damage, funds emergency protection and runs the 1954 Hague Convention and its Second Protocol. What it does not do, in the view of the states whose heritage is being destroyed, is name the perpetrator. Sudan is the clearest case in 2026: more than 100 cultural sites damaged, at least 22 museums looted or destroyed, three World Heritage sites under threat, and a cultural sector facing a funding gap estimated at 30 million dollars.",
+      "stances": [
+        {
+          "country": "ukraine",
+          "name": "Ukraine",
+          "bloc": "Eastern Europe · EU candidate · state party to the Hague Convention",
+          "text": "Culture Minister Tetiana Berezhna called on UNESCO to identify Russia clearly as the culprit behind the destruction of Ukrainian heritage, noting that UNESCO records losses and uses phrasing such as damaged or destroyed without naming who carried out the attack. Her line was that everyone knows Russia did this, so UNESCO should learn to call things by their proper names. She also acknowledged UNESCO's support for restoring monuments in Kharkiv and Odesa, which is the tension in the file: Ukraine needs the agency and wants it to attribute blame.",
+          "src": "https://unn.ua/en/news/we-wish-for-unesco-to-learn-to-call-things-by-their-proper-names-berezhna-on-russian-attacks-on-cultural-heritage-in-ukraine",
+          "src_label": "UNN, 16 June 2026"
+        },
+        {
+          "country": "sudan",
+          "name": "Sudan",
+          "bloc": "African Group · Arab Group · three World Heritage sites",
+          "text": "Sudan is the state whose heritage is being destroyed fastest, and its position is a request for mobilisation rather than a legal argument: UNESCO has documented over 100 damaged cultural sites, at least 22 museums looted or destroyed, and a 30-million-dollar funding gap, and has recovered 570 objects looted from the Sudan National Museum with national partners. Sudan's case is that heritage protection in war is a financing problem before it is a normative one. If you want a test of whether the committee's text has money in it, use Sudan.",
+          "src": "https://www.unesco.org/en/articles/unesco-stands-people-sudan-it-enters-its-fourth-year-war-and-calls-greater-mobilisation",
+          "src_label": "UNESCO, 15 April 2026"
+        }
+      ]
+    },
+    {
+      "id": "topic-3",
+      "n": "03",
+      "short": "Languages and indigenous knowledge",
+      "title": "Endangered languages and indigenous knowledge",
+      "desc": "The International Decade of Indigenous Languages runs to 2032, and its delivery mechanism is national action plans: 21 have been finalised, 17 national, two regional and two institutional, with a Global Roadmap on Multilingualism in the Digital Era alongside them. The argument in the room is whether languages are protected by plans and curricula, or by digital infrastructure that lets a language be used online at all.",
+      "stances": [
+        {
+          "country": "mexico",
+          "name": "Mexico",
+          "bloc": "GRULAC · federal state · national action plan",
+          "text": "Mexico has finalised a national action plan under the Decade, one of 17 national plans translating the Global Action Plan into concrete commitments. For a federal state with dozens of indigenous languages, the plan mechanism is the only way to coordinate between national and state authorities. Mexico is the delegation to press on how a plan is funded and monitored rather than on whether it exists.",
+          "src": "https://www.unesco.org/en/decades/indigenous-languages/idil-actions/national-action-plans",
+          "src_label": "UNESCO, Action Plans for Indigenous Languages, updated 14 August 2026",
+          "flag": "action plan"
+        },
+        {
+          "country": "nigeria",
+          "name": "Nigeria",
+          "bloc": "African Group · national action plan",
+          "text": "Nigeria is among the 17 states with a finalised national action plan for the Decade, which commits it to language documentation, education and digital inclusion. It is also one of the signatories of the AI-in-education statement that emphasises local languages in AI systems and training data. Nigeria therefore sits at the intersection of the language and technology files, which is where the committee's hardest drafting is.",
+          "src": "https://www.unesco.org/en/decades/indigenous-languages/idil-actions/national-action-plans",
+          "src_label": "UNESCO, Action Plans for Indigenous Languages, updated 14 August 2026",
+          "flag": "action plan"
+        },
+        {
+          "country": "philippines",
+          "name": "Philippines",
+          "bloc": "Asia-Pacific · archipelagic state · national action plan",
+          "text": "The Philippines has finalised a national action plan under the Decade, in a country where more than a hundred languages are spoken across islands and where language policy and education policy are the same argument. Manila's interest is in the digital side of the roadmap: whether small languages get tools, keyboards and training data or are left out of the model. It is a useful voice for the multilingualism-in-the-digital-era strand.",
+          "src": "https://www.unesco.org/en/decades/indigenous-languages/idil-actions/national-action-plans",
+          "src_label": "UNESCO, Action Plans for Indigenous Languages, updated 14 August 2026",
+          "flag": "action plan"
+        },
+        {
+          "country": "canada",
+          "name": "Canada",
+          "bloc": "North America · national action plan · Indigenous languages legislation",
+          "text": "Canada has finalised a national action plan under the Decade, alongside its own indigenous languages legislation. Ottawa's position is that language revitalisation is a matter of rights held by Indigenous peoples, with the state as funder and partner rather than author. That framing will collide with states that treat language policy as a matter of national unity, and Canada is the delegation that will make the rights argument explicitly.",
+          "src": "https://www.unesco.org/en/decades/indigenous-languages/idil-actions/national-action-plans",
+          "src_label": "UNESCO, Action Plans for Indigenous Languages, updated 14 August 2026",
+          "flag": "action plan"
+        }
+      ]
+    },
+    {
+      "id": "topic-4",
+      "n": "04",
+      "short": "Access and the digital divide",
+      "title": "Access to education and the digital divide",
+      "desc": "The ministerial statement of 8 September 2026 puts the divide at the centre: signatories committed to count the full cost of ownership before adopting a system, including connectivity, devices, localisation, currency exposure, teacher development and the cost of exiting, and to pool governance capacity regionally so that states with the least capacity are not left dependent. For the poorest signatories, that is the paragraph that matters.",
+      "stances": [
+        {
+          "country": "chad",
+          "name": "Chad",
+          "bloc": "African Group · Sahel · signatory",
+          "text": "Chad is one of the 23 states that adopted the statement, and its commitment under it is to assess the full cost of ownership of any education technology before adoption, including connectivity, devices, localisation and teacher development. That clause exists because states without procurement leverage keep paying for systems they cannot sustain. Chad is the delegation to invoke when a draft promises technology without a financing line.",
+          "src": "https://cdn.edupedu.ro/wp-content/uploads/2026/09/399360eng.pdf",
+          "src_label": "Ministerial statement, UNESCO Digital Learning Week, 8 September 2026",
+          "flag": "signatory"
+        },
+        {
+          "country": "drc",
+          "name": "Democratic Republic of the Congo",
+          "bloc": "African Group · signatory",
+          "text": "The DRC signed the statement, including its call on the international community and UNESCO to support the education systems where capacity is least developed. Its interest is the pooling commitment: regional procurement and evaluation capacity, rather than a separate negotiation with every vendor. The DRC is a signatory that can speak to what happens when connectivity and electricity are the binding constraint.",
+          "src": "https://cdn.edupedu.ro/wp-content/uploads/2026/09/399360eng.pdf",
+          "src_label": "Ministerial statement, UNESCO Digital Learning Week, 8 September 2026",
+          "flag": "signatory"
+        },
+        {
+          "country": "papua-new-guinea",
+          "name": "Papua New Guinea",
+          "bloc": "Pacific · SIDS · signatory",
+          "text": "Papua New Guinea adopted the statement, with its commitment to interoperability and portability so that states can change course, and to open-source and openly licensed systems where they allow greater public control. For a Pacific state with hundreds of languages and thin connectivity, portability is not a technical preference but the condition for using any system at all. PNG is the delegation to quote on localisation and exit costs.",
+          "src": "https://cdn.edupedu.ro/wp-content/uploads/2026/09/399360eng.pdf",
+          "src_label": "Ministerial statement, UNESCO Digital Learning Week, 8 September 2026",
+          "flag": "signatory"
+        },
+        {
+          "country": "uganda",
+          "name": "Uganda",
+          "bloc": "African Group · EAC · signatory",
+          "text": "Uganda signed the statement and with it the commitment to strengthen its own capacity to evaluate, monitor and withdraw the AI systems education relies on, and to explore pooling that capacity regionally. The text is explicit that none of the commitments are achievable where capacity is limited and does not exist. Uganda is a useful voice for making that admission part of the operative text rather than a footnote.",
+          "src": "https://cdn.edupedu.ro/wp-content/uploads/2026/09/399360eng.pdf",
+          "src_label": "Ministerial statement, UNESCO Digital Learning Week, 8 September 2026",
+          "flag": "signatory"
+        }
+      ]
+    }
+  ],
+  "countries": [
+    [
+      "brazil",
+      "Brazil"
+    ],
+    [
+      "canada",
+      "Canada"
+    ],
+    [
+      "chad",
+      "Chad"
+    ],
+    [
+      "drc",
+      "Democratic Republic of the Congo"
+    ],
+    [
+      "egypt",
+      "Egypt"
+    ],
+    [
+      "mexico",
+      "Mexico"
+    ],
+    [
+      "netherlands",
+      "Netherlands"
+    ],
+    [
+      "nigeria",
+      "Nigeria"
+    ],
+    [
+      "papua-new-guinea",
+      "Papua New Guinea"
+    ],
+    [
+      "philippines",
+      "Philippines"
+    ],
+    [
+      "sudan",
+      "Sudan"
+    ],
+    [
+      "turkiye",
+      "Türkiye"
+    ],
+    [
+      "uganda",
+      "Uganda"
+    ],
+    [
+      "ukraine",
+      "Ukraine"
+    ]
+  ],
+  "legend": [
+    [
+      "signatory",
+      "adopted the 2026 ministerial statement"
+    ],
+    [
+      "action plan",
+      "has a finalised national action plan under the Decade"
+    ],
+    [
+      "thin",
+      "public record is thin; read with care"
+    ]
+  ],
+  "method": [
+    "Each entry rests on a dated record: the ministerial statement adopted on 8 September 2026 with its list of participating states, the Decade's register of national action plans, a national statement by a minister, or UNESCO's own reporting on a heritage emergency.",
+    "The four topics are the Academy's 2026-27 UNESCO topics, unchanged: AI ethics and education, cultural heritage in conflict, endangered languages and indigenous knowledge, and access to education with the digital divide.",
+    "This is the thinnest page of the ten, and the reason is structural. UNESCO works by consensus and programme, so most member states never record a national position on a file: they sign a joint text or adopt a plan. Where an entry rests on a signature or a plan rather than a statement, the flag says so. Two topics carry only two and four entries because that is the extent of the public record.",
+    "Where a member state has no clear public position on a topic, it is left out rather than guessed. The 23 states that adopted the ministerial statement are named in its footnote; five are covered here because the others have no additional recorded position to describe."
+  ]
+}

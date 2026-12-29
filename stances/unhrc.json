@@ -1,0 +1,415 @@
+{
+  "slug": "unhrc",
+  "file": "unhrc-stances.html",
+  "committee": "committee-unhrc.html",
+  "committee_label": "UNHRC",
+  "title": "UNHRC country positions - MOON MUN Morocco",
+  "meta": "Where delegations stand on the four 2026-27 Human Rights Council topics: AI and digital rights, migrants, Iran and climate, with one source per entry.",
+  "eyebrow": "HUMAN RIGHTS COUNCIL - COUNTRY BY COUNTRY",
+  "h1": "Where the Council <span>splits.</span>",
+  "lede": "The four 2026-27 Human Rights Council topics, delegation by delegation, with each stance in two or three sentences you can speak and one source you can open. Filter by topic, then by delegation.",
+  "facts": [
+    [
+      "Delegations",
+      "21 covered, of 47 members"
+    ],
+    [
+      "Entries",
+      "26 (21 delegations across 4 topics)"
+    ],
+    [
+      "Sources",
+      "Council meeting summaries, recorded votes, national statements"
+    ],
+    [
+      "Sessions",
+      "61st to 63rd, plus the 39th special session"
+    ]
+  ],
+  "topics_word": "four",
+  "roster": "Roster: the Council has 47 elected members, three-year terms, and a majority of 24 to adopt a text. That arithmetic is the whole committee: the 39th special session on Iran carried 25 in favour to 7 against, which is one vote above the threshold. This page follows the delegations that requested, sponsored, voted or spoke on each file, not all 47.",
+  "topics": [
+    {
+      "id": "topic-1",
+      "n": "01",
+      "short": "AI and digital rights",
+      "title": "AI, surveillance and digital rights",
+      "desc": "On 6 October 2026 the Council adopted its first resolution devoted solely to AI and human rights (A/HRC/63/L.25, resolution 63/15), without a vote. It asks states to weigh human rights impacts when regulating AI, calls for human oversight and remedies where AI affects rights, and makes the AI divide a rights question. A companion text on women and girls in digital technologies passed the same session. The related disinformation resolution (A/HRC/62/L.9) names AI as both a risk and a tool.",
+      "stances": [
+        {
+          "country": "eu",
+          "name": "European Union",
+          "bloc": "Observer · 27 member states · speaks in the Council",
+          "text": "The EU welcomed resolution L.25 and described its own approach as responsible and trustworthy AI innovation: safe, secure and sustainable, with individuals and their dignity at the centre of the whole AI lifecycle. It singled out the references to human rights due diligence, meaningful human oversight and control, transparency, explainability and accountability, and asked the core group to keep the text coherent with other technology resolutions. The EU pressed for adoption by consensus, which is how it passed.",
+          "src": "https://www.eeas.europa.eu/delegations/un-geneva/hrc63-eu-statement-implications-artificial-intelligence-promotion-and-protection-human-rights-eu_en",
+          "src_label": "EU statement, HRC63, 6 October 2026"
+        },
+        {
+          "country": "ukraine",
+          "name": "Ukraine",
+          "bloc": "Eastern Europe · EU candidate · co-sponsor",
+          "text": "Ukraine co-submitted the Council's text on disinformation and human rights, which treats coordinated falsehood as a rights violation while warning that counter-measures must not become censorship, and which names AI as a way disinformation is produced and spread. For Kyiv the file is not abstract: information operations are part of the war it is fighting. Expect Ukraine to back state duties to counter disinformation and to resist language that protects platforms over people.",
+          "src": "https://gchragd.org/wp-content/uploads/2026/06/2026.07.06-08-HRC62-Adoption-of-Resolutions-Geneva-Centre.pdf",
+          "src_label": "HRC62 action on draft resolutions, 6-8 July 2026",
+          "flag": "sponsor"
+        },
+        {
+          "country": "poland",
+          "name": "Poland",
+          "bloc": "EU · co-sponsor of the disinformation text",
+          "text": "Poland joined Ukraine, Japan, Latvia, Lithuania and the United Kingdom in submitting the disinformation resolution. Its interest is the same as the Baltic states': hostile information operations across a land border, and the question of what a state may do about them without breaking free expression. Poland will support duties on platforms and states, and will be wary of text that could be read as licensing official control of speech.",
+          "src": "https://gchragd.org/wp-content/uploads/2026/06/2026.07.06-08-HRC62-Adoption-of-Resolutions-Geneva-Centre.pdf",
+          "src_label": "HRC62 action on draft resolutions, 6-8 July 2026",
+          "flag": "sponsor"
+        },
+        {
+          "country": "lithuania",
+          "name": "Lithuania",
+          "bloc": "EU · NATO · co-sponsor of the disinformation text",
+          "text": "Lithuania is one of six co-sponsors of the disinformation resolution. Its position is that disinformation is a security and rights problem at once: it targets minorities, erodes trust in elections and prepares the ground for aggression. Vilnius will support the text's affirmation that disinformation can negatively affect the enjoyment of all human rights, and will want the AI language kept.",
+          "src": "https://gchragd.org/wp-content/uploads/2026/06/2026.07.06-08-HRC62-Adoption-of-Resolutions-Geneva-Centre.pdf",
+          "src_label": "HRC62 action on draft resolutions, 6-8 July 2026",
+          "flag": "sponsor"
+        },
+        {
+          "country": "latvia",
+          "name": "Latvia",
+          "bloc": "EU · NATO · co-sponsor of the disinformation text",
+          "text": "Latvia co-sponsored the disinformation resolution alongside its Baltic neighbour and four other states. Riga's framing is that countering disinformation is a duty of the state under positive obligations to protect rights, not a restriction on them, provided the measures are lawful and necessary. It will support the text and oppose amendments that weaken the state's role.",
+          "src": "https://gchragd.org/wp-content/uploads/2026/06/2026.07.06-08-HRC62-Adoption-of-Resolutions-Geneva-Centre.pdf",
+          "src_label": "HRC62 action on draft resolutions, 6-8 July 2026",
+          "flag": "sponsor"
+        },
+        {
+          "country": "japan",
+          "name": "Japan",
+          "bloc": "Asia-Pacific · OECD · co-sponsor of the disinformation text",
+          "text": "Japan co-submitted the disinformation resolution. Its angle is protection of the information environment without state control of content: transparency of platforms, media literacy and support for independent journalism. Japan also sits at the centre of the AI governance debate outside the Council, which makes it a useful bridge between the EU's regulatory approach and the lighter-touch positions in Asia.",
+          "src": "https://gchragd.org/wp-content/uploads/2026/06/2026.07.06-08-HRC62-Adoption-of-Resolutions-Geneva-Centre.pdf",
+          "src_label": "HRC62 action on draft resolutions, 6-8 July 2026",
+          "flag": "sponsor"
+        },
+        {
+          "country": "uk",
+          "name": "United Kingdom",
+          "bloc": "P5 · veto · co-sponsor of the disinformation text",
+          "text": "The UK is one of the six co-sponsors of the disinformation resolution and one of the states that requested the Iran special session. On AI it works through the safety-institute model rather than through treaty language, so expect London to support rights-based guardrails in the Council while keeping binding rules at home. It will vote for AI texts and against anything that reads as a moratorium on research.",
+          "src": "https://gchragd.org/wp-content/uploads/2026/06/2026.07.06-08-HRC62-Adoption-of-Resolutions-Geneva-Centre.pdf",
+          "src_label": "HRC62 action on draft resolutions, 6-8 July 2026",
+          "flag": "sponsor"
+        }
+      ]
+    },
+    {
+      "id": "topic-2",
+      "n": "02",
+      "short": "Migrants and refugees",
+      "title": "Migrants and refugees, including long-term displacement",
+      "desc": "On 6 October 2026 the Council adopted the human rights of migrants resolution (A/HRC/63/L.36, resolution 63/21) by consensus, on a text submitted by Mexico. It asks the High Commissioner for a study on detention, deportation, third-country removals and alternatives to detention, and commits the Council to the rights of all migrants regardless of status. The sharper argument in the room is externalisation: whether deals that move border control offshore can be squared with human rights law.",
+      "stances": [
+        {
+          "country": "mexico",
+          "name": "Mexico",
+          "bloc": "GRULAC · penholder · migrant origin, transit and destination",
+          "text": "Mexico submitted the resolution and carried it by consensus, which is unusual on a file this political. The text recommits the Council to the rights of all migrants regardless of status, warns that any externalisation of migration governance must fully align with human rights law, and asks for a study on detention, deportation and third-country removals with alternatives to detention. If you want the middle ground in this committee, Mexico is writing it.",
+          "src": "https://hrcportal.ohchr.org/sites/default/files/2026-10/_HRC63_LIST_OF_ADOPTED_PROPOSALS-1.pdf",
+          "src_label": "HRC63 list of adopted proposals, 6 October 2026",
+          "flag": "penholder"
+        },
+        {
+          "country": "eu",
+          "name": "European Union",
+          "bloc": "Observer · 27 member states · destination bloc",
+          "text": "In the interactive dialogue with the Special Rapporteur on the human rights of migrants, the EU argued that migration policy and rights obligations are compatible and that cooperation with third countries is part of a comprehensive approach. It emphasises return and readmission, and resists language that would make externalised arrangements unlawful in principle. The EU is the delegation to press on what externalisation actually means in practice.",
+          "src": "https://www.eeas.europa.eu/delegations/un-geneva/hrc-62-eu-statement-interactive-dialogue-special-rapporteur-migrants_en",
+          "src_label": "EU statement, HRC62, 22 June 2026"
+        },
+        {
+          "country": "tunisia",
+          "name": "Tunisia",
+          "bloc": "African Group · Arab Group · transit state",
+          "text": "Tunisia told the General Assembly's general debate that it continues to rescue irregular migrants at sea and provide care, while firmly rejecting becoming either a transit country or a destination for irregular migrants who are victims of trafficking networks. It wants a comprehensive and balanced approach that addresses root causes: conflict, poverty, unemployment and inequality. That combination, rescue plus refusal of destination status, is the position most Mediterranean states actually hold.",
+          "src": "https://press.un.org/en/2026/ga12790.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/12790, 26 September 2026"
+        },
+        {
+          "country": "djibouti",
+          "name": "Djibouti",
+          "bloc": "African Group · Arab Group · host state",
+          "text": "Djibouti described arrivals of several thousand people fleeing violence in Yemen and said the refugee situation puts enormous pressure on its receptive capacity, which it cannot meet alone. It appealed for international assistance and for a peaceful settlement in Yemen. For a small host state the argument is burden-sharing, and Djibouti makes it more concretely than most.",
+          "src": "https://press.un.org/en/2026/ga12790.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/12790, 26 September 2026"
+        },
+        {
+          "country": "philippines",
+          "name": "Philippines",
+          "bloc": "Asia-Pacific · ASEAN · labour exporter",
+          "text": "The Philippines argued that millions of migrant workers are entitled to full human rights and fundamental freedoms regardless of status, and deserve protection from trafficking and exploitation along migration routes. It tied that to seafarers, who move nearly 90 per cent of world trade and of whom over a quarter are Filipino. This is the labour-migration frame, and it is the one to use when the debate narrows to border control.",
+          "src": "https://press.un.org/en/2026/ga12790.doc.htm",
+          "src_label": "UN Meetings Coverage, GA/12790, 26 September 2026"
+        }
+      ]
+    },
+    {
+      "id": "topic-3",
+      "n": "03",
+      "short": "Iran",
+      "title": "The human rights situation in Iran",
+      "desc": "Protests that began on 28 December 2025 were met with a crackdown that the High Commissioner said killed thousands, including children, with a near-total internet shutdown from 8 January 2026. On 23 January 2026 the Council held its 39th special session, requested by Iceland, Germany, North Macedonia, Moldova and the United Kingdom, and adopted a resolution extending the Fact-Finding Mission for two years and the Special Rapporteur for one, by 25 votes to 7 with 14 abstentions.",
+      "stances": [
+        {
+          "country": "iran",
+          "name": "Iran",
+          "bloc": "Country concerned · not a Council member",
+          "text": "Iran told the special session that the sponsors had never genuinely cared for the human rights of Iranians, otherwise they would not have imposed sanctions that hit ordinary lives. It said the protests began peacefully and were transformed into organised violence, including terrorist attacks on law enforcement, and it did not recognise the legitimacy or validity of the session or its resolution. Any Iranian delegate in the room will start from non-recognition, not from the text.",
+          "src": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/01/human-rights-council-adopts-resolution-extending-mandates-fact",
+          "src_label": "UN Geneva meeting summary, 23 January 2026",
+          "flag": "against"
+        },
+        {
+          "country": "germany",
+          "name": "Germany",
+          "bloc": "EU · Western Europe · session requester",
+          "text": "Germany was one of the five states that formally requested the special session, with Iceland, North Macedonia, Moldova and the United Kingdom, and voted for the resolution. The request was supported by 21 Council members and 30 observer states, which is how a special session gets convened at all. If you are building a coalition for a country-specific text, Germany is the delegation that knows the procedural route.",
+          "src": "https://www.kas.de/documents/6419516/33904481/KAS+Map+of+the+Month+January+2026.pdf/72871451-9234-14c5-d58b-392c0915448a",
+          "src_label": "KAS Map of the Month, January 2026 (session request and vote)",
+          "flag": "requested"
+        },
+        {
+          "country": "iceland",
+          "name": "Iceland",
+          "bloc": "Nordic · Western Europe · session requester",
+          "text": "Iceland led the request for the special session alongside Germany, North Macedonia, Moldova and the United Kingdom, and voted in favour. For a small state Iceland uses the Council's urgent-procedure tools consistently, which is why it appears at the front of files like this one. Its presence is a reminder that a special session needs five requester states and a working majority, not a permanent member.",
+          "src": "https://www.kas.de/documents/6419516/33904481/KAS+Map+of+the+Month+January+2026.pdf/72871451-9234-14c5-d58b-392c0915448a",
+          "src_label": "KAS Map of the Month, January 2026 (session request and vote)",
+          "flag": "requested"
+        },
+        {
+          "country": "uk",
+          "name": "United Kingdom",
+          "bloc": "P5 · veto · session requester",
+          "text": "The UK co-requested the special session and voted for the resolution extending the Fact-Finding Mission and the Special Rapporteur. London's argument is accountability first: evidence gathered now, including for potential future legal proceedings, is what makes prosecution possible later. Expect the UK to defend the mandate's two-year extension whenever it is reviewed.",
+          "src": "https://www.kas.de/documents/6419516/33904481/KAS+Map+of+the+Month+January+2026.pdf/72871451-9234-14c5-d58b-392c0915448a",
+          "src_label": "KAS Map of the Month, January 2026 (session request and vote)",
+          "flag": "requested"
+        },
+        {
+          "country": "china",
+          "name": "China",
+          "bloc": "P5 · veto · Council member",
+          "text": "China voted against the resolution, one of seven no votes. The like-minded argument in the room was that a country-specific session is a double standard and an interference in internal affairs, and that the Council should work through dialogue and sovereignty rather than mandates. Count China as a reliable no on any Iran text, and expect it to push amendments that remove country-specific language.",
+          "src": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/01/human-rights-council-adopts-resolution-extending-mandates-fact",
+          "src_label": "UN Geneva meeting summary, 23 January 2026",
+          "flag": "voted no"
+        },
+        {
+          "country": "cuba",
+          "name": "Cuba",
+          "bloc": "GRULAC · Council member",
+          "text": "Cuba voted against the Iran resolution, one of seven. Its consistent line in the Council is that country-specific mandates are political instruments aimed at states outside Western alliances, and that coercive measures do more damage to rights than the situations being condemned. Cuba will vote no and will speak against selectivity rather than in defence of Tehran.",
+          "src": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/01/human-rights-council-adopts-resolution-extending-mandates-fact",
+          "src_label": "UN Geneva meeting summary, 23 January 2026",
+          "flag": "voted no"
+        },
+        {
+          "country": "india",
+          "name": "India",
+          "bloc": "Asia-Pacific · Council member",
+          "text": "India voted against the resolution, one of seven no votes, which is a harder line than its usual abstention on country-specific texts. The vote is the position: New Delhi declined to endorse a mandate it reads as externally imposed. If you are counting votes on an Iran file, India is not a swing vote in 2026.",
+          "src": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/01/human-rights-council-adopts-resolution-extending-mandates-fact",
+          "src_label": "UN Geneva meeting summary, 23 January 2026",
+          "flag": "voted no"
+        },
+        {
+          "country": "indonesia",
+          "name": "Indonesia",
+          "bloc": "ASEAN · OIC · Council member",
+          "text": "Indonesia voted against the resolution, one of seven. For the largest Muslim-majority democracy in the Council, the vote reflects a rule about procedure, not sympathy for repression: Jakarta opposes country-specific mandates as a category and prefers technical cooperation. That makes Indonesia a hard yes to win and an easy abstention to lose.",
+          "src": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/01/human-rights-council-adopts-resolution-extending-mandates-fact",
+          "src_label": "UN Geneva meeting summary, 23 January 2026",
+          "flag": "voted no"
+        },
+        {
+          "country": "pakistan",
+          "name": "Pakistan",
+          "bloc": "OIC coordinator · Council member",
+          "text": "Pakistan voted against, one of seven no votes, and coordinates OIC positions in the Council. Its framing is that the Council's country-specific work is applied unevenly and that the OIC will resist mandates it sees as targeting Muslim states. Expect Pakistan to organise the no bloc and to offer a dialogue-based counter-draft.",
+          "src": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/01/human-rights-council-adopts-resolution-extending-mandates-fact",
+          "src_label": "UN Geneva meeting summary, 23 January 2026",
+          "flag": "voted no"
+        },
+        {
+          "country": "vietnam",
+          "name": "Vietnam",
+          "bloc": "ASEAN · Council member",
+          "text": "Vietnam voted against the resolution, the seventh no vote. Hanoi's standard position is non-interference and dialogue, and it votes with the like-minded group on country mandates even where it has no stake in the file. If you need one more vote, Vietnam is the least likely of the seven to move.",
+          "src": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/01/human-rights-council-adopts-resolution-extending-mandates-fact",
+          "src_label": "UN Geneva meeting summary, 23 January 2026",
+          "flag": "voted no"
+        }
+      ]
+    },
+    {
+      "id": "topic-4",
+      "n": "04",
+      "short": "Climate and rights",
+      "title": "Climate change and the right to a healthy environment",
+      "desc": "On 6 July 2026 the Council adopted the annual human rights and climate change resolution (A/HRC/62/L.18/Rev.1) by consensus, submitted by the Philippines, Bangladesh and Viet Nam. Its emphasis this year was adaptation and intergenerational equity. Consensus hides the argument: the fight is over whether the text names historical responsibility and financial obligations, or stays on adaptation and rights language that every delegation can accept.",
+      "stances": [
+        {
+          "country": "philippines",
+          "name": "Philippines",
+          "bloc": "Asia-Pacific · ASEAN · penholder · high climate risk",
+          "text": "The Philippines was the penholder, presenting the resolution with Bangladesh and Viet Nam, and its ambassador introduced the text on adoption day. The Philippine frame is adaptation and intergenerational equity: who pays for resilience now, and what is owed to people who will live with the consequences. As a country hit by successive typhoons, it argues from exposure rather than from emissions.",
+          "src": "https://www.philstar.com/headlines/2026/07/09/2540852/un-council-adopts-philippines-resolution",
+          "src_label": "The Philippine Star, 9 July 2026",
+          "flag": "penholder"
+        },
+        {
+          "country": "bangladesh",
+          "name": "Bangladesh",
+          "bloc": "Asia-Pacific · LDC · penholder · high climate risk",
+          "text": "Bangladesh co-submitted the climate resolution with the Philippines and Viet Nam, and the text passed by consensus. Dhaka's consistent argument in Geneva is that climate harm is a rights harm now, not in some future scenario, and that adaptation finance is an obligation rather than charity. It is the delegation that will push hardest on loss and damage language.",
+          "src": "https://www.philstar.com/headlines/2026/07/09/2540852/un-council-adopts-philippines-resolution",
+          "src_label": "The Philippine Star, 9 July 2026",
+          "flag": "penholder"
+        },
+        {
+          "country": "vietnam",
+          "name": "Vietnam",
+          "bloc": "ASEAN · penholder · Mekong delta exposure",
+          "text": "Vietnam joined the Philippines and Bangladesh in submitting the resolution, which was adopted without a vote on 6 July 2026. Its interest is concrete: salinity intrusion and delta subsidence put food security and the right to an adequate standard of living at risk. Hanoi works through consensus texts rather than confrontational ones, which is why it is a useful co-sponsor for any climate resolution.",
+          "src": "https://www.philstar.com/headlines/2026/07/09/2540852/un-council-adopts-philippines-resolution",
+          "src_label": "The Philippine Star, 9 July 2026",
+          "flag": "penholder"
+        },
+        {
+          "country": "china",
+          "name": "China",
+          "bloc": "P5 · G77+China · Council member",
+          "text": "China spoke at the adoption of the climate resolution, which passed without a vote. Beijing's standing position is that climate action must respect the principle of common but differentiated responsibilities and that developed states owe finance and technology transfer; it resists texts that impose obligations on developing economies. That is why the consensus text stays on rights and adaptation and does not assign emissions responsibility.",
+          "src": "https://www.csosew.org/hrc62%ef%bc%9a%e4%b8%ad%e5%9b%bd%e5%b8%b8%e9%a9%bb%e8%81%94%e5%90%88%e5%9b%bd%e6%97%a5%e5%86%85%e7%93%a6%e4%bb%a3%e8%a1%a8%e5%9b%a2%e5%9c%a87%e6%9c%886%e6%97%a5%e5%b0%b1%e8%8f%b2%e5%be%8b%e5%ae%be/",
+          "src_label": "CSO Social and Environmental Watch, HRC62, 7 July 2026"
+        }
+      ]
+    }
+  ],
+  "countries": [
+    [
+      "bangladesh",
+      "Bangladesh"
+    ],
+    [
+      "china",
+      "China"
+    ],
+    [
+      "cuba",
+      "Cuba"
+    ],
+    [
+      "djibouti",
+      "Djibouti"
+    ],
+    [
+      "eu",
+      "European Union"
+    ],
+    [
+      "germany",
+      "Germany"
+    ],
+    [
+      "iceland",
+      "Iceland"
+    ],
+    [
+      "india",
+      "India"
+    ],
+    [
+      "indonesia",
+      "Indonesia"
+    ],
+    [
+      "iran",
+      "Iran"
+    ],
+    [
+      "japan",
+      "Japan"
+    ],
+    [
+      "latvia",
+      "Latvia"
+    ],
+    [
+      "lithuania",
+      "Lithuania"
+    ],
+    [
+      "mexico",
+      "Mexico"
+    ],
+    [
+      "pakistan",
+      "Pakistan"
+    ],
+    [
+      "philippines",
+      "Philippines"
+    ],
+    [
+      "poland",
+      "Poland"
+    ],
+    [
+      "tunisia",
+      "Tunisia"
+    ],
+    [
+      "uk",
+      "United Kingdom"
+    ],
+    [
+      "ukraine",
+      "Ukraine"
+    ],
+    [
+      "vietnam",
+      "Vietnam"
+    ]
+  ],
+  "legend": [
+    [
+      "voted no",
+      "voted against the resolution named"
+    ],
+    [
+      "against",
+      "stated opposition to the resolution"
+    ],
+    [
+      "requested",
+      "formally requested the special session"
+    ],
+    [
+      "penholder",
+      "submitted or introduced the text"
+    ],
+    [
+      "sponsor",
+      "co-sponsored the resolution named"
+    ],
+    [
+      "thin",
+      "public record is thin; read with care"
+    ]
+  ],
+  "method": [
+    "Each entry rests on a dated record: a Council meeting summary with the vote, a list of adopted proposals showing the submitter, a national statement, or a delegation's own published statement. Where a delegation voted without explaining, the entry says only what the vote was and how to read it.",
+    "The four topics are the Academy's 2026-27 UNHRC topics, unchanged: AI and digital rights, migrants and displacement, Iran, and climate change as a rights question.",
+    "Coverage is uneven because the record is uneven. The Iran file has a roll-call vote and a special session behind it, so it carries the most entries. The migrants file was adopted by consensus and most delegations explained nothing, so it carries fewer. Where a delegation has no clear public position on a topic, it is left out rather than guessed.",
+    "Some statements quoted here were delivered at the General Assembly rather than in Geneva, where the delegation's position on the same subject is better recorded. Those entries name the forum in the source line."
+  ]
+}

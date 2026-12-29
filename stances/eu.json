@@ -1,0 +1,391 @@
+{
+  "slug": "eu",
+  "file": "eu-stances.html",
+  "committee": "committee-eu.html",
+  "committee_label": "EU",
+  "title": "European Union country positions - MOON MUN Morocco",
+  "meta": "Where member states stand on the four 2026-27 Council of the EU topics: enlargement and decision-making, defence and Article 42.7, migration and AI regulation, with one source per entry.",
+  "eyebrow": "COUNCIL OF THE EUROPEAN UNION - COUNTRY BY COUNTRY",
+  "h1": "Where the twenty-seven <span>split.</span>",
+  "lede": "The four 2026-27 Council of the EU topics, member state by member state, with each stance in two or three sentences you can speak and one source you can open. Filter by topic, then by delegation.",
+  "facts": [
+    [
+      "Delegations",
+      "19 covered, of 27 member states"
+    ],
+    [
+      "Entries",
+      "25 (19 delegations across 4 topics)"
+    ],
+    [
+      "Sources",
+      "European Council conclusions, Council files, national positions"
+    ],
+    [
+      "Presidency",
+      "Ireland, January-June 2026"
+    ]
+  ],
+  "topics_word": "four",
+  "roster": "Roster: 27 member states, and the rules matter more here than anywhere else. Enlargement and treaty change need unanimity; most other files run on qualified majority. In 2026 the Commission proposed moving parts of enlargement decision-making to qualified majority through the passerelle clauses, which is itself the argument: a state that loses a veto loses leverage it will not give up for free.",
+  "topics": [
+    {
+      "id": "topic-1",
+      "n": "01",
+      "short": "Enlargement and reform",
+      "title": "Enlargement and decision-making reform before it",
+      "desc": "In October 2026 the Commission proposed replacing unanimity with qualified majority for parts of the enlargement process, activating the passerelle clauses where they apply and reading the treaties literally where they do not. On 16 December 2026 the European Council opened the last two negotiating clusters for Ukraine, and with them for Moldova, after Hungary and Slovakia dropped their objections. No member state now objects to opening the remaining clusters.",
+      "stances": [
+        {
+          "country": "hungary",
+          "name": "Hungary",
+          "bloc": "Central Europe · veto holder on enlargement steps",
+          "text": "Hungary agreed at the December European Council to open the fourth and fifth negotiating clusters for Ukraine, after months of holding them. Prime Minister Péter Magyar's line in the room was that this time he could agree, because in January he would not be so flexible. That is a time-limited consent, and any draft that assumes Hungarian support beyond December is misreading it.",
+          "src": "https://www.pravda.com.ua/eng/news/2026/12/17/8068121/",
+          "src_label": "Ukrainska Pravda, 17 December 2026",
+          "flag": "lifted veto"
+        },
+        {
+          "country": "slovakia",
+          "name": "Slovakia",
+          "bloc": "Central Europe · veto holder on enlargement steps",
+          "text": "Slovakia withdrew its objection to opening the fifth cluster for Ukraine at the same December summit, having earlier sought to link accession steps to its own bilateral disputes. Bratislava's position is conditional and transactional rather than principled: it trades consent for movement on issues it cares about. Expect Slovakia to be the last holdout on any timetable.",
+          "src": "https://www.pravda.com.ua/eng/news/2026/12/17/8068121/",
+          "src_label": "Ukrainska Pravda, 17 December 2026",
+          "flag": "lifted veto"
+        },
+        {
+          "country": "ireland",
+          "name": "Ireland",
+          "bloc": "Council presidency, January-June 2026",
+          "text": "Ireland held the Council presidency in the first half of 2026 and considered it possible that the remaining negotiating clusters for Ukraine and Moldova could be opened during its term, with the European Council conclusions expressing the expectation that they would open by the end of the year. The presidency's job was to find a date every capital could live with, and it took until December. Ireland is the delegation that knows where the procedural bodies are buried.",
+          "src": "https://www.pravda.com.ua/eng/news/2026/12/17/8068121/",
+          "src_label": "Ukrainska Pravda, 17 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "topic-2",
+      "n": "02",
+      "short": "Defence and Article 42.7",
+      "title": "European defence and Article 42.7",
+      "desc": "Article 42.7 obliges member states to aid and assist a member state that is the victim of armed aggression by all the means in their power. In 2026 the Political and Security Committee ran a simulation of the clause, and Cyprus tested it in practice after drone attacks without formally invoking it: Greece, France, Italy, Spain and the Netherlands deployed assets. The argument is whether the clause complements NATO or competes with it.",
+      "stances": [
+        {
+          "country": "poland",
+          "name": "Poland",
+          "bloc": "Eastern flank · NATO · largest defence budget in the EU",
+          "text": "Prime Minister Donald Tusk argued that the EU should be able to take concrete operational decisions on security, particularly on protecting the eastern border, and treat those responsibilities as genuine rather than declaratory. Poland's foreign ministry reads armed aggression in Article 42.7 the way Article 51 of the UN Charter reads armed attack, which is a legal test rather than a political one. Warsaw supports stronger European defence, but not at NATO's expense.",
+          "src": "https://eastflank.eu/eastern-flank/eastflank-report/eu-and-nato-defence-clauses-should-complement-each-other-eastern-flank-states-think",
+          "src_label": "Eastflank report, 2026"
+        },
+        {
+          "country": "latvia",
+          "name": "Latvia",
+          "bloc": "Baltic · NATO · eurozone",
+          "text": "Foreign Minister Baiba Braže said Latvia sees NATO as the cornerstone of collective defence and that Article 42.7 should develop hand in hand with NATO. Riga is cautious about any reading that could weaken NATO or signal reduced dependence on the United States. Latvia will support the clause as a complement and oppose any text that treats it as a substitute.",
+          "src": "https://eastflank.eu/eastern-flank/eastflank-report/eu-and-nato-defence-clauses-should-complement-each-other-eastern-flank-states-think",
+          "src_label": "Eastflank report, 2026"
+        },
+        {
+          "country": "lithuania",
+          "name": "Lithuania",
+          "bloc": "Baltic · NATO · eastern flank",
+          "text": "Lithuania's position is that any EU initiative must complement rather than duplicate NATO structures, with caution in Vilnius that loud talk of European strategic autonomy could give United States isolationists a pretext to reduce commitments in Europe. Lithuania will accept the clause as a political backstop and resist anything that looks like an alternative command structure.",
+          "src": "https://eastflank.eu/eastern-flank/eastflank-report/eu-and-nato-defence-clauses-should-complement-each-other-eastern-flank-states-think",
+          "src_label": "Eastflank report, 2026"
+        },
+        {
+          "country": "estonia",
+          "name": "Estonia",
+          "bloc": "Baltic · NATO · eastern flank",
+          "text": "Defence Minister Hanno Pevkur described the EU clause as a powerful political complement to, not a replacement for, the robust military guarantees provided by NATO, and for Estonia Article 5 remains the key security guarantee. That formulation is the one most eastern flank states use. If you are drafting language on 42.7, Estonia's version is the one that can get consensus.",
+          "src": "https://www.politico.eu/article/tiptoeing-around-us-donald-trump-eu-delicate-debate-its-self-defense-clause/",
+          "src_label": "POLITICO Europe, 23 April 2026"
+        },
+        {
+          "country": "cyprus",
+          "name": "Cyprus",
+          "bloc": "Eastern Mediterranean · EU · non-NATO",
+          "text": "Cyprus did not invoke Article 42.7 after drone attacks, but President Christodoulides treated the response as a test of its effectiveness: Greece, France, Italy, Spain and the Netherlands deployed assets quickly at Cypriot request. He also argued that because most EU states are also in NATO, the Union needs to clarify how it would respond under 42.7 without clashing with NATO obligations. Cyprus is the only member state to have tested the clause in practice in 2026.",
+          "src": "https://www.politico.eu/article/tiptoeing-around-us-donald-trump-eu-delicate-debate-its-self-defense-clause/",
+          "src_label": "POLITICO Europe, 23 April 2026"
+        },
+        {
+          "country": "romania",
+          "name": "Romania",
+          "bloc": "Black Sea · NATO · eastern flank",
+          "text": "Romania's positions on the clause are not formally defined; President Nicușor Dan said in Cyprus that discussion of the article had only just begun and that obviously any cooperation on security is welcome. Romanian consensus holds that security depends on the strategic partnership with the United States and on NATO, and Bucharest does not oppose European defence efforts but insists they add to NATO. Treat Romania as a yes on capability, a question mark on legal commitment.",
+          "src": "https://eastflank.eu/eastern-flank/eastflank-report/eu-and-nato-defence-clauses-should-complement-each-other-eastern-flank-states-think",
+          "src_label": "Eastflank report, 2026"
+        },
+        {
+          "country": "hungary",
+          "name": "Hungary",
+          "bloc": "Central Europe · NATO · EU",
+          "text": "Hungarian policymakers and defence strategists have been aware of Article 42.7 but never treated it as a realistic policy option. Budapest's contribution to European defence debates is usually to slow them down and to keep decisions national. Expect Hungary to support language about sovereignty and to oppose anything that creates automatic obligations.",
+          "src": "https://eastflank.eu/eastern-flank/eastflank-report/eu-and-nato-defence-clauses-should-complement-each-other-eastern-flank-states-think",
+          "src_label": "Eastflank report, 2026"
+        },
+        {
+          "country": "slovakia",
+          "name": "Slovakia",
+          "bloc": "Central Europe · NATO · EU",
+          "text": "Slovakia has no defined official position on how far Article 42.7 should reach. Its governing coalition is split: the junior partner takes a vague line, while the pro-EU opposition parties argue explicitly that collective defence should cover hybrid and non-military attacks with serious security consequences. Slovakia is the delegation where domestic politics, not foreign policy, decides the vote.",
+          "src": "https://eastflank.eu/eastern-flank/eastflank-report/eu-and-nato-defence-clauses-should-complement-each-other-eastern-flank-states-think",
+          "src_label": "Eastflank report, 2026"
+        }
+      ]
+    },
+    {
+      "id": "topic-3",
+      "n": "03",
+      "short": "Migration and asylum",
+      "title": "Migration, asylum and border security",
+      "desc": "The migration and asylum pact entered into force on 12 June 2026: mandatory registration and security checks, faster border procedures for weak asylum claims, new return rules, and a solidarity mechanism where states can relocate, pay 20,000 euros per migrant not accepted, or contribute personnel. States under significant migratory pressure can be exempted; Poland, Austria, Bulgaria, Croatia, Czechia and Estonia hold that exemption.",
+      "stances": [
+        {
+          "country": "poland",
+          "name": "Poland",
+          "bloc": "Eastern flank · exempted under the solidarity mechanism",
+          "text": "Poland signalled partial compliance from the day the pact took effect. Deputy Interior Minister Maciej Duszczyk said Poland will apply the elements that clearly tighten migration policy but will not implement all the provisions, naming returns, the ban on instrumentalisation and the crisis regulation as the parts it will apply. Warsaw's exemption is renewable and conditional on a report to the Commission by 1 September showing continued pressure.",
+          "src": "https://www.polskieradio.pl/395/7789/artykul/3697551%2Ceu-migration-pact-takes-effect-but-poland-says-it-wont-apply-it-in-full",
+          "src_label": "Polish Radio, 12 June 2026",
+          "flag": "exempt"
+        },
+        {
+          "country": "austria",
+          "name": "Austria",
+          "bloc": "Central Europe · exempted under the solidarity mechanism",
+          "text": "Austria is one of six member states exempted from the solidarity obligation because of significant migratory pressure. Vienna's position is that it already carries a disproportionate burden and will not pay the 20,000-euro contribution per non-relocated migrant. Austria will vote for tightening and against mandatory relocation.",
+          "src": "https://www.polskieradio.pl/395/7789/artykul/3697551%2Ceu-migration-pact-takes-effect-but-poland-says-it-wont-apply-it-in-full",
+          "src_label": "Polish Radio, 12 June 2026",
+          "flag": "exempt"
+        },
+        {
+          "country": "bulgaria",
+          "name": "Bulgaria",
+          "bloc": "South-east border · exempted under the solidarity mechanism",
+          "text": "Bulgaria holds the same exemption, on the Turkish land border and the Black Sea route. Its interest in the pact is external border control and return capacity rather than relocation. Sofia will support operational tightening and treat the solidarity payment as money it does not owe.",
+          "src": "https://www.polskieradio.pl/395/7789/artykul/3697551%2Ceu-migration-pact-takes-effect-but-poland-says-it-wont-apply-it-in-full",
+          "src_label": "Polish Radio, 12 June 2026",
+          "flag": "exempt"
+        },
+        {
+          "country": "croatia",
+          "name": "Croatia",
+          "bloc": "Balkans route · exempted under the solidarity mechanism",
+          "text": "Croatia is exempted as a state under significant migratory pressure on the Western Balkans route. Zagreb's position is that the pact's border procedures are useful and its relocation obligations are not, which is the same position as Poland's and Austria's with a different border. Croatia will vote for the package and against any attempt to remove the exemption.",
+          "src": "https://www.polskieradio.pl/395/7789/artykul/3697551%2Ceu-migration-pact-takes-effect-but-poland-says-it-wont-apply-it-in-full",
+          "src_label": "Polish Radio, 12 June 2026",
+          "flag": "exempt"
+        },
+        {
+          "country": "czechia",
+          "name": "Czechia",
+          "bloc": "Central Europe · exempted under the solidarity mechanism",
+          "text": "Czechia holds an exemption on migratory pressure grounds and has been among the states most resistant to binding relocation. Prague's argument is that solidarity should be measurable in border protection and return policy rather than in quotas. Czechia will support the pact's security provisions and oppose any revision that makes relocation compulsory.",
+          "src": "https://www.polskieradio.pl/395/7789/artykul/3697551%2Ceu-migration-pact-takes-effect-but-poland-says-it-wont-apply-it-in-full",
+          "src_label": "Polish Radio, 12 June 2026",
+          "flag": "exempt"
+        },
+        {
+          "country": "estonia",
+          "name": "Estonia",
+          "bloc": "Baltic · exempted under the solidarity mechanism",
+          "text": "Estonia is the sixth exempted state. Its interest is the eastern border and hybrid pressure rather than Mediterranean arrivals, and it has argued that solidarity can be discharged through operational support. Tallinn will back the pact and resist automatic relocation.",
+          "src": "https://www.polskieradio.pl/395/7789/artykul/3697551%2Ceu-migration-pact-takes-effect-but-poland-says-it-wont-apply-it-in-full",
+          "src_label": "Polish Radio, 12 June 2026",
+          "flag": "exempt"
+        }
+      ]
+    },
+    {
+      "id": "topic-4",
+      "n": "04",
+      "short": "AI and platform rules",
+      "title": "AI, digital markets and platform regulation",
+      "desc": "The EU's AI Act is the only substantive AI legislation in force anywhere, and in 2026 it is being scaled back. The fight is over whether products such as machinery and medical devices move out of the AI Act's scope and into sector-specific rules. Germany leads the push; a group of ten states opposes it. This is the clearest left-right, industry-versus-regulation split in the Council this year.",
+      "stances": [
+        {
+          "country": "germany",
+          "name": "Germany",
+          "bloc": "Largest economy · industrial base · AI Act revision",
+          "text": "Germany became a vocal supporter of shifting AI requirements for machinery, medical devices, toys and other products from the AI Act to sectoral laws, backing industrial champions such as Siemens and Bosch. Chancellor Merz put the case at Hannover Messe in April 2026. Berlin's argument is competitiveness; its opponents call it deregulation by another name.",
+          "src": "https://www.politico.eu/article/germany-stronger-ai-deregulation-brussels-eu-opposition/",
+          "src_label": "POLITICO Europe, 21 April 2026",
+          "flag": "deregulation"
+        },
+        {
+          "country": "austria",
+          "name": "Austria",
+          "bloc": "Central Europe · AI Act defender",
+          "text": "Austria joined Denmark, the Netherlands, Slovakia, Slovenia and Spain in warning that shifting products out of the AI Act would result in deregulation, not simplification. That is the core counter-argument: sectoral rules sound lighter but remove horizontal safeguards. Austria is a reliable vote for keeping the AI Act's scope intact.",
+          "src": "https://www.politico.eu/article/germany-stronger-ai-deregulation-brussels-eu-opposition/",
+          "src_label": "POLITICO Europe, 21 April 2026",
+          "flag": "joint"
+        },
+        {
+          "country": "denmark",
+          "name": "Denmark",
+          "bloc": "Nordic · AI Act defender",
+          "text": "Denmark is one of the six states that signed the paper warning that the German-backed shift would result in deregulation rather than simplification. Copenhagen's position is that horizontal rules with sectoral guidance are stronger than sectoral rules with holes. Denmark will vote to keep scope and negotiate guidance instead.",
+          "src": "https://www.politico.eu/article/germany-stronger-ai-deregulation-brussels-eu-opposition/",
+          "src_label": "POLITICO Europe, 21 April 2026",
+          "flag": "joint"
+        },
+        {
+          "country": "netherlands",
+          "name": "Netherlands",
+          "bloc": "Benelux · AI Act defender",
+          "text": "The Netherlands signed the same paper against the scope shift. The Hague's interest is that medical devices and machinery are exactly where AI risk is hardest to see, and sectoral regulators are not equipped to assess it. The Netherlands is a good ally for a text that keeps high-risk classification in one law.",
+          "src": "https://www.politico.eu/article/germany-stronger-ai-deregulation-brussels-eu-opposition/",
+          "src_label": "POLITICO Europe, 21 April 2026",
+          "flag": "joint"
+        },
+        {
+          "country": "slovakia",
+          "name": "Slovakia",
+          "bloc": "Central Europe · AI Act defender",
+          "text": "Slovakia is one of the six signatories against the German proposal, which puts it on the opposite side of its Visegrád neighbour Hungary and alongside the Netherlands and Spain. Bratislava's position is that the AI Act's risk-based approach should not be carved up by product category. Slovakia is a useful reminder that the split is not east against west.",
+          "src": "https://www.politico.eu/article/germany-stronger-ai-deregulation-brussels-eu-opposition/",
+          "src_label": "POLITICO Europe, 21 April 2026",
+          "flag": "joint"
+        },
+        {
+          "country": "slovenia",
+          "name": "Slovenia",
+          "bloc": "Central Europe · AI Act defender",
+          "text": "Slovenia joined the six-state paper opposing the scope shift. Its argument is procedural as much as substantive: a revision launched to simplify the AI Act should not become a vehicle for removing products from it. Slovenia will support simplification that keeps the horizontal framework.",
+          "src": "https://www.politico.eu/article/germany-stronger-ai-deregulation-brussels-eu-opposition/",
+          "src_label": "POLITICO Europe, 21 April 2026",
+          "flag": "joint"
+        },
+        {
+          "country": "spain",
+          "name": "Spain",
+          "bloc": "Southern Europe · AI Act defender",
+          "text": "Spain is the sixth signatory of the paper warning that the shift would result in deregulation, not simplification. Madrid has been one of the more active member states on AI governance and wants the horizontal law to stay whole. Spain is the delegation to lead the counter-draft if Germany pushes the scope change to a vote.",
+          "src": "https://www.politico.eu/article/germany-stronger-ai-deregulation-brussels-eu-opposition/",
+          "src_label": "POLITICO Europe, 21 April 2026",
+          "flag": "joint"
+        },
+        {
+          "country": "greece",
+          "name": "Greece",
+          "bloc": "Southern Europe · AI Act defender",
+          "text": "Greece, with Portugal, Romania and Latvia, voiced support for the six-state position during the Council meeting on the file. Athens is not a signatory of the paper but votes with the group that wants the AI Act's scope kept. That makes Greece part of the ten-state bloc opposing Germany, which is the arithmetic that decides this file.",
+          "src": "https://www.politico.eu/article/germany-stronger-ai-deregulation-brussels-eu-opposition/",
+          "src_label": "POLITICO Europe, 21 April 2026",
+          "flag": "joint"
+        }
+      ]
+    }
+  ],
+  "countries": [
+    [
+      "austria",
+      "Austria"
+    ],
+    [
+      "bulgaria",
+      "Bulgaria"
+    ],
+    [
+      "croatia",
+      "Croatia"
+    ],
+    [
+      "cyprus",
+      "Cyprus"
+    ],
+    [
+      "czechia",
+      "Czechia"
+    ],
+    [
+      "denmark",
+      "Denmark"
+    ],
+    [
+      "estonia",
+      "Estonia"
+    ],
+    [
+      "germany",
+      "Germany"
+    ],
+    [
+      "greece",
+      "Greece"
+    ],
+    [
+      "hungary",
+      "Hungary"
+    ],
+    [
+      "ireland",
+      "Ireland"
+    ],
+    [
+      "latvia",
+      "Latvia"
+    ],
+    [
+      "lithuania",
+      "Lithuania"
+    ],
+    [
+      "netherlands",
+      "Netherlands"
+    ],
+    [
+      "poland",
+      "Poland"
+    ],
+    [
+      "romania",
+      "Romania"
+    ],
+    [
+      "slovakia",
+      "Slovakia"
+    ],
+    [
+      "slovenia",
+      "Slovenia"
+    ],
+    [
+      "spain",
+      "Spain"
+    ]
+  ],
+  "legend": [
+    [
+      "lifted veto",
+      "withdrew an objection at the European Council"
+    ],
+    [
+      "exempt",
+      "exempted under the pact's solidarity mechanism"
+    ],
+    [
+      "deregulation",
+      "pushing to move products out of the AI Act"
+    ],
+    [
+      "joint",
+      "signed or supported a joint position"
+    ],
+    [
+      "thin",
+      "public record is thin; read with care"
+    ]
+  ],
+  "method": [
+    "Each entry rests on a dated record: European Council conclusions and reporting from the summit, a national position published or reported on the record, or a named paper circulated in Council. Where a state's position is visible only through its exemption or its signature, the entry says so.",
+    "The four topics are the Academy's 2026-27 EU topics, unchanged: enlargement and decision-making reform, European defence and Article 42.7, migration and border security, and AI and platform regulation.",
+    "Two topics are uneven. Enlargement is decided by unanimity in the European Council, so only the states that actually held a veto have a recorded position, and there are three of them here. Migration is a qualified-majority file where six states hold exemptions, so the exemption is the position. Both are marked in the entries.",
+    "Where a member state has no clear public position, it is left out. Nineteen of twenty-seven appear; the eight that do not had no recorded position on these four files in 2026."
+  ]
+}

@@ -5,7 +5,7 @@
    fallback, which is what keeps the site working in a room with no connection.
 
    The version below still matters: bump it to drop every older cache at once. */
-var VERSION = 'moon-v3';
+var VERSION = 'moon-v4';
 var CACHE = VERSION + '-all';
 var SHELL = [
   './', 'index.html', 'calendar.html', 'academy.html', 'toolkit.html',
@@ -14,7 +14,10 @@ var SHELL = [
   '404.html', 'guides.js', 'md.js', 'articles.js', 'article.js', 'styles.css', 'theme.js',
   'nav.js', 'people.js', 'conference.js', 'profile.js', 'auth.js', 'login.js',
   'submit-conference.js', 'supabase-config.js', 'script.js',
-  'home-events.js', 'calendar.js', 'chair.js', 'manifest.json', 'icon-192.png', 'icon-512.png'
+  'home-events.js', 'calendar.js', 'chair.js', 'manifest.json', 'icon-192.png', 'icon-512.png',
+  'unsc-stances.html', 'unga-stances.html', 'unhrc-stances.html', 'who-stances.html',
+  'unwomen-stances.html', 'au-stances.html', 'eu-stances.html', 'unesco-stances.html',
+  'unep-stances.html', 'mps-stances.html'
 ];
 
 self.addEventListener('install', function (e) {

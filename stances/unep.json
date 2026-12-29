@@ -1,0 +1,303 @@
+{
+  "slug": "unep",
+  "file": "unep-stances.html",
+  "committee": "committee-unep.html",
+  "committee_label": "UNEP",
+  "title": "UNEP country positions - MOON MUN Morocco",
+  "meta": "Where delegations stand on the four 2026-27 UN Environment Assembly topics: the plastics treaty, water scarcity, biodiversity and critical minerals, with one source per entry.",
+  "eyebrow": "UN ENVIRONMENT PROGRAMME - COUNTRY BY COUNTRY",
+  "h1": "Where the environment room <span>divides.</span>",
+  "lede": "The four 2026-27 UN Environment Assembly topics, delegation by delegation, with each stance in two or three sentences you can speak and one source you can open. Filter by topic, then by delegation.",
+  "facts": [
+    [
+      "Delegations",
+      "14 covered, of 193 member states"
+    ],
+    [
+      "Entries",
+      "16 (14 delegations across 4 topics)"
+    ],
+    [
+      "Sources",
+      "UNEA-7 negotiations, treaty talks, coalition statements"
+    ],
+    [
+      "Assembly",
+      "UNEA-7, Nairobi, 8-12 December 2025"
+    ]
+  ],
+  "topics_word": "four",
+  "roster": "Roster: UNEP's assembly is universal, 193 states, and works by consensus on resolutions that are not binding. That makes two things decisive: which state submits a text, and whether a coalition will carry it. The 2026 plastics file has no resolution at all, only a negotiating committee that has now slipped to March 2027, so positions there come from the coalition each state belongs to.",
+  "topics": [
+    {
+      "id": "topic-1",
+      "n": "01",
+      "short": "Plastics treaty",
+      "title": "A global treaty on plastic pollution",
+      "desc": "The intergovernmental negotiating committee has failed to close a treaty at INC-5 in 2024 and INC-5.2 in 2025. In February 2026 it met for one day in Geneva only to elect a new chair, Chile's Julio Cordano, after Ecuador's Luis Vayas Valdivieso stepped down; the substantive round has slipped to March 2027. The division is unchanged: a coalition of ambitious states wants binding obligations across the full lifecycle of plastics, while production-cap states resist anything that touches output.",
+      "stances": [
+        {
+          "country": "rwanda",
+          "name": "Rwanda",
+          "bloc": "African Group · High Ambition Coalition member",
+          "text": "Rwanda is a member of the High Ambition Coalition to End Plastic Pollution, which is committed to a legally binding instrument built on a comprehensive and circular approach covering the full lifecycle of plastics, with the stated ambition of ending plastic pollution by 2040. That is the position in one sentence: binding, lifecycle-wide, with a date. Rwanda is the delegation to cite when you need the ambition coalition's baseline without quoting a negotiation.",
+          "src": "https://hactoendplasticpollution.org/hac-homepage-members-list/",
+          "src_label": "High Ambition Coalition members list, 2026",
+          "flag": "coalition"
+        },
+        {
+          "country": "norway",
+          "name": "Norway",
+          "bloc": "High Ambition Coalition member · OECD",
+          "text": "Norway is in the High Ambition Coalition, which supports binding obligations along the full lifecycle and three strategic goals with seven deliverables for the treaty. Oslo's interest is the upstream end: production caps and chemicals of concern, which is exactly where the negotiation has stalled. Norway is a reliable vote for a strong text and a useful partner for a small-state coalition strategy.",
+          "src": "https://hactoendplasticpollution.org/hac-homepage-members-list/",
+          "src_label": "High Ambition Coalition members list, 2026",
+          "flag": "coalition"
+        },
+        {
+          "country": "chile",
+          "name": "Chile",
+          "bloc": "GRULAC · INC Chair",
+          "text": "Chile's Julio Cordano was elected chair of the negotiating committee at the one-day INC-5.3 in Geneva on 7 February 2026, after the previous chair stepped down. The chair's job is to produce a text that can survive consensus, which makes Chile's own position deliberately quieter than its coalition's. If you want to know what the next draft will look like, watch Chile rather than the campaigners.",
+          "src": "https://enb.iisd.org/plastic-pollution-marine-environment-negotiating-committee-inc5.3",
+          "src_label": "Earth Negotiations Bulletin, INC-5.3, 7 February 2026",
+          "flag": "chair"
+        },
+        {
+          "country": "ghana",
+          "name": "Ghana",
+          "bloc": "African Group · High Ambition Coalition member",
+          "text": "Ghana is a member of the High Ambition Coalition, which puts it with the African states pushing for a binding instrument rather than a voluntary framework. Its interest is the waste and recycling end as much as production: a treaty that funds collection and processing infrastructure is worth more to Accra than a production cap alone. Ghana is a bridge between the ambition coalition and the financing argument.",
+          "src": "https://hactoendplasticpollution.org/hac-homepage-members-list/",
+          "src_label": "High Ambition Coalition members list, 2026",
+          "flag": "coalition"
+        },
+        {
+          "country": "fiji",
+          "name": "Fiji",
+          "bloc": "Pacific SIDS · High Ambition Coalition member",
+          "text": "Fiji is in the High Ambition Coalition and speaks for the Pacific small island developing states at UNEA, where it argued that the Pacific is experiencing the triple planetary crisis in real time and that ambition must be matched by means of implementation. For Fiji the treaty is about marine leakage and the cost of managing waste that arrives from elsewhere. It is the delegation that can put the ocean argument in front of a production argument.",
+          "src": "https://enb.iisd.org/unea7-oecpr7-summary",
+          "src_label": "Earth Negotiations Bulletin, UNEA-7 summary, 1-12 December 2025",
+          "flag": "coalition"
+        }
+      ]
+    },
+    {
+      "id": "topic-2",
+      "n": "02",
+      "short": "Water and drought",
+      "title": "Water scarcity, drought and desalination",
+      "desc": "UNEA-7 took up water from several directions: a resolution on karst ecosystems as underground reservoirs, one on glaciers and the cryosphere, and a running argument about finance. The 2026-27 season adds desalination, which is the supply answer most water-scarce states are actually building. UNEA resolutions are not binding, so the fight is over what the assembly is willing to name as a global priority.",
+      "stances": [
+        {
+          "country": "tajikistan",
+          "name": "Tajikistan",
+          "bloc": "Central Asia · mountainous · cryosphere proponent",
+          "text": "Tajikistan and Peru submitted the resolution on preserving glaciers and the broader cryosphere, and when the assembly could not agree on its substance they carried out bilateral consultations through the negotiating session to resolve the objections. Tajikistan's interest is that glacier loss is water loss for the whole region, and that a country whose storage is melting needs the issue named globally. It is the delegation that owns the cryosphere file.",
+          "src": "https://enb.iisd.org/unea7-oecpr7-summary",
+          "src_label": "Earth Negotiations Bulletin, UNEA-7 summary, 1-12 December 2025",
+          "flag": "sponsor"
+        },
+        {
+          "country": "peru",
+          "name": "Peru",
+          "bloc": "GRULAC · Andean · cryosphere proponent",
+          "text": "Peru co-submitted the glaciers resolution with Tajikistan and stayed in bilateral consultations to rescue it. Peru's glaciers are its water storage, and the argument it makes is that the cryosphere is a water-supply question rather than a climate abstraction. Lima is also a consistent voice for the principle that environmental crime and water protection belong in the same framework.",
+          "src": "https://enb.iisd.org/unea7-oecpr7-summary",
+          "src_label": "Earth Negotiations Bulletin, UNEA-7 summary, 1-12 December 2025",
+          "flag": "sponsor"
+        },
+        {
+          "country": "indonesia",
+          "name": "Indonesia",
+          "bloc": "ASEAN · archipelagic · karst proponent",
+          "text": "Indonesia submitted the resolution on karst ecosystems for water, biodiversity, climate resilience and economic development, and withdrew it on 10 December 2025 when the committee could not reach consensus after delegations questioned its climate relevance. Jakarta's case is that karst aquifers are the water supply for millions and act as natural reservoirs. Indonesia is the delegation that can explain why a withdrawn text is still a position.",
+          "src": "https://enb.iisd.org/unea7-oecpr7-summary",
+          "src_label": "Earth Negotiations Bulletin, UNEA-7 summary, 1-12 December 2025",
+          "flag": "withdrew"
+        },
+        {
+          "country": "kenya",
+          "name": "Kenya",
+          "bloc": "African Group · host state · EAC",
+          "text": "Kenya hosted UNEA-7 in Nairobi and its environment secretary urged the assembly to spark sustainable solutions and strengthen resilience, while Kenya itself submitted the resolution on the environmental sustainability of AI systems, including water efficiency for AI infrastructure. That link matters here: data centres are becoming a water user, and Kenya is the state that put it on the agenda. Kenya is the delegation to cite on the water-energy-digital nexus.",
+          "src": "https://enb.iisd.org/unea7-oecpr7-summary",
+          "src_label": "Earth Negotiations Bulletin, UNEA-7 summary, 1-12 December 2025",
+          "flag": "sponsor"
+        }
+      ]
+    },
+    {
+      "id": "topic-3",
+      "n": "03",
+      "short": "Biodiversity",
+      "title": "Biodiversity and nature protection",
+      "desc": "UNEA-7's nature cluster ran through coral reefs, fires, sargassum, deep-sea ecosystems and the global biodiversity framework. Several texts were withdrawn rather than put to a vote, which is how a consensus body handles disagreement: the sponsor pulls the resolution and announces a scientific initiative instead. The pattern tells you where the real fault lines are, and who is willing to test them.",
+      "stances": [
+        {
+          "country": "fiji",
+          "name": "Fiji",
+          "bloc": "Pacific SIDS · coral reef proponent",
+          "text": "Fiji submitted the resolution on accelerating action for the climate resilience of coral reefs. The argument in the negotiating room was about scope: whether to name warm-water and tropical reefs, or all reefs including cold-water deep-sea ones. Fiji's interest is existential and specific to tropical reefs, and it speaks for the Pacific small island states on the same file.",
+          "src": "https://enb.iisd.org/unea7-oecpr7-summary",
+          "src_label": "Earth Negotiations Bulletin, UNEA-7 summary, 1-12 December 2025",
+          "flag": "sponsor"
+        },
+        {
+          "country": "vanuatu",
+          "name": "Vanuatu",
+          "bloc": "Pacific SIDS · deep-sea proponent",
+          "text": "Vanuatu submitted the resolution on active protection of deep-sea ecosystems and withdrew it on 10 December 2025 after delegations argued that deep-sea issues belong to UNCLOS and the International Seabed Authority rather than UNEP. It then announced a next-phase scientific initiative on deep-sea science including Indigenous knowledge. Vanuatu is the clearest case in the file of a state losing the mandate argument and continuing the campaign outside the institution.",
+          "src": "https://enb.iisd.org/unea7-oecpr7-summary",
+          "src_label": "Earth Negotiations Bulletin, UNEA-7 summary, 1-12 December 2025",
+          "flag": "withdrew"
+        },
+        {
+          "country": "india",
+          "name": "India",
+          "bloc": "Asia-Pacific · BRICS · fire management proponent",
+          "text": "India submitted the resolution on strengthening the global response to the management of fires, building on the FAO-hosted Global Fire Management Hub that UNEP co-chairs. India's interest is coordination rather than new institutions, and the debate turned on how specific the mandated coordination should be. It is a useful sponsor to study if you want a resolution that passes: modest, institutional, hard to oppose.",
+          "src": "https://enb.iisd.org/unea7-oecpr7-summary",
+          "src_label": "Earth Negotiations Bulletin, UNEA-7 summary, 1-12 December 2025",
+          "flag": "sponsor"
+        },
+        {
+          "country": "dominican-republic",
+          "name": "Dominican Republic",
+          "bloc": "GRULAC · Caribbean · Sargassum proponent",
+          "text": "The Dominican Republic proposed the resolution on the massive influx of sargassum seaweed blooms, arguing that they constitute a crisis in the Caribbean and West African Atlantic, while delegations not affected preferred to call them a challenge. That wording fight is the whole politics of the file: whether an impact becomes a named emergency. The Dominican Republic is the delegation that can force the committee to define its terms.",
+          "src": "https://enb.iisd.org/unea7-oecpr7-summary",
+          "src_label": "Earth Negotiations Bulletin, UNEA-7 summary, 1-12 December 2025",
+          "flag": "sponsor"
+        },
+        {
+          "country": "colombia",
+          "name": "Colombia",
+          "bloc": "GRULAC · speaks for the Latin American and Caribbean Group",
+          "text": "Colombia spoke for the Latin American and Caribbean Group at UNEA-7, arguing that resolutions must promote multilevel and multisectoral action that is inclusive and takes account of the plight of small island developing states. That is a group mandate rather than a national one, and it sets the test GRULAC will apply to any biodiversity text. Colombia also co-submitted the minerals resolution covered below.",
+          "src": "https://enb.iisd.org/unea7-oecpr7-summary",
+          "src_label": "Earth Negotiations Bulletin, UNEA-7 summary, 1-12 December 2025",
+          "flag": "joint"
+        }
+      ]
+    },
+    {
+      "id": "topic-4",
+      "n": "04",
+      "short": "Critical minerals",
+      "title": "Critical minerals and the environmental cost of the digital transition",
+      "desc": "UNEA-7 debated a resolution on advancing options for international instruments on the environmentally sound management of minerals and metals and guidance for mineral resources circularity, submitted by Colombia and Oman. The core question was the nature of the mechanism to be established, which is where the discussion stalled. The file is the environmental counterweight to the digital transition: the same minerals that build data centres and batteries are mined somewhere.",
+      "stances": [
+        {
+          "country": "colombia",
+          "name": "Colombia",
+          "bloc": "GRULAC · co-sponsor of the minerals text",
+          "text": "Colombia co-submitted the minerals and metals resolution with Oman, which proposed a mechanism to enhance international cooperation on environmentally sound management and circularity. Bogotá's interest is the governance gap: minerals are covered by trade rules and mining law but not by an environmental instrument. Colombia is the delegation to press on whether the mechanism is a forum, a standard-setter or a fund.",
+          "src": "https://enb.iisd.org/unea7-oecpr7-summary",
+          "src_label": "Earth Negotiations Bulletin, UNEA-7 summary, 1-12 December 2025",
+          "flag": "sponsor"
+        },
+        {
+          "country": "oman",
+          "name": "Oman",
+          "bloc": "Arab Group · Gulf · co-sponsor of the minerals text",
+          "text": "Oman co-submitted the minerals resolution with Colombia. As a Gulf state diversifying into mining and processing, Oman's position is that environmental standards for minerals should be built into the value chain rather than imposed at the border. That makes it an unusual partner for a Latin American co-sponsor, and a useful one if the committee needs a text that both producer and importer blocs can accept.",
+          "src": "https://enb.iisd.org/unea7-oecpr7-summary",
+          "src_label": "Earth Negotiations Bulletin, UNEA-7 summary, 1-12 December 2025",
+          "flag": "sponsor"
+        }
+      ]
+    }
+  ],
+  "countries": [
+    [
+      "chile",
+      "Chile"
+    ],
+    [
+      "colombia",
+      "Colombia"
+    ],
+    [
+      "dominican-republic",
+      "Dominican Republic"
+    ],
+    [
+      "fiji",
+      "Fiji"
+    ],
+    [
+      "ghana",
+      "Ghana"
+    ],
+    [
+      "india",
+      "India"
+    ],
+    [
+      "indonesia",
+      "Indonesia"
+    ],
+    [
+      "kenya",
+      "Kenya"
+    ],
+    [
+      "norway",
+      "Norway"
+    ],
+    [
+      "oman",
+      "Oman"
+    ],
+    [
+      "peru",
+      "Peru"
+    ],
+    [
+      "rwanda",
+      "Rwanda"
+    ],
+    [
+      "tajikistan",
+      "Tajikistan"
+    ],
+    [
+      "vanuatu",
+      "Vanuatu"
+    ]
+  ],
+  "legend": [
+    [
+      "sponsor",
+      "submitted or co-submitted the text named"
+    ],
+    [
+      "coalition",
+      "member of the High Ambition Coalition"
+    ],
+    [
+      "withdrew",
+      "withdrew the text when consensus failed"
+    ],
+    [
+      "chair",
+      "holds an office in the process named"
+    ],
+    [
+      "joint",
+      "delivered in a group statement"
+    ],
+    [
+      "thin",
+      "public record is thin; read with care"
+    ]
+  ],
+  "method": [
+    "Each entry rests on a dated record: the Earth Negotiations Bulletin's summary of UNEA-7 and the negotiating session, the High Ambition Coalition's published membership and commitments, or a named official's statement reported from the floor.",
+    "The four topics are the Academy's 2026-27 UNEP topics, unchanged: the plastics treaty, water scarcity and desalination, biodiversity, and critical minerals with the environmental cost of the digital transition.",
+    "Sponsorship is treated as a position, because in a consensus body it is often the only one on the record. Where a state submitted a text and then withdrew it, the entry says so and says why: that is more informative than a statement.",
+    "The plastics topic has no 2026 negotiating text to quote, because the committee met only to elect a chair and the substantive round moved to March 2027. Those entries therefore rest on coalition membership, which is the documented position. Where a state has no clear public position, it is left out."
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "slug": "au",
+  "file": "au-stances.html",
+  "committee": "committee-au.html",
+  "committee_label": "AU",
+  "title": "African Union country positions - MOON MUN Morocco",
+  "meta": "Where member states stand on the four 2026-27 African Union topics: unconstitutional change, AU-led peace operations, the AES-ECOWAS split and water, with one source per entry.",
+  "eyebrow": "AFRICAN UNION - COUNTRY BY COUNTRY",
+  "h1": "Where the Union <span>holds.</span>",
+  "lede": "The four 2026-27 African Union topics, member state by member state, with each stance in two or three sentences you can speak and one source you can open. Filter by topic, then by delegation.",
+  "facts": [
+    [
+      "Delegations",
+      "14 covered, of 55 member states"
+    ],
+    [
+      "Entries",
+      "17 (14 delegations across 4 topics)"
+    ],
+    [
+      "Sources",
+      "Assembly decisions, PSC and Council records, national statements"
+    ],
+    [
+      "Summit",
+      "39th Ordinary Session, 14-15 February 2026"
+    ]
+  ],
+  "topics_word": "four",
+  "roster": "Roster: 55 member states, decisions by consensus, and a Peace and Security Council of 15 that meets monthly. The 39th Assembly in Addis Ababa made 2026 the year of water and sanitation, reaffirmed zero tolerance for unconstitutional change, and took note of the PSC's report on a continent where the Sahel bloc has left ECOWAS but not the Union. This page follows the states that hold a position on each file.",
+  "topics": [
+    {
+      "id": "topic-1",
+      "n": "01",
+      "short": "Coups and backsliding",
+      "title": "Coups, unconstitutional change of government and democratic backsliding",
+      "desc": "The Assembly closed its 39th session on 15 February 2026 with the Commission Chairperson, Mahmoud Ali Youssouf, repeating that the Union will have no tolerance for unconstitutional changes of government, while the generals of Guinea and Gabon sat in the hall and transitions ran in Guinea-Bissau and Madagascar under special envoys. The gap between the doctrine and the seating plan is the topic: suspension is automatic, but re-engagement is negotiated.",
+      "stances": [
+        {
+          "country": "burundi",
+          "name": "Burundi",
+          "bloc": "East Africa · AU Chairperson 2026",
+          "text": "President Évariste Ndayishimiye took the Union's chairmanship for 2026 and had already been its special envoy for the Sahel since July 2025. His stated aim is to create solidarities between the region's states to fight jihadist groups together, and to approach the leaders of the Sahel states to seek a rapid return to constitutional order. Burundi holds the middle position between suspension and re-engagement, and the chair has to make it work.",
+          "src": "https://www.rfi.fr/fr/afrique/20260215-fin-du-sommet-de-l-union-africaine-aucune-tol%C3%A9rance-pour-les-changements-de-pouvoir-anticonstitutionnels",
+          "src_label": "RFI, 15 February 2026"
+        },
+        {
+          "country": "guinea",
+          "name": "Guinea",
+          "bloc": "West Africa · ECOWAS · suspended after a coup",
+          "text": "Guinea's General Mamadi Doumbouya attended the 39th Assembly in person, which is the position as much as any statement: a suspended state inside the room, negotiating the terms of its return. Guinea is one of the transitions the Union is managing rather than confronting. For a delegate, Guinea shows how suspension works in practice, with the state present, seated and unsanctioned in the hall.",
+          "src": "https://www.rfi.fr/fr/afrique/20260215-fin-du-sommet-de-l-union-africaine-aucune-tol%C3%A9rance-pour-les-changements-de-pouvoir-anticonstitutionnels",
+          "src_label": "RFI, 15 February 2026",
+          "flag": "suspended"
+        },
+        {
+          "country": "gabon",
+          "name": "Gabon",
+          "bloc": "Central Africa · ECCAS · suspended after a coup",
+          "text": "Gabon's General Brice Clotaire Oligui Nguema also attended the Assembly, alongside Guinea's leader, while the Union repeated its zero-tolerance line. Gabon is the second test of the doctrine: a coup that was widely welcomed at home, a suspension that has not been lifted, and a seat in the room. If you are arguing about what suspension is for, Gabon is the harder case.",
+          "src": "https://www.rfi.fr/fr/afrique/20260215-fin-du-sommet-de-l-union-africaine-aucune-tol%C3%A9rance-pour-les-changements-de-pouvoir-anticonstitutionnels",
+          "src_label": "RFI, 15 February 2026",
+          "flag": "suspended"
+        },
+        {
+          "country": "mali",
+          "name": "Mali",
+          "bloc": "Sahel · AES · suspended after a coup",
+          "text": "Mali is one of the three Sahel states the Union is keeping in dialogue without readmitting to the institutions it left. The Commission's argument is that the proliferation of terrorist groups in the Sahel is the biggest problem the continent faces, and that isolating the juntas makes it worse. Mali's position is that it is fighting that war and that the Union's suspension is a political posture rather than a security policy.",
+          "src": "https://www.rfi.fr/fr/afrique/20260215-fin-du-sommet-de-l-union-africaine-aucune-tol%C3%A9rance-pour-les-changements-de-pouvoir-anticonstitutionnels",
+          "src_label": "RFI, 15 February 2026",
+          "flag": "suspended"
+        },
+        {
+          "country": "niger",
+          "name": "Niger",
+          "bloc": "Sahel · AES · suspended after a coup",
+          "text": "Niger sits in the same category: suspended from the Union's decision-making, kept in dialogue, and courted for a security platform announced at the summit. Niamey's interest is recognition without conditions, and it has already left ECOWAS rather than accept conditions there. Niger is the delegation most likely to test whether the Union's zero-tolerance rule has an exit clause.",
+          "src": "https://www.rfi.fr/fr/afrique/20260215-fin-du-sommet-de-l-union-africaine-aucune-tol%C3%A9rance-pour-les-changements-de-pouvoir-anticonstitutionnels",
+          "src_label": "RFI, 15 February 2026",
+          "flag": "suspended"
+        },
+        {
+          "country": "burkina-faso",
+          "name": "Burkina Faso",
+          "bloc": "Sahel · AES · suspended after a coup",
+          "text": "Burkina Faso is the third AES state in the Union's dialogue-without-recognition arrangement, and its foreign minister has spoken of remaining in a spirit of openness while protecting the interests of the region's people. The Union announced a common security platform of eighteen countries to be set up in the following weeks, which is the practical form that re-engagement is taking. Burkina is where the doctrine meets the jihadist insurgency most directly.",
+          "src": "https://apanews.net/aes-ecowas-end-2026-with-talks-reopened-but-separation-intact/",
+          "src_label": "APAnews, 16 December 2026",
+          "flag": "suspended"
+        }
+      ]
+    },
+    {
+      "id": "topic-2",
+      "n": "02",
+      "short": "Peace operations and funding",
+      "title": "AU-led peace operations and who pays for them",
+      "desc": "Resolution 2719 of December 2023 allows UN assessed contributions to fund AU-led peace operations case by case. Three years on it has never been applied: the one case that reached the Council, AUSSOM in Somalia, was blocked. On 23 December 2026 the Council renewed AUSSOM's authorisation to the end of 2027 by resolution 2847, unanimously, while African members and Russia accused the penholder, the United Kingdom, of failing to answer the financing question.",
+      "stances": [
+        {
+          "country": "somalia",
+          "name": "Somalia",
+          "bloc": "Host state · A3 · Council member 2025-26",
+          "text": "Somalia is the host of AUSSOM and the state whose security transition the whole financing argument is about. The Council renewed the mission to the end of 2027 while the debate over Mogadishu's political commitments stayed unresolved, which leaves Somalia with continued support and continued conditionality. As one of the A3, Somalia is arguing for predictable money rather than another annual scramble.",
+          "src": "https://www.theeastafrican.co.ke/tea/news/east-africa/aussom-gets-another-year-but-who-will-foot-the-bill-11260600",
+          "src_label": "The EastAfrican, 27 December 2026"
+        },
+        {
+          "country": "algeria",
+          "name": "Algeria",
+          "bloc": "North Africa · A3 · Council member 2025-26",
+          "text": "Algeria is one of the A3 on the Security Council and part of the bloc that accused the UK penholder of failing to address predictable financing for AUSSOM. The A3 also asked the AU Commission to explore activating resolution 2719 for the Central African Republic as MINUSCA draws down. Algeria's position is that 2719 exists and should be used, not studied for a fourth year.",
+          "src": "https://www.securitycouncilreport.org/monthly-forecast/2026-12/resolution-2719-three-years-on-where-to-from-here.php",
+          "src_label": "Security Council Report, December 2026",
+          "flag": "joint"
+        },
+        {
+          "country": "sierra-leone",
+          "name": "Sierra Leone",
+          "bloc": "West Africa · A3 · Council member 2025-26",
+          "text": "Sierra Leone completes the A3 with Algeria and Somalia, and joined the demand that the Council answer the financing question rather than roll the mission over. Freetown also hosted the ECOWAS chiefs of staff in February 2026 to decide the region's contribution to a standby force for counter-terrorism. Sierra Leone links the Council argument to a regional military plan that needs money.",
+          "src": "https://www.theeastafrican.co.ke/tea/news/east-africa/aussom-gets-another-year-but-who-will-foot-the-bill-11260600",
+          "src_label": "The EastAfrican, 27 December 2026",
+          "flag": "joint"
+        },
+        {
+          "country": "drc",
+          "name": "Democratic Republic of the Congo",
+          "bloc": "Central Africa · SADC · Council member 2026-27",
+          "text": "At the Council's debate on the UN-AU partnership in October 2026, the DRC argued that the link between natural resources and conflict must be built into the prevention architecture and into peace settlement mechanisms. That is the host-state view from the east of the country, where armed groups finance themselves from minerals. Kinshasa wants peace operations mandated to address financing of armed groups, not only to patrol.",
+          "src": "https://press.un.org/en/2026/sc16469.doc.htm",
+          "src_label": "UN Meetings Coverage, SC/16469, 6 October 2026"
+        }
+      ]
+    },
+    {
+      "id": "topic-3",
+      "n": "03",
+      "short": "AES and ECOWAS",
+      "title": "The AES-ECOWAS split and continental integration",
+      "desc": "Mali, Burkina Faso and Niger left ECOWAS and formed the Confederation of Sahel States. In 2026 the two sides reopened talks without reversing the separation: a first meeting in Lomé on 17 April on Togo's initiative, a second in Ouagadougou on 25 May, and by December a negotiation over trade rules and the free movement of people. The Union's problem is that its own members are on both sides of the table.",
+      "stances": [
+        {
+          "country": "togo",
+          "name": "Togo",
+          "bloc": "West Africa · ECOWAS · facilitator",
+          "text": "Togo convened the first meeting between the AES foreign ministers and ECOWAS in Lomé on 17 April 2026, on the margins of consultations on the Togo-Sahel 2026-2028 strategy, and reaffirmed its wish to facilitate rapprochement between the Sahel states and their regional partners. Lomé is the bridge in this file. If a draft needs a mediator both sides will accept, Togo is the delegation.",
+          "src": "https://apanews.net/aes-ecowas-end-2026-with-talks-reopened-but-separation-intact/",
+          "src_label": "APAnews, 16 December 2026"
+        },
+        {
+          "country": "burkina-faso",
+          "name": "Burkina Faso",
+          "bloc": "Sahel · AES",
+          "text": "Burkina Faso's foreign minister said at Lomé that the AES remained in a spirit of openness and stressed the need to protect the interests of the region's people, while the confederation kept its separation from ECOWAS intact. In May, President Ibrahim Traoré received ECOWAS's chief negotiator in Ouagadougou. Burkina is willing to talk about trade and security and unwilling to rejoin.",
+          "src": "https://apanews.net/aes-ecowas-end-2026-with-talks-reopened-but-separation-intact/",
+          "src_label": "APAnews, 16 December 2026"
+        },
+        {
+          "country": "niger",
+          "name": "Niger",
+          "bloc": "Sahel · AES",
+          "text": "Niger's foreign minister, Bakary Yaou Sangaré, sat in the Lomé meeting that opened the consultation framework, and Niger is part of the framework the three AES states adopted for negotiations with ECOWAS. Niamey's position is that the separation is settled and only the terms of cooperation are open. That is the hardest position in the room for ECOWAS members to accept.",
+          "src": "https://apanews.net/aes-ecowas-end-2026-with-talks-reopened-but-separation-intact/",
+          "src_label": "APAnews, 16 December 2026"
+        },
+        {
+          "country": "mali",
+          "name": "Mali",
+          "bloc": "Sahel · AES",
+          "text": "Mali's foreign minister, Abdoulaye Diop, was in the Lomé delegation, and Mali is part of the joint framework for talks with ECOWAS agreed in 2026. Bamako's interest in the negotiation is logistics corridors and security cooperation without political conditions. Mali will sign a trade and movement agreement and will not accept a road back into ECOWAS institutions.",
+          "src": "https://apanews.net/aes-ecowas-end-2026-with-talks-reopened-but-separation-intact/",
+          "src_label": "APAnews, 16 December 2026"
+        },
+        {
+          "country": "benin",
+          "name": "Benin",
+          "bloc": "West Africa · ECOWAS",
+          "text": "Benin's President Romuald Wadagni, sworn in in May 2026, called for stronger regional cooperation in the face of security threats, and welcomed delegations from Mali, Burkina Faso and Niger at his inauguration as a signal of openness. Cotonou is exposed to the same jihadist pressure as the Sahel and cannot afford a closed border. Benin is the ECOWAS state most likely to argue for practical cooperation over institutional purity.",
+          "src": "https://apanews.net/aes-ecowas-end-2026-with-talks-reopened-but-separation-intact/",
+          "src_label": "APAnews, 16 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "topic-4",
+      "n": "04",
+      "short": "Water and food",
+      "title": "Water scarcity and food security in Africa",
+      "desc": "The Union made 2026 the year of water and sanitation and launched the Africa Water Vision 2063 and Policy at the summit on 15 February 2026, with eight pillars running from universal access to cooperative basin management. The Vision is meant to become Africa's common position for the UN 2026 Water Conference. The fight underneath it is transboundary: the Nile, the Niger, the Senegal and the Orange all cross member states that do not agree on the rules.",
+      "stances": [
+        {
+          "country": "egypt",
+          "name": "Egypt",
+          "bloc": "North Africa · Nile downstream state",
+          "text": "Egypt's foreign minister praised the Africa Vision 2063 for including principles on the management and use of transboundary water resources that Egypt has long advocated, and argued that adoption by the summit makes them binding African principles that no single African country can unilaterally disregard. He has also said water is a fundamental human right, not a commodity, and that the continent needs about 30 billion dollars a year for water security. Every sentence is aimed at the Grand Ethiopian Renaissance Dam.",
+          "src": "https://www.egypttoday.com/Article/1/145081/Egypt-welcomes-adoption-of-%E2%80%98African-Water-Agenda-2063%E2%80%99-FM-says",
+          "src_label": "EgyptToday, 16 February 2026"
+        },
+        {
+          "country": "morocco",
+          "name": "Morocco",
+          "bloc": "North Africa · water-stressed · desalination programme",
+          "text": "Morocco's government programme, presented in October 2026, sets out around 400 water infrastructure projects, six new desalination plants and a target of 1.8 billion cubic metres of desalinated water by 2031, plus inter-basin transfers and strict limits on groundwater extraction. Rabat's argument is that supply-side engineering plus demand control is what resilience looks like in a drought cycle. It is the most concrete national programme on the table for this topic.",
+          "src": "https://en.le360.ma/economy/desalination-plants-dams-and-water-transfers-what-moroccos-new-govt-program-proposes_VL7WAMW5CJF5HPMAIR44UQYMWM/",
+          "src_label": "Le360, 21 October 2026"
+        }
+      ]
+    }
+  ],
+  "countries": [
+    [
+      "algeria",
+      "Algeria"
+    ],
+    [
+      "benin",
+      "Benin"
+    ],
+    [
+      "burkina-faso",
+      "Burkina Faso"
+    ],
+    [
+      "burundi",
+      "Burundi"
+    ],
+    [
+      "drc",
+      "Democratic Republic of the Congo"
+    ],
+    [
+      "egypt",
+      "Egypt"
+    ],
+    [
+      "gabon",
+      "Gabon"
+    ],
+    [
+      "guinea",
+      "Guinea"
+    ],
+    [
+      "mali",
+      "Mali"
+    ],
+    [
+      "morocco",
+      "Morocco"
+    ],
+    [
+      "niger",
+      "Niger"
+    ],
+    [
+      "sierra-leone",
+      "Sierra Leone"
+    ],
+    [
+      "somalia",
+      "Somalia"
+    ],
+    [
+      "togo",
+      "Togo"
+    ]
+  ],
+  "legend": [
+    [
+      "suspended",
+      "suspended from the Union after unconstitutional change"
+    ],
+    [
+      "joint",
+      "delivered or acted in a joint or bloc position"
+    ],
+    [
+      "thin",
+      "public record is thin; read with care"
+    ]
+  ],
+  "method": [
+    "Each entry rests on a dated record: an Assembly outcome, a Peace and Security Council or Security Council meeting record, a national statement, or a government programme reported by the press. Where a state's position is visible only through its presence or its vote, the entry says so.",
+    "The four topics are the Academy's 2026-27 AU topics, unchanged: unconstitutional change of government, AU-led peace operations and their financing, the AES-ECOWAS split, and water scarcity with food security.",
+    "This page is shorter than the others for a structural reason: the Union decides by consensus, so most member states never record a national position on a file. The delegations here are the ones whose position is documented, not a representative sample of 55. Where a state has no clear public position, it is left out rather than guessed.",
+    "Two entries in the water topic rest on national programmes rather than summit statements, because the summit produced one continental text and few national ones. The source lines distinguish them."
+  ]
+}
