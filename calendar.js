@@ -21,6 +21,11 @@
   var range = function (e) { return fmt(e.start) + ' – ' + fmt(e.end); };
   var place = function (e) { return e.city + ' \u00b7 ' + (e.venue || 'venue to be confirmed'); };
   var daysUntil = function (s) { return Math.round((parse(s) - parse(todayIso)) / 86400000); };
+  /* A calendar row opens its conference profile by id; a built-in sample event
+     has no database row, so it opens by name instead. */
+  var profileUrl = function (e) {
+    return /^[0-9a-f]{8}-[0-9a-f]{4}-/i.test(e.id) ? 'conference.html?id=' + encodeURIComponent(e.id) : 'conference.html?name=' + encodeURIComponent(e.name);
+  };
   var colorOf = function (id) { var h = 0; for (var i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) >>> 0; return 'ev-c' + (h % 6 + 1); };
 
   var view = { y: now.getFullYear(), m: now.getMonth() }, selected = null;
@@ -78,6 +83,7 @@
       (e.note ? '<p class="detail-note">' + esc(e.note) + '</p>' : '') + '<p class="detail-note">' + days + (days === 1 ? ' day' : ' days') + ' in total.</p>' +
       '<p class="detail-note muted">' + (e.venue ? '' : 'The venue is not confirmed yet. ') + 'Schedule, fees and registration: check the organizers\u2019 official channels.</p>' +
       (/^https?:\/\//.test(e.website || '') ? '<p><a class="text-link" href="' + esc(e.website) + '" target="_blank" rel="noopener noreferrer">Official website \u2197</a></p>' : '') +
+      '<p><a class="text-link" href="' + profileUrl(e) + '">Conference profile \u2192</a></p>' +
       '<button type="button" class="button button-ghost button-small" id="icsBtn">Add to my calendar (.ics)</button>';
     document.getElementById('icsBtn').addEventListener('click', function () { downloadIcs(e); });
   }

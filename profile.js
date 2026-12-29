@@ -7,6 +7,20 @@
   var LEVELS = [['', 'Not set'], ['new', 'New to MUN'], ['beginner', 'Beginner (1–3 conferences)'], ['intermediate', 'Intermediate (4–9 conferences)'], ['advanced', 'Advanced (10+ conferences)']];
   var levelName = function (k) { var f = LEVELS.filter(function (l) { return l[0] === k; })[0]; return f && k ? f[1] : ''; };
   var me = null, user = null, own = false, editing = false, draft = null, remote = false;
+  var CONF_NAMES = [];
+  /* Suggest conference names that already exist, so one conference does not end
+     up spelled three ways across the profiles that link to it. */
+  async function loadConferenceNames() {
+    try {
+      var db = await A.db(); if (!db) return;
+      var out = await Promise.all([db.from('conferences').select('name').limit(500), db.from('experiences').select('conference').limit(1000)]);
+      var seen = {};
+      (out[0].data || []).forEach(function (r) { if (r.name) seen[r.name] = 1; });
+      (out[1].data || []).forEach(function (r) { if (r.conference) seen[r.conference] = 1; });
+      CONF_NAMES = Object.keys(seen).sort(function (a, b) { return a.localeCompare(b); });
+      if (editing) render();
+    } catch (e) { /* suggestions are optional */ }
+  }
 
   function memberSince(t) { return new Date(t).toLocaleDateString(undefined, { month: 'long', year: 'numeric' }); }
   function stats(p) {
@@ -19,7 +33,7 @@
   function viewHtml() {
     var p = user.profile, ex = (p.experiences || []).slice().sort(function (a, b) { return (Number(b.year) || 0) - (Number(a.year) || 0); });
     var list = ex.map(function (x) {
-      return '<li><div class="exp-year">' + esc(x.year || '—') + '</div><div class="exp-main"><strong>' + esc(x.conf || 'Conference') + '</strong><span>' + esc(x.role || '') + (x.committee ? ' · ' + esc(x.committee) : '') + '</span>' + (x.award ? '<em class="award">★ ' + esc(x.award) + '</em>' : '') + '</div></li>';
+      return '<li><div class="exp-year">' + esc(x.year || '—') + '</div><div class="exp-main"><strong>' + (x.conf ? '<a href="conference.html?name=' + encodeURIComponent(x.conf) + '">' + esc(x.conf) + '</a>' : 'Conference') + '</strong><span>' + esc(x.role || '') + (x.committee ? ' · ' + esc(x.committee) : '') + '</span>' + (x.award ? '<em class="award">★ ' + esc(x.award) + '</em>' : '') + '</div></li>';
     }).join('') || '<li class="empty">' + (own ? 'No MUN experience added yet. Click “Edit profile” to add your conferences.' : 'No MUN experience added yet.') + '</li>';
     var dataNote = remote ? 'Your profile is public: anyone who visits MOON can see your username, photo, bio and experience.' : 'Demo mode: your account lives in this browser only, so it will not appear on other devices. Export a backup to move it.';
     return '<div class="c-card prof-hero">' + A.avatar(user, 120) + '<div class="prof-main"><div class="prof-top"><h2>@' + esc(user.username) + '</h2>' + (levelName(p.level) ? '<span class="mode-badge">' + esc(levelName(p.level)) + '</span>' : '') + '</div>' +
@@ -32,7 +46,7 @@
 
   function expRow(x) {
     var roles = '<option value="">Role…</option>' + ROLES.map(function (r) { return '<option' + (x.role === r ? ' selected' : '') + '>' + r + '</option>'; }).join('');
-    return '<div class="exp-edit" data-id="' + esc(x.id) + '"><input data-k="conf" placeholder="Conference (e.g. LMUN)" value="' + esc(x.conf) + '" maxlength="80"><select data-k="role">' + roles + '</select><input data-k="committee" placeholder="Committee (e.g. UNHRC)" value="' + esc(x.committee) + '" maxlength="80"><input data-k="year" type="number" min="2000" max="2100" placeholder="Year" value="' + esc(x.year) + '"><input data-k="award" placeholder="Award (optional)" value="' + esc(x.award) + '" maxlength="80"><button type="button" class="x-btn" data-rm="' + esc(x.id) + '" aria-label="Remove experience">×</button></div>';
+    return '<div class="exp-edit" data-id="' + esc(x.id) + '"><input data-k="conf" list="confList" placeholder="Conference (e.g. LMUN)" value="' + esc(x.conf) + '" maxlength="80"><select data-k="role">' + roles + '</select><input data-k="committee" placeholder="Committee (e.g. UNHRC)" value="' + esc(x.committee) + '" maxlength="80"><input data-k="year" type="number" min="2000" max="2100" placeholder="Year" value="' + esc(x.year) + '"><input data-k="award" placeholder="Award (optional)" value="' + esc(x.award) + '" maxlength="80"><button type="button" class="x-btn" data-rm="' + esc(x.id) + '" aria-label="Remove experience">×</button></div>';
   }
   function editHtml() {
     var lv = LEVELS.map(function (l) { return '<option value="' + l[0] + '"' + (draft.level === l[0] ? ' selected' : '') + '>' + l[1] + '</option>'; }).join('');
@@ -42,6 +56,7 @@
       '<label class="c-field">Bio <span class="counter" id="bioCount">' + draft.bio.length + '/300</span><textarea id="pBio" rows="4" maxlength="300" placeholder="Tell the community about yourself: your school, your interests, what you want to learn.">' + esc(draft.bio) + '</textarea></label>' +
       '<label class="c-field">Experience level<select id="pLevel">' + lv + '</select></label>' +
       '<div class="eyebrow exp-eyebrow">MUN EXPERIENCE</div><div id="expEdit">' + draft.experiences.map(expRow).join('') + '</div>' +
+      '<datalist id="confList">' + CONF_NAMES.map(function (n) { return '<option value="' + esc(n) + '"></option>'; }).join('') + '</datalist>' +
       '<button type="button" class="button button-ghost button-small" id="pAddExp">+ Add a conference</button>' +
       '<p class="form-msg" id="pMsg" role="alert" aria-live="polite"></p>' +
       '<div class="btn-row"><button type="button" class="button button-primary" id="pSave">Save profile</button><button type="button" class="button button-ghost" id="pCancel">Cancel</button></div></div>';
@@ -140,7 +155,7 @@
     $('profileRoot').innerHTML = '<div class="c-card"><p class="empty">Loading…</p></div>';
     await A.ready; remote = A.mode() === 'remote';
     if (A.mode() === 'offline') { $('profileRoot').innerHTML = '<div class="c-card"><p class="form-msg">Cannot reach the account service. Check your connection and refresh the page.</p></div>'; return; }
-    var viewName = params.get('u'); me = await A.current(true);
+    var viewName = params.get('u'); me = await A.current(true); loadConferenceNames();
     if (!viewName && !me) { location.replace('login.html'); return; }
     user = viewName ? await A.get(viewName) : me;
     if (viewName && !user) { $('profileRoot').innerHTML = '<div class="c-card"><p class="empty">No profile named “' + esc(viewName) + '” exists.</p></div>'; return; }

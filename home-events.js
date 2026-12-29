@@ -20,8 +20,8 @@
     grid.innerHTML = r.data.map(function (c, i) {
       var days = Math.round((p(c.start_date) - p(today)) / 86400000), tag = c.start_date <= today ? 'HAPPENING NOW' : (days <= 7 ? 'THIS WEEK' : 'SAVE THE DATE');
       return '<article class="conference-card" data-search="' + esc((c.name + ' ' + c.city + ' ' + (c.venue || '')).toLowerCase()) + '"><div class="card-top"><span class="card-tag">' + tag + '</span><span class="card-year">' + esc(label(c)) + '</span></div>' +
-        '<div class="conference-symbol ' + SYM[i % 3] + '">' + esc(c.name.charAt(0).toUpperCase()) + '</div><h3>' + esc(c.name) + '</h3><p class="card-location">\u2316 ' + esc(c.city) + ' \u00b7 ' + esc(c.venue || 'venue to be confirmed') + '</p>' +
-        '<p class="card-desc">' + esc(c.description || 'Details to be announced by the organizers.') + '</p><div class="card-bottom"><span class="status ' + (c.start_date <= today ? 'status-open' : 'status-soon') + '">On the calendar</span><a class="card-arrow" href="calendar.html" aria-label="Open calendar">\u2197</a></div></article>';
+        '<div class="conference-symbol ' + SYM[i % 3] + '">' + esc(c.name.charAt(0).toUpperCase()) + '</div><h3>' + '<a href="conference.html?id=' + encodeURIComponent(c.id) + '">' + esc(c.name) + '</a></h3><p class="card-location">\u2316 ' + esc(c.city) + ' \u00b7 ' + esc(c.venue || 'venue to be confirmed') + '</p>' +
+        '<p class="card-desc">' + esc(c.description || 'Details to be announced by the organizers.') + '</p><div class="card-bottom"><span class="status ' + (c.start_date <= today ? 'status-open' : 'status-soon') + '">On the calendar</span><a class="card-arrow" href="conference.html?id=' + encodeURIComponent(c.id) + '" aria-label="Open the conference profile">\u2197</a></div></article>';
     }).join('');
   })();
 })();

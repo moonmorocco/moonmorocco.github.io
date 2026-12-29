@@ -33,12 +33,28 @@ Official guide: https://docs.github.com/en/pages/quickstart
 ## Pages
 - `index.html` — home
 - `calendar.html` + `calendar.js` — MUN calendar (edit the `EVENTS` list at the top of `calendar.js` to add conferences)
+- `people.html` + `people.js` — member directory: search and filter delegates, chairs and dais members
+- `conference.html` + `conference.js` — one profile per conference, with its dates, committees and everyone who listed it
 - `academy.html` — committee hub, with one page per committee: `committee-unsc.html`, `committee-mps.html` (Moroccan Parliament Simulation, in Arabic; English version: `committee-mps-en.html`), `committee-unga.html`, `committee-unhrc.html`, `committee-who.html`, `committee-unwomen.html`, `committee-au.html`, `committee-eu.html`, `committee-unesco.html`, `committee-unep.html`
 - `toolkit.html` + `toolkit.js` + `toolkit-data.js` — MUN command console (setup, roll call, speakers list and delegate timer with yielding, motions, voting, session log) plus a motion guide and position paper planner
 - `resources.html` — curated research links
 - `opportunities.html` — opportunities and a submission link
 
 Upload all files to the repository root, keeping them in the same folder.
+
+## Navigation
+The menu is not in the page files. `nav.js` writes the side menu on every page: a fixed column on the left on desktop, a drawer opened by the header button on phones. Each page only keeps its own header (brand, theme, account) and loads `<script src="nav.js"></script>`. To add a page or rename a link, edit the `GROUPS` list in `nav.js` once; the active link is worked out from the file name, so committee pages highlight Academy, `article.html` highlights Articles, and so on. `styles.css` holds the menu styles under "Side navigation".
+
+## People and conference profiles
+Both pages read the account tables, so nothing extra needs to be set up:
+
+- `profiles` — one row per member: `id`, `username`, `bio`, `level`, `avatar_url`, `created_at`.
+- `experiences` — one row per member per conference: `user_id`, `conference`, `role`, `committee`, `year`, `award`.
+- `conferences` — the calendar record: `id`, `name`, `start_date`, `end_date`, `city`, `venue`, `website`, `description`, `status`, `submitted_by`.
+
+`people.html` searches `profiles` with its `experiences` joined, then filters in the browser by text, role, conference, committee and year. Roles are grouped from the free-text role field (Delegate, Chair / Co-chair, Secretariat, Press, Organizer, Crisis, Observer), so a new role label still lands in the nearest group.
+
+`conference.html` joins `conferences` to `experiences` **by conference name**, because the name a member types on their profile is free text: names are compared ignoring case, spaces and punctuation. A conference on the calendar with nobody listed still gets a profile, and so does a name that only appears in members' experiences. If you ever want a hard link, add a `conference_id` column to `experiences` and match on that instead.
 
 ## Themes
 `theme.js` adds the theme picker (dark, light and seasonal themes). The choice is saved in the visitor's browser. `styles.css` already contains every theme, so just upload all files together.
