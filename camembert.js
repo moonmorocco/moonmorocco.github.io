@@ -42,8 +42,6 @@
       "Do you see the hole in the mun community?",
       "i'm coming for the MUN community",
       "The 600dh delegate fees?",
-      "The fee calculator is a weapon we have",
-      "It's our first weapon",
       "outperform gavelling",
       "How good is your computer",
       "So moon can work offline?",
@@ -81,7 +79,7 @@
        address; anything unmatched takes the next few lines from the list. */
     pageLines: {
       'index': ["i'm known as Camembert", "wait you can code?", "classyyyyyyy", "Hey :(", "Nvm don't pay attention to what i sent"],
-      'calendar': ["The 600dh delegate fees?", "The fee calculator is a weapon we have", "It's our first weapon", "Taking a tad bit long"],
+      'calendar': ["The 600dh delegate fees?", "Taking a tad bit long", "Okay nvm"],
       'toolkit': ["i want this to be built with love and intention", "So moon can work offline?", "Works?", "Done?", "You can talk"],
       'boite-a-outils': ["How good is your computer", "Don't answer yet", "Send me the link again", "Did you update the repo yet?"],
       'articles': ["my english is good isn't it :(", "it's intimate don't you think?", "lowkey, what's the derivative of x*ln(x)", "How cute :)"],
