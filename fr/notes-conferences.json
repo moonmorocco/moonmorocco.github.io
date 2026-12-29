@@ -1,0 +1,89 @@
+{
+  "checked": "2026-12-29",
+  "about": "Notes de vérification en français pour le calendrier. Les faits (dates, lieu, frais, état des inscriptions) viennent de conferences-2026-27.json, la même source que la page anglaise. Ce fichier ne traduit que la prose : les notes de l'organisateur et les libellés des sources. Si une conférence manque ici, la page française affiche ses faits et renvoie à la page anglaise pour la prose.",
+  "conferences": {
+    "lmun": {
+      "audience": "Non confirmé",
+      "dates_note": "Édition tenue du 11 au 13 décembre 2026. Rapportée par un délégué présent sur place ; aucune page n'a été publiée pour cette édition.",
+      "note": "Terminé. LMUN s'est tenu du 11 au 13 décembre 2026 à l'université Euromed de Fès. L'organisateur n'est pas confirmé : MUN Fez Global et Legacy Diplomats Club sont les organisateurs récurrents à Fès, mais aucun des deux n'est vérifié pour cette édition. Aucun frais, aucun nombre de délégués et aucune liste de comités n'ont été publiés.",
+      "source_labels": ["Témoignage d'un délégué sur LinkedIn, 13 décembre 2026"]
+    },
+    "lfiamun": {
+      "audience": "Délégations de lycée. Une conférence scolaire, pas une conférence ouverte.",
+      "organizer": "Club LFIA MUN, le club MUN de l'établissement",
+      "dates_note": "D'après l'annonce mymun. L'établissement ne publie aucune page propre à la conférence.",
+      "note": "La conférence du lycée d'Agadir, environ 300 délégués. Les candidatures ont fermé le 15 décembre 2026 : cette édition n'est plus ouverte à personne. Aucun frais n'est publié par l'organisateur.",
+      "fee_note": "Un agrégateur la dit gratuite. L'organisateur ne publie rien.",
+      "reg_note": "Les candidatures ont été ouvertes du 6 novembre au 15 décembre 2026.",
+      "source_labels": ["mymun, LFIAMUN 2027"]
+    },
+    "cermun": {
+      "audience": "Lycéens et étudiants. Organisée par l'établissement, sans inscription individuelle publique.",
+      "dates_note": "Deux sites d'annonces donnent du 28 au 30 janvier 2027. Le site de l'école promeut encore la troisième édition, du 29 au 31 janvier 2026, et n'a pas de page pour 2027.",
+      "note": "Environ 330 délégués, comités en espagnol, français, anglais et arabe. Le lieu indiqué ci-dessus est celui que l'école a publié pour sa troisième édition ; celui de 2027 n'est pas précisé. Si vous comparez cette fiche au site de l'école, vous y trouverez les dates de l'an dernier.",
+      "source_labels": ["mymun, CERMUN 2027", "Gavelling, CERMUN 2027", "Le site de l'école, encore sur l'édition 2026"]
+    },
+    "voxmun": {
+      "audience": "Inconnu",
+      "dates_note": "Aucune page d'organisateur, aucune annonce et aucun communiqué pour une édition de janvier 2027 n'ont été trouvés le 29 décembre 2026.",
+      "note": "Le seul VOXMUN qui existe est la première édition, du 13 au 15 février 2026 à Rabat, à l'université Mohammed V et à l'UIR. Les événements du même nom à Athènes (février 2025) et au Pendjab (juillet 2025) n'ont aucun lien avec lui. Rien ne relie VOXMUN au 29-31 janvier 2027 : ces dates ne figurent donc pas au calendrier."
+    },
+    "pulsemun": {
+      "audience": "Non précisé. L'annonce laisse penser qu'elle est ouverte.",
+      "organizer": "Pulse Collective, selon l'annonce",
+      "dates_note": "Une annonce événementielle tierce donne du 29 au 31 janvier. Aucune page d'organisateur n'a été trouvée.",
+      "note": "Pulse Collective organise des événements de jeunesse et de diplomatie à Rabat, mais la conférence elle-même n'a pas de page publique : ses dates, sa fourchette de frais et ses inscriptions viennent tous d'une seule annonce.",
+      "fee_note": "Une fourchette sur byn.app uniquement. L'organisateur ne publie aucun frais.",
+      "reg_note": "Annoncée comme prenant les inscriptions sur byn.app. Aucun formulaire ni page d'organisateur n'a été trouvé.",
+      "source_labels": ["byn.app, conférences à Rabat"]
+    },
+    "jcmun": {
+      "audience": "Délégations de lycées de cinq établissements nommés et de la Fondation Lalla Asmaa. Aucune voie individuelle.",
+      "dates_note": "La page de l'école hôte donne du 4 au 6 février 2027 avec un programme complet. tikitino indique encore du 12 au 14 janvier, et une fiche mymun en double donne du 18 au 20 mars.",
+      "note": "Six comités en français, anglais, espagnol et arabe, environ 100 délégués. Si vous n'êtes pas dans l'un des établissements participants ou à la Fondation Lalla Asmaa, il n'y a pas de voie d'entrée cette année.",
+      "fee_note": "Sessions, restauration et documents de conférence inclus.",
+      "reg_note": "Les inscriptions passent par les cinq établissements participants et la Fondation Lalla Asmaa, pas par mymun. Chaque élève remplit le formulaire envoyé par son établissement avant le mercredi 30 décembre 2026.",
+      "who": "Établissements uniquement",
+      "source_labels": ["La page de l'école hôte sur mymun", "tikitino, avec les anciennes dates de janvier"]
+    },
+    "vimun": {
+      "audience": "Candidature ouverte. Étudiants et jeunes professionnels.",
+      "dates_note": "La page de conférence de l'organisateur donne du 15 au 20 mars 2027. Une note d'une université partenaire datée d'octobre 2026 indique du 14 au 20.",
+      "note": "La deuxième édition, à Marrakech, avec sept comités encore à annoncer. Les délégués postulent sur la plateforme de l'organisateur, pas sur mymun. Les deux documents ci-dessus diffèrent d'un jour au début et sur l'ouverture des candidatures : demandez à l'organisateur avant de réserver quoi que ce soit.",
+      "reg_note": "Le site de l'organisateur indique que la prochaine édition est en préparation et invite à créer un compte pour être prévenu de l'ouverture des candidatures (vérifié le 29 décembre 2026). Une note d'un partenaire datée d'octobre annonçait des candidatures ouvertes jusqu'au 20 février 2027.",
+      "source_labels": ["Voices for Impact", "mymun, VIMUN 2027", "Note de l'université d'Insubria, octobre 2026 (14-20 mars)"]
+    },
+    "mnrabat": {
+      "audience": "Ouverte aux lycéens et étudiants du Maroc et de l'étranger.",
+      "organizer": "Non nommé sur l'annonce",
+      "dates_note": "D'après l'annonce mymun, apparue puis disparue de la page Maroc de mymun en décembre 2026.",
+      "note": "Une simulation au format OTAN, la première du genre au Maroc selon son annonce, avec environ 300 délégués attendus et des comités sur les affaires politiques, Interpol, le CERN, le Conseil de l'Atlantique Nord et l'action humanitaire.",
+      "source_labels": ["mymun, Model NATO Rabat"]
+    },
+    "mismun": {
+      "audience": "Accueillie par un établissement. Lycéens et étudiants.",
+      "organizer": "Contact organisateur : Sophie Villaume",
+      "dates_note": "D'après l'annonce mymun. Aucune page propre n'a été trouvée.",
+      "note": "Le lieu vient du guide du délégué fourni par l'organisateur, pas d'une page publique de la conférence. Les comités et les sujets ne sont pas publiés.",
+      "source_labels": ["mymun, MISMUN 2027"]
+    },
+    "odpmun": {
+      "audience": "De 13 à 21 ans.",
+      "organizer": "Le club MUN de l'établissement. Contact : Israe Mostamsik",
+      "dates_note": "mymun et Gavelling donnent tous deux du 19 au 21 mars 2027. L'école ne publie aucune page accessible.",
+      "note": "La seule conférence du pays qui publie des frais de délégué gratuits. Elle se tient à Dakhla : le vrai coût, c'est le déplacement.",
+      "fee_note": "Entrée gratuite, selon son annonce mymun.",
+      "reg_note": "Son annonce mymun indique une ouverture des candidatures le 29 décembre 2026 ; à 14 h ce jour-là, mymun les affichait encore comme à venir. L'école gère elle-même les candidatures, pas mymun.",
+      "source_labels": ["mymun, ODPMUN 2027", "Gavelling, ODPMUN 2027"]
+    },
+    "immun": {
+      "audience": "Délégations institutionnelles de 15 à 30 étudiants. Aucune voie individuelle.",
+      "dates_note": "D'après le site de l'association, qui compte les jours avant l'ouverture.",
+      "note": "Quatre jours en quatre langues de travail, accueillis par le Parlement du Maroc. Un établissement envoie sa délégation ; les élèves ne postulent pas seuls.",
+      "fee_note": "La taille de la délégation ne peut plus changer une fois confirmée, et aucun remboursement n'est garanti en cas d'annulation, selon le formulaire d'invitation.",
+      "reg_note": "Le formulaire d'invitation sur le site de l'association réserve la place d'une délégation.",
+      "who": "Établissements uniquement",
+      "source_labels": ["Association IMMUN, IMMUN IV", "mymun, IMMUN 2027"]
+    }
+  }
+}

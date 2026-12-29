@@ -1,0 +1,113 @@
+/* MOON — French edition.
+   Everything French-specific lives here so that styles.css stays the shared
+   file and the English pages are not touched. Loaded by every page under /fr/,
+   and by any English page that carries the language switch. */
+
+/* ---------- the language switch ---------- */
+/* A small outlined pill that sits in the header next to the theme button.
+   It is a plain link, so it works with JavaScript off and a crawler follows it. */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line, rgba(255, 255, 255, .18));
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .01em;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: border-color .18s ease, background .18s ease;
+}
+.lang-switch:hover,
+.lang-switch:focus-visible {
+  border-color: currentColor;
+  background: rgba(255, 255, 255, .06);
+}
+.lang-switch .lang-globe {
+  width: 14px;
+  height: 14px;
+  flex: none;
+  opacity: .8;
+}
+/* Inside the side menu the switch sits under the search box, full width. */
+.side-lang { display: block; margin: 14px 0 4px; }
+.side-lang .lang-switch { width: 100%; justify-content: center; height: 38px; }
+
+/* ---------- French navigation ---------- */
+/* French labels are longer than the English ones ("Calendrier MUN",
+   "Profils des conférences"), so they are allowed to wrap instead of
+   overflowing the fixed column. */
+.side-links a { white-space: normal; line-height: 1.25; }
+.side-links a .nav-en {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 5px;
+  border-radius: 5px;
+  border: 1px solid currentColor;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  vertical-align: 1px;
+  opacity: .65;
+}
+.side-lang-note {
+  display: block;
+  margin: 8px 0 0;
+  font-size: 11.5px;
+  line-height: 1.4;
+  opacity: .6;
+}
+
+/* ---------- notes that a page is not translated ---------- */
+/* Used wherever a French page points at a page that only exists in English,
+   so the reader is told before the click rather than after it. */
+.fr-note {
+  display: block;
+  margin: 14px 0 0;
+  padding: 12px 14px;
+  border-left: 3px solid currentColor;
+  border-radius: 0 8px 8px 0;
+  background: rgba(255, 255, 255, .04);
+  font-size: 13.5px;
+  line-height: 1.55;
+  opacity: .85;
+}
+.fr-note strong { font-weight: 700; }
+.fr-note a { border-bottom: 1px solid currentColor; }
+.fr-only-en {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 5px;
+  border-radius: 5px;
+  border: 1px solid currentColor;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  vertical-align: 1px;
+  opacity: .6;
+}
+
+/* ---------- French typography ---------- */
+/* French runs a little longer than English at the same size; these two rules
+   keep headings and ledes from breaking awkwardly in the narrow column. */
+html[lang="fr"] .hero-copy h1,
+html[lang="fr"] .page-title,
+html[lang="fr"] .section-heading h2 { text-wrap: balance; }
+html[lang="fr"] p,
+html[lang="fr"] li { text-wrap: pretty; }
+/* The site sets letter-spacing on the small caps labels; French accented
+   capitals need no extra tracking. */
+html[lang="fr"] .eyebrow { letter-spacing: .1em; }
+
+/* ---------- French calendar ---------- */
+/* Same card anatomy as the English calendar, a slightly wider day cell for
+   the longer French month names in the title bar. */
+html[lang="fr"] .cal-title { font-size: clamp(17px, 2.4vw, 22px); }
+.fr-cal-note { font-size: 12.5px; line-height: 1.5; opacity: .7; margin: 10px 0 0; }
+.fr-empty { opacity: .7; font-size: 14px; }

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://moonmorocco.github.io/</loc>
     <lastmod>2026-12-29</lastmod>
@@ -169,5 +169,125 @@
     <loc>https://moonmorocco.github.io/who-stances.html</loc>
     <lastmod>2026-12-29</lastmod>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://moonmorocco.github.io/fr/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/"/>
+  </url>
+  <url>
+    <loc>https://moonmorocco.github.io/fr/academie.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/academie.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/academy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/academy.html"/>
+  </url>
+  <url>
+    <loc>https://moonmorocco.github.io/fr/boite-a-outils.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/boite-a-outils.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/toolkit.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/toolkit.html"/>
+  </url>
+  <url>
+    <loc>https://moonmorocco.github.io/fr/articles.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/articles.html"/>
+  </url>
+  <url>
+    <loc>https://moonmorocco.github.io/fr/comite-csn.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/comite-csn.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/committee-unsc.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/committee-unsc.html"/>
+  </url>
+  <url>
+    <loc>https://moonmorocco.github.io/fr/comite-spm.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/comite-spm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/committee-mps-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/committee-mps-en.html"/>
+  </url>
+  <url>
+    <loc>https://moonmorocco.github.io/fr/comite-agnu.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/comite-agnu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/committee-unga.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/committee-unga.html"/>
+  </url>
+  <url>
+    <loc>https://moonmorocco.github.io/fr/comite-cdh.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/comite-cdh.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/committee-unhrc.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/committee-unhrc.html"/>
+  </url>
+  <url>
+    <loc>https://moonmorocco.github.io/fr/comite-oms.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/comite-oms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/committee-who.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/committee-who.html"/>
+  </url>
+  <url>
+    <loc>https://moonmorocco.github.io/fr/comite-onu-femmes.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/comite-onu-femmes.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/committee-unwomen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/committee-unwomen.html"/>
+  </url>
+  <url>
+    <loc>https://moonmorocco.github.io/fr/comite-ua.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/comite-ua.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/committee-au.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/committee-au.html"/>
+  </url>
+  <url>
+    <loc>https://moonmorocco.github.io/fr/comite-ue.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/comite-ue.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/committee-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/committee-eu.html"/>
+  </url>
+  <url>
+    <loc>https://moonmorocco.github.io/fr/comite-unesco.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/comite-unesco.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/committee-unesco.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/committee-unesco.html"/>
+  </url>
+  <url>
+    <loc>https://moonmorocco.github.io/fr/comite-pnue.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/comite-pnue.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/committee-unep.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/committee-unep.html"/>
+  </url>
+  <url>
+    <loc>https://moonmorocco.github.io/fr/calendrier.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/calendrier.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/calendar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/calendar.html"/>
   </url>
 </urlset>
