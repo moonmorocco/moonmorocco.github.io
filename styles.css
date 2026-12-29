@@ -1053,3 +1053,14 @@ h2.eyebrow { margin: 0; }
   .auth-card button, .auth-card .button, .auth-card a.button { min-height: 44px; }
   .src-row, .res-card, .path-card, .conf-card, .person-card, .opportunity-card { min-height: 44px; }
 }
+
+/* MOON wordmark: the two O's are eyes. The pupils drift and the letters blink,
+   so the mark is alive without moving anything else on the page. */
+.brand-copy strong.moon-word,.side-brand strong.moon-word{display:inline-flex;align-items:baseline}
+.moon-eye{position:relative;display:inline-block;transform-origin:50% 56%;animation:moon-blink 8s ease-in-out infinite}
+.moon-eye::after{content:"";position:absolute;left:50%;top:46%;width:.19em;height:.19em;border-radius:50%;background:currentColor;transform:translate(-50%,-50%);animation:moon-look 12s ease-in-out infinite}
+.moon-eye + .moon-eye{animation-delay:.09s}
+.moon-eye + .moon-eye::after{animation-delay:.5s}
+@keyframes moon-blink{0%,91%,100%{transform:scaleY(1)}93.5%{transform:scaleY(.1)}96%{transform:scaleY(1)}}
+@keyframes moon-look{0%,68%,100%{transform:translate(-50%,-50%)}74%,82%{transform:translate(calc(-50% + .085em),-50%)}86%{transform:translate(calc(-50% - .085em),-50%)}}
+@media (prefers-reduced-motion:reduce){.moon-eye,.moon-eye::after{animation:none}}

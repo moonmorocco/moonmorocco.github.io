@@ -192,3 +192,19 @@
   if (drawerQuery && drawerQuery.addEventListener) drawerQuery.addEventListener('change', onBreakpoint);
   window.addEventListener('resize', onBreakpoint);
 })();
+
+/* The two O's in MOON are eyes. Written here so every page gets them without
+   touching its markup; the pupils drift and the letters blink a few times a
+   minute, and nothing moves if the visitor asked for reduced motion. */
+(function () {
+  'use strict';
+  var words = document.querySelectorAll('.brand-copy > strong, .side-brand > strong');
+  for (var i = 0; i < words.length; i++) {
+    var el = words[i];
+    if (el.getAttribute('data-moon-eyes') === '1') continue;
+    if (el.textContent.replace(/\s+/g, '') !== 'MOON') continue;
+    el.setAttribute('data-moon-eyes', '1');
+    el.classList.add('moon-word');
+    el.innerHTML = 'M<span class="moon-eye">O</span><span class="moon-eye">O</span>N';
+  }
+})();
