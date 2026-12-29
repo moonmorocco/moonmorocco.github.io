@@ -79,9 +79,29 @@
   scrim.id = 'navScrim';
   scrim.hidden = true;
 
+  /* The strip along the left edge that opens the menu on a desktop, where
+     there is a cursor and no drawer button. It is not focusable and not
+     announced: keyboard users reach the menu by tabbing into it. */
+  var edge = document.createElement('div');
+  edge.className = 'nav-edge';
+  edge.id = 'navEdge';
+  edge.setAttribute('aria-hidden', 'true');
+
   document.body.classList.add('has-side-nav');
   document.body.insertBefore(scrim, document.body.firstChild);
+  document.body.insertBefore(edge, document.body.firstChild);
   document.body.insertBefore(aside, document.body.firstChild);
+
+  /* A skip link, so the menu and header can be stepped over with the keyboard. */
+  var main = document.querySelector('main');
+  if (main) {
+    if (!main.id) main.id = 'main';
+    var skip = document.createElement('a');
+    skip.className = 'skip-link';
+    skip.href = '#' + main.id;
+    skip.textContent = AR ? 'تخطَّ إلى المحتوى' : 'Skip to content';
+    document.body.insertBefore(skip, document.body.firstChild);
+  }
 
   var header = document.querySelector('.site-header');
   function measure() {
@@ -96,22 +116,27 @@
   var closeBtn = document.getElementById('sideClose');
   var search = document.getElementById('sideSearch');
 
-  function setOpen(open) {
+  /* The drawer (a small screen) has a scrim behind it. On a desktop the menu
+     slides over the page on its own, with no scrim to click away. */
+  var drawerQuery = window.matchMedia ? window.matchMedia('(max-width: 980px)') : null;
+  function isDrawer() { return drawerQuery ? drawerQuery.matches : window.innerWidth <= 980; }
+
+  function setOpen(open, moveFocus) {
     document.body.classList.toggle('nav-open', open);
-    scrim.hidden = !open;
+    scrim.hidden = !(open && isDrawer());
     if (toggle) {
       toggle.setAttribute('aria-expanded', String(open));
       toggle.setAttribute('aria-label', open ? T.close : T.open);
     }
-    if (open && search) setTimeout(function () { search.focus(); }, 60);
-    else if (toggle && document.body.classList.contains('nav-open') === false) toggle.blur();
+    if (open && moveFocus && search) setTimeout(function () { search.focus(); }, 60);
+    else if (!open && toggle && moveFocus) toggle.focus();
   }
   function isOpen() { return document.body.classList.contains('nav-open'); }
 
-  if (toggle) toggle.addEventListener('click', function () { setOpen(!isOpen()); });
-  if (closeBtn) closeBtn.addEventListener('click', function () { setOpen(false); });
+  if (toggle) toggle.addEventListener('click', function () { setOpen(!isOpen(), true); });
+  if (closeBtn) closeBtn.addEventListener('click', function () { setOpen(false, true); });
   scrim.addEventListener('click', function () { setOpen(false); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && isOpen()) setOpen(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && isOpen()) setOpen(false, true); });
   aside.querySelectorAll('.side-links a, .side-foot a').forEach(function (a) {
     a.addEventListener('click', function () { setOpen(false); });
   });
@@ -126,7 +151,44 @@
     btn.id = 'navSearchBtn';
     btn.setAttribute('aria-label', T.searchBtn);
     btn.innerHTML = searchIcon;
-    btn.addEventListener('click', function () { setOpen(true); });
+    btn.addEventListener('click', function () { setOpen(true, true); });
     actions.insertBefore(btn, actions.firstChild);
   }
+
+  /* --- desktop: slide in at the left edge, slide away when the cursor leaves --- */
+  var closeTimer = null;
+  function openFromEdge() {
+    if (isDrawer()) return;
+    clearTimeout(closeTimer);
+    setOpen(true);
+  }
+  function closeAfterLeaving() {
+    if (isDrawer()) return;
+    clearTimeout(closeTimer);
+    closeTimer = setTimeout(function () {
+      if (!aside.contains(document.activeElement) && !aside.matches(':hover')) setOpen(false);
+    }, 140);
+  }
+  edge.addEventListener('mouseenter', openFromEdge);
+  edge.addEventListener('focus', openFromEdge);
+  aside.addEventListener('mouseenter', function () { clearTimeout(closeTimer); });
+  aside.addEventListener('mouseleave', closeAfterLeaving);
+  edge.addEventListener('mouseleave', closeAfterLeaving);
+
+  /* Keyboard: tabbing into the menu reveals it, leaving it hides it again. */
+  document.addEventListener('focusin', function (e) {
+    if (isDrawer()) return;
+    if (aside.contains(e.target)) { clearTimeout(closeTimer); setOpen(true); }
+    else if (isOpen() && !edge.contains(e.target)) setOpen(false);
+  });
+
+  /* A drawer that was open when the window grows past the drawer breakpoint
+     must not leave the scrim behind. */
+  function onBreakpoint() {
+    if (!isDrawer()) scrim.hidden = true;
+    else if (!isOpen()) scrim.hidden = true;
+    else scrim.hidden = false;
+  }
+  if (drawerQuery && drawerQuery.addEventListener) drawerQuery.addEventListener('change', onBreakpoint);
+  window.addEventListener('resize', onBreakpoint);
 })();

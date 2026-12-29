@@ -111,7 +111,14 @@
       var r = $('pReset'); if (r) r.addEventListener('click', clearAll);
       return;
     }
-    $('peopleRoot').innerHTML = list.map(cardHtml).join('');
+    /* A directory with one or two names in it looks unfinished rather than
+       empty. The card below says what the page is for and how to add a name. */
+    var invite = people.length < 3
+      ? '<div class="invite-card"><h3>Your name belongs here</h3>' +
+        '<p>Every profile on MOON is written by the person it describes: a photo, a line about yourself, and the conferences you were in, as delegate, chair or anything else.</p>' +
+        '<a class="button button-primary button-small" href="login.html">Create your profile</a></div>'
+      : '';
+    $('peopleRoot').innerHTML = list.map(cardHtml).join('') + invite;
   }
 
   function syncUrl() {
@@ -212,6 +219,6 @@
     people = (r.data || []).map(normalize);
     loaded = true;
     facets(); render();
-    document.title = (people.length ? people.length + ' members' : 'People') + ' — MOON MUN Morocco';
+    document.title = (people.length ? people.length + (people.length === 1 ? ' member' : ' members') : 'People') + ' — MOON MUN Morocco';
   })();
 })();

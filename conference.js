@@ -239,11 +239,15 @@
         '<span class="mode-badge">' + esc(badge) + '</span></div>' +
         '<p class="prof-since">' + (when ? esc(when) + (place ? ' \u00b7 ' + esc(place) : '') : (place ? esc(place) : 'No dates on the calendar yet')) + '</p>' +
         (v.description && v.listed ? '<p class="prof-bio">' + esc(v.description) + '</p>' : '') +
-        '<div class="btn-row">' + icsBtn + '<a class="button button-ghost button-small" href="people.html?conference=' + encodeURIComponent(name) + '">Search the people here</a>' + siteLink +
+        '<div class="btn-row">' + icsBtn + (people.length ? '<a class="button button-ghost button-small" href="people.html?conference=' + encodeURIComponent(name) + '">Search the people here</a>' : '') + siteLink +
         '<a class="button button-ghost button-small" href="calendar.html">Open the calendar</a></div></div>' +
-      '<div class="stat-row conf-stats" style="margin-top:14px"><div><small>PEOPLE</small><strong>' + people.length + '</strong></div><div><small>DELEGATES</small><strong>' + delegates.length + '</strong></div><div><small>CHAIRS / DAIS</small><strong>' + chairs.length + '</strong></div><div><small>AWARDS</small><strong>' + awards + '</strong></div></div>' +
+      (people.length
+        ? '<div class="stat-row conf-stats" style="margin-top:14px"><div><small>PEOPLE</small><strong>' + people.length + '</strong></div><div><small>DELEGATES</small><strong>' + delegates.length + '</strong></div><div><small>CHAIRS / DAIS</small><strong>' + chairs.length + '</strong></div><div><small>AWARDS</small><strong>' + awards + '</strong></div></div>'
+        : '') +
       '<div class="conf-body" style="margin-top:14px"><div class="conf-roster">' +
-        (rosterHtml || '<div class="people-empty">No one has listed this conference on their profile yet. If you were there, add it in <a class="text-link" href="profile.html?edit=1">your MUN experience</a> and you will appear here.' + (peopleError ? ' <span class="c-note">The people list could not load: ' + esc(peopleError) + '</span>' : '') + '</div>') +
+        (rosterHtml || '<div class="people-empty"><strong>No one has listed ' + esc(name) + ' on their profile yet.</strong><br>This roster fills itself: each name here is a MOON member who added the conference to their own MUN experience. If you were in the room, add it and you will appear on this page.' +
+          '<div class="btn-row"><a class="button button-primary button-small" href="profile.html?edit=1">Add my MUN experience</a>' + (v.base ? '' : '<a class="button button-ghost button-small" href="submit-conference.html">Put it on the calendar</a>') + '</div>' +
+          (peopleError ? ' <span class="c-note">The people list could not load: ' + esc(peopleError) + '</span>' : '') + '</div>') +
       '</div><div class="conf-side">' +
         facts +
         (commKeys.length ? '<div class="c-card"><div class="eyebrow">COMMITTEES</div><div class="committee-bars">' + commKeys.map(function (c) {

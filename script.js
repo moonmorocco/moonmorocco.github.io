@@ -6,7 +6,7 @@ function showToast(msg, ms = 2400) {
 }
 window.showToast = showToast;
 
-// Shared: year, mobile menu, language button
+// Shared: year, mobile menu
 if ($('year')) $('year').textContent = new Date().getFullYear();
 if ($('menuToggle') && $('mainNav')) {
   $('menuToggle').addEventListener('click', () => {
@@ -18,7 +18,8 @@ if ($('menuToggle') && $('mainNav')) {
     $('mainNav').classList.remove('open'); $('menuToggle').setAttribute('aria-expanded', 'false'); $('menuToggle').textContent = '☰';
   }));
 }
-if ($('languageBtn')) $('languageBtn').addEventListener('click', () => showToast('French and Arabic versions are planned for a future release.'));
+/* No language switch here: the only page that has one is the chair console,
+   and it really does switch languages. */
 
 // Home page: conference search
 const search = $('conferenceSearch');

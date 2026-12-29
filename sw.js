@@ -5,19 +5,26 @@
    fallback, which is what keeps the site working in a room with no connection.
 
    The version below still matters: bump it to drop every older cache at once. */
-var VERSION = 'moon-v5';
+var VERSION = 'moon-v6';
 var CACHE = VERSION + '-all';
 var SHELL = [
-  './', 'index.html', 'calendar.html', 'academy.html', 'toolkit.html',
-  'resources.html', 'articles.html', 'article.html', 'opportunities.html', 'chair.html',
-  'people.html', 'conference.html', 'profile.html', 'login.html', 'submit-conference.html',
-  '404.html', 'guides.js', 'md.js', 'articles.js', 'article.js', 'styles.css', 'theme.js',
-  'nav.js', 'people.js', 'conference.js', 'conferences.js', 'conferences-2026-27.json', 'profile.js', 'auth.js', 'login.js',
-  'submit-conference.js', 'supabase-config.js', 'script.js',
-  'home-events.js', 'calendar.js', 'chair.js', 'manifest.json', 'icon-192.png', 'icon-512.png',
-  'unsc-stances.html', 'unga-stances.html', 'unhrc-stances.html', 'who-stances.html',
-  'unwomen-stances.html', 'au-stances.html', 'eu-stances.html', 'unesco-stances.html',
-  'unep-stances.html', 'mps-stances.html'
+  './', 'index.html', '404.html',
+  'calendar.html', 'conference.html', 'people.html',
+  'academy.html', 'toolkit.html', 'resources.html', 'articles.html', 'article.html',
+  'opportunities.html', 'chair.html', 'login.html', 'profile.html', 'submit-conference.html',
+  'review-conferences.html', 'write.html',
+  'committee-au.html', 'committee-eu.html', 'committee-mps.html', 'committee-mps-en.html',
+  'committee-unep.html', 'committee-unesco.html', 'committee-unga.html', 'committee-unhrc.html',
+  'committee-unsc.html', 'committee-unwomen.html', 'committee-who.html',
+  'au-stances.html', 'eu-stances.html', 'mps-stances.html', 'unep-stances.html', 'unesco-stances.html',
+  'unga-stances.html', 'unhrc-stances.html', 'unsc-stances.html', 'unwomen-stances.html', 'who-stances.html',
+  'styles.css', 'stances.css',
+  'theme.js', 'nav.js', 'script.js', 'auth.js', 'supabase-config.js',
+  'people.js', 'conference.js', 'conferences.js', 'calendar.js', 'chair.js',
+  'articles.js', 'article.js', 'guides.js', 'md.js', 'toolkit.js', 'submit-conference.js',
+  'review-conferences.js', 'write.js', 'profile.js', 'login.js', 'home-events.js', 'egg.js',
+  'conferences-2026-27.json', 'academy-topics-2026-27.json',
+  'manifest.json', 'favicon.png', 'icon-192.png', 'icon-512.png'
 ];
 
 self.addEventListener('install', function (e) {

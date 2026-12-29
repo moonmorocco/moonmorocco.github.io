@@ -866,3 +866,190 @@ html[dir="rtl"] .side-foot{text-align:right}
   html[dir="rtl"] .side-nav{transform:translateX(100%)}
   html[dir="rtl"] body.nav-open .side-nav{transform:none}
 }
+
+
+/* ==========================================================================
+   Launch pass (29 December 2026)
+   Fixes only: solid header and side menu, a side menu that slides in from the
+   left edge on desktop, visible keyboard focus, readable muted text, phone
+   layout, and tap targets. Everything here overrides earlier rules of the
+   same specificity, so it is the last word in this file.
+   ========================================================================== */
+
+/* --- Header and side menu are solid, not blurred ------------------------- */
+.site-header,
+html[data-theme="ecology"] .site-header {
+  background: var(--panel);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.side-nav { background: var(--panel); }
+.nav-scrim { -webkit-backdrop-filter: none; backdrop-filter: none; }
+
+/* --- Side menu no longer reserves a column ------------------------------- */
+body.has-side-nav { padding-left: 0; }
+html[dir="rtl"] body.has-side-nav { padding-left: 0; padding-right: 0; }
+body.has-side-nav .site-header {
+  padding-left: max(calc((100vw - 1160px)/2), 5vw);
+  padding-right: max(calc((100vw - 1160px)/2), 5vw);
+}
+body.has-side-nav .section-wrap,
+body.has-side-nav .site-footer { width: min(1160px, 90%); }
+
+/* --- Desktop: the menu slides in from the left edge --------------------- */
+.nav-edge {
+  position: fixed; left: 0; top: var(--hdr-h, 84px); bottom: 0;
+  width: 14px; z-index: 29; padding: 0; border: 0; background: none;
+  cursor: pointer; display: none;
+}
+@media (min-width: 981px) {
+  .side-nav {
+    top: var(--hdr-h, 84px);
+    z-index: 30;
+    transform: translateX(-100%);
+    visibility: hidden;
+    box-shadow: 0 0 60px hsl(0 0% 0% / .55);
+    transition: transform .24s ease, visibility .24s ease;
+  }
+  body.nav-open .side-nav { transform: none; visibility: visible; }
+  .nav-edge { display: block; }
+  html[dir="rtl"] .side-nav {
+    left: auto; right: 0; border-right: 0; border-left: 1px solid var(--line);
+    transform: translateX(100%);
+  }
+  html[dir="rtl"] body.nav-open .side-nav { transform: none; }
+  html[dir="rtl"] .nav-edge { left: auto; right: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .side-nav { transition: none; }
+}
+
+/* --- Keyboard focus is visible everywhere ------------------------------- */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--violet);
+  outline-offset: 3px;
+}
+.side-search input:focus-visible,
+.planner input:focus-visible,
+.planner textarea:focus-visible { outline-offset: 1px; }
+
+.skip-link {
+  position: absolute; left: 12px; top: -60px; z-index: 200;
+  background: var(--panel2); color: var(--white);
+  border: 1px solid var(--violet); border-radius: 8px;
+  padding: 10px 16px; font-size: 12px; font-weight: 700;
+}
+.skip-link:focus { top: 12px; }
+
+/* --- Text that was failing contrast ------------------------------------- */
+:root {
+  --muted: hsl(calc(268.6 + var(--ha)) calc(11.6% * var(--sa)) calc(var(--lm) * 72% + var(--lb) + var(--la)));
+}
+.demo-note {
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.footer-bottom {
+  color: hsl(calc(268.4 + var(--ha)) calc(9% * var(--sa)) calc(var(--lm) * 68% + var(--lb) + var(--la)));
+  font-size: 10px;
+}
+.card-year { color: var(--muted); }
+.side-label { opacity: 1; color: var(--muted); }
+.side-foot a { color: var(--muted); font-size: 11px; }
+.hero-proof { color: var(--muted); font-size: 11px; }
+
+/* --- Phone layout: nothing overflows the viewport ----------------------- */
+@media (max-width: 700px) {
+  .site-header { padding: 0 4%; gap: 8px; }
+  .brand-mark { width: 36px; height: 36px; }
+  .header-actions { gap: 8px; margin-right: 6px; }
+  .hero-art { overflow: hidden; }
+  .night { inset: 0; }
+  .committee-hero .hero-art { overflow: hidden; }
+  .facts-row { grid-template-columns: 1fr; }
+  .fact { min-width: 0; }
+  .fact strong { overflow-wrap: anywhere; }
+}
+@media (max-width: 420px) {
+  .nav-search-btn { display: none; }
+  .brand-copy small { display: none; }
+  .site-header { padding: 0 12px; }
+}
+.hero-art { overflow: hidden; }
+.night { inset: 0; }
+
+/* --- Tap targets: 44px high on touch ------------------------------------ */
+@media (max-width: 980px) {
+  .menu-toggle { display: grid; place-items: center; width: 44px; height: 44px; font-size: 24px; }
+  .nav-search-btn { width: 44px; height: 44px; }
+  .side-close { width: 44px; height: 44px; }
+  .theme-btn { min-height: 44px; padding: 10px 12px; }
+  .acct-btn { min-height: 44px; }
+  .side-search { height: 44px; }
+  .side-search input { height: 100%; font-size: 12px; }
+  .side-search-go { min-width: 32px; min-height: 32px; display: grid; place-items: center; font-size: 14px; }
+  .side-group a { padding: 12px 10px; font-size: 13px; }
+  .side-foot a { padding: 7px 0; font-size: 12px; }
+  .cal-nav button { min-height: 44px; padding: 10px 15px; }
+  .tab-btn { min-height: 44px; }
+  .q-tabs .tab-btn { min-height: 44px; }
+  a.button, .button { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+  .text-link { display: inline-block; padding: 8px 0; }
+  .footer-bottom { font-size: 11px; }
+}
+
+/* --- Empty states that read as empty, not broken ------------------------ */
+.people-empty {
+  border: 1px dashed hsl(calc(263.5 + var(--ha)) calc(52.6% * var(--sa)) calc(var(--lm) * 81% + var(--lb) + var(--la)) / .28);
+  background: hsl(calc(272 + var(--hs)) calc(48.4% * var(--ss)) calc(var(--lm) * 6.1% + var(--lb)) / .5);
+}
+.people-empty .btn-row { margin-top: 14px; }
+.invite-card {
+  display: flex; flex-direction: column; justify-content: center; gap: 10px;
+  padding: 24px; border: 1px dashed hsl(calc(263.5 + var(--ha)) calc(52.6% * var(--sa)) calc(var(--lm) * 81% + var(--lb) + var(--la)) / .28);
+  border-radius: 12px; min-height: 180px;
+}
+.invite-card h3 { margin: 0; font: 800 16px var(--font); letter-spacing: -.3px; }
+.invite-card p { margin: 0; font-size: 12.5px; line-height: 1.75; color: var(--muted); }
+.invite-card .button { align-self: flex-start; }
+
+/* --- Visually hidden, for headings that only screen readers need -------- */
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* --- Phones: the hero is one column, filters get a full row ------------- */
+@media (max-width: 700px) {
+  .hero { grid-template-columns: 1fr; }
+  .people-filters select { flex: 1 1 100%; }
+  .people-filters .search-box { min-width: 0; width: 100%; }
+  .filter-bar { flex-direction: column; align-items: stretch; }
+}
+
+/* Section labels that are headings for the page structure, not for the eye. */
+h2.eyebrow { margin: 0; }
+
+/* --- Touch targets: nothing a thumb has to aim at ----------------------- */
+@media (max-width: 980px) {
+  .skip-link { display: inline-flex; align-items: center; min-height: 44px; }
+  .brand { min-height: 44px; }
+  .search-box input { height: 100%; min-height: 42px; font-size: 12px; }
+  .tag-chip { display: inline-flex; align-items: center; min-height: 40px; padding: 9px 13px; }
+  .chip, .stance-bar .chip { min-height: 40px; display: inline-flex; align-items: center; }
+  .person-more, .text-link, .back-link, .link-btn {
+    display: inline-flex; align-items: center; min-height: 40px;
+  }
+  .topic-toc a, .other-committees a { min-height: 40px; display: inline-flex; align-items: center; }
+  .crumbs a { min-height: 36px; display: inline-flex; align-items: center; }
+  select, .people-filters select, .country-select, #topicSelect { min-height: 44px; }
+  .auth-card button, .auth-card .button, .auth-card a.button { min-height: 44px; }
+  .src-row, .res-card, .path-card, .conf-card, .person-card, .opportunity-card { min-height: 44px; }
+}

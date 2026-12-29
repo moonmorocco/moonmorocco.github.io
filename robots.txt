@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Admin and editing screens. Nothing here is meant for a visitor.
+Disallow: /review-conferences.html
+Disallow: /write.html
+
+Sitemap: https://moonmorocco.github.io/sitemap.xml
