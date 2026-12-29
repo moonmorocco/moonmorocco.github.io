@@ -791,8 +791,11 @@
 
   /* ---------- actions ---------- */
   var clearArm = false, seedArm = false;
-  var UNSC = ['Algeria', 'China', 'Denmark', 'France', 'Greece', 'Guyana', 'Pakistan', 'Panama', 'Republic of Korea',
-    'Russian Federation', 'Sierra Leone', 'Slovenia', 'Somalia', 'United Kingdom', 'United States'];
+  /* Security Council as seated for 2026-27: the five permanent members, the five elected for 2025-26
+     (Denmark, Greece, Pakistan, Panama, Somalia) and the five elected for 2026-27
+     (Bahrain, Colombia, DR Congo, Latvia, Liberia). Update when the General Assembly elects a new group each June. */
+  var UNSC = ['Bahrain', 'China', 'Colombia', 'DR Congo', 'Denmark', 'France', 'Greece',
+    'Latvia', 'Liberia', 'Pakistan', 'Panama', 'Russian Federation', 'Somalia', 'United Kingdom', 'United States'];
 
   function onClick(e) {
     var b = e.target.closest ? e.target.closest('[data-act]') : null;
