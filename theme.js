@@ -16,9 +16,10 @@
     { id: 'christmas', g: 'seasonal', m: 'dark', en: 'Christmas', ar: 'عيد الميلاد', bg: '#0a1a10', ac: '#d42a2a', meta: '#08140d' },
     { id: 'ramadan', g: 'seasonal', m: 'dark', en: 'Ramadan', ar: 'رمضان', bg: '#0a1330', ac: '#e8b830', meta: '#08102a' },
     { id: 'eid', g: 'seasonal', m: 'light', en: 'Eid', ar: 'العيد', bg: '#faf6e8', ac: '#1f9d63', meta: '#faf6e8' },
-    { id: 'morocco', g: 'seasonal', m: 'dark', en: 'Morocco', ar: 'المغرب', bg: '#1a0709', ac: '#1b9e55', meta: '#150608' }
+    { id: 'morocco', g: 'seasonal', m: 'dark', en: 'Morocco', ar: 'المغرب', bg: '#120809', ac: '#c1272d', meta: '#0e0607' },
+    { id: 'ecology', g: 'partners', m: 'dark', en: 'Ecology', ar: 'البيئة', bg: '#04120a', ac: '#22c55e', meta: '#04120a' }
   ];
-  var GROUPS = [['dark', 'Dark', 'داكنة'], ['light', 'Light', 'فاتحة'], ['seasonal', 'Seasonal', 'مناسبات']];
+  var GROUPS = [['dark', 'Dark', 'داكنة'], ['light', 'Light', 'فاتحة'], ['seasonal', 'Seasonal', 'مناسبات'], ['partners', 'Partners', 'شركاء']];
   function find(id) { for (var i = 0; i < THEMES.length; i++) if (THEMES[i].id === id) return THEMES[i]; return null; }
   function stored() { try { return localStorage.getItem(KEY) || 'violet'; } catch (e) { return 'violet'; } }
   function resolve(id) {
@@ -66,4 +67,10 @@
     if (window.matchMedia) { try { matchMedia('(prefers-color-scheme: light)').addEventListener('change', function () { if (current === 'auto') { apply('auto'); refresh(); } }); } catch (e) { /* older browsers */ } }
     wrap.appendChild(btn); wrap.appendChild(panel); host.insertBefore(wrap, host.firstChild); refresh();
   });
+
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js').catch(function () {});
+    });
+  }
 })();

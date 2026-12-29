@@ -11,6 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="theme.js"></script>
+  <link rel="manifest" href="manifest.json">
 </head>
 <body>
   <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
@@ -27,17 +28,21 @@
   <main>
     <section class="hero section-wrap" id="home">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="eyebrow-dot"></span> THE HOME OF MOROCCAN MUN</div>
-        <h1>Diplomacy<br>starts <span>here.</span></h1>
-        <p class="hero-lede">One place for Morocco’s Model United Nations community to discover conferences, sharpen skills, find opportunities, and connect through diplomacy.</p>
+        <h1>Every conference.<br>What it costs.<br><span>Who can get in.</span></h1>
+        <p class="hero-lede">Morocco’s Model UN season in one place. Dates, fees, and whether you can actually register, checked against the organisers and updated when they change.</p>
         <div class="hero-buttons"><a class="button button-primary" href="calendar.html">Open the calendar <span>↗</span></a><a class="button button-ghost" href="academy.html">Discover the academy <span>→</span></a></div>
-        <div class="hero-proof"><div class="proof-avatars"><i>M</i><i>U</i><i>N</i></div><span>Built for delegates, dais members &amp; organizers</span></div>
+        <div class="hero-proof"><span>Built for delegates, dais members and organisers</span></div>
       </div>
-      <div class="hero-art" aria-label="Abstract purple orbital graphic">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="night">
+          <i class="star s1 big"></i><i class="star s2"></i><i class="star s3"></i>
+          <i class="star s4"></i><i class="star s5"></i><i class="star s6"></i>
+          <i class="star s7 big"></i><i class="star s8"></i><i class="star s9"></i>
+          <i class="star s10"></i><i class="star s11"></i><i class="star s12"></i>
+          <i class="star s13"></i><i class="star s14"></i><i class="star s15"></i>
+          <i class="star s16"></i><i class="star s17"></i><i class="star s18"></i>
+        </div>
         <div class="planet"><span>مُون</span><small>MUN MOROCCO</small></div>
-        <div class="orbit-dot dot-a"></div><div class="orbit-dot dot-b"></div><div class="orbit-dot dot-c"></div>
-        <div class="art-caption"><span class="caption-line"></span><span>DISCOVER · CONNECT · DEBATE · LEAD</span></div>
       </div>
     </section>
 
@@ -47,9 +52,11 @@
       <div class="section-heading"><div><div class="eyebrow">FIND YOUR NEXT ROOM</div><h2>Conferences <span>this season.</span></h2></div><a class="text-link" href="calendar.html">Open the full calendar <span>→</span></a></div>
       <div class="filter-bar"><div class="search-box"><span>⌕</span><input id="conferenceSearch" type="search" placeholder="Search conferences, cities or committees..." aria-label="Search conferences"></div></div>
       <div class="conference-grid" id="conferenceGrid">
-        <article class="conference-card" data-search="lmun model united nations december 2026 fes euromed"><div class="card-top"><span class="card-tag">THIS WEEKEND</span><span class="card-year">11–13 DEC 2026</span></div><div class="conference-symbol symbol-one">L</div><h3>LMUN</h3><p class="card-location">⌖ Fes · EUROMED</p><p class="card-desc">Three days of committee sessions, Friday to Sunday. Check the organizers for the schedule and registration.</p><div class="card-bottom"><span class="status status-open">On the calendar</span><a class="card-arrow" href="calendar.html" aria-label="Open calendar">↗</a></div></article>
-        <article class="conference-card" data-search="voxmun model united nations january 2027 rabat uir"><div class="card-top"><span class="card-tag">SAVE THE DATE</span><span class="card-year">29–31 JAN 2027</span></div><div class="conference-symbol symbol-two">V</div><h3>VOXMUN</h3><p class="card-location">⌖ Rabat · UIR</p><p class="card-desc">Three days of committee sessions, Friday to Sunday. Details to be announced by the organizers.</p><div class="card-bottom"><span class="status status-soon">On the calendar</span><a class="card-arrow" href="calendar.html" aria-label="Open calendar">↗</a></div></article>
-        <article class="conference-card" data-search="pulsemun model united nations january 2027 rabat"><div class="card-top"><span class="card-tag">SAVE THE DATE</span><span class="card-year">29–31 JAN 2027</span></div><div class="conference-symbol symbol-three">P</div><h3>PULSEMUN</h3><p class="card-location">⌖ Rabat · venue to be confirmed</p><p class="card-desc">Runs the same weekend as VOXMUN. Venue and details to be announced by the organizers.</p><div class="card-bottom"><span class="status status-soon">On the calendar</span><a class="card-arrow" href="calendar.html" aria-label="Open calendar">↗</a></div></article>
+        <article class="conference-card is-skeleton" aria-hidden="true"></article>
+        <article class="conference-card is-skeleton" aria-hidden="true"></article>
+        <article class="conference-card is-skeleton" aria-hidden="true"></article>
+      </div>
+      <noscript><p class="demo-note">The calendar needs JavaScript. <a class="text-link" href="calendar.html">Open it here</a>.</p></noscript></article>
       </div>
       <p class="demo-note">Conferences are submitted by organizers and reviewed by the MOON team. Confirm schedules and registration with each conference.</p>
     </section>
@@ -94,7 +101,7 @@
     <section class="join-section" id="join"><div class="section-wrap join-inner"><div class="eyebrow">A COMMUNITY, NOT JUST A DIRECTORY</div><h2>There is a seat<br><span>for your voice.</span></h2><p>MOON is an independent community initiative for Morocco’s MUN ecosystem. Help us make opportunities and knowledge easier to find.</p><a class="button button-primary" href="mailto:hello@moonmunmorocco.org?subject=Joining%20MOON">Get involved <span>↗</span></a></div></section>
   </main>
 
-  <footer class="site-footer"><div class="footer-top"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><svg viewBox="6 2 60 60" xmlns="http://www.w3.org/2000/svg" focusable="false"><circle class="lg" cx="30" cy="36" r="22" fill="none" stroke-width="2.5"/><ellipse class="lg" cx="30" cy="36" rx="9" ry="22" fill="none" stroke-width="2.5"/><line class="lg" x1="8" y1="36" x2="52" y2="36" stroke-width="2.5"/><path class="lg2" d="M12,27 Q30,32 48,27 M12,45 Q30,40 48,45" fill="none" stroke-width="2"/><g transform="translate(10.5,-2.6) scale(0.3)"><path class="lm" d="M155,29 A34 34 0 1 0 155,95 A40 40 0 0 1 155,29 Z"/></g></svg></span><span class="brand-copy"><strong>MOON</strong><small>MUN MOROCCO</small></span></a><p>Discover. Connect. Debate. Lead.</p></div><div class="footer-bottom"><span>© <span id="year"></span> MOON — MUN Morocco. Independent community project.</span><span>Built for the next generation of diplomats.</span></div></footer>
+  <footer class="site-footer"><div class="footer-top"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><svg viewBox="6 2 60 60" xmlns="http://www.w3.org/2000/svg" focusable="false"><circle class="lg" cx="30" cy="36" r="22" fill="none" stroke-width="2.5"/><ellipse class="lg" cx="30" cy="36" rx="9" ry="22" fill="none" stroke-width="2.5"/><line class="lg" x1="8" y1="36" x2="52" y2="36" stroke-width="2.5"/><path class="lg2" d="M12,27 Q30,32 48,27 M12,45 Q30,40 48,45" fill="none" stroke-width="2"/><g transform="translate(10.5,-2.6) scale(0.3)"><path class="lm" d="M155,29 A34 34 0 1 0 155,95 A40 40 0 0 1 155,29 Z"/></g></svg></span><span class="brand-copy"><strong>MOON</strong><small>MUN MOROCCO</small></span></a></div><div class="footer-bottom"><span>© <span id="year"></span> MOON — MUN Morocco. Independent community project.</span></div></footer>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="script.js"></script><script src="supabase-config.js"></script><script src="auth.js"></script>
   <script src="home-events.js"></script>
