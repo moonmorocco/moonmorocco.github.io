@@ -9,6 +9,7 @@ create table if not exists public.admins (
 );
 alter table public.admins enable row level security;
 
+drop policy if exists "Admins can see their own row" on public.admins;
 create policy "Admins can see their own row"
   on public.admins for select to authenticated
   using ((select auth.uid()) = user_id);
@@ -25,7 +26,7 @@ revoke all on function public.is_admin() from public;
 grant execute on function public.is_admin() to anon, authenticated;
 
 -- 2. Articles ------------------------------------------------------------------
-create table public.articles (
+create table if not exists public.articles (
   id            uuid primary key default gen_random_uuid(),
   title         text not null check (char_length(title) between 1 and 160),
   summary       text not null default '' check (char_length(summary) <= 400),
@@ -40,7 +41,7 @@ create table public.articles (
   created_at    timestamptz not null default now(),
   updated_at    timestamptz not null default now()
 );
-create index articles_created_idx on public.articles (created_at desc);
+create index if not exists articles_created_idx on public.articles (created_at desc);
 
 create or replace function public.set_updated_at()
 returns trigger
@@ -51,6 +52,7 @@ begin
   return new;
 end;
 $$;
+drop trigger if exists articles_updated_at on public.articles;
 create trigger articles_updated_at
   before update on public.articles
   for each row execute function public.set_updated_at();
@@ -58,15 +60,19 @@ create trigger articles_updated_at
 alter table public.articles enable row level security;
 
 -- Everyone can read PUBLISHED articles; admins also see drafts.
+drop policy if exists "Read published articles" on public.articles;
 create policy "Read published articles"
   on public.articles for select
   using (published or public.is_admin());
+drop policy if exists "Admins add articles" on public.articles;
 create policy "Admins add articles"
   on public.articles for insert to authenticated
   with check (public.is_admin());
+drop policy if exists "Admins edit articles" on public.articles;
 create policy "Admins edit articles"
   on public.articles for update to authenticated
   using (public.is_admin()) with check (public.is_admin());
+drop policy if exists "Admins delete articles" on public.articles;
 create policy "Admins delete articles"
   on public.articles for delete to authenticated
   using (public.is_admin());
@@ -79,16 +85,20 @@ insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_typ
 values ('article-images', 'article-images', true, 3145728, array['image/jpeg', 'image/png', 'image/webp'])
 on conflict (id) do nothing;
 
+drop policy if exists "Article images are public" on storage.objects;
 create policy "Article images are public"
   on storage.objects for select
   using (bucket_id = 'article-images');
+drop policy if exists "Admins upload article images" on storage.objects;
 create policy "Admins upload article images"
   on storage.objects for insert to authenticated
   with check (bucket_id = 'article-images' and public.is_admin());
+drop policy if exists "Admins replace article images" on storage.objects;
 create policy "Admins replace article images"
   on storage.objects for update to authenticated
   using (bucket_id = 'article-images' and public.is_admin())
   with check (bucket_id = 'article-images' and public.is_admin());
+drop policy if exists "Admins delete article images" on storage.objects;
 create policy "Admins delete article images"
   on storage.objects for delete to authenticated
   using (bucket_id = 'article-images' and public.is_admin());
