@@ -70,8 +70,8 @@
   (async function () {
     db = await A.db();
     if (!db) { $('revRoot').innerHTML = '<div class="c-card"><p class="empty">This page needs the shared account service.</p></div>'; return; }
-    if (!(await A.current())) { $('revRoot').innerHTML = '<div class="c-card"><p class="empty">Log in as the site admin.</p><a class="button button-primary button-small" href="login.html">Log in</a></div>'; return; }
-    if (!(await A.isAdmin())) { $('revRoot').innerHTML = '<div class="c-card"><p class="empty">Only the site admin can review conferences.</p></div>'; return; }
+    if (!(await A.current())) { $('revRoot').innerHTML = '<div class="c-card gate-card"><p class="empty">Log in as the site admin.</p><a class="button button-primary button-small" href="login.html">Log in</a></div>'; return; }
+    if (!(await A.isAdmin())) { $('revRoot').innerHTML = '<div class="c-card gate-card"><p class="empty">Only the site admin can review conferences.</p></div>'; return; }
     $('revRoot').addEventListener('click', async function (e) {
       var t = e.target.closest('[data-tab]'); if (t) { tab = t.dataset.tab; draw(); return; }
       var a = e.target.closest('[data-a]'); if (a) { var u = await db.from('conferences').update({ status: a.dataset.a }).eq('id', a.dataset.id); if (u.error) window.showToast && window.showToast(u.error.message); await reload(); return; }

@@ -137,8 +137,8 @@
   (async function () {
     db = await A.db();
     if (!db) { say('<div class="c-card"><p class="empty">This page needs the shared account service.</p></div>'); return; }
-    if (!(await A.current())) { say('<div class="c-card"><p class="empty">Log in as the site admin.</p><a class="button button-primary button-small" href="login.html">Log in</a></div>'); return; }
-    if (!(await A.isAdmin())) { say('<div class="c-card"><p class="empty">Only the site admin can see the visitor numbers.</p></div>'); return; }
+    if (!(await A.current())) { say('<div class="c-card gate-card"><p class="empty">Log in as the site admin.</p><a class="button button-primary button-small" href="login.html">Log in</a></div>'); return; }
+    if (!(await A.isAdmin())) { say('<div class="c-card gate-card"><p class="empty">Only the site admin can see the visitor numbers.</p></div>'); return; }
     try { await load(); }
     catch (e) {
       if (notSetUp(e)) { say(NOT_SET_UP); return; }
