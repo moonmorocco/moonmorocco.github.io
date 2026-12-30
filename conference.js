@@ -223,7 +223,7 @@
     var href = 'conference.html?' + (v.dbId && UUID.test(v.dbId) ? 'id=' + encodeURIComponent(v.dbId) : 'name=' + encodeURIComponent(e.name));
     var when = v.start ? (v.listed ? (v.dates_state === 'held' ? 'Held ' : '') + C.rangeLabel(v.start, v.end) : 'Dates unconfirmed') : 'Dates not listed';
     var place = [v.city, v.venue].filter(Boolean).join(' \u00b7 ');
-    var meta = people ? people + (people === 1 ? ' person' : ' people') + (chairs ? ' \u00b7 ' + chairs + ' chair' + (chairs === 1 ? '' : 's') : '') : 'No one listed yet';
+    var meta = people ? people + (people === 1 ? ' person' : ' people') + (chairs ? ' \u00b7 ' + chairs + ' chair' + (chairs === 1 ? '' : 's') : '') : '';
     var dl = C.deadline(v);
     return '<article class="conf-card" data-search="' + esc((e.name + ' ' + v.city + ' ' + v.venue).toLowerCase()) + '">' +
       '<a class="conf-card-link" href="' + href + '">' +
