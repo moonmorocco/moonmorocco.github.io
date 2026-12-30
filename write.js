@@ -31,7 +31,7 @@
 
   function form(a) {
     var langs = [['en', 'English'], ['fr', 'Français'], ['ar', 'العربية']].map(function (l) { return '<option value="' + l[0] + '"' + (a.lang === l[0] ? ' selected' : '') + '>' + l[1] + '</option>'; }).join('');
-    return '<div class="c-card write-card"><div class="eyebrow">' + (existing ? 'EDIT ARTICLE' : 'NEW ARTICLE') + '</div>' +
+    return '<div class="c-card write-card"><div class="eyebrow">' + (existing ? 'Edit article' : 'New article') + '</div>' +
       '<label class="c-field">Title<input id="wTitle" maxlength="160" value="' + esc(a.title) + '" placeholder="A clear, specific title"></label>' +
       '<div class="two-inputs"><label class="c-field">Author name<input id="wAuthor" maxlength="60" value="' + esc(a.author_name) + '"></label><label class="c-field">Language<select id="wLang">' + langs + '</select></label></div>' +
       '<label class="c-field">Summary <span class="counter" id="sumCount">' + a.summary.length + '/400</span><textarea id="wSummary" rows="2" maxlength="400" placeholder="One or two sentences shown on the articles page">' + esc(a.summary) + '</textarea></label>' +

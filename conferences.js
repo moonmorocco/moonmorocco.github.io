@@ -293,8 +293,8 @@
      twice, or printing SAVE THE DATE on every card, is decoration. */
   function cardTag(e, today) {
     var t = today || todayIso(), r = e.registration || {};
-    if (e.start <= t && e.end >= t) return 'HAPPENING NOW';
-    return daysBetween(e.start, t) <= 7 ? 'THIS WEEK' : '';
+    if (e.start <= t && e.end >= t) return 'Happening now';
+    return daysBetween(e.start, t) <= 7 ? 'This week' : '';
   }
 
   /* ---------- what a fee can be counted as ---------- */

@@ -133,8 +133,8 @@
      plus. */
   function cardTag(e, today) {
     var t = today || todayIso(), r = e.registration || {};
-    if (e.start <= t && e.end >= t) return 'EN CE MOMENT';
-    return Math.round((parse(e.start) - parse(t)) / 86400000) <= 7 ? 'CETTE SEMAINE' : '';
+    if (e.start <= t && e.end >= t) return 'En ce moment';
+    return Math.round((parse(e.start) - parse(t)) / 86400000) <= 7 ? 'Cette semaine' : '';
   }
 
   var cache = null;

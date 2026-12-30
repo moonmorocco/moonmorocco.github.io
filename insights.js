@@ -87,16 +87,16 @@
       return '<button type="button" class="tab-btn' + (span === n ? ' on' : '') + '" data-days="' + n + '">Last ' + n + ' days</button>';
     }).join('');
     say('<div class="console-tabs">' + tabs + '</div>' +
-      '<div class="c-card"><div class="eyebrow">' + (span === 7 ? 'LAST 7 DAYS' : 'LAST 30 DAYS') + '</div>' +
+      '<div class="c-card"><div class="eyebrow">' + (span === 7 ? 'Last 7 days' : 'Last 30 days') + '</div>' +
         '<div class="stat-row pv-stats">' +
           '<div><small>PAGE VIEWS</small><strong>' + d.total + '</strong></div>' +
           '<div><small>A DAY ON AVERAGE</small><strong>' + perDay + '</strong></div>' +
-          '<div><small>PAGES VIEWED</small><strong>' + d.paths.length + '</strong></div>' +
+          '<div><small>Pages viewed</small><strong>' + d.paths.length + '</strong></div>' +
         '</div>' +
         chart(d.series) +
         '<div class="pv-lists">' +
-          topList('TOP PAGES', d.paths, 'No pages recorded in this window.') +
-          topList('TOP REFERRERS', d.refs, 'No referrers recorded in this window.') +
+          topList('Top pages', d.paths, 'No pages recorded in this window.') +
+          topList('Top referrers', d.refs, 'No referrers recorded in this window.') +
         '</div>' +
         (d.total === 0 ? '<p class="c-note">Nothing has been counted in this window yet. A view is recorded the first time a page loads in a browser; reload this page after a visit to see it.</p>' : '') +
         (capped ? '<p class="c-note">These numbers cover the most recent ' + CAP + ' views only, which is the most this page reads at once.</p>' : '') +

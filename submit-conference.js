@@ -9,7 +9,7 @@
   function msg(t, ok) { var m = $('cMsg'); if (m) { m.textContent = t || ''; m.className = 'form-msg' + (ok ? ' ok' : ''); } }
 
   function formHtml(c) {
-    return '<div class="c-card write-card"><div class="eyebrow">' + (existing ? 'EDIT CONFERENCE' : 'SUBMIT A CONFERENCE') + '</div>' +
+    return '<div class="c-card write-card"><div class="eyebrow">' + (existing ? 'Edit conference' : 'Submit a conference') + '</div>' +
       '<p class="c-note">' + (admin ? 'As the admin you can publish straight away.' : 'Your submission is reviewed by the MOON team before it appears on the calendar. You can edit it while it is pending.') + '</p>' +
       '<label class="c-field">Conference name<input id="cName" maxlength="60" value="' + esc(c.name) + '" placeholder="e.g. VOXMUN"></label>' +
       '<div class="two-inputs"><label class="c-field">First day<input id="cStart" type="date" value="' + esc(c.start_date) + '"></label><label class="c-field">Last day<input id="cEnd" type="date" value="' + esc(c.end_date) + '"></label></div>' +

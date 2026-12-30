@@ -280,7 +280,7 @@
     var dl = C.deadline(v);
 
     document.title = name + ' \u2014 MOON MUN Morocco';
-    $('confHero').innerHTML = '<div class="eyebrow"><a href="conference.html">CONFERENCE PROFILES</a> \u00b7 ' + esc(name.toUpperCase()) + '</div>' +
+    $('confHero').innerHTML = '<div class="eyebrow"><a href="conference.html">Conference profiles</a> \u00b7 ' + esc(name) + '</div>' +
       '<h1 class="page-title">' + esc(name) + '</h1>' +
       '<p class="section-lede">' + (when ? esc(when) : (v.start ? 'Dates unconfirmed' : 'Dates not listed')) + (place ? ' \u00b7 ' + esc(place) : '') + (total > 1 ? ' \u00b7 ' + total + ' days' : '') + '</p>' +
       (dl ? '<p class="deadline deadline-' + dl.tone + '">' + esc(dl.text) + '</p>' : '');
@@ -304,19 +304,26 @@
 
     var icsBtn = v.listed && v.start && v.end && v.end >= C.todayIso() ? '<button type="button" class="button button-ghost button-small" id="icsBtn">Add to my calendar (.ics)</button>' : '';
     var siteLink = /^https?:\/\//.test(v.website || '') ? '<a class="button button-ghost button-small" href="' + esc(v.website) + '" target="_blank" rel="noopener noreferrer">' + esc(v.website_label || 'Organiser page') + ' \u2197</a>' : '';
-    var badge = v.dates_state === 'held' ? 'Held, the conference is over'
+    /* A held conference already says so on the line below, and again under
+       Registration in the facts. A third time, in a bordered pill, was the page
+       clearing its throat. The badge stays for the states the date line cannot
+       carry. */
+    /* The hero above already prints the dates and the place. Repeating the same
+       line at the top of the card was the page saying it twice in 200 pixels. */
+    var since = when ? '' : '<p class="prof-since">' + (place ? esc(place) : 'No dates on the calendar yet') + '</p>';
+    var badge = v.dates_state === 'held' ? ''
       : (v.facts ? 'Maintained by the organiser'
       : (!v.listed ? 'Unconfirmed, not on the calendar'
       : (v.status === 'approved' ? 'On the calendar' : (v.dbId ? (v.status || 'Not on the calendar') : (v.base ? 'On the calendar' : 'From member profiles')))));
 
     $('confRoot').innerHTML =
-      '<div class="c-card"><div class="prof-top"><span class="mode-badge">' + esc(badge) + '</span></div>' +
-        '<p class="prof-since">' + (when ? esc(when) + (place ? ' \u00b7 ' + esc(place) : '') : (place ? esc(place) : 'No dates on the calendar yet')) + '</p>' +
+      '<div class="c-card">' + (badge ? '<div class="prof-top"><span class="mode-badge">' + esc(badge) + '</span></div>' : '') +
+        since +
         (v.description && v.listed ? '<p class="prof-bio">' + esc(v.description) + '</p>' : '') +
         '<div class="btn-row">' + seasonBtn(e) + icsBtn + (people.length ? '<a class="button button-ghost button-small" href="people.html?conference=' + encodeURIComponent(name) + '">Search the people here</a>' : '') + siteLink +
         '<a class="button button-ghost button-small" href="calendar.html">Open the calendar</a></div></div>' +
       (people.length
-        ? '<div class="stat-row conf-stats" style="margin-top:14px"><div><small>PEOPLE</small><strong>' + people.length + '</strong></div><div><small>DELEGATES</small><strong>' + delegates.length + '</strong></div><div><small>CHAIRS / DAIS</small><strong>' + chairs.length + '</strong></div><div><small>AWARDS</small><strong>' + awards + '</strong></div></div>'
+        ? '<div class="stat-row conf-stats" style="margin-top:14px"><div><small>People</small><strong>' + people.length + '</strong></div><div><small>Delegates</small><strong>' + delegates.length + '</strong></div><div><small>Chairs and dais</small><strong>' + chairs.length + '</strong></div><div><small>Awards</small><strong>' + awards + '</strong></div></div>'
         : '') +
       '<div class="conf-body" style="margin-top:14px"><div class="conf-roster">' +
         (rosterHtml || '<div class="people-empty"><strong>No one has listed ' + esc(name) + ' on their profile yet.</strong><br>This roster fills itself: each name here is a MOON member who added the conference to their own MUN experience. If you were in the room, add it and you will appear on this page.' +
