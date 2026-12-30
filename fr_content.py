@@ -26,7 +26,7 @@ HOME = '''  <main>
     </section>
 
     <section class="academy-section" id="academy"><div class="section-wrap academy-layout">
-      <div><h2>Du premier discours<br>à <span>la tête de la salle.</span></h2><p class="section-lede">Que vous prépariez votre premier comité ou que vous construisiez vos compétences de présidence, apprenez à votre rythme avec des guides pratiques faits pour les participants MUN.</p><a class="button button-primary" href="academie.html">Explorer l’académie MUN</a></div>
+      <div><h2>Des guides pour les délégués<br>et <span>les présidents.</span></h2><p class="section-lede">Quatre parcours courts : le fonctionnement d’un comité, la recherche sur un pays, la prise de parole et la présidence. Chacun réunit des guides pratiques à suivre à votre rythme.</p><a class="button button-primary" href="academie.html">Explorer l’académie MUN</a></div>
       <div class="learning-paths">
         <a class="path-card" href="academie.html"><span class="path-number">01</span><span><strong>Les fondamentaux du MUN</strong><small>Règles, rôles et fonctionnement des comités</small></span></a>
         <a class="path-card" href="academie.html"><span class="path-number">02</span><span><strong>Recherche et notes de position</strong><small>Construire une position nationale claire et crédible</small></span></a>
@@ -103,7 +103,7 @@ CALENDRIER = '''  <main>
   </main>'''
 
 ACADEMIE = '''  <main>
-<section class="section-wrap page-hero"><h1 class="page-title">Du premier discours à <span>la tête de la salle.</span></h1><p class="section-lede">Choisissez un comité pour voir ses sujets et ses ordres du jour les plus courants, avec les articles, les vidéos, les sites et les déclarations officielles qui construiront votre recherche.</p></section>
+<section class="section-wrap page-hero"><h1 class="page-title">Des guides pour les délégués et <span>les présidents.</span></h1><p class="section-lede">Choisissez un comité pour voir ses sujets et ses ordres du jour les plus courants, avec les articles, les vidéos, les sites et les déclarations officielles qui construiront votre recherche.</p></section>
     <section class="section-wrap section-block tight-top">
       <div class="section-heading"><div><h2>Choisissez votre <span>comité.</span></h2></div><p class="heading-note">Chaque comité a sa propre page.</p></div>
       <div class="tips-card country-start">
