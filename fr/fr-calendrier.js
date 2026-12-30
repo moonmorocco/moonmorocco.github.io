@@ -67,7 +67,7 @@
     upcoming.innerHTML = list.map(function (e) {
       var du = F.daysUntil(e.start);
       var when = du < 0 ? 'En cours' : (du === 0 ? 'Aujourd\u2019hui' : (du === 1 ? 'Demain' : 'Dans ' + du + ' jours'));
-      return '<button type="button" class="up-item" data-id="' + esc(e.id) + '"><i class="' + e.cls + '"></i><span><strong>' + esc(e.name) + '</strong><small>' + esc(F.rangeShort(e.start, e.end)) + '</small><small>\u2316 ' + esc(F.place(e)) + '</small><small class="up-fee">' + esc(F.feeShort(e)) + ' \u00b7 ' + esc(F.regShort(e, e.notes)) + '</small></span><em>' + when + '</em></button>';
+      return '<button type="button" class="up-item" data-id="' + esc(e.id) + '"><i class="' + e.cls + '"></i><span><strong>' + esc(e.name) + '</strong><small>' + esc(F.rangeShort(e.start, e.end)) + '</small><small>' + esc(F.place(e)) + '</small><small class="up-fee">' + esc(F.feeShort(e)) + ' \u00b7 ' + esc(F.regShort(e, e.notes)) + '</small></span><em>' + when + '</em></button>';
     }).join('');
     upcoming.querySelectorAll('button').forEach(function (b) { b.addEventListener('click', function () { select(b.dataset.id, true); }); });
   }
@@ -89,7 +89,7 @@
       return '<a class="text-link" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer" hreflang="en">' + esc(label) + '</a>';
     }).join(' \u00b7 ') + '</p>' : '';
     detail.innerHTML = '<div class="eyebrow">Détail de la conférence</div><h3 class="detail-name">' + esc(e.name) + '</h3>' +
-      '<p class="detail-dates">' + esc(F.range(e.start, e.end)) + '</p><p class="detail-place">\u2316 ' + esc(F.place(e)) + '</p>' +
+      '<p class="detail-dates">' + esc(F.range(e.start, e.end)) + '</p><p class="detail-place">' + esc(F.place(e)) + '</p>' +
       '<dl class="detail-facts">' +
         '<div><dt>Dates</dt><dd' + (e.dates_state === 'confirmed' ? '' : ' class="muted"') + '>' + esc(F.datesState(e)) + '</dd></div>' +
         '<div><dt>Frais</dt><dd' + (e.fee && (e.fee.state === 'published' || e.fee.state === 'third-party') ? '' : ' class="muted"') + '>' + esc(F.feeLabel(e)) + '</dd></div>' +
