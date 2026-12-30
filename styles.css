@@ -50,8 +50,8 @@
 /* Academy + committees */
 .committee-grid .conference-card{display:block;min-height:250px}
 .committee-grid .card-year{max-width:50%;text-align:right}
-.facts-row{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:34px}
-.fact{background:hsl(calc(270 + var(--hs)) calc(44.4% * var(--ss)) calc(var(--lm) * 7.1% + var(--lb)));border:1px solid var(--line);border-radius:var(--r-surface);padding:16px}
+.facts-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-bottom:34px;background:var(--line);border:1px solid var(--line);border-radius:var(--r-surface);overflow:hidden}
+.fact{background:var(--bg);padding:16px}
 .fact small{display:block;font-size:12px;letter-spacing:1.5px;color:hsl(calc(272.4 + var(--ha)) calc(59.2% * var(--sa)) calc(var(--lm) * 71.2% + var(--lb) + var(--la)));text-transform:uppercase;margin-bottom:7px}
 .fact strong{font:700 14px var(--font);line-height:1.5}
 .committee-split{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:start;margin-bottom:34px}
