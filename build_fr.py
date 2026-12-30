@@ -81,6 +81,8 @@ def header(join_href='index.html#join', join='Rejoindre la communauté', brand_h
 
 def footer():
     return f'''  <footer class="site-footer"><div class="footer-top"><a class="brand" href="index.html" aria-label="Accueil MOON">{BRAND}</a></div>
+    
+    <nav class="footer-nav" aria-label="Pied de page"><a href="index.html">Accueil</a><a href="calendrier.html">Calendrier</a><a href="academie.html">Académie</a><a href="boite-a-outils.html">Boîte à outils</a><a href="articles.html">Bibliothèque</a><a href="../resources.html" hreflang="en">Ressources</a><a href="../opportunities.html" hreflang="en">Opportunités</a><a href="../people.html" hreflang="en">Membres</a></nav>
     <div class="footer-bottom"><span>© <span id="year"></span> MOON — MUN Morocco. Projet communautaire indépendant. <a href="../index.html" hreflang="en">Édition anglaise</a></span></div></footer>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>'''
 

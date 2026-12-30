@@ -1378,3 +1378,10 @@ h2 span{color:inherit}
    now, so the eye reads them as labels and not as headings. */
 .card-tag,.card-year,.opportunity-type{text-transform:none;letter-spacing:0;font-weight:600}
 .fact small{text-transform:none;letter-spacing:0;font-weight:600;font-size:12px}
+
+/* ===== Footer navigation =====
+   The menu is scripted, so a reader with no JavaScript, or one who has reached
+   the end of a long page, has nowhere to go. This is the plain list. */
+.footer-nav{display:flex;flex-wrap:wrap;gap:10px 24px;padding:22px 0 26px;border-top:1px solid var(--line);font-size:13px}
+.footer-nav a{color:var(--muted);transition:color .15s}
+.footer-nav a:hover{color:var(--white)}
