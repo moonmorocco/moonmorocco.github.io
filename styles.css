@@ -1355,3 +1355,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 /* The one icon left inside a button, drawn like the rest. */
 .btn-arrow{display:inline-flex;align-items:center}
 .btn-arrow svg{display:block}
+
+/* ===== Headings =====
+   Every h2 on the home page ended in an accent-coloured phrase, which is the
+   same reflex the gradient was: a highlight because a highlight looks
+   finished. The accent belongs to the one headline at the top, and to things
+   you can click. */
+h2 span{color:inherit}
+.hero h1 span{color:var(--accent)}
