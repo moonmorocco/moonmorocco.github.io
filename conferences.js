@@ -288,18 +288,13 @@
     return null;
   }
 
-  /* The tag over the dates is a claim about the conference, so the dates alone
-     cannot make it: "this week" over a conference whose registration closed a
-     fortnight ago reads as an invitation to sign up, and the line underneath
-     has to contradict it. A closed or restricted registration is said instead,
-     except while the conference is running, when the dates are the thing a
-     delegate needs. */
+  /* Only a real time signal earns a label over the dates; the registration
+     state is already the status line at the bottom of the card, and saying it
+     twice, or printing SAVE THE DATE on every card, is decoration. */
   function cardTag(e, today) {
     var t = today || todayIso(), r = e.registration || {};
     if (e.start <= t && e.end >= t) return 'HAPPENING NOW';
-    if (r.state === 'closed') return 'REGISTRATION CLOSED';
-    if (r.state === 'restricted') return 'REGISTRATION RESTRICTED';
-    return daysBetween(e.start, t) <= 7 ? 'THIS WEEK' : 'SAVE THE DATE';
+    return daysBetween(e.start, t) <= 7 ? 'THIS WEEK' : '';
   }
 
   /* ---------- what a fee can be counted as ---------- */

@@ -21,10 +21,11 @@
       }
       grid.innerHTML = next.map(function (c, i) {
         var tag = F.cardTag(c, today);
+        var top = tag ? '<div class="card-top"><span class="card-tag">' + esc(tag) + '</span></div>' : '';
         var confirmed = c.dates_state === 'confirmed';
         var url = '../conference.html?name=' + encodeURIComponent(c.name);
         return '<article class="conference-card" data-search="' + esc((c.name + ' ' + c.city + ' ' + (c.venue || '')).toLowerCase()) + '">' +
-          '<div class="card-top"><span class="card-tag">' + tag + '</span></div>' +
+          top +
           '<h3><a href="' + esc(url) + '" hreflang="en">' + esc(c.name) + '</a></h3>' +
           '<p class="card-when">' + esc(F.rangeShort(c.start, c.end)) + '</p>' +
           '<p class="card-location">' + esc(c.city) + ' \u00b7 ' + esc(c.venue || 'lieu non précisé') + '</p>' +

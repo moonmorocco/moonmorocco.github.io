@@ -128,15 +128,17 @@ def reg_short(row):
 
 
 def card_tag(row, today):
-    r = row.get('registration') or {}
+    """Only a real time signal earns a label on the card.
+
+    The registration state is already the status line at the bottom, so a
+    second label repeating it, or saying SAVE THE DATE on every card, is
+    decoration that reads as generated."""
     start, end = parse(row['start']), parse(row['end'])
     if start <= today <= end:
         return 'HAPPENING NOW'
-    if r.get('state') == 'closed':
-        return 'REGISTRATION CLOSED'
-    if r.get('state') == 'restricted':
-        return 'REGISTRATION RESTRICTED'
-    return 'THIS WEEK' if (start - today).days <= 7 else 'SAVE THE DATE'
+    if 0 <= (start - today).days <= 7:
+        return 'THIS WEEK'
+    return ''
 
 
 def dates_state_label(row):
@@ -232,8 +234,10 @@ def cards(rows, today):
         venue = r.get('venue') or 'venue not stated'
         url = ('conference.html?id=' + esc(r['dbId'])) if r.get('dbId') else (
             'conference.html?name=' + esc(name.replace(' ', '%20')))
+        tag = card_tag(r, today)
+        top = ('<div class="card-top"><span class="card-tag">%s</span></div>' % tag) if tag else ''
         out.append('        <article class="conference-card" data-search="%s">'
-                   '<div class="card-top"><span class="card-tag">%s</span></div>'
+                   '%s'
                    '<h3><a href="%s">%s</a></h3>'
                    '<p class="card-when">%s</p>'
                    '<p class="card-location">%s \u00b7 %s</p>'
@@ -241,8 +245,8 @@ def cards(rows, today):
                    '<div class="card-bottom"><span class="status %s">%s</span>'
                    '<a class="card-arrow" href="%s" aria-label="Open the conference profile">%s</a></div>'
                    '</article>' % (
-                       esc((name + ' ' + city + ' ' + (r.get('venue') or '')).lower()),
-                       card_tag(r, today), url, esc(name),
+                       esc((name + ' ' + city + ' ' + (r.get('venue') or '')).lower()), top,
+                       url, esc(name),
                        card_label(r['start'], r['end']),
                        esc(city), esc(venue),
                        esc(fee_text(r)) if (r.get('fee') or {}).get('state') != 'not-published' else 'Fee not published',

@@ -20,12 +20,15 @@
     var next = list.filter(function (c) { return c.listed && c.end >= today; }).sort(function (a, b) { return a.start.localeCompare(b.start); }).slice(0, 3);
     if (!next.length) { grid.innerHTML = '<p class="empty" style="grid-column:1/-1">No upcoming conferences listed yet. <a class="text-link" href="submit-conference.html">Submit one</a>.</p>'; return; }
     grid.innerHTML = next.map(function (c, i) {
+      /* Only a real time signal earns the label; the registration state is
+         already the status line at the bottom of the card. */
       var tag = C.cardTag(c, today);
+      var top = tag ? '<div class="card-top"><span class="card-tag">' + esc(tag) + '</span></div>' : '';
       var confirmed = c.dates_state === 'confirmed';
       /* The home page stays calm: a registration countdown appears only when
          there is something to act on, not on every card. */
       var dl = C.deadline(c);
-      return '<article class="conference-card" data-search="' + esc((c.name + ' ' + c.city + ' ' + c.venue).toLowerCase()) + '"><div class="card-top"><span class="card-tag">' + tag + '</span></div>' +
+      return '<article class="conference-card" data-search="' + esc((c.name + ' ' + c.city + ' ' + c.venue).toLowerCase()) + '">' + top +
         '<h3>' + '<a href="' + esc(url(c)) + '">' + esc(c.name) + '</a></h3><p class="card-when">' + esc(label(c)) + '</p><p class="card-location">' + esc(c.city) + ' \u00b7 ' + esc(c.venue || 'venue not stated') + '</p>' +
         '<p class="card-desc">' + esc(C.feeShort(c)) + ' \u00b7 ' + esc(C.regShort(c)) + '</p>' +
         (dl && (dl.tone === 'soon' || dl.tone === 'past') ? '<p class="deadline deadline-' + dl.tone + '">' + esc(dl.text) + '</p>' : '') +

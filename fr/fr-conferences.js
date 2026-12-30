@@ -128,18 +128,13 @@
   function place(e) { return e.city + (e.venue ? ' \u00b7 ' + e.venue : ' \u00b7 lieu non précisé'); }
   function daysUntil(s) { return Math.round((parse(s) - parse(todayIso())) / 86400000); }
 
-  /* L'étiquette au-dessus des dates dit l'état de la conférence, donc les
-     dates seules ne peuvent pas la faire : « cette semaine » au-dessus d'une
-     conférence dont les inscriptions sont fermées depuis quinze jours se lit
-     comme une invitation à s'inscrire, et la ligne en dessous doit le
-     contredire. Une inscription fermée ou restreinte est dite à sa place, sauf
-     pendant la conférence, où ce sont les dates qu'un délégué cherche. */
+  /* Seul un vrai signal de date mérite une étiquette ; l'état des inscriptions
+     est déjà la ligne du bas de la fiche, et le répéter en haut ne dit rien de
+     plus. */
   function cardTag(e, today) {
     var t = today || todayIso(), r = e.registration || {};
     if (e.start <= t && e.end >= t) return 'EN CE MOMENT';
-    if (r.state === 'closed') return 'INSCRIPTIONS FERM\u00c9ES';
-    if (r.state === 'restricted') return 'INSCRIPTIONS RESTREINTES';
-    return Math.round((parse(e.start) - parse(t)) / 86400000) <= 7 ? 'CETTE SEMAINE' : '\u00c0 NOTER';
+    return Math.round((parse(e.start) - parse(t)) / 86400000) <= 7 ? 'CETTE SEMAINE' : '';
   }
 
   var cache = null;
