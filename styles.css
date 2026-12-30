@@ -1442,3 +1442,9 @@ button.tag-chip.on{background:none;border-color:var(--accent);color:var(--accent
   .art-tags-row::-webkit-scrollbar{display:none}
   .art-tags-row .tag-chip{flex:0 0 auto}
 }
+
+@media(max-width:560px){
+  /* On a phone the meta line broke mid-list, leaving a stray country under the
+     badge. The badge takes its own line and the date starts clean. */
+  .art-meta .tag-now{display:block;width:max-content;margin:0 0 6px}
+}
