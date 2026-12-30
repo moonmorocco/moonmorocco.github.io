@@ -28,7 +28,7 @@ UI = {
         "lang": "en",
         "crumb": "Country positions",
         "crumbPick": "Pick a country",
-        "eyebrow": "COUNTRY BY COUNTRY",
+        "eyebrow": "Country by country",
         "pickTitle": "Where does your <span>delegation stand?</span>",
         "pickLede": "Pick your country and see, committee by committee, where that delegation stands on each topic, with one source for every entry.",
         "pickTitleShort": "Pick your country",
