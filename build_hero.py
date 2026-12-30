@@ -1,16 +1,21 @@
 #!/usr/bin/env python3
-"""Construit le bandeau du haut de la page d'accueil à partir des données.
+"""Construit le haut de la page d'accueil à partir des données.
 
-Le héros montrait une planète qui ne disait rien de MOON. Il montre
-maintenant la seule chose qu'un visiteur peut faire ce soir: la prochaine
-conférence où l'on peut s'inscrire, avec sa date, son lieu, son tarif et
-l'état de chaque fait. Les mêmes données que le calendrier, lues depuis
-conferences-2026-27.json.
+Deux blocs, tous les deux écrits depuis conferences-2026-27.json, donc ils ne
+peuvent pas contredire le calendrier :
+
+  <!-- hero-board:start -->       la prochaine conférence où l'on peut
+                                  s'inscrire, avec l'état de chaque fait
+  <!-- conference-cards:start --> les trois prochaines, en HTML statique
+
+Le second bloc existe pour que la page ne soit pas vide avant que JavaScript
+ne tourne. home-events.js le remplace par les mêmes cartes dès qu'il a les
+données fusionnées avec Supabase, donc ce qui est écrit ici est un premier
+rendu, pas une seconde source de vérité.
 
     python3 build_hero.py
 
-Écrit le bloc entre <!-- hero-board:start --> et <!-- hero-board:end -->
-dans index.html. Relancer après toute mise à jour des données.
+Relancer après toute mise à jour des données.
 """
 import datetime
 import json
@@ -23,10 +28,14 @@ INDEX = os.path.join(ROOT, 'index.html')
 
 START = '<!-- hero-board:start -->'
 END = '<!-- hero-board:end -->'
+CARDS_START = '<!-- conference-cards:start -->'
+CARDS_END = '<!-- conference-cards:end -->'
 
 MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July',
           'August', 'September', 'October', 'November', 'December']
 DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+SHORT_MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP',
+                'OCT', 'NOV', 'DEC']
 
 
 def parse(s):
@@ -45,6 +54,16 @@ def when_label(a, b):
         return '%s %d – %s %d %s %d' % (DAYS[x.weekday()], x.day, DAYS[y.weekday()],
                                         y.day, MONTHS[y.month - 1], y.year)
     return '%s – %s' % (day_label(x), day_label(y))
+
+
+def card_label(a, b):
+    """The short form the card uses: 8–10 JAN 2027."""
+    x, y = parse(a), parse(b)
+    if (x.month, x.year) == (y.month, y.year):
+        day = str(x.day) if x.day == y.day else '%d–%d' % (x.day, y.day)
+        return '%s %s %d' % (day, SHORT_MONTHS[x.month - 1], x.year)
+    return '%d %s – %d %s %d' % (x.day, SHORT_MONTHS[x.month - 1],
+                                 y.day, SHORT_MONTHS[y.month - 1], y.year)
 
 
 def money(n):
@@ -91,17 +110,70 @@ def reg_note(row):
     return ''
 
 
+def reg_short(row):
+    r = row.get('registration') or {}
+    state = r.get('state')
+    if state == 'open':
+        return 'Open'
+    if state == 'closed':
+        return 'Closed'
+    if state == 'restricted':
+        return r.get('who') or 'By invitation'
+    if state == 'not-open':
+        return 'Not open yet'
+    if state == 'over':
+        return 'Over'
+    return 'Registration not listed'
+
+
+def card_tag(row, today):
+    r = row.get('registration') or {}
+    start, end = parse(row['start']), parse(row['end'])
+    if start <= today <= end:
+        return 'HAPPENING NOW'
+    if r.get('state') == 'closed':
+        return 'REGISTRATION CLOSED'
+    if r.get('state') == 'restricted':
+        return 'REGISTRATION RESTRICTED'
+    return 'THIS WEEK' if (start - today).days <= 7 else 'SAVE THE DATE'
+
+
+def dates_state_label(row):
+    return {
+        'confirmed': 'Confirmed by the organiser',
+        'listing': 'From a listing, not the organiser',
+        'held': 'Held',
+        'unverified': 'Unconfirmed',
+    }.get(row.get('dates_state'), 'Not checked')
+
+
+def ahead(rows, today):
+    out = [r for r in rows
+           if r.get('start') and r.get('end')
+           and parse(r['end']) >= today
+           and r.get('dates_state') != 'unverified']
+    out.sort(key=lambda r: r['start'])
+    return out
+
+
 def pick(rows, today):
     """The next conference you can act on, and how many are still ahead."""
-    ahead = [r for r in rows
-             if r.get('start') and r.get('end')
-             and parse(r['end']) >= today
-             and r.get('dates_state') != 'unverified']
-    ahead.sort(key=lambda r: r['start'])
-    for r in ahead:
+    coming = ahead(rows, today)
+    for r in coming:
         if (r.get('registration') or {}).get('state') == 'open':
-            return r, len(ahead)
-    return (ahead[0] if ahead else None), len(ahead)
+            return r, len(coming)
+    return (coming[0] if coming else None), len(coming)
+
+
+def esc(s):
+    return (str(s if s is not None else '')
+            .replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
+            .replace('"', '&quot;').replace("'", '&#39;'))
+
+
+ARROW = ('<svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">'
+         '<path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" '
+         'stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>')
 
 
 def build(row, ahead_count, checked):
@@ -147,18 +219,55 @@ def build(row, ahead_count, checked):
     return '\n'.join(out)
 
 
+def cards(rows, today):
+    coming = ahead(rows, today)[:3]
+    out = [CARDS_START]
+    if not coming:
+        out.append('        <p class="demo-note">No upcoming conference is listed yet. '
+                   '<a class="text-link" href="submit-conference.html">Submit one</a>.</p>')
+    for r in coming:
+        name = r.get('name') or ''
+        city = r.get('city') or ''
+        venue = r.get('venue') or 'venue not stated'
+        url = ('conference.html?id=' + esc(r['dbId'])) if r.get('dbId') else (
+            'conference.html?name=' + esc(name.replace(' ', '%20')))
+        out.append('        <article class="conference-card" data-search="%s">'
+                   '<div class="card-top"><span class="card-tag">%s</span></div>'
+                   '<h3><a href="%s">%s</a></h3>'
+                   '<p class="card-when">%s</p>'
+                   '<p class="card-location">%s \u00b7 %s</p>'
+                   '<p class="card-desc">%s \u00b7 %s</p>'
+                   '<div class="card-bottom"><span class="status %s">%s</span>'
+                   '<a class="card-arrow" href="%s" aria-label="Open the conference profile">%s</a></div>'
+                   '</article>' % (
+                       esc((name + ' ' + city + ' ' + (r.get('venue') or '')).lower()),
+                       card_tag(r, today), url, esc(name),
+                       card_label(r['start'], r['end']),
+                       esc(city), esc(venue),
+                       esc(fee_text(r)) if (r.get('fee') or {}).get('state') != 'not-published' else 'Fee not published',
+                       esc(reg_short(r)),
+                       esc('status-open' if r.get('dates_state') == 'confirmed' else 'status-soon'),
+                       esc(dates_state_label(r)), url, ARROW))
+    out.append('        ' + CARDS_END)
+    return '\n'.join(out)
+
+
+def replace_block(page, start, end, block):
+    if start not in page or end not in page:
+        raise SystemExit('markers not found: %s' % start)
+    return re.sub(re.escape(start) + r'.*?' + re.escape(end), block, page, flags=re.S)
+
+
 def main():
     with open(DATA, encoding='utf-8') as fh:
         data = json.load(fh)
+    rows = data.get('conferences') or []
     today = datetime.date.today()
-    row, count = pick(data.get('conferences') or [], today)
-    block = build(row, count, data.get('checked'))
+    row, count = pick(rows, today)
     with open(INDEX, encoding='utf-8') as fh:
         page = fh.read()
-    if START in page and END in page:
-        page = re.sub(re.escape(START) + r'.*?' + re.escape(END), block, page, flags=re.S)
-    else:
-        raise SystemExit('markers not found in index.html')
+    page = replace_block(page, START, END, build(row, count, data.get('checked')))
+    page = replace_block(page, CARDS_START, CARDS_END, cards(rows, today))
     with open(INDEX, 'w', encoding='utf-8') as fh:
         fh.write(page)
     print('hero board:', row.get('name') if row else 'none', '| ahead:', count)
