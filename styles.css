@@ -1421,3 +1421,16 @@ html[data-theme="camembert"] .brand-mark .lg2{stroke:#a5854f}
    description and the debate angles, so it needs its own breathing room. */
 .topic-card .demo-note{margin:2px 0 18px;font-size:12px;line-height:1.6}
 .topic-card .demo-note a{color:hsl(calc(272.5 + var(--ha)) calc(100% * var(--sa)) calc(var(--lm) * 83.3% + var(--lb) + var(--la)));text-decoration:underline;text-underline-offset:2px}
+
+/* ===== Design tokens (docs/design.md) ===== */
+:root{
+  --accent:var(--purple);
+  --r-control:4px;
+  --r-surface:10px;
+  --r-pill:999px;
+  --t-body:16px;
+  --t-small:13px;
+  --t-label:12px;
+  --t-min:11px;
+  --space-section:96px;
+}
