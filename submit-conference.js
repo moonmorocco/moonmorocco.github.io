@@ -64,7 +64,7 @@
     db = await A.db();
     if (!db) { $('subRoot').innerHTML = '<div class="c-card"><p class="empty">Submissions need the shared account service, which is not available right now.</p></div>'; return; }
     me = await A.current();
-    if (!me) { $('subRoot').innerHTML = '<div class="c-card"><p class="empty">Log in to submit a conference. It only takes a minute to create an account.</p><div class="btn-row"><a class="button button-primary button-small" href="login.html">Log in</a><a class="button button-ghost button-small" href="login.html#signup">Create account</a></div></div>'; return; }
+    if (!me) { $('subRoot').innerHTML = '<div class="c-card gate-card"><p class="empty">Log in to submit a conference. It only takes a minute to create an account.</p><div class="btn-row"><a class="button button-primary button-small" href="login.html">Log in</a><a class="button button-ghost button-small" href="login.html#signup">Create account</a></div></div>'; return; }
     admin = await A.isAdmin();
     var c = { name: '', start_date: '', end_date: '', city: '', venue: '', website: '', description: '' };
     if (id) {

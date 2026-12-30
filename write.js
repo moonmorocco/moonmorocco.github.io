@@ -102,7 +102,7 @@
     db = await A.db();
     if (!db) { $('writeRoot').innerHTML = '<div class="c-card"><p class="empty">The article editor needs the shared account service, which is not available right now.</p></div>'; return; }
     var me = await A.current();
-    if (!me) { $('writeRoot').innerHTML = '<div class="c-card"><p class="empty">Log in to write articles.</p><a class="button button-primary button-small" href="login.html">Log in</a></div>'; return; }
+    if (!me) { $('writeRoot').innerHTML = '<div class="c-card gate-card"><p class="empty">Log in to write articles.</p><a class="button button-primary button-small" href="login.html">Log in</a></div>'; return; }
     if (!(await A.isAdmin())) { $('writeRoot').innerHTML = '<div class="c-card"><p class="empty">Only the site admin can write articles. If this is your site, add your account to the <code>admins</code> table (see supabase-articles.sql).</p></div>'; return; }
     var a = { title: '', summary: '', body: '', tags: [], lang: 'en', author_name: me.username, published: true };
     if (id) {

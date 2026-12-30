@@ -1471,3 +1471,8 @@ button.tag-chip.on{background:none;border-color:var(--accent);color:var(--accent
   .opportunity-card{border-left:0;padding:0 0 22px}
   .opportunity-card+.opportunity-card{border-top:1px solid var(--line);padding-top:22px}
 }
+
+/* A signed-out gate is one sentence and two buttons, not a panel the width of
+   the page. */
+.gate-card{background:none;border:0;padding:0;max-width:560px}
+.gate-card .empty{margin:0 0 14px}
