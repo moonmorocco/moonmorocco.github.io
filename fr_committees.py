@@ -88,7 +88,7 @@ def body(c):
     return f'''  <main>
 <section class="hero committee-hero section-wrap" id="home">
       <div class="hero-copy"><nav class="crumbs" aria-label="Fil d’Ariane"><a href="academie.html">Académie</a> <span>/</span> <span class="crumb-now">{c['code']}</span></nav><h1>{c['code']} <span>sujets et ordres du jour.</span></h1><p class="hero-lede"><strong>{c['lead_strong']}</strong> {c['lead']}</p>
-        <div class="hero-buttons"><a class="button button-primary" href="#topics">Aller aux sujets <span>↓</span></a><a class="button button-ghost" href="academie.html">Tous les comités</a>{lang}</div></div>
+        <div class="hero-buttons"><a class="button button-primary" href="#topics">Aller aux sujets <span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" focusable="false"><path d="M8 3.5v9M4.5 9 8 12.5 11.5 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="button button-ghost" href="academie.html">Tous les comités</a>{lang}</div></div>
     </section>
     <section class="resource-section about-band"><div class="section-wrap committee-body">
       <div class="facts-row">{facts}</div>
