@@ -56,17 +56,28 @@ def groups_html(src):
     return ''.join(out)
 
 
+def paper_note(t):
+    """Le lien vers la note de position, quand le sujet vient d'un délégué.
+    La note est en anglais : le lien le dit, et porte hreflang."""
+    p = t.get('paper')
+    if not p:
+        return ''
+    return ('<p class="demo-note"><strong>Note de position :</strong> '
+            '<a href="../%s" hreflang="en">%s</a></p>' % (p[0], esc(p[1])))
+
+
 def body(c):
     facts = ''.join('<div class="fact"><small>%s</small><strong>%s</strong></div>' % (k, v) for k, v in c['facts'])
     tips = ''.join('<li>%s</li>' % t for t in c['tips'])
-    toc = ''.join('<a href="#topic-%d">%s %s</a>' % (i + 1, t['num'], esc(t['title'])) for i, t in enumerate(c['topics']))
+    all_topics = list(c['topics']) + list(PAPER_TOPICS.get(c['slug'], []))
+    toc = ''.join('<a href="#topic-%d">%s %s</a>' % (i + 1, t['num'], esc(t['title'])) for i, t in enumerate(all_topics))
     topics = []
-    for i, t in enumerate(c['topics']):
+    for i, t in enumerate(all_topics):
         angles = ''.join('<li>%s</li>' % a for a in t['angles'])
         topics.append(
             '<article class="topic-card" id="topic-%d"><div class="topic-head"><span class="topic-num">%s</span><h3>%s</h3></div>'
-            '<p class="topic-desc">%s</p><div class="angles"><h4>Angles de débat</h4><ul>%s</ul></div>'
-            '<div class="src-groups">%s</div></article>' % (i + 1, t['num'], esc(t['title']), esc(t['desc']), angles, groups_html(t['src'])))
+            '<p class="topic-desc">%s</p>%s<div class="angles"><h4>Angles de débat</h4><ul>%s</ul></div>'
+            '<div class="src-groups">%s</div></article>' % (i + 1, t['num'], esc(t['title']), esc(t['desc']), paper_note(t), angles, groups_html(t['src'])))
     also = ('<div class="general-sources"><div class="eyebrow">AUSSI À PRÉPARER</div><div class="src-group">%s</div></div>'
             % src_rows(c['also'])) if c.get('also') else ''
     useful = ('<div class="general-sources"><div class="eyebrow">UTILE POUR TOUS LES SUJETS</div><div class="src-group">%s</div></div>'
@@ -114,6 +125,7 @@ def pages():
 
 
 from fr_com_data import EXTRA  # noqa: E402
+from fr_papers_data import PAPER_TOPICS  # noqa: E402
 COMMITTEES.extend(EXTRA)
 
 PAGES = pages()

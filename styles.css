@@ -1401,3 +1401,23 @@ html[data-theme="camembert"] .brand-mark .lg2{stroke:#a5854f}
 .cmb-note span{display:block;font:700 8px 'Manrope',sans-serif;letter-spacing:1.9px;text-transform:uppercase;color:#8a6320}
 @media(max-width:999px){.cmb-layer{display:none!important}}
 @media print{.cmb-layer{display:none!important}}
+
+/* ---- Library: position papers -------------------------------------------
+   A paper is a library entry like a guide, with the committee facts a
+   delegate needs before reading it. The cover block carries the committee
+   code instead of a letter, so a paper is recognisable in the list. */
+.paper-cover span{font-size:34px;letter-spacing:1px}
+.art-card.paper .art-meta em.tag-now{margin-right:2px}
+.paper-meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px 24px;margin:8px 0 34px;padding:20px 22px;border:1px solid hsl(calc(263.5 + var(--ha)) calc(52.6% * var(--sa)) calc(var(--lm) * 81% + var(--lb) + var(--la)) / 0.1);border-radius:12px;background:hsl(calc(262.5 + var(--hs)) calc(50% * var(--ss)) calc(var(--lm) * 12.5% + var(--lb)))}
+.paper-meta>div.wide{grid-column:1/-1}
+.paper-meta dt{font-size:10px;letter-spacing:.6px;text-transform:uppercase;color:hsl(calc(272.7 + var(--ha)) calc(10.2% * var(--sa)) calc(var(--lm) * 57.6% + var(--lb) + var(--la)));margin-bottom:4px}
+.paper-meta dd{margin:0;font-size:14px;line-height:1.55;color:hsl(calc(266.4 + var(--ha)) calc(33.3% * var(--sa)) calc(var(--lm) * 85.3% + var(--lb) + var(--la)))}
+.paper-meta a.text-link{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;border:0}
+.paper-note{color:hsl(calc(272.7 + var(--ha)) calc(10.2% * var(--sa)) calc(var(--lm) * 57.6% + var(--lb) + var(--la)));font-size:12px;font-style:italic}
+.article.paper .art-body blockquote{font-size:17px}
+@media(max-width:560px){.paper-meta{grid-template-columns:1fr;gap:14px;padding:16px 18px}}
+
+/* The paper link inside a committee topic card: it sits between the topic
+   description and the debate angles, so it needs its own breathing room. */
+.topic-card .demo-note{margin:2px 0 18px;font-size:12px;line-height:1.6}
+.topic-card .demo-note a{color:hsl(calc(272.5 + var(--ha)) calc(100% * var(--sa)) calc(var(--lm) * 83.3% + var(--lb) + var(--la)));text-decoration:underline;text-underline-offset:2px}

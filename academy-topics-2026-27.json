@@ -1,12 +1,13 @@
 {
   "season": "2026-27",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "summary": "Proposed Academy topics for ten committees. Each topic names where it runs and the sources to check it against. UNSC topics are accepted; the rest are proposals.",
   "notes": [
     "Aggregator counts come from mymun, an aggregator of self-published conference agendas. They are counts, not an authority.",
     "MPS rests on the Moroccan parliamentary and government record, not on conference agendas, because the committee is not simulated outside Morocco.",
     "The Academy roster for UNSC is the 2026-27 Council: Bahrain, Colombia, DRC, Latvia and Liberia replaced Algeria, Guyana, the Republic of Korea, Sierra Leone and Slovenia on 1 January 2026.",
-    "The chair console's Load sample committee button still seeds the 2025 roster and needs the same fix."
+    "The chair console's Load sample committee button still seeds the 2025 roster and needs the same fix.",
+    "Topics 05 to 07 of UNSC, 05 of WHO, UNGA and AU carry status \"delegate\": they come from position papers MOON delegates wrote, not from a conference agenda, so they have no conference count. Each one links to its paper in the Library."
   ],
   "roster_2026_27": [
     "China",
@@ -227,6 +228,30 @@
             "thimun",
             "sc16550"
           ]
+        },
+        {
+          "n": "05",
+          "title": "Militarization of outer space and the threat to global peace",
+          "status": "delegate",
+          "runs": "A MOON delegate wrote a position paper on this agenda; the paper is in the Library.",
+          "sources": [],
+          "paper": "position-paper-spain-unsc-outer-space"
+        },
+        {
+          "n": "06",
+          "title": "Non-state armed actors and their impact on international peace and security",
+          "status": "delegate",
+          "runs": "A MOON delegate wrote a position paper on this agenda; the paper is in the Library.",
+          "sources": [],
+          "paper": "position-paper-france-unsc-nonstate-actors"
+        },
+        {
+          "n": "07",
+          "title": "The future of the UN Security Council in a multipolar world",
+          "status": "delegate",
+          "runs": "A MOON delegate wrote a position paper on this agenda; the paper is in the Library.",
+          "sources": [],
+          "paper": "position-paper-france-unsc-multipolar"
         }
       ],
       "alternates": [
@@ -319,6 +344,14 @@
             "lemun",
             "mymun"
           ]
+        },
+        {
+          "n": "05",
+          "title": "Recognizing the transatlantic slave trade as the greatest crime in human history",
+          "status": "delegate",
+          "runs": "A MOON delegate wrote a position paper on this agenda; the paper is in the Library.",
+          "sources": [],
+          "paper": "position-paper-drc-ga-slave-trade"
         }
       ],
       "alternates": [
@@ -531,6 +564,14 @@
             "mymun",
             "le360_health"
           ]
+        },
+        {
+          "n": "05",
+          "title": "Mental health and wellbeing of youth in the digital age",
+          "status": "delegate",
+          "runs": "A MOON delegate wrote a position paper on this agenda; the paper is in the Library.",
+          "sources": [],
+          "paper": "position-paper-japan-who-youth-mental-health"
         }
       ],
       "alternates": [
@@ -650,6 +691,14 @@
           "sources": [
             "lemun"
           ]
+        },
+        {
+          "n": "05",
+          "title": "African sovereignty in a multipolar world",
+          "status": "delegate",
+          "runs": "A MOON delegate wrote a position paper on this agenda; the paper is in the Library.",
+          "sources": [],
+          "paper": "position-paper-libya-au-sovereignty"
         }
       ],
       "alternates": [

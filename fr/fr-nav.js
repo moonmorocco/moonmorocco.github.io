@@ -147,7 +147,7 @@
   var FR = document.documentElement.lang === 'fr';
   var T = {
     home: 'Accueil', calendar: 'Calendrier MUN', conferences: 'Profils des conférences', people: 'Annuaire',
-    academy: 'Académie', toolkit: 'Boîte à outils', resources: 'Ressources', articles: 'Articles', opportunities: 'Opportunités',
+    academy: 'Académie', toolkit: 'Boîte à outils', resources: 'Ressources', library: 'Bibliothèque', opportunities: 'Opportunités',
     community: 'Communauté', learn: 'Apprendre', more: 'Plus',
     search: 'Rechercher un délégué ou un président', searchBtn: 'Rechercher dans l\u2019annuaire',
     close: 'Fermer le menu', open: 'Ouvrir le menu', nav: 'Navigation principale',
@@ -167,7 +167,7 @@
       { href: 'academie.html', label: T.academy },
       { href: 'boite-a-outils.html', label: T.toolkit },
       { href: '../resources.html', label: T.resources, en: true },
-      { href: 'articles.html', label: T.articles }
+      { href: 'articles.html', label: T.library }
     ] },
     { label: T.more, items: [
       { href: '../opportunities.html', label: T.opportunities, en: true }

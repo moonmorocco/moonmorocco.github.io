@@ -44,7 +44,7 @@ Official guide: https://docs.github.com/en/pages/quickstart
 Upload all files to the repository root, keeping them in the same folder.
 
 ## Navigation
-The menu is not in the page files. `nav.js` writes the side menu on every page: a fixed column on the left on desktop, a drawer opened by the header button on phones. Each page only keeps its own header (brand, theme, account) and loads `<script src="nav.js"></script>`. To add a page or rename a link, edit the `GROUPS` list in `nav.js` once; the active link is worked out from the file name, so committee pages highlight Academy, `article.html` highlights Articles, and so on. `styles.css` holds the menu styles under "Side navigation".
+The menu is not in the page files. `nav.js` writes the side menu on every page: a fixed column on the left on desktop, a drawer opened by the header button on phones. Each page only keeps its own header (brand, theme, account) and loads `<script src="nav.js"></script>`. To add a page or rename a link, edit the `GROUPS` list in `nav.js` once; the active link is worked out from the file name, so committee pages highlight Academy, `article.html` highlights Library, and so on. `styles.css` holds the menu styles under "Side navigation".
 
 ## People and conference profiles
 Both pages read the account tables, so nothing extra needs to be set up:
@@ -68,8 +68,15 @@ Both pages read the account tables, so nothing extra needs to be set up:
 2. Open `supabase-config.js` and paste your Project URL (Project Settings > Data API) between the quotes after `url:`. The publishable key is already filled in. Never put a secret or service_role key in this file.
 3. Upload the files to GitHub. While `url` is empty, the site stays in local demo mode.
 
-## Articles
-`articles.html` (list), `article.html` (reader) and `write.html` (editor, admin only) with `md.js`, `articles.js`, `article.js` and `write.js`. In Supabase, run `supabase-articles.sql`, create your account on the site, then run `supabase-make-me-admin.sql` with your email to become the admin.
+## The Library
+`articles.html` (list), `article.html` (reader) and `write.html` (editor, admin only) with `md.js`, `articles.js`, `article.js` and `write.js`. The page is called Library in the menu and in French Bibliothèque; the file names stay as they are, so every existing link and the sitemap still work. In Supabase, run `supabase-articles.sql`, create your account on the site, then run `supabase-make-me-admin.sql` with your email to become the admin.
+
+The Library holds two kinds of entry, in one list, with one search and one set of tag filters:
+
+- the site's own guides, in `guides.js` (English) and `fr/fr-guides.js` (French);
+- the delegates' position papers, in `papers.js`. A paper carries the committee facts on the entry itself (`committee`, `country`, `topic`, `delegate`), so the reader page shows them above the text and the committee pages can link straight to the paper. The text is the delegate's own, reproduced as written; the papers are in English, and the French Library shows them with an EN mark rather than translating them.
+
+A paper's topic also belongs in the Academy: add it to the committee page (`committee-*.html`) and to `academy-topics-2026-27.json`, with the French twin in `fr_papers_data.py`. `papers.js` ends with the slot for the next paper.
 
 ## Conference calendar from the database
 Run `supabase-conferences.sql` in Supabase. Members submit conferences at `submit-conference.html`; the admin approves them at `review-conferences.html`. `calendar.js` and `home-events.js` read approved conferences from Supabase.
