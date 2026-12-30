@@ -264,7 +264,7 @@ html[dir=rtl]{overflow-x:hidden}
 .theme-opt[aria-pressed=true]{border-color:var(--violet);background:hsl(calc(269.3 + var(--hs)) calc(47.1% * var(--ss)) calc(var(--lm) * 17.1% + var(--lb)));color:hsl(0 0% calc(var(--lm) * 100% + var(--lb)))}
 .theme-opt i{width:22px;height:22px;border-radius:50%;flex:none;border:1px solid hsl(calc(263.5 + var(--ha)) calc(52.6% * var(--sa)) calc(var(--lm) * 81% + var(--lb) + var(--la)) / 0.3)}
 [dir=rtl] .theme-panel{right:auto;left:0}[dir=rtl] .theme-opt{text-align:right}
-@media(max-width:700px){.theme-wrap{position:static}.theme-panel{position:fixed;top:78px;left:4vw;right:4vw;width:auto}.theme-btn span{display:none}}
+@media(max-width:700px){.theme-wrap{position:static}.theme-panel{position:fixed;top:78px;left:4vw;right:4vw;width:auto}.theme-btn span{display:none}.theme-btn{border-color:transparent;padding:0 4px}}
 /* ===== Accounts ===== */
 .acct-wrap{position:relative}
 .acct-btn{display:inline-flex;align-items:center;gap:8px;border:1px solid hsl(calc(272 + var(--ha)) calc(47.9% * var(--sa)) calc(var(--lm) * 42.9% + var(--lb) + var(--la)));color:hsl(calc(268.1 + var(--ha)) calc(66.7% * var(--sa)) calc(var(--lm) * 90.6% + var(--lb) + var(--la)));border-radius:var(--r-surface);padding:9px 14px;font:700 13px 'DM Sans',sans-serif;background:none;cursor:pointer;transition:.2s}
