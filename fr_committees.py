@@ -93,8 +93,8 @@ def body(c):
     <section class="resource-section about-band"><div class="section-wrap committee-body">
       <div class="facts-row">{facts}</div>
       <div class="committee-split">
-        <div><p class="about-text">{c['about']}</p></div>
-        <div class="tips-card"><ul>{tips}</ul></div>
+        <div><h3 class="block-title">À propos de ce comité</h3><p class="about-text">{c['about']}</p></div>
+        <div class="tips-card"><h3 class="block-title">Comment se préparer</h3><ul>{tips}</ul></div>
       </div>
     </div></section>
     <section class="section-wrap committee-body" id="topics">
