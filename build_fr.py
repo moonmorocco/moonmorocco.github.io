@@ -140,6 +140,11 @@ def main():
     for slug, kwargs in fr_committees.PAGES.items():
         write(slug, page(slug, **kwargs))
     write('positions-pays.html', country_page())
+    # Le bandeau du haut est écrit par build_hero.py dans les deux éditions.
+    # Ce script réécrit fr/index.html, donc on le relance ici pour que le
+    # bandeau ne disparaisse pas à chaque génération.
+    import build_hero
+    build_hero.main()
     print('Terminé.')
 
 

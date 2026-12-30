@@ -24,13 +24,13 @@
         var confirmed = c.dates_state === 'confirmed';
         var url = '../conference.html?name=' + encodeURIComponent(c.name);
         return '<article class="conference-card" data-search="' + esc((c.name + ' ' + c.city + ' ' + (c.venue || '')).toLowerCase()) + '">' +
-          '<div class="card-top"><span class="card-tag">' + tag + '</span><span class="card-year">' + esc(F.rangeShort(c.start, c.end)) + '</span></div>' +
-          '<div class="conference-symbol ' + SYM[i % 3] + '">' + esc(c.name.charAt(0).toUpperCase()) + '</div>' +
+          '<div class="card-top"><span class="card-tag">' + tag + '</span></div>' +
           '<h3><a href="' + esc(url) + '" hreflang="en">' + esc(c.name) + '</a></h3>' +
-          '<p class="card-location">\u2316 ' + esc(c.city) + ' \u00b7 ' + esc(c.venue || 'lieu non précisé') + '</p>' +
+          '<p class="card-when">' + esc(F.rangeShort(c.start, c.end)) + '</p>' +
+          '<p class="card-location">' + esc(c.city) + ' \u00b7 ' + esc(c.venue || 'lieu non précisé') + '</p>' +
           '<p class="card-desc">' + esc(F.feeShort(c)) + ' \u00b7 ' + esc(F.regShort(c, c.notes)) + '</p>' +
           '<div class="card-bottom"><span class="status ' + (confirmed ? 'status-open' : 'status-soon') + '">' + esc(F.datesState(c)) + '</span>' +
-          '<a class="card-arrow" href="' + esc(url) + '" aria-label="Fiche de la conférence, en anglais" hreflang="en">\u2197</a></div></article>';
+          '<a class="card-arrow" href="' + esc(url) + '" aria-label="Fiche de la conférence, en anglais" hreflang="en"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></article>';
       }).join('');
     }).catch(function () {
       grid.innerHTML = '<p class="empty" style="grid-column:1/-1">Les conférences n\u2019ont pas pu être chargées. <a class="text-link" href="calendrier.html">Ouvrir le calendrier</a>.</p>';
