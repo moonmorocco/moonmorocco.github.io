@@ -1,0 +1,156 @@
+# Why MOON reads as AI-made, and what is being taken out
+
+Overnight audit, 30 to 31 December 2026. Written for Malak.
+
+You said MOON looks vibe-coded and moved the launch. This is the research behind that
+feeling, the audit of the site against it, and the rules the fixes follow. The fixes are
+in the commits that follow this document, one change per commit, straight on `main`.
+
+---
+
+## 1. Method
+
+Four passes:
+
+1. **Read the published catalogues.** Eight sources, listed in section 7. Not one blog
+   post, because most of them copy each other. Two of them measure.
+2. **Separated measured tells from folk tells.** Section 2. This is the part that stops
+   the job turning into "delete every gradient", which would have made the site worse.
+3. **Audited the code.** All 134 tracked files, every page, looking for the specific
+   construct each tell names, not for a vibe.
+4. **Looked at the pages.** Rendered every page I touched at 1280px and 390px and read
+   the screenshots, rather than trusting that the CSS did what I meant.
+
+---
+
+## 2. The distinction that decides the whole job
+
+There are two kinds of "AI tell", and they need opposite treatment.
+
+**Measured discriminators.** Design Lounge ran a review over 104 sites, 44 built with AI
+builders and 60 designed by hand, and published how often each rule fires on each kind
+(30 November 2026). Only eight patterns are far more common on the AI-built ones. Those
+are worth acting on, because they are what actually gives the game away.
+
+**Folk tells.** Most of the list everyone repeats is not evidence. On the same measurement
+several of them are *more* common on hand-made sites:
+
+| Pattern | AI-built | Hand-made |
+| --- | --- | --- |
+| A gradient behind every section | 23% | 62% |
+| Gradient lettering | 7% | 27% |
+| Frosted glass on every panel | 16% | 45% |
+| A coloured glow | 9% | 22% |
+| Six different corner radii | 16% | 58% |
+| An em dash at all | 11% | 55% |
+| The indigo-to-violet palette | 14% | 17% |
+
+So "MOON is purple" is not the problem, and neither are the em dashes. What reads as
+generated is the cluster of things nobody decided: a gradient because gradients look
+finished, an orb because a product screenshot did not exist, a kicker above every block
+because that is what the generator does by reflex, three equal cards because that is the
+shape a feature section comes in.
+
+That is the same conclusion the other sources reach from different directions. Anthropic
+calls it *distributional convergence*: asked for a page with no direction, a model returns
+the centre of what it has seen most. Undefault's catalogue says the fix is never a list of
+bans, because the default moves: "taste is not a list of banned things, it is decisions
+tied to one specific product."
+
+**The rule I worked to:** remove what nobody chose, and where a strong look stays, make it
+look chosen and consistent.
+
+---
+
+## 3. What MOON actually has
+
+Weighted with the aislopwebsites scoring (strong 12, medium 7, weak 3) where it applies.
+
+| # | Tell | Where in MOON | Evidence | Weight |
+| --- | --- | --- | --- | --- |
+| 1 | Gradient text in headings | `.hero h1 span`, `h2 span`, plus four more rules | 12 `background-clip:text` declarations. The third line of the home H1 and the second line of nearly every section heading are gradient-filled. Reaches 22 pages. | strong |
+| 2 | A glowing orb as the hero image | `.planet`, `.orbit`, `.star` on the home page and all 11 committee pages, both languages | A 220px radial-gradient ball with a 100px coloured glow, orbiting rings and 18 stars. It shows nothing MOON actually is. | strong |
+| 3 | Coloured glows | `.button-primary` (`0 9px 30px` accent shadow), `.planet` (`0 0 100px`), `.brand-mark` (drop-shadow), `.orbit-dot`, `.cal-day.today` | Five different accent glows. On a dark page they are the loudest thing after the headline. | medium |
+| 4 | Tracked all-caps labels over everything | `.eyebrow` | 203 instances across 50 pages, 9px, weight 700, 2.4px tracking. Six on the home page alone: FIND YOUR NEXT ROOM, YOUR NEXT STEP STARTS HERE, TOOLS FOR THE COMMITTEE ROOM, RESEARCH WITH CONFIDENCE, MAKE YOUR NEXT MOVE, A COMMUNITY NOT JUST A DIRECTORY. | medium |
+| 5 | Icon tiles over three identical cards | `.tool-grid`, `.opportunity-grid`, `.conference-grid` | Three equal columns each. The toolkit row is the textbook version: glyph in a tinted rounded square, four-word heading, one sentence, three times. | strong |
+| 6 | A slogan ticker | `.ticker`, 22 pages | Three generic lines repeated, with the first line duplicated so the loop joins: THE MOROCCAN MUN COMMUNITY / LEARN WITH PURPOSE / LEAD WITH IMPACT. | medium |
+| 7 | Glyphs used as icons | `☰ ⌕ ◷ ☷ ✎ ↗ ↵ ×` | Unicode characters standing in for an icon set. Cheap-looking next to the real SVG in the side nav. | medium |
+| 8 | Type too small to be read | `.card-year` 8px, `.eyebrow`/`.status`/`.demo-note` 9px, `.card-desc` 10px, `.hero-lede` 14px | In `styles.css`: 19 rules at 8px, 15 at 9px, 37 at 10px, 41 at 11px, 37 at 12px. | strong |
+| 9 | Text too faint to read | `.demo-note`, `.footer-bottom`, `.card-year`, `--violet` and `--purple` used as text | Measured against the default background: 3.95:1, 4.12:1, 4.18:1, 3.81:1 and 2.88:1. WCAG AA wants 4.5:1 under 24px. | strong |
+| 10 | Eighteen corner radii | `styles.css` | 8px used 21 times, 9px 10, 7px 10, 12px 10, 10px 10, 4px 7, 6px 6, 11px 5, 5px 4, 3px 3, 20px 3, 14px 2, 2px 2, plus 1, 16, 18, 30, 99. | medium |
+| 11 | An empty page until JavaScript runs | Home conference grid, calendar, library, people | The home page ships three empty `.is-skeleton` articles and fills them from `conferences.js`. 70% of AI-built sites do this, 2% of hand-made ones. | strong |
+| 12 | Decorative numbering | `.resource-index` 01 to 04 | Not a sequence, just numbers in front of rows. The four learning paths are a real sequence, so they stay. | weak |
+| 13 | Template copy | "A COMMUNITY, NOT JUST A DIRECTORY", "Opportunities await.", "LEARN WITH PURPOSE", "LEAD WITH IMPACT" | The "not just X, it's Y" construction, a slogan verb, and two imperatives that could sit on any site. | medium |
+| 14 | Leftovers | `.github/FUNDING.ymll`, `.eyebrow` | GitHub's own commented-out funding template, misspelled, never filled in. `.eyebrow` declares `display:block` and then `display:flex`. | weak |
+
+### What MOON does not have
+
+Worth saying, because it is most of the list:
+
+- No builder badge, no generator attribute, no framework signature in any of the 134 files.
+- No Lucide or component-kit defaults, because there is no framework to inherit them from.
+- No testimonial row, no five-star rating, no logo wall, no invented team, no placeholder text.
+- A real favicon, real per-page Open Graph tags, working canonical and `hreflang` pairs.
+- A theme system with 17 palettes that actually works, including two joke themes.
+- A conference dataset where every fact carries who confirmed it and a link to the source.
+  That last one is the most specific thing on the site and nothing else in Moroccan MUN
+  publishing has it.
+
+The site is not empty slop. It reads generated on the surface, which is exactly what you
+noticed, and it is unusually solid underneath.
+
+---
+
+## 4. The rules the fixes follow
+
+1. **Keep the night.** The moon is the brand. Dark stays, the crescent stays, the Arabic
+   word stays, the star field stays where it is quiet.
+2. **One accent, flat.** Purple and violet collapse into one accent colour used for
+   controls and links. No gradient fills, no coloured shadows, no glow. The accent carries
+   meaning (this is clickable, this is active) instead of decoration.
+3. **Type carries the hierarchy.** Nothing below 11px, body copy at 16px, headings by size
+   and weight rather than by gradient. Every faint grey raised until it clears 4.5:1.
+4. **Two radii.** 4px for controls, 10px for surfaces. Written down as tokens.
+5. **Kickers become lead-ins.** Sentence case, one per screen at most, and deleted where
+   the heading already says it.
+6. **Every hero shows something real.** The home hero becomes the next three conferences
+   with their real dates, fees and registration state, pulled from the same JSON the
+   calendar uses. Committee heroes become a plain plate instead of a ball.
+7. **Icons label controls only.** The decorative glyphs go. The hamburger stays because it
+   is a button, and it gets a real icon.
+8. **Copy only MOON could write.** Three lines rewritten, the rest left alone.
+
+---
+
+## 5. What I deliberately did not touch
+
+- **The 17 themes.** Including UwU and Camembert. A site that hides a cheese theme behind
+  an easter egg is the opposite of generated. Every fix had to survive all 17, and I
+  checked the light ones.
+- **The conference data model.** Verification states, sources, "who confirmed what". That
+  is the site's actual product and its best defence against looking generic.
+- **Em dashes.** Measured as a hand-made trait, 55% against 11%. Removing them would be
+  cargo cult.
+- **The purple hue itself.** No measurable signal (17% against 14%). The gradient was the
+  problem, not the colour.
+- **Your copy.** Beyond the three template lines, the words are yours.
+
+---
+
+## 6. Left for you to decide
+
+1. **A human on the page.** The site has no named person, no address, no way to reach
+   anyone but a mailto. Every source lists that as a trust tell, and it is the one thing
+   I cannot fix without inventing something, which I will not do. If you want your name,
+   or a "who runs this" line, or a real contact, that is your call and it would do more
+   for trust than any of the visual work.
+2. **The palette.** I kept violet and made it flat. If you want a bigger swing, the whole
+   palette is one variable now (see `docs/design.md`), and the theme system means it is a
+   single edit that reaches 17 themes.
+3. **The ticker.** Deleted, because three slogans on a loop is a template habit. If you
+   want it back it should carry real numbers ("16 conferences, 12 cities, checked 29
+   December") and it is a ten-minute job.
+4. **Static rendering.** The calendar, library and people pages are built in the browser.
+   That is a real problem for search and for anyone on a bad connection, and the fix is a
+   build step, not a CSS edit. The home page grid is fixed in this run; the rest is a
+   design decision about whether the site gets a build.
