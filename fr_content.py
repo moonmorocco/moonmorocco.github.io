@@ -338,7 +338,7 @@ OUTILS = '''
 '''
 
 ARTICLES = '''  <main>
-<section class="section-wrap page-hero"><h1 class="page-title">Lire, apprendre <span>et débattre.</span></h1><p class="section-lede">Les guides écrits par MOON, et les notes de position que nos délégués ont défendues en comité. Chaque entrée se lit ici, en entier, avec son comité, son pays et son sujet.</p></section>
+<section class="section-wrap page-hero"><h1 class="page-title">Les guides de MOON, et les notes des délégués.</h1><p class="section-lede">Les guides écrits par MOON, et les notes de position que nos délégués ont défendues en comité. Chaque entrée se lit ici, en entier, avec son comité, son pays et son sujet.</p></section>
     <section class="section-wrap section-block tight-top">
       <h2 class="sr-only">Tout ce que contient la bibliothèque</h2><div id="artRoot"><noscript><p class="empty">Activez JavaScript pour lire les guides et les notes de position de MOON.</p></noscript></div>
       <p class="fr-note"><strong>Les quatorze guides MOON sont écrits en français.</strong> Ce sont des textes français, pas des traductions mot à mot : même structure, même fond, écrits pour un délégué qui débat en français. Les notes de position, elles, ont été écrites en anglais par leurs délégués : elles figurent ici dans leur langue d’origine, sans traduction, avec la marque <em>EN</em>, comme le reste du site pour un texte anglais. <a href="../articles.html" hreflang="en">Ouvrir la bibliothèque anglaise</a>.</p>
