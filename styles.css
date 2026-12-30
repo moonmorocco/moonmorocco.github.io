@@ -1112,3 +1112,29 @@ h2.eyebrow { margin: 0; }
 @keyframes moon-blink{0%,91%,100%{transform:scaleY(1)}93.5%{transform:scaleY(.1)}96%{transform:scaleY(1)}}
 @keyframes moon-look{0%,68%,100%{transform:translate(-50%,-50%)}74%,82%{transform:translate(calc(-50% + .085em),-50%)}86%{transform:translate(calc(-50% - .085em),-50%)}}
 @media (prefers-reduced-motion:reduce){.moon-eye,.moon-eye::after{animation:none}}
+
+/* ===== Starting from your country ===== */
+/* The academy's committee cards now carry two ways in: the committee page and
+   its country positions. The card stays one link; the second sits under it. */
+.committee-item{display:flex;flex-direction:column;gap:9px}
+.committee-item .conference-card{flex:1}
+.card-stance{font-size:10px;font-weight:700;color:var(--violet);align-self:flex-start;padding-bottom:1px;border-bottom:1px solid transparent;transition:.2s}
+.card-stance:hover{border-bottom-color:currentColor}
+.card-stance:focus-visible{outline:2px solid var(--violet);outline-offset:2px}
+
+/* The delegation picker above the cards. It is a plain GET form, so it works
+   with no script at all and the browser keeps the choice in the URL. */
+.country-start{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;margin:0 0 28px}
+.country-start-copy{flex:1 1 280px;min-width:0}
+.country-start h2{font-size:19px;letter-spacing:-.4px;margin:8px 0 7px}
+.country-start p{font-size:11px;line-height:1.75;color:var(--muted);margin:0;max-width:430px}
+.country-start-form{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0}
+.country-start-form label{font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--lav)}
+.country-start-form select{font:inherit;font-size:12px;padding:9px 11px;border:1px solid var(--line);border-radius:7px;background:var(--panel2);color:var(--white);max-width:250px}
+.country-start-form select:focus-visible,.country-start-form .button:focus-visible{outline:2px solid var(--violet);outline-offset:2px}
+@media(max-width:700px){
+  .country-start{padding:18px;gap:14px}
+  .country-start-form{width:100%}
+  .country-start-form select{flex:1 1 auto;min-width:0;max-width:none}
+  .country-start-form .button{width:100%}
+}

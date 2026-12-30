@@ -290,4 +290,20 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/calendar.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/calendar.html"/>
   </url>
+  <url>
+    <loc>https://moonmorocco.github.io/country.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/country.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/positions-pays.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/country.html"/>
+  </url>
+  <url>
+    <loc>https://moonmorocco.github.io/fr/positions-pays.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/positions-pays.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/country.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/country.html"/>
+  </url>
 </urlset>

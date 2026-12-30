@@ -11,6 +11,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 TEMPLATE = os.path.join(BASE, "unsc-stances.html")
@@ -28,6 +29,48 @@ def load_template():
     mstart = src.index("</main>")
     tail = src[mstart:]
     return head, header, tail
+
+
+SITE = "https://moonmorocco.github.io"
+
+
+def rewrite_head(head, title, desc, path, other=None, other_lang=None, lang="en"):
+    """Point a page's metadata at the page itself, and give it its hreflang pair.
+
+    The template's head carries the Security Council's own title, description,
+    canonical URL and og:url, so every page built from it has to say who it is.
+    """
+    url = SITE + "/" + path
+    quoted = html.escape(desc, quote=True)
+    head = re.sub(r"<title>.*?</title>", "<title>%s</title>" % esc(title), head, count=1, flags=re.S)
+    head = re.sub(r'<meta name="description" content="[^"]*">',
+                  '<meta name="description" content="%s">' % quoted, head, count=1)
+    head = re.sub(r'<meta property="og:title" content="[^"]*">',
+                  '<meta property="og:title" content="%s">' % html.escape(title, quote=True),
+                  head, count=1)
+    head = re.sub(r'<meta property="og:description" content="[^"]*">',
+                  '<meta property="og:description" content="%s">' % quoted, head, count=1)
+    head = re.sub(r'<meta property="og:url" content="[^"]*">',
+                  '<meta property="og:url" content="%s">' % url, head, count=1)
+    if other:
+        other_url = SITE + "/" + other
+        links = ('<link rel="alternate" hreflang="%s" href="%s">\n'
+                 '  <link rel="alternate" hreflang="%s" href="%s">\n'
+                 '  <link rel="alternate" hreflang="x-default" href="%s">\n  '
+                 % (lang, url, other_lang, other_url, url))
+        head = head.replace('<link rel="canonical"', links + '<link rel="canonical"', 1)
+    head = re.sub(r'<link rel="canonical" href="[^"]*">',
+                  '<link rel="canonical" href="%s">' % url, head, count=1)
+    return head
+
+
+def load_footer():
+    """The footer and the toast every inner page ends with."""
+    with open(TEMPLATE, encoding="utf-8") as fh:
+        src = fh.read()
+    fstart = src.index('<footer class="site-footer">')
+    fend = src.index("</footer>", fstart) + len("</footer>")
+    return src[fstart:fend]
 
 
 def esc(text):
@@ -133,6 +176,185 @@ def build_page(d, head, header, tail):
     new_tail = tail.replace("' of 60 entries.'", f"' of {total} entries.'")
     assert new_tail != tail, "count placeholder not found in template script"
     return new_head + "</head>\n<body>\n  " + header + "\n  <main>\n" + main + "\n  " + new_tail
+
+
+# --------------------------------------------------------------- the ten committees
+# The country view (build_countries.py) is built from the same data the ten
+# country-positions pages are built from: the nine files in stances/, and
+# unsc-stances.html itself, which is both the template above and the only home
+# of the Security Council data. Nothing is retyped for the country view.
+
+# The order the academy lists the committees in.
+ACADEMY_ORDER = ["unsc", "mps", "unga", "unhrc", "who", "unwomen", "au", "eu", "unesco", "unep"]
+
+# MPS simulates the Moroccan parliament: its eight "delegations" are parties,
+# not countries. It has no country view, and the country page says so instead
+# of leaving the committee out quietly.
+NO_COUNTRY_VIEW = {
+    "mps": {
+        "en": "MPS simulates the Moroccan parliament, so its delegations are parties, not countries.",
+        "fr": "Le SPM simule le Parlement marocain : ses d\u00e9l\u00e9gations sont des partis, pas des pays.",
+    }
+}
+
+# Two names for one country, as the pages write them.
+ALIASES = {"dr congo": "Democratic Republic of the Congo"}
+
+STANCE_RE = re.compile(
+    r'<article class="stance" id="[^"]*" data-country="([^"]+)" data-topic="[^"]*">\s*'
+    r'<div class="stance-head"><h4>(.*?)</h4><span class="bloc">(.*?)</span></div>\s*'
+    r'<div class="stance-body">\s*<p>(.*?)</p>\s*'
+    r'<div class="stance-foot"><a class="stance-src" href="([^"]+)"[^>]*>(.*?)</a>'
+    r'(?:<span class="flag">(.*?)</span>)?</div>',
+    re.S,
+)
+
+
+def plain(markup):
+    """The text a browser shows for a fragment of the pages: no entities left."""
+    return html.unescape(markup).replace("&#8599;", "").replace("\u2197", "").strip()
+
+
+def parse_unsc():
+    """Read the Security Council positions back out of unsc-stances.html."""
+    with open(TEMPLATE, encoding="utf-8") as fh:
+        src = fh.read()
+    body = src[src.index("<main>"):src.index("</main>")]
+
+    shorts = {tid: plain(short)
+              for tid, short in re.findall(
+                  r'data-filter-topic="(topic-\d+)"[^>]*>\d\d ([^<]+)</button>', body)}
+
+    topics = []
+    parts = re.split(r'<article class="topic-card" id="(topic-\d+)">', body)[1:]
+    for i in range(0, len(parts), 2):
+        tid, block = parts[i], parts[i + 1]
+        head = re.search(r'<div class="topic-head"><span class="topic-num">(\d+)</span>'
+                         r'<h3>(.*?)</h3></div>', block, re.S)
+        desc = re.search(r'<p class="topic-desc">(.*?)</p>', block, re.S)
+        stances = []
+        for m in STANCE_RE.finditer(block):
+            slug, name, bloc, text, href, label, flag = m.groups()
+            stances.append({
+                "country": slug,
+                "name": plain(name),
+                "bloc": plain(bloc),
+                "text": plain(text),
+                "src": href,
+                "src_label": plain(label),
+                **(({"flag": plain(flag)}) if flag else {}),
+            })
+        topics.append({
+            "id": tid,
+            "n": head.group(1),
+            "short": shorts[tid],
+            "title": plain(head.group(2)),
+            "desc": plain(desc.group(1)) if desc else "",
+            "stances": stances,
+        })
+
+    sel = re.search(r'<select class="country-select" id="countrySelect"[^>]*>(.*?)</select>',
+                    body, re.S).group(1)
+    countries = [[v, plain(n)] for v, n in
+                 re.findall(r'<option value="([^"]+)">([^<]+)</option>', sel) if v != "all"]
+
+    assert len(topics) == 4, "unsc: expected four topics, parsed %d" % len(topics)
+    assert len(countries) == 15, "unsc: expected fifteen delegations, parsed %d" % len(countries)
+    total = sum(len(t["stances"]) for t in topics)
+    assert total == 60, "unsc: expected 60 entries, parsed %d" % total
+    assert ({canonical_name(n) for _, n in countries}
+            == {canonical_name(s["name"]) for t in topics for s in t["stances"]}), \
+        "unsc: the country filter and the entries disagree on the roster"
+    return {
+        "slug": "unsc", "label": "UNSC", "file": "unsc-stances.html",
+        "committee": "committee-unsc.html", "topics": topics, "countries": countries,
+    }
+
+
+def load_committees():
+    """The ten committees, in academy order, as the country view needs them."""
+    found = {}
+    for fn in sorted(os.listdir(DATA_DIR)):
+        if not fn.endswith(".json"):
+            continue
+        with open(os.path.join(DATA_DIR, fn), encoding="utf-8") as fh:
+            d = json.load(fh)
+        found[d["slug"]] = {
+            "slug": d["slug"],
+            "label": d["committee_label"],
+            "file": d["file"],
+            "committee": d["committee"],
+            "topics": [
+                {
+                    "id": t["id"], "n": t["n"], "short": t["short"],
+                    "title": t["title"], "desc": t.get("desc", ""),
+                    "stances": [dict(s) for s in t["stances"]],
+                }
+                for t in d["topics"]
+            ],
+            "countries": [list(c) for c in d["countries"]],
+        }
+
+    missing = [s for s in ACADEMY_ORDER if s != "unsc" and s not in found]
+    assert not missing, "no stance data for: %s" % ", ".join(missing)
+    return [parse_unsc()] + [found[s] for s in ACADEMY_ORDER if s != "unsc"]
+
+
+def country_slug(name):
+    """One key per country, from the name the pages use."""
+    flat = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode("ascii")
+    return re.sub(r"[^a-z0-9]+", "-", flat.lower()).strip("-")
+
+
+def canonical_name(name):
+    return ALIASES.get(name.strip().lower(), name.strip())
+
+
+def country_index(committees=None):
+    """Every delegation the pages cover, with its entries committee by committee.
+
+    Returns (committees, countries): committees in academy order, countries as a
+    list sorted by name, each with the entries it has and the committees it has
+    none in.
+    """
+    committees = committees if committees is not None else load_committees()
+    view = [c for c in committees if c["slug"] not in NO_COUNTRY_VIEW]
+    by_slug = {}
+    for c in view:
+        for t in c["topics"]:
+            for s in t["stances"]:
+                name = canonical_name(s["name"])
+                key = country_slug(name)
+                rec = by_slug.setdefault(key, {"slug": key, "name": name, "entries": {}})
+                assert rec["name"] == name, "two names for one country: %s / %s" % (rec["name"], name)
+                assert s.get("src"), "%s %s: an entry with no source" % (c["slug"], name)
+                rec["entries"].setdefault(c["slug"], []).append({
+                    "n": t["n"],
+                    "topic": t["title"],
+                    "bloc": s["bloc"],
+                    "text": s["text"],
+                    "src": s["src"],
+                    "src_label": s["src_label"],
+                    "flag": s.get("flag", ""),
+                })
+
+    for key, rec in by_slug.items():
+        for c in view:
+            got = rec["entries"].get(c["slug"], [])
+            seen = [(e["n"], e["topic"]) for e in got]
+            assert len({n for n, _ in seen}) == len(seen), (
+                "%s in %s: two entries on one topic" % (rec["name"], c["slug"]))
+            # A page can cover a delegation on some of its topics and not others.
+            # Those topics are named on the country page, never filled in.
+            have = {n for n, _ in seen}
+            rec.setdefault("gaps", {})[c["slug"]] = [
+                [t["n"], t["title"]] for t in c["topics"] if t["n"] not in have]
+
+    countries = sorted(by_slug.values(), key=lambda r: r["name"])
+    for rec in countries:
+        rec["missing"] = [c["slug"] for c in view if c["slug"] not in rec["entries"]]
+        rec["gaps"] = {k: v for k, v in rec["gaps"].items() if v}
+    return view, countries
 
 
 def main():

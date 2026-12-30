@@ -110,14 +110,36 @@ def write(slug, markup):
     print('  %-26s %6d octets' % (slug, len(markup.encode('utf-8'))))
 
 
+def country_page():
+    """La vue par pays, à partir des mêmes données que country.html.
+
+    Le texte des positions n'existe qu'en anglais : la page est en français,
+    les entrées gardent leur source et leur texte anglais, et elle le dit.
+    """
+    import build_countries as countries
+    title = 'Positions des pays — chaque délégation, comité par comité — MOON MUN Maroc'
+    desc = ('Choisissez votre délégation et voyez sa position sur les sujets de chaque '
+            'comité, avec une source pour chaque entrée.')
+    body = '  <main>\n' + countries.page_markup('fr') + '\n  </main>'
+    markup = page('positions-pays.html', 'country.html', title, desc, body,
+                  extra_scripts=('../country-view.js',))
+    return markup.replace('</main>', '</main>\n  ' + countries.embed(countries.payload('fr')), 1)
+
+
 def main():
     import fr_content
     import fr_committees
+    import build_countries as countries
     print('Pages françaises :')
     for slug, kwargs in fr_content.PAGES.items():
-        write(slug, page(slug, **kwargs))
+        kw = dict(kwargs)
+        # Les sélecteurs de pays portent la liste écrite par build_countries.py.
+        if countries.OPTIONS_START in kw['body']:
+            kw['body'] = countries.fill_options(kw['body'], 'fr')
+        write(slug, page(slug, **kw))
     for slug, kwargs in fr_committees.PAGES.items():
         write(slug, page(slug, **kwargs))
+    write('positions-pays.html', country_page())
     print('Terminé.')
 
 

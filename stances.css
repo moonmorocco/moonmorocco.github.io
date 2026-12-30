@@ -53,3 +53,29 @@
  .stance h4{margin:0}
  .stance-bar .row > span.lbl{min-width:0}
 }
+
+/* ===== Country view: one delegation across every committee ===== */
+.stance-bar .row > .lbl{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:hsl(calc(270 + var(--ha)) calc(10.6% * var(--sa)) calc(var(--lm) * 55.7% + var(--lb) + var(--la)));margin-right:4px;min-width:52px}
+.country-all{font-size:10px;color:var(--violet);border-bottom:1px solid transparent;padding-bottom:1px;white-space:nowrap}
+.country-all:hover{border-bottom-color:currentColor}
+.country-all[hidden]{display:none}
+.country-all:focus-visible{outline:2px solid var(--violet);outline-offset:2px}
+.country-committee h3 a{border-bottom:1px solid transparent}
+.country-committee h3 a:hover{border-bottom-color:currentColor}
+.country-committee h3 a:focus-visible{outline:2px solid var(--violet);outline-offset:3px}
+.country-committee .topic-desc a,.country-committee .detail-empty a{border-bottom:1px solid var(--line)}
+.country-committee .topic-desc a:hover,.country-committee .detail-empty a:hover{border-bottom-color:currentColor}
+.country-toc{margin:4px 0 0}
+/* A topic title is long here, unlike a country name on the committee pages, so
+   each entry stacks: the topic reads as a heading, the stance sits under it. */
+.country-committee .stance{grid-template-columns:1fr;gap:6px}
+.country-committee .stance-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.country-committee .stance h4{margin:0}
+.country-committee .bloc{display:inline-block}
+.country-toc a{font-size:11px}
+@media(max-width:700px){
+  .stance-bar .row.row-country{flex-wrap:wrap;overflow:visible;row-gap:7px}
+  .stance-bar .row.row-country > .lbl{position:static;background:none;padding:0;min-width:0}
+  .row-country .country-select{flex:1 1 auto;max-width:none}
+  .country-toc a{font-size:10px;padding:6px 10px}
+}
