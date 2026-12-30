@@ -21,10 +21,10 @@
   /* ---------- languages ---------- */
   var STR = {
     en: {
-      eyebrow: 'CHAIR & CO-CHAIR · COMMAND SPACE',
+      eyebrow: 'Chair & co-chair · command space',
       h1a: 'Chair console.', h1b: 'The whole session.',
       lede: 'Roll call and quorum, the speakers list and timers, caucuses, motions, points, votes, documents and awards scoring. Everything saves in this browser and keeps working with no connection.',
-      barCommittee: 'COMMITTEE', barAgenda: 'AGENDA ITEM', barPresent: 'PRESENT', barFloor: 'FLOOR',
+      barCommittee: 'Committee', barAgenda: 'Agenda item', barPresent: 'Present', barFloor: 'Floor',
       barSeed: 'Load sample committee', barExport: 'Export CSV',
       tabRoll: 'Roll call', tabSpeakers: 'Speakers', tabMotions: 'Motions', tabPoints: 'Points',
       tabVoting: 'Voting', tabDocs: 'Documents', tabScoring: 'Scoring', tabExport: 'Export',
@@ -34,7 +34,7 @@
       addDelegate: 'Add', addPlaceholder: 'Delegation name, e.g. France',
       allPresent: 'All present', allPV: 'All present & voting', allAbsent: 'All absent',
       present: 'Present', presentVoting: 'Present & voting', absent: 'Absent',
-      qPresent: 'PRESENT', qTwoThirds: 'TWO-THIRDS', qHalf: 'HALF PLUS ONE',
+      qPresent: 'Present', qTwoThirds: 'Two-thirds', qHalf: 'Half plus one',
       qPresentLine: 'present, of the delegations on the roll.',
       qHalfLine: 'A simple majority of those present is {n} votes.',
       qTwoThirdsLine: 'A two-thirds majority of those present is {n} votes.',
@@ -99,10 +99,10 @@
       csvDone: 'CSV downloaded.'
     },
     fr: {
-      eyebrow: 'PRÉSIDENCE ET VICE-PRÉSIDENCE · ESPACE DE COMMANDE',
+      eyebrow: 'Présidence et vice-présidence · espace de commande',
       h1a: 'Console de la présidence.', h1b: 'Toute la séance.',
       lede: 'Appel et quorum, liste des orateurs et minuteries, caucus, motions, points, votes, documents et notation des prix. Tout est enregistré dans ce navigateur et fonctionne sans connexion.',
-      barCommittee: 'COMMISSION', barAgenda: 'POINT DE L’ORDRE DU JOUR', barPresent: 'PRÉSENTS', barFloor: 'À LA TRIBUNE',
+      barCommittee: 'Commission', barAgenda: 'Point de l’ordre du jour', barPresent: 'Présents', barFloor: 'À la tribune',
       barSeed: 'Charger la commission exemple', barExport: 'Exporter en CSV',
       tabRoll: 'Appel', tabSpeakers: 'Orateurs', tabMotions: 'Motions', tabPoints: 'Points',
       tabVoting: 'Vote', tabDocs: 'Documents', tabScoring: 'Notation', tabExport: 'Export',
@@ -111,7 +111,7 @@
       addDelegate: 'Ajouter', addPlaceholder: 'Nom de la délégation, ex. France',
       allPresent: 'Tous présents', allPV: 'Tous présents et votants', allAbsent: 'Tous absents',
       present: 'Présent', presentVoting: 'Présent et votant', absent: 'Absent',
-      qPresent: 'PRÉSENTS', qTwoThirds: 'DEUX TIERS', qHalf: 'MOITIÉ PLUS UN',
+      qPresent: 'Présents', qTwoThirds: 'Deux tiers', qHalf: 'Moitié plus un',
       qPresentLine: 'présents, sur les délégations inscrites.',
       qHalfLine: 'La majorité simple des présents est de {n} voix.',
       qTwoThirdsLine: 'La majorité des deux tiers des présents est de {n} voix.',
