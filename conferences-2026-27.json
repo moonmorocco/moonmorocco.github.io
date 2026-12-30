@@ -108,12 +108,12 @@
       "city": "Rabat",
       "venue": null,
       "venue_state": "unconfirmed",
-      "organizer": null,
+      "organizer": "VoxMUN. President and founder: Ayman Hazzam",
       "audience": "Unknown",
       "start": "2027-01-29",
       "end": "2027-01-31",
-      "dates_state": "unverified",
-      "dates_note": "No organiser page, listing or announcement for a January 2027 edition was found on 29 December 2026.",
+      "dates_state": "confirmed",
+      "dates_note": "The organiser's own Instagram gives 29–31 January in Rabat, and the registration form it links to gives the year, 2027.",
       "fee": {
         "state": "not-published"
       },
@@ -121,8 +121,21 @@
         "state": "unknown"
       },
       "website": null,
-      "sources": [],
-      "note": "MOON could not confirm 29–31 January 2027 with the organiser, so these dates are not on the calendar yet. The first edition ran 13–15 February 2026 in Rabat, at Mohammed V University and UIR. Same-name events in Athens (February 2025) and Punjab (July 2025) are unrelated."
+      "sources": [
+        {
+          "label": "The organiser's Instagram, @vox.mun",
+          "url": "https://www.instagram.com/vox.mun/"
+        },
+        {
+          "label": "The organiser's post giving 29–31 January in Rabat",
+          "url": "https://www.instagram.com/vox.mun/p/DfApWWljAHK/"
+        },
+        {
+          "label": "Ayman Hazzam's LinkedIn profile, naming him President and Founder of VoxMUN",
+          "url": "https://www.linkedin.com/in/ayman-hazzam-153117371"
+        }
+      ],
+      "note": "The organiser's Instagram, @vox.mun, announces a second edition for 29–31 January 2027 in Rabat and has not announced a venue. UIR, the venue on the site's listing, hosted part of the first edition on 13–15 February 2026 alongside Mohammed V University. Same-name events in Athens (February 2025) and Punjab (July 2025) are unrelated."
     },
     {
       "id": "pulsemun",

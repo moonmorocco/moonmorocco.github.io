@@ -25,8 +25,14 @@
     },
     "voxmun": {
       "audience": "Inconnu",
-      "dates_note": "Aucune page d'organisateur, aucune annonce et aucun communiqué pour une édition de janvier 2027 n'ont été trouvés le 29 décembre 2026.",
-      "note": "MOON n'a pas pu confirmer les dates du 29 au 31 janvier 2027 auprès de l'organisateur : elles ne figurent pas encore au calendrier. La première édition s'est tenue du 13 au 15 février 2026 à Rabat, à l'université Mohammed V et à l'UIR. Les événements du même nom à Athènes (février 2025) et au Pendjab (juillet 2025) n'ont aucun lien."
+      "organizer": "VoxMUN. Président et fondateur : Ayman Hazzam",
+      "dates_note": "L'Instagram de l'organisateur donne le 29–31 janvier à Rabat, et le formulaire d'inscription qu'il relie donne l'année, 2027.",
+      "note": "L'Instagram de l'organisateur, @vox.mun, annonce une deuxième édition du 29 au 31 janvier 2027 à Rabat et n'a pas encore annoncé de lieu. La première édition s'est tenue du 13 au 15 février 2026 à Rabat, à l'université Mohammed V et à l'UIR. Les événements du même nom à Athènes (février 2025) et au Pendjab (juillet 2025) n'ont aucun lien.",
+      "source_labels": [
+        "L'Instagram de l'organisateur, @vox.mun",
+        "La publication de l'organisateur donnant le 29–31 janvier à Rabat",
+        "Le profil LinkedIn d'Ayman Hazzam, qui le nomme président et fondateur de VoxMUN"
+      ]
     },
     "pulsemun": {
       "audience": "Non précisé. L'annonce laisse penser qu'elle est ouverte.",
