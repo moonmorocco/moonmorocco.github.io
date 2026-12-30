@@ -19,11 +19,16 @@ No Java, Node.js, or build tools are required.
 Official guide: https://docs.github.com/en/pages/quickstart
 
 ## Important current limitations
-- This is a front-end starter. It does not yet have member accounts, a database, organizer submissions, private messaging, or an admin dashboard.
-- Conference cards are sample placeholders. They are explicitly marked as unverified and should be replaced with verified listings before launch.
-- The language selector is a placeholder; the site is currently in English.
-- The contact link uses a placeholder email address. Replace it with an address you control.
+- Conference facts live in `conferences-2026-27.json`, in Supabase, and in the organiser submissions reviewed through `submit-conference.html`. Every row carries who confirmed it; nothing is presented as confirmed without a source.
+- The calendar, the library and the member directory are built in the browser. The home page's three cards are also written into `index.html` by `build_hero.py`, so they show before any script runs; the other pages still need JavaScript.
 - External fonts are loaded from Google Fonts; the page still works if they cannot load.
+
+## Design and decisions
+`docs/design.md` is the short version of what this site looks like and why: one accent, two radii, the type scale, and the list of things that are banned because they make a page look machine-made. Read it before adding a section.
+
+`docs/de-vibe-audit.md` is the audit that produced those rules, with the sources behind each finding and the list of what was deliberately left alone.
+
+`build_hero.py` regenerates the home page's hero board and its three conference cards from `conferences-2026-27.json`. Run it after updating the data.
 
 ## Customize
 - Colors and layout: `styles.css`
