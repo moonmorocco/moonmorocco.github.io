@@ -1437,3 +1437,10 @@ html[data-theme="camembert"] .brand-mark .lg2{stroke:#a5854f}
 .hb-note{font-size:13px;color:var(--muted);line-height:1.6;margin:14px 0 0}
 .hb-foot{font-size:13px;color:var(--muted);line-height:1.6;margin:16px 0 0;border-top:1px solid var(--line);padding-top:14px}
 @media(max-width:700px){.hero-board{max-width:none;margin:26px 0 0;padding:22px 20px 18px}.hb-name{font-size:26px}}
+
+/* ===== Committee hero =====
+   The orbiting planet carried no information the page did not already give,
+   so the hero is one column of text and the topics start sooner. */
+.committee-hero{grid-template-columns:1fr;min-height:0;padding-top:56px;padding-bottom:44px;align-items:start}
+.committee-hero h1{font-size:clamp(38px,5vw,60px);letter-spacing:-2px}
+.committee-hero .hero-lede{max-width:660px}
