@@ -40,13 +40,25 @@
     <div class="header-actions"><a class="button button-small button-outline" href="index.html#join">Rejoindre la communauté</a></div>
   </header>
   <main>
-    <section class="hero hero--single section-wrap" id="home">
+    <section class="hero section-wrap" id="home">
       <div class="hero-copy">
         <h1>Chaque conférence.<br>Ce qu’elle coûte.<br><span>Qui peut y entrer.</span></h1>
         <p class="hero-lede">La saison MUN marocaine au même endroit. Les dates, les frais et la possibilité réelle de s’inscrire, vérifiés auprès des organisateurs et mis à jour quand ils changent.</p>
         <div class="hero-buttons"><a class="button button-primary" href="calendrier.html">Ouvrir le calendrier</a><a class="button button-ghost" href="academie.html">Découvrir l’académie</a></div>
         <div class="hero-proof"><span>Conçu pour les délégués, les membres du bureau et les organisateurs</span></div>
       </div>
+      <!-- hero-board:start -->
+      <aside class="hero-board" aria-label="La prochaine conférence où l'on peut s'inscrire">
+        <p class="hb-label">Ouverte aux inscriptions</p>
+        <a class="hb-name" href="../conference.html?name=PULSEMUN" hreflang="en">PULSEMUN</a>
+        <dl class="hb-facts">
+          <div><dt>Quand</dt><dd>ven. 29 – dim. 31 janvier 2027 <span>d'après une annonce, pas l'organisateur</span></dd></div>
+          <div><dt>Frais</dt><dd>550–1,550 MAD <span>d'après une annonce, pas l'organisateur</span></dd></div>
+          <div><dt>Lieu</dt><dd>Rabat <span>lieu non précisé</span></dd></div>
+        </dl>
+        <p class="hb-foot">10 conférences à venir cette saison, dates et frais vérifiés le 29 décembre 2026.</p>
+      </aside>
+      <!-- hero-board:end -->
     </section>
     <section class="section-wrap section-block" id="conferences">
       <div class="section-heading"><div><h2>Les conférences <span>de la saison.</span></h2></div><a class="text-link" href="calendrier.html">Ouvrir tout le calendrier</a></div>
@@ -72,11 +84,18 @@
     </div></section>
 
     <section class="section-wrap section-block" id="toolkit">
-      <div class="section-heading"><div><h2>Votre <span>boîte à outils</span> MUN.</h2></div><p class="heading-note">De petits outils. Des simulations plus fluides.</p></div>
-      <div class="tool-grid">
-        <article class="tool-card"><div class="tool-icon">◷</div><h3>Minuteur de parole</h3><p>Entraînez-vous à des discours courts et assurés.</p><div class="timer-display" id="timerDisplay">01:00</div><div class="timer-controls"><button id="timerStart">Démarrer</button><button id="timerReset">Réinitialiser</button></div></article>
-        <article class="tool-card"><div class="tool-icon">☷</div><h3>Guide des motions</h3><p>Un aide-mémoire des motions de procédure courantes.</p><a class="text-link" href="boite-a-outils.html#motions">Voir le guide</a></article>
-        <article class="tool-card"><div class="tool-icon">✎</div><h3>Planificateur de note de position</h3><p>Organisez vos recherches avant d’écrire.</p><a class="text-link" href="boite-a-outils.html#planner">Ouvrir le planificateur</a></article>
+      <div class="section-heading"><div><h2>Votre <span>boîte à outils</span> MUN.</h2></div></div>
+      <div class="toolkit-layout">
+        <article class="tool-feature">
+          <h3>Minuteur de parole</h3>
+          <p>Réglez le temps, lancez-vous, et regardez les chiffres tourner. Il fonctionne dans le navigateur, donc dans une salle sans wifi.</p>
+          <div class="timer-display" id="timerDisplay">01:00</div>
+          <div class="timer-controls"><button id="timerStart">Démarrer</button><button id="timerReset">Réinitialiser</button></div>
+        </article>
+        <ul class="tool-list">
+          <li><a href="boite-a-outils.html#motions"><strong>Guide des motions</strong><span>Quoi dire, et quand, pour un rappel au règlement, une motion de suspension du débat, et le reste de la procédure qu’un président attend.</span></a></li>
+          <li><a href="boite-a-outils.html#planner"><strong>Planificateur de note de position</strong><span>Quatre questions à remplir avant d’écrire : ce que votre pays a fait, ce qu’il veut, qui est d’accord avec lui, et ce qu’il échangera.</span></a></li>
+        </ul>
       </div>
     </section>
 
@@ -90,12 +109,12 @@
       </div>
     </div></section>
 
-    <section class="section-wrap section-block" id="opportunities"><div class="section-heading"><div><h2>Les opportunités <span>vous attendent.</span></h2></div><a class="text-link" href="../opportunities.html" hreflang="en">Partager une opportunité</a></div>
-      <div class="opportunity-grid">
-        <article class="opportunity-card"><span class="opportunity-type">RECRUTEMENT AU BUREAU</span><h3>Trouvez votre prochaine présidence</h3><p>Découvrez les appels à présidents, vice-présidents et secrétariats.</p><a href="../opportunities.html" hreflang="en">Explorer les opportunités</a></article>
-        <article class="opportunity-card"><span class="opportunity-type">APPRENTISSAGE ET ÉCHANGES</span><h3>Faites sortir la diplomatie de votre campus</h3><p>Trouvez des forums de jeunesse, des débats et des expériences internationales.</p><a href="../opportunities.html" hreflang="en">Explorer les opportunités</a></article>
-        <article class="opportunity-card"><span class="opportunity-type">COMMUNAUTÉ</span><h3>Rencontrez des gens qui partagent votre élan</h3><p>Échangez avec des délégués, des membres de bureau et des organisateurs.</p><a href="../people.html" hreflang="en">Rejoindre la communauté</a></article>
-      </div>
+    <section class="section-wrap section-block" id="opportunities"><div class="section-heading"><div><h2>Présider un comité, ou candidater à un programme.</h2></div><a class="text-link" href="../opportunities.html" hreflang="en">Tout ce qui est ouvert</a></div>
+      <ul class="opp-list">
+        <li><a href="../opportunities.html" hreflang="en"><strong>Recrutement au bureau</strong><span>Appels à présidents, vice-présidents et secrétariats des conférences de la saison.</span></a></li>
+        <li><a href="../opportunities.html" hreflang="en"><strong>Programmes officiels</strong><span>UN Youth Office, UN Volunteers, stages à l’ONU, échanges Erasmus+. Nous ne les organisons pas, donc vérifiez l’éligibilité auprès de l’organisateur.</span></a></li>
+        <li><a href="../opportunities.html#share" hreflang="en"><strong>Publier le vôtre</strong><span>Envoyez-nous une conférence, un appel ou une offre et nous la publions, avec la date de vérification.</span></a></li>
+      </ul>
       <p class="fr-note">Cette rubrique n’existe qu’en anglais pour l’instant, comme l’annuaire des membres, les fiches de conférence et les pages de positions des pays. Les pages de cette édition française le disent quand elles y renvoient.</p>
     </section>
 

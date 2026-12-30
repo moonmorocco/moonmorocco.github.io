@@ -25,6 +25,7 @@ import re
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, 'conferences-2026-27.json')
 INDEX = os.path.join(ROOT, 'index.html')
+INDEX_FR = os.path.join(ROOT, 'fr', 'index.html')
 
 START = '<!-- hero-board:start -->'
 END = '<!-- hero-board:end -->'
@@ -252,6 +253,82 @@ def cards(rows, today):
     return '\n'.join(out)
 
 
+
+# ---------------------------------------------------------------- français
+FR_MONTHS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet',
+             'août', 'septembre', 'octobre', 'novembre', 'décembre']
+FR_DAYS = ['lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.', 'dim.']
+
+
+def fr_day_label(d):
+    return '%s %d %s %d' % (FR_DAYS[d.weekday()], d.day, FR_MONTHS[d.month - 1], d.year)
+
+
+def fr_when_label(a, b):
+    x, y = parse(a), parse(b)
+    if x == y:
+        return fr_day_label(x)
+    if (x.month, x.year) == (y.month, y.year):
+        return '%s %d – %s %d %s %d' % (FR_DAYS[x.weekday()], x.day, FR_DAYS[y.weekday()],
+                                        y.day, FR_MONTHS[y.month - 1], y.year)
+    return '%s – %s' % (fr_day_label(x), fr_day_label(y))
+
+
+def fr_fee_note(row):
+    state = (row.get('fee') or {}).get('state')
+    if state == 'third-party':
+        return "d'après une annonce, pas l'organisateur"
+    if state == 'not-published':
+        return "l'organisateur n'en a pas publié"
+    return ''
+
+
+def fr_dates_note(row):
+    return {
+        'confirmed': "confirmées par l'organisateur",
+        'listing': "d'après une annonce, pas l'organisateur",
+        'held': 'rapportées après coup',
+    }.get(row.get('dates_state'), 'non vérifiées')
+
+
+def build_fr(row, ahead_count, checked):
+    if not row:
+        return (START + '\n'
+                '      <aside class="hero-board">\n'
+                '        <p class="hb-label">Aucune conférence ouverte aux inscriptions</p>\n'
+                '        <p class="hb-foot">Les dates et les frais sont vérifiés auprès des '
+                'organisateurs. <a class="text-link" href="calendrier.html">Ouvrir le calendrier</a>.</p>\n'
+                '      </aside>\n'
+                '      ' + END)
+    name = row.get('name') or ''
+    city = row.get('city') or ''
+    venue = row.get('venue') or ''
+    where = city + (' \u00b7 ' + venue if venue else '')
+    checked_label = None
+    if checked:
+        d = parse(checked)
+        checked_label = '%d %s %d' % (d.day, FR_MONTHS[d.month - 1], d.year)
+    facts = [('Quand', fr_when_label(row['start'], row['end']), fr_dates_note(row)),
+             ('Frais', fee_text(row), fr_fee_note(row)),
+             ('Lieu', where, 'lieu non précisé' if not venue else '')]
+    out = [START,
+           '      <aside class="hero-board" aria-label="La prochaine conférence où l\'on peut s\'inscrire">',
+           '        <p class="hb-label">Ouverte aux inscriptions</p>',
+           '        <a class="hb-name" href="../conference.html?name=%s" hreflang="en">%s</a>' % (
+               name.replace(' ', '%%20'), name),
+           '        <dl class="hb-facts">']
+    for key, value, note in facts:
+        out.append('          <div><dt>%s</dt><dd>%s%s</dd></div>' % (
+            key, value, (' <span>%s</span>' % note) if note else ''))
+    out.append('        </dl>')
+    out.append('        <p class="hb-foot">%d conférence%s à venir cette saison%s.</p>' % (
+        ahead_count, '' if ahead_count == 1 else 's',
+        ', dates et frais vérifiés le ' + checked_label if checked_label else ''))
+    out.append('      </aside>')
+    out.append('      ' + END)
+    return '\n'.join(out)
+
+
 def replace_block(page, start, end, block):
     if start not in page or end not in page:
         raise SystemExit('markers not found: %s' % start)
@@ -270,6 +347,11 @@ def main():
     page = replace_block(page, CARDS_START, CARDS_END, cards(rows, today))
     with open(INDEX, 'w', encoding='utf-8') as fh:
         fh.write(page)
+    with open(INDEX_FR, encoding='utf-8') as fh:
+        page_fr = fh.read()
+    page_fr = replace_block(page_fr, START, END, build_fr(row, count, data.get('checked')))
+    with open(INDEX_FR, 'w', encoding='utf-8') as fh:
+        fh.write(page_fr)
     print('hero board:', row.get('name') if row else 'none', '| ahead:', count)
 
 
