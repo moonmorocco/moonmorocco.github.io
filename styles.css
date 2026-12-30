@@ -19,7 +19,7 @@
 .cal-nav button{background:hsl(calc(270.7 + var(--hs)) calc(50.6% * var(--ss)) calc(var(--lm) * 15.9% + var(--lb)));border:1px solid hsl(calc(270 + var(--ha)) calc(44.7% * var(--sa)) calc(var(--lm) * 40.4% + var(--lb) + var(--la)));color:hsl(calc(270 + var(--ha)) calc(66.7% * var(--sa)) calc(var(--lm) * 90.6% + var(--lb) + var(--la)));border-radius:var(--r-surface);padding:8px 14px;font-size:13px;cursor:pointer}
 .cal-nav button:hover{background:hsl(calc(269.1 + var(--ha)) calc(61.4% * var(--sa)) calc(var(--lm) * 33.5% + var(--lb) + var(--la)))}
 .cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r-surface);overflow:hidden}
-.cal-dow{background:hsl(calc(270 + var(--hs)) calc(44.4% * var(--ss)) calc(var(--lm) * 7.1% + var(--lb)));padding:10px 4px;font-size:13px;letter-spacing:1.4px;color:var(--lav);text-align:center;text-transform:uppercase}
+.cal-dow{background:hsl(calc(270 + var(--hs)) calc(44.4% * var(--ss)) calc(var(--lm) * 7.1% + var(--lb)));padding:10px 4px;font-size:12px;letter-spacing:.2px;color:var(--lav);text-align:center}
 .cal-day{background:hsl(calc(270 + var(--hs)) calc(42.9% * var(--ss)) calc(var(--lm) * 5.5% + var(--lb)));min-height:104px;padding:7px;position:relative}
 .cal-day.out{opacity:.4}
 .cal-num{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:50%;font-size:13px;color:hsl(calc(268.8 + var(--ha)) calc(26.3% * var(--sa)) calc(var(--lm) * 81.4% + var(--lb) + var(--la)))}
