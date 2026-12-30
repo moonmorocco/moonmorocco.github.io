@@ -5,7 +5,7 @@
 /* ===== Inner pages ===== */
 .main-nav a.active{color:hsl(calc(271.2 + var(--ha)) calc(100% * var(--sa)) calc(var(--lm) * 90.6% + var(--lb) + var(--la)))}
 .page-hero{padding-top:70px;padding-bottom:30px}
-.page-title{font-size:clamp(40px,6vw,70px);letter-spacing:-3px;line-height:1.05;margin:18px 0}
+.page-title{font-size:clamp(40px,6vw,70px);letter-spacing:-3px;line-height:1.05;margin:18px 0;text-wrap:balance}
 .page-hero .section-lede{max-width:640px}
 .crumbs{font-size:13px;color:var(--muted);margin-bottom:22px;display:flex;gap:8px;flex-wrap:wrap}
 .crumbs a:hover{color:hsl(calc(272.5 + var(--ha)) calc(100% * var(--sa)) calc(var(--lm) * 83.3% + var(--lb) + var(--la)))}.crumb-now{color:var(--lav)}
