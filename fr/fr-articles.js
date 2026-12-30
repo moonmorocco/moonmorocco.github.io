@@ -59,6 +59,16 @@
   };
   function tagLabel(t) { return TAG_FR[t] || t; }
 
+  /* Le pays d'une note de position est écrit en anglais, comme le reste de la
+     note. Un visiteur français tape « japon », pas « Japan » : la recherche
+     accepte donc les deux, sans rien changer à ce qui s'affiche. */
+  var COUNTRY_FR = {
+    'spain': 'espagne', 'france': 'france', 'japan': 'japon', 'libya': 'libye',
+    'democratic republic of the congo': 'république démocratique du congo congo rdc',
+    'south africa': 'afrique du sud'
+  };
+  function countryAlt(c) { return COUNTRY_FR[String(c || '').toLowerCase()] || ''; }
+
   function card(a) {
     var rtl = a.lang === 'ar';
     var en = a.lang === 'en';
@@ -80,7 +90,7 @@
 
   function haystack(a) {
     return [a.title, a.summary || '', (a.tags || []).map(tagLabel).join(' '), (a.tags || []).join(' '),
-      a.author || '', a.committee || '', a.country || ''].join(' ').toLowerCase();
+      a.author || '', a.committee || '', a.country || '', countryAlt(a.country)].join(' ').toLowerCase();
   }
 
   function draw() {
