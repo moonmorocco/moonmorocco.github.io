@@ -87,7 +87,7 @@
 
   function shell() {
     $('artRoot').innerHTML =
-      '<div class="filter-bar art-filter"><div class="search-box"><span>⌕</span><input id="artSearch" type="search" placeholder="Search the Library…" aria-label="Search the Library"></div></div>' +
+      '<div class="filter-bar art-filter"><div class="search-box"><svg class="search-ico" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="4.2"/><path d="M10.2 10.2 14 14"/></svg><input id="artSearch" type="search" placeholder="Search the Library…" aria-label="Search the Library"></div></div>' +
       '<div class="art-tags-row" id="artTags"></div><div class="art-grid" id="artGrid"></div><p class="empty" id="artNote" hidden></p>';
     $('artSearch').addEventListener('input', function (e) { q = e.target.value.toLowerCase().trim(); draw(); });
     $('artTags').addEventListener('click', function (e) { var b = e.target.closest('[data-t]'); if (!b) return; tag = tag === b.dataset.t ? '' : b.dataset.t; draw(); });

@@ -1476,3 +1476,6 @@ button.tag-chip.on{background:none;border-color:var(--accent);color:var(--accent
    the page. */
 .gate-card{background:none;border:0;padding:0;max-width:560px}
 .gate-card .empty{margin:0 0 14px}
+
+/* The search field carries a drawn magnifier, not a typed glyph. */
+.search-box .search-ico { flex: 0 0 auto; display: block; opacity: .75; }
