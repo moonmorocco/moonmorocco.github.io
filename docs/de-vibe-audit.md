@@ -21,6 +21,14 @@ Four passes:
 4. **Looked at the pages.** Rendered every page I touched at 1280px and 390px and read
    the screenshots, rather than trusting that the CSS did what I meant.
 
+   A note on the 390px, because it changed how the second pass was judged. Headless
+   Chrome refuses a window narrower than about 500px, so a `--window-size=390` shot is a
+   500px layout cropped to 390: everything looks fine and the right edge is simply
+   missing. The phone pass is now taken through the DevTools protocol with the device
+   metrics overridden (`Emulation.setDeviceMetricsOverride`, width 390), which is a real
+   390px layout. The first pass was re-checked that way. Everything in section 6 that
+   says "on a phone" was decided on a true 390px render.
+
 ---
 
 ## 2. The distinction that decides the whole job

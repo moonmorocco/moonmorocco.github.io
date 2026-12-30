@@ -71,3 +71,11 @@ pulse. Respect `prefers-reduced-motion`.
 Gradient text, glass panels, coloured glows, orbs and blobs, three equal icon cards,
 slogan tickers, decorative numbering on things that are not a sequence, placeholder
 numbers, and any claim with no source.
+
+## How to look at a page
+
+Two widths, always: 1280 and 390. The 390 has to be a real 390px layout. Headless
+Chrome will not open a window narrower than about 500px, so `--window-size=390` gives a
+500px layout cropped at 390 and hides every problem on the right edge. Drive it through
+the DevTools protocol instead and set the device metrics to 390, or use a browser's own
+responsive mode.
