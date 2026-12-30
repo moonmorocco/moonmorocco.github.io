@@ -1138,3 +1138,101 @@ h2.eyebrow { margin: 0; }
   .country-start-form select{flex:1 1 auto;min-width:0;max-width:none}
   .country-start-form .button{width:100%}
 }
+/* ==========================================================================
+   Theme selector — each theme reads as a line of its colours, not a ball
+   ========================================================================== */
+.theme-opt{flex-direction:column;align-items:stretch;gap:8px;padding:9px 10px}
+.theme-opt i{width:100%;height:8px;border-radius:99px;flex:none;border:1px solid hsl(calc(263.5 + var(--ha)) calc(52.6% * var(--sa)) calc(var(--lm) * 81% + var(--lb) + var(--la)) / .45);box-shadow:inset 0 0 0 1px rgba(0,0,0,.1)}
+.theme-opt[aria-pressed=true]{box-shadow:0 0 0 2px hsl(calc(276.9 + var(--ha)) calc(87.4% * var(--sa)) calc(var(--lm) * 53.3% + var(--lb) + var(--la)) / .5)}
+.theme-opt:focus-visible{outline:2px solid var(--violet);outline-offset:2px}
+.theme-btn i{width:26px;height:8px;border-radius:99px}
+
+/* ==========================================================================
+   UwU — bubblegum pink, 2020 TikTok. A joke taken seriously.
+   The seven theme numbers carry every component; the block below only
+   overrides the places where pink on pink would fail to read.
+   ========================================================================== */
+html[data-theme="uwu"]{
+  --hs:70;--ss:1.7;--ha:56;--sa:1.45;--lm:-1;--lb:97%;--la:0%;
+  --white:#3b0a28;                          /* body text: deep plum, not pale pink */
+  --purple:#d6006e;                         /* accent surfaces that carry white text */
+  --violet:#b8005c;                         /* pressed, hover and active borders */
+  --muted:hsl(322 34% 34%);                 /* secondary text, 6.5:1 on the ground */
+  --line:hsl(322 62% 30% / .18);
+  --on-accent:#fff;
+  --uwu-bubble:#ffd9ec;--uwu-hot:#ff2d95;--uwu-magenta:#d6006e;--uwu-lilac:#c9a7ff;--uwu-cream:#fff7ec;
+}
+/* the primary button: white on deep hot pink (4.6:1 at its lightest stop) */
+html[data-theme="uwu"] .button-primary{background:linear-gradient(100deg,#dc0077 0%,#c2006b 48%,#a10052 100%);color:#fff;box-shadow:0 9px 26px rgba(214,0,110,.34)}
+html[data-theme="uwu"] .button-primary:hover{background:linear-gradient(100deg,#e0007a 0%,#c2006b 48%,#8f0048 100%)}
+/* the hero planet carries the pink instead of the default night sky */
+html[data-theme="uwu"] .planet{
+  background:radial-gradient(circle at 32% 26%,#ffb3d9 0%,#ff5cb0 26%,#d6006e 54%,#8a0047 78%,#3b0a28 100%) !important;
+  box-shadow:inset -34px -26px 74px rgba(59,10,40,.62),0 0 70px rgba(255,45,149,.45) !important;
+}
+html[data-theme="uwu"] .planet::after{background:radial-gradient(circle at 76% 22%,rgba(255,255,255,.5) 0%,rgba(255,255,255,0) 34%) !important}
+/* small print that sat at 4.4:1 on the pale pink card ground */
+html[data-theme="uwu"] .path-card small,html[data-theme="uwu"] .hero-proof,
+html[data-theme="uwu"] small,html[data-theme="uwu"] .deadline{color:#6b3550}
+/* the six calendar colours keep their hues but drop dark enough for white
+   labels; the teal and orange ones inverted badly in a light theme */
+html[data-theme="uwu"] .ev-c1{background:hsl(321.2 100% 38%)}
+html[data-theme="uwu"] .ev-c2{background:hsl(349.4 85% 36%)}
+html[data-theme="uwu"] .ev-c3{background:hsl(299.4 80% 34%)}
+html[data-theme="uwu"] .ev-c4{background:hsl(185.5 83.5% 26%)}
+html[data-theme="uwu"] .ev-c5{background:hsl(31.3 90.2% 33%)}
+html[data-theme="uwu"] .ev-c6{background:hsl(339 66.5% 36%)}
+/* the hero planet and the wordmark carry the pink */
+html[data-theme="uwu"] .brand-mark{filter:drop-shadow(0 0 12px rgba(255,45,149,.5))}
+html[data-theme="uwu"] .site-footer{border-top:1px solid rgba(214,0,110,.28)}
+
+/* --- headings: one slow shimmer across the type -------------------------- */
+html[data-theme="uwu"] h1,html[data-theme="uwu"] h2:not(.eyebrow),
+html[data-theme="uwu"] h1 span,html[data-theme="uwu"] h2 span,
+html[data-theme="uwu"] .hero h1 span,html[data-theme="uwu"] .tool-h2 span{
+  background-image:linear-gradient(100deg,#a3005b 0%,#d6006e 16%,#8b2fd6 32%,#d6006e 50%,#a3005b 68%,#d6006e 84%,#8b2fd6 100%);
+  background-size:200% 100%;background-position:0% 50%;
+  -webkit-background-clip:text;background-clip:text;
+  color:transparent;-webkit-text-fill-color:transparent;
+}
+
+/* --- decoration: hearts drifting up, sparkles on the ground -------------- */
+html[data-theme="uwu"] body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.55;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'%3E%3Cg transform='translate(85 85) scale(1.25)'%3E%3Cpath fill='%23ff2d95' fill-opacity='.5' d='M12 21s-7-4.6-9.3-8.1C.6 9.9 1.7 6 5.2 5.1 7.3 4.6 9.4 5.5 12 8c2.6-2.5 4.7-3.4 6.8-2.9 3.5.9 4.6 4.8 2.5 7.8C19 16.4 12 21 12 21z'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 320 320'%3E%3Cg transform='translate(139 139) scale(1.7)'%3E%3Cpath fill='%23c9a7ff' fill-opacity='.55' d='M12 21s-7-4.6-9.3-8.1C.6 9.9 1.7 6 5.2 5.1 7.3 4.6 9.4 5.5 12 8c2.6-2.5 4.7-3.4 6.8-2.9 3.5.9 4.6 4.8 2.5 7.8C19 16.4 12 21 12 21z'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 150 150'%3E%3Cg transform='translate(63 63) scale(0.95)'%3E%3Cpath fill='%23ff8fc4' fill-opacity='.6' d='M12 21s-7-4.6-9.3-8.1C.6 9.9 1.7 6 5.2 5.1 7.3 4.6 9.4 5.5 12 8c2.6-2.5 4.7-3.4 6.8-2.9 3.5.9 4.6 4.8 2.5 7.8C19 16.4 12 21 12 21z'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:200px 200px,320px 320px,150px 150px;
+  background-position:0 0,60px 40px,90px 110px;
+  background-repeat:repeat;
+}
+html[data-theme="uwu"] body::after{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.45;
+  background-image:radial-gradient(circle,#fff 1px,transparent 1.7px),radial-gradient(circle,#ff2d95 1.2px,transparent 1.9px),radial-gradient(circle,#c9a7ff .9px,transparent 1.6px);
+  background-size:163px 151px,229px 197px,117px 139px;
+  background-position:20px 30px,90px 110px,60px 70px;
+}
+
+@keyframes uwu-hearts{from{background-position:0 0,60px 40px,90px 110px}to{background-position:0 -800px,60px -920px,90px -790px}}
+@keyframes uwu-sparkle{0%,100%{opacity:.28}50%{opacity:.72}}
+@keyframes uwu-shimmer{from{background-position:0% 50%}to{background-position:200% 50%}}
+@keyframes uwu-wobble{0%{transform:rotate(0) translateY(0)}30%{transform:rotate(-1.6deg) translateY(-2px)}62%{transform:rotate(1.5deg) translateY(-1px)}100%{transform:rotate(0) translateY(0)}}
+@keyframes uwu-bounce{0%,100%{transform:translateY(0)}45%{transform:translateY(-3px)}}
+@keyframes uwu-pulse{0%,100%{box-shadow:0 9px 26px rgba(214,0,110,.32),0 0 0 0 rgba(255,45,149,.3)}55%{box-shadow:0 12px 38px rgba(255,45,149,.55),0 0 0 8px rgba(255,45,149,0)}}
+
+/* Every animation in UwU lives inside this guard: with reduced motion
+   asked for, the theme keeps its colours and its hearts stand still. */
+@media (prefers-reduced-motion:no-preference){
+  html[data-theme="uwu"] body::before{animation:uwu-hearts 52s linear infinite}
+  html[data-theme="uwu"] body::after{animation:uwu-sparkle 7.5s ease-in-out infinite}
+  html[data-theme="uwu"] h1,html[data-theme="uwu"] h2:not(.eyebrow),
+  html[data-theme="uwu"] h1 span,html[data-theme="uwu"] h2 span,
+  html[data-theme="uwu"] .hero h1 span,html[data-theme="uwu"] .tool-h2 span{animation:uwu-shimmer 16s linear infinite}
+  html[data-theme="uwu"] .button-primary{animation:uwu-pulse 3.8s ease-in-out infinite}
+  html[data-theme="uwu"] .button:hover,html[data-theme="uwu"] .tool-card:hover,html[data-theme="uwu"] .conference-card:hover,
+  html[data-theme="uwu"] .path-card:hover,html[data-theme="uwu"] .opportunity-card:hover,html[data-theme="uwu"] .theme-opt:hover,
+  html[data-theme="uwu"] .resource-list a:hover{animation:uwu-wobble .75s ease-in-out}
+  html[data-theme="uwu"] .button-primary:hover{animation:uwu-pulse 2.4s ease-in-out infinite,uwu-wobble .75s ease-in-out}
+  html[data-theme="uwu"] .main-nav a:hover,html[data-theme="uwu"] .text-link:hover,html[data-theme="uwu"] .ticker div span:hover{animation:uwu-bounce .6s ease-in-out}
+}

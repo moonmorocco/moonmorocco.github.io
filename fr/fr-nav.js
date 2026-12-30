@@ -304,7 +304,8 @@
     'Emerald & black': 'Émeraude et noir', 'Gold & black': 'Or et noir', 'Black & white': 'Noir et blanc',
     'White & violet': 'Blanc et violet', 'Light blue & white': 'Bleu clair et blanc',
     'White & red': 'Blanc et rouge', 'White & green': 'Blanc et vert', 'White & black': 'Blanc et noir',
-    'Christmas': 'Noël', 'Ramadan': 'Ramadan', 'Eid': 'Aïd', 'Morocco': 'Maroc', 'Ecology': 'Écologie'
+    'Christmas': 'Noël', 'Ramadan': 'Ramadan', 'Eid': 'Aïd', 'Morocco': 'Maroc', 'Ecology': 'Écologie',
+    'Unhinged': 'Déjantés'
   };
   function frenchTheme() {
     var btn = document.getElementById('themeBtn');
