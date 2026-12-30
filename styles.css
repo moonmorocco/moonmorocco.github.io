@@ -1371,3 +1371,10 @@ h2 span{color:inherit}
 .committee-card .card-stance{position:relative;z-index:2;align-self:auto;padding-bottom:0;border-bottom:0}
 .committee-card .card-bottom .card-stance:hover{text-decoration:underline}
 
+
+/* ===== Small labels =====
+   Caps and 1.4px tracking on every tag, year and type is the tell the audit
+   names: nine little signs shouting the same volume. They are sentence case
+   now, so the eye reads them as labels and not as headings. */
+.card-tag,.card-year,.opportunity-type{text-transform:none;letter-spacing:0;font-weight:600}
+.fact small{text-transform:none;letter-spacing:0;font-weight:600;font-size:12px}
