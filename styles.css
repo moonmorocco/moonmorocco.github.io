@@ -725,7 +725,7 @@ html[data-theme="morocco"] .side-group a[aria-current="page"]{color:#1b9e55}
 .person-exp b{color:hsl(calc(270 + var(--ha)) calc(100% * var(--sa)) calc(var(--lm) * 89.4% + var(--lb) + var(--la)));font-weight:600}
 .person-more{margin-top:auto;font-size:13px;font-weight:700;color:hsl(calc(270.7 + var(--ha)) calc(80% * var(--sa)) calc(var(--lm) * 78.4% + var(--lb) + var(--la)))}
 .person-more:hover{color:hsl(calc(272.5 + var(--ha)) calc(100% * var(--sa)) calc(var(--lm) * 88% + var(--lb) + var(--la)))}
-.people-empty{padding:26px;border:1px dashed var(--line);border-radius:var(--r-surface);font-size:13px;line-height:1.8;color:hsl(calc(268.8 + var(--ha)) calc(26.3% * var(--sa)) calc(var(--lm) * 81.4% + var(--lb) + var(--la)))}
+.people-empty{padding:26px;border:1px solid var(--line);max-width:72ch;border-radius:var(--r-surface);font-size:13px;line-height:1.8;color:hsl(calc(268.8 + var(--ha)) calc(26.3% * var(--sa)) calc(var(--lm) * 81.4% + var(--lb) + var(--la)))}
 
 /* ===== Conference profiles ===== */
 .conf-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
@@ -952,13 +952,13 @@ summary:focus-visible,
 
 /* --- Empty states that read as empty, not broken ------------------------ */
 .people-empty {
-  border: 1px dashed hsl(calc(263.5 + var(--ha)) calc(52.6% * var(--sa)) calc(var(--lm) * 81% + var(--lb) + var(--la)) / .28);
+  border: 1px solid var(--line);
   background: hsl(calc(272 + var(--hs)) calc(48.4% * var(--ss)) calc(var(--lm) * 6.1% + var(--lb)) / .5);
 }
 .people-empty .btn-row { margin-top: 14px; }
 .invite-card {
   display: flex; flex-direction: column; justify-content: center; gap: 10px;
-  padding: 24px; border: 1px dashed hsl(calc(263.5 + var(--ha)) calc(52.6% * var(--sa)) calc(var(--lm) * 81% + var(--lb) + var(--la)) / .28);
+  padding: 24px; border: 1px solid var(--line);
   border-radius:var(--r-surface); min-height: 180px;
 }
 .invite-card h3 { margin: 0; font: 800 16px var(--font); letter-spacing: -.3px; }
