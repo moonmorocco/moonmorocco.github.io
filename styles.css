@@ -1448,3 +1448,15 @@ button.tag-chip.on{background:none;border-color:var(--accent);color:var(--accent
      badge. The badge takes its own line and the date starts clean. */
   .art-meta .tag-now{display:block;width:max-content;margin:0 0 6px}
 }
+
+@media(max-width:560px){
+  /* Seven sections of six boxed cards each is a very long page on a phone, and
+     the boxes add nothing a hairline row does not. The grid becomes a list. */
+  .res-grid{grid-template-columns:1fr;gap:0}
+  .res-card{display:grid;grid-template-columns:1fr auto;grid-template-areas:"t a" "d a";column-gap:14px;row-gap:2px;padding:14px 2px;background:none;border:0;border-top:1px solid var(--line);border-radius:0}
+  .res-card:first-child{border-top:0;padding-top:2px}
+  .res-card>strong{grid-area:t}
+  .res-card>small{grid-area:d}
+  .res-card>b{grid-area:a;position:static;align-self:center;color:var(--muted)}
+  .res-card:hover{transform:none}
+}
