@@ -1456,3 +1456,18 @@ html[data-theme="camembert"] .brand-mark .lg2{stroke:#a5854f}
    The date it stood in for is more use, so the date is what the card shows. */
 .card-when{font-size:14px;color:var(--lav);margin:0 0 6px}
 .conference-card{min-height:240px}
+
+/* ===== Home toolkit =====
+   Three equal cards with a glyph in a rounded square is the block every
+   generated page has. One tool gets the space and the other two are a list. */
+.toolkit-layout{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:start}
+.tool-feature{border:1px solid var(--line);border-radius:var(--r-surface);background:var(--panel);padding:28px}
+.tool-feature h3{font-size:20px;margin:0 0 8px}
+.tool-feature p{font-size:15px;line-height:1.65;color:var(--muted);margin:0 0 18px;max-width:44ch}
+.tool-list{list-style:none;margin:0;padding:0}
+.tool-list li+li{border-top:1px solid var(--line)}
+.tool-list a{display:block;padding:20px 0 22px}
+.tool-list strong{display:block;font-size:16px;margin-bottom:6px}
+.tool-list span{display:block;font-size:14px;line-height:1.6;color:var(--muted);max-width:46ch}
+.tool-list a:hover strong{color:var(--accent)}
+@media(max-width:900px){.toolkit-layout{grid-template-columns:1fr;gap:20px}}
