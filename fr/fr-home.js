@@ -20,8 +20,7 @@
         return;
       }
       grid.innerHTML = next.map(function (c, i) {
-        var days = F.daysUntil(c.start);
-        var tag = (c.start <= today && c.end >= today) ? 'EN CE MOMENT' : (days <= 7 ? 'CETTE SEMAINE' : 'À NOTER');
+        var tag = F.cardTag(c, today);
         var confirmed = c.dates_state === 'confirmed';
         var url = '../conference.html?name=' + encodeURIComponent(c.name);
         return '<article class="conference-card" data-search="' + esc((c.name + ' ' + c.city + ' ' + (c.venue || '')).toLowerCase()) + '">' +

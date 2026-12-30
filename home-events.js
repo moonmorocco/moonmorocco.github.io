@@ -6,7 +6,6 @@
   var pad = function (n) { return String(n).padStart(2, '0'); };
   var n = new Date(), today = n.getFullYear() + '-' + pad(n.getMonth() + 1) + '-' + pad(n.getDate());
   var MON = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'], SYM = ['symbol-one', 'symbol-two', 'symbol-three'];
-  var p = function (s) { var a = String(s).split('-').map(Number); return Date.UTC(a[0], a[1] - 1, a[2]); };
   function label(c) {
     var a = c.start.split('-').map(Number), b = c.end.split('-').map(Number);
     var same = a[1] === b[1] && a[0] === b[0];
@@ -21,8 +20,7 @@
     var next = list.filter(function (c) { return c.listed && c.end >= today; }).sort(function (a, b) { return a.start.localeCompare(b.start); }).slice(0, 3);
     if (!next.length) { grid.innerHTML = '<p class="empty" style="grid-column:1/-1">No upcoming conferences listed yet. <a class="text-link" href="submit-conference.html">Submit one</a>.</p>'; return; }
     grid.innerHTML = next.map(function (c, i) {
-      var days = Math.round((p(c.start) - p(today)) / 86400000);
-      var tag = c.start <= today && c.end >= today ? 'HAPPENING NOW' : (days <= 7 ? 'THIS WEEK' : 'SAVE THE DATE');
+      var tag = C.cardTag(c, today);
       var confirmed = c.dates_state === 'confirmed';
       /* The home page stays calm: a registration countdown appears only when
          there is something to act on, not on every card. */

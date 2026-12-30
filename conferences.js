@@ -288,6 +288,20 @@
     return null;
   }
 
+  /* The tag over the dates is a claim about the conference, so the dates alone
+     cannot make it: "this week" over a conference whose registration closed a
+     fortnight ago reads as an invitation to sign up, and the line underneath
+     has to contradict it. A closed or restricted registration is said instead,
+     except while the conference is running, when the dates are the thing a
+     delegate needs. */
+  function cardTag(e, today) {
+    var t = today || todayIso(), r = e.registration || {};
+    if (e.start <= t && e.end >= t) return 'HAPPENING NOW';
+    if (r.state === 'closed') return 'REGISTRATION CLOSED';
+    if (r.state === 'restricted') return 'REGISTRATION RESTRICTED';
+    return daysBetween(e.start, t) <= 7 ? 'THIS WEEK' : 'SAVE THE DATE';
+  }
+
   /* ---------- what a fee can be counted as ---------- */
   /* A total that treated an unpublished fee as zero would understate the cost
      of going, so the season view asks this instead of reading a number. */
@@ -338,6 +352,7 @@
     regShort: regShort,
     venueLabel: venueLabel,
     deadline: deadline,
+    cardTag: cardTag,
     daysBetween: daysBetween,
     feeCount: feeCount,
     money: money,
