@@ -24,6 +24,7 @@
     'academy.html': 'fr/academie.html',
     'toolkit.html': 'fr/boite-a-outils.html',
     'articles.html': 'fr/articles.html',
+    'article.html': 'fr/article.html',
     'committee-unsc.html': 'fr/comite-csn.html',
     'committee-mps-en.html': 'fr/comite-spm.html',
     'committee-unga.html': 'fr/comite-agnu.html',
@@ -51,21 +52,73 @@
     return null;
   }
 
+  /* ---------- les articles, qui portent leur identifiant dans l'URL ----------
+     Les guides du site sont deux tableaux parallèles : guides.js et
+     fr-guides.js ont le même nombre d'entrées, dans le même ordre, mais des
+     identifiants différents (« research-a-country-in-one-evening » contre
+     « fr-chercher-un-pays »). On les apparie donc par position, jamais par
+     identifiant.
+
+     Un article de la communauté vient de Supabase et n'a pas de pendant dans
+     l'autre langue : on renvoie alors vers l'index des articles, qui existe
+     dans les deux. */
+  function positionOf(list, id) {
+    for (var i = 0; i < list.length; i++) {
+      if (list[i] && list[i].id === id) return i;
+    }
+    return -1;
+  }
+
+  /* La cible du sélecteur sur une page d'article, avec son ?id= déjà résolu,
+     ou l'index des articles si l'article n'a pas de pendant. */
+  function articleTarget(here) {
+    var toFrench = here.indexOf('fr/') !== 0;
+    var id = new URLSearchParams(location.search).get('id');
+    var en = window.MOON_GUIDES || [], fr = window.MOON_GUIDES_FR || [];
+    var i;
+    if (!id) return toFrench ? 'fr/articles.html' : 'articles.html';
+    if (toFrench) {
+      i = positionOf(en, id);
+      if (i >= 0 && fr[i] && fr[i].published !== false) {
+        return 'fr/article.html?id=' + encodeURIComponent(fr[i].id);
+      }
+      return 'fr/articles.html';
+    }
+    i = positionOf(fr, id);
+    if (i >= 0 && en[i] && en[i].published !== false) {
+      return 'article.html?id=' + encodeURIComponent(en[i].id);
+    }
+    /* Un identifiant anglais ouvert depuis la page française : fr-article.js
+       affiche le guide anglais tel quel, on le renvoie donc chez lui. */
+    if (positionOf(en, id) >= 0) return 'article.html?id=' + encodeURIComponent(id);
+    return 'articles.html';
+  }
+
   var globe = '<svg class="lang-globe" viewBox="0 0 20 20" aria-hidden="true" focusable="false">' +
     '<circle cx="10" cy="10" r="7.2" fill="none" stroke="currentColor" stroke-width="1.4"/>' +
     '<ellipse cx="10" cy="10" rx="3.1" ry="7.2" fill="none" stroke="currentColor" stroke-width="1.4"/>' +
     '<line x1="2.8" y1="10" x2="17.2" y2="10" stroke="currentColor" stroke-width="1.4"/></svg>';
 
   function markup() {
-    var here = currentPath(), other = counterpart(here);
+    var here = currentPath();
+    /* Les deux pages d'article existent dans les deux langues, mais la cible
+       dépend de l'identifiant dans l'URL, donc elles passent par
+       articleTarget au lieu de la table PAIRS seule. */
+    var isArticle = here === 'article.html' || here === 'fr/article.html';
+    var other = isArticle ? articleTarget(here) : counterpart(here);
     if (!other) return '';
     var toFrench = here.indexOf('fr/') !== 0;
     /* Depuis /fr/, les pages anglaises sont un cran au-dessus. */
     var href = toFrench ? other : (here.indexOf('fr/') === 0 ? '../' + other : other);
     var lang = toFrench ? 'fr' : 'en';
     var label = toFrench ? 'Français' : 'English';
+    var short = toFrench ? 'FR' : 'EN';
     var say = toFrench ? 'Lire cette page en français' : 'Read this page in English';
-    return '<a class="lang-switch" href="' + href + '" hreflang="' + lang + '" lang="' + lang + '" aria-label="' + say + '">' + globe + label + '</a>';
+    /* Le libellé long, et son raccourci pour les écrans étroits où l'en-tête
+       n'a pas la place (fr.css choisit lequel s'affiche). L'aria-label, lui,
+       ne change pas : il dit toujours la langue entière. */
+    return '<a class="lang-switch" href="' + href + '" hreflang="' + lang + '" lang="' + lang + '" aria-label="' + say + '">' + globe +
+      '<span class="lang-label">' + label + '</span><span class="lang-short">' + short + '</span></a>';
   }
 
   function mount(host) {
@@ -267,8 +320,6 @@
     if (drawerQuery && drawerQuery.addEventListener) drawerQuery.addEventListener('change', onBreakpoint);
     window.addEventListener('resize', onBreakpoint);
 
-    /* Le sélecteur, dans le menu et dans l'en-tête. */
-    mount(document.getElementById('sideLang'));
   }
 
   /* ---------- l'année dans le pied de page ---------- */
@@ -328,7 +379,13 @@
 
   function boot() {
     year();
-    if (FR) frenchTheme();
+    if (FR) {
+      /* Le sélecteur, dans le menu et dans l'en-tête. Il est posé ici, après
+         le chargement des scripts : sur une page d'article il lui faut
+         guides.js et fr-guides.js pour retrouver le pendant de l'article. */
+      mount(document.getElementById('sideLang'));
+      frenchTheme();
+    }
     headerSwitch();
     if (!FR) return;
     /* theme.js redessine son bouton à chaque changement de thème. */

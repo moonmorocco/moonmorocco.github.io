@@ -35,6 +35,19 @@
   flex: none;
   opacity: .8;
 }
+/* The short code is only for narrow headers; everywhere else the full name. */
+.lang-short { display: none; }
+
+/* Under 520px the header has no room for the full language name next to the
+   theme button and the account button: the globe and "FR"/"EN" stay, the
+   aria-label still says the whole language. Same treatment the theme button
+   already gets, where only its colour bar survives. */
+@media (max-width: 520px) {
+  .site-header .lang-switch { padding: 0 10px; gap: 5px; }
+  .site-header .lang-switch .lang-label { display: none; }
+  .site-header .lang-switch .lang-short { display: inline; }
+}
+
 /* Inside the side menu the switch sits under the search box, full width. */
 .side-lang { display: block; margin: 14px 0 4px; }
 .side-lang .lang-switch { width: 100%; justify-content: center; height: 38px; }
