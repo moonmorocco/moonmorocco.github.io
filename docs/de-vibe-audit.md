@@ -141,7 +141,8 @@ noticed, and it is unusually solid underneath.
   cargo cult.
 - **The purple hue itself.** No measurable signal (17% against 14%). The gradient was the
   problem, not the colour.
-- **Your copy.** Beyond the three template lines, the words are yours.
+- **Your copy.** Headings and ledes that promised instead of naming were rewritten (see section 7).
+  Body copy, the committee pages and the articles are untouched.
 
 ---
 
@@ -162,3 +163,44 @@ noticed, and it is unusually solid underneath.
    That is a real problem for search and for anyone on a bad connection, and the fix is a
    build step, not a CSS edit. The home page grid is fixed in this run; the rest is a
    design decision about whether the site gets a build.
+
+---
+
+## 7. Second pass, overnight 30 to 31 December
+
+The first pass removed the machinery. This pass judged what was left: copy that promised
+instead of naming, and treatments that repeated a template shape.
+
+**What changed**
+
+- **Headings say what is on the page.** "Make your next move. Opportunities await."
+  became "Open calls, each one checked." "Read, learn and debate." became "Guides, and
+  the papers delegates wrote." "From first speech to front of the room." became "Guides
+  for delegates and chairs." "Good diplomacy begins with good research." became "The
+  sources delegates actually cite." "Join the community." became "Your MUN profile."
+  Each lede was rewritten to match. The French edition got the same treatment through
+  `fr_content.py` and a rebuild, not by hand.
+- **Page titles balance their lines** (`text-wrap:balance` on `.page-title`), so a
+  headline stops ending on one orphaned word.
+- **Card headers are titles, not kickers.** In the chair, insights, season and review
+  pages the small tracked uppercase eyebrow over each card was replaced with 15px
+  white type and no tracking.
+- **The calendar lost a typed glyph.** U+2316 was standing in for an icon in the date
+  list. The list items now share a baseline: dot, title and the "In 29 days" count sit
+  on one line.
+- **The French edition matches.** Its radii come from the same three tokens, two 9.5px
+  badges were raised to 11px, and the French eyebrow override no longer undoes the new
+  card-header rule.
+- **Leftovers.** Seven compiled Python files came out of the repository and `.gitignore`
+  keeps them out.
+
+**Measured, not changed**
+
+- Contrast on `.fact small`, `--muted` and `--lav` all clear 4.5:1 against the default
+  background (7.5, 7.53 and 10.84). Nothing to fix.
+- The nine stances pages all use "Where the ... divides" or "Where the ... stands." That
+  repetition is deliberate: they are one family answering one question. If it reads too
+  uniform, the fix is to vary them one by one, and that is a copy decision rather than a
+  visual one.
+- Every change above was rendered at 1280 and at a real 390 and looked at. Nothing was
+  committed from the CSS alone.
