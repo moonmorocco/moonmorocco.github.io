@@ -177,6 +177,7 @@ html[dir=rtl]{overflow-x:hidden}
 .timer-grid{grid-template-columns:1.15fr .85fr;align-items:start}
 .c-stack{display:flex;flex-direction:column;gap:16px}
 .c-card .eyebrow{margin-bottom:14px}
+.c-card>.eyebrow{font-size:15px;letter-spacing:0;color:var(--white);margin-bottom:10px}
 .c-field{display:flex;flex-direction:column;gap:7px;font-size:13px;color:hsl(calc(268.8 + var(--ha)) calc(26.3% * var(--sa)) calc(var(--lm) * 81.4% + var(--lb) + var(--la)));margin-bottom:14px;line-height:1.5}
 .c-field.inline{flex-direction:row;align-items:center;gap:12px;margin:0;flex:1}
 .c-field.inline select{flex:1;max-width:520px}
