@@ -1337,3 +1337,17 @@ html[data-theme="camembert"] .brand-mark .lg2{stroke:#a5854f}
 .hero--single{grid-template-columns:1fr;min-height:0;padding-top:64px;padding-bottom:56px}
 .hero--single h1{max-width:16ch}
 .hero--single .hero-lede{max-width:640px}
+
+/* ===== Motion and focus =====
+   Two things the site never answered: what happens when someone asks for less
+   motion, and what a keyboard user sees when they tab. */
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{
+    animation-duration:.001ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.001ms !important;
+  }
+}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
