@@ -25,8 +25,8 @@
       /* The home page stays calm: a registration countdown appears only when
          there is something to act on, not on every card. */
       var dl = C.deadline(c);
-      return '<article class="conference-card" data-search="' + esc((c.name + ' ' + c.city + ' ' + c.venue).toLowerCase()) + '"><div class="card-top"><span class="card-tag">' + tag + '</span><span class="card-year">' + esc(label(c)) + '</span></div>' +
-        '<div class="conference-symbol ' + SYM[i % 3] + '">' + esc(c.name.charAt(0).toUpperCase()) + '</div><h3>' + '<a href="' + esc(url(c)) + '">' + esc(c.name) + '</a></h3><p class="card-location">\u2316 ' + esc(c.city) + ' \u00b7 ' + esc(c.venue || 'venue not stated') + '</p>' +
+      return '<article class="conference-card" data-search="' + esc((c.name + ' ' + c.city + ' ' + c.venue).toLowerCase()) + '"><div class="card-top"><span class="card-tag">' + tag + '</span></div>' +
+        '<h3>' + '<a href="' + esc(url(c)) + '">' + esc(c.name) + '</a></h3><p class="card-when">' + esc(label(c)) + '</p><p class="card-location">' + esc(c.city) + ' \u00b7 ' + esc(c.venue || 'venue not stated') + '</p>' +
         '<p class="card-desc">' + esc(C.feeShort(c)) + ' \u00b7 ' + esc(C.regShort(c)) + '</p>' +
         (dl && (dl.tone === 'soon' || dl.tone === 'past') ? '<p class="deadline deadline-' + dl.tone + '">' + esc(dl.text) + '</p>' : '') +
         '<div class="card-bottom"><span class="status ' + (confirmed ? 'status-open' : 'status-soon') + '">' + esc(C.datesStateLabel(c)) + '</span><a class="card-arrow" href="' + esc(url(c)) + '" aria-label="Open the conference profile">\u2197</a></div></article>';

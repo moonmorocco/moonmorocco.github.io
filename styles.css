@@ -1450,3 +1450,9 @@ html[data-theme="camembert"] .brand-mark .lg2{stroke:#a5854f}
    page had no visible hierarchy. They are headings now. */
 .block-title{font:700 16px/1.45 var(--font);letter-spacing:0;color:var(--white);margin:0 0 10px}
 .card-title{font:800 18px/1.35 var(--font);letter-spacing:0;margin:0 0 10px}
+
+/* ===== Conference card =====
+   The letter in a tinted square was the icon tile every generated card has.
+   The date it stood in for is more use, so the date is what the card shows. */
+.card-when{font-size:14px;color:var(--lav);margin:0 0 6px}
+.conference-card{min-height:240px}
