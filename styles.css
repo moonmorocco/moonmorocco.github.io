@@ -124,7 +124,7 @@
 .opportunity-card a{display:inline-block;margin-top:6px}
 
 @media(max-width:900px){.cal-layout{grid-template-columns:1fr}.facts-row{grid-template-columns:repeat(2,1fr)}.committee-split{grid-template-columns:1fr;gap:24px}.res-grid{grid-template-columns:repeat(2,1fr)}.main-nav{gap:12px}}
-@media(max-width:700px){.card-desc{min-height:0}.opportunity-card{min-height:0}.cal-card{padding:14px}.cal-day{min-height:62px;padding:4px}.cal-num{min-width:20px;height:20px;font-size:13px}.cal-event{font-size:12px;padding:3px 4px;margin-top:3px}.cal-event.cont-l{margin-left:-4px;width:calc(100% + 4px)}.cal-event.cont-r{width:calc(100% + 4px)}.cal-event.cont-l.cont-r{width:calc(100% + 8px)}.cal-dow{font-size:12px;letter-spacing:.5px}.src-groups,.general-sources .src-group{grid-template-columns:1fr}.topic-card{padding:20px}.topic-head{flex-direction:column;gap:6px}.planner-grid{grid-template-columns:1fr}.res-grid{grid-template-columns:1fr}.timer-big{font-size:64px}.committee-nav{flex-wrap:wrap}.page-hero{padding-top:50px}}
+@media(max-width:700px){.committee-grid .conference-card{min-height:0}.card-desc{min-height:0}.opportunity-card{min-height:0}.cal-card{padding:14px}.cal-day{min-height:62px;padding:4px}.cal-num{min-width:20px;height:20px;font-size:13px}.cal-event{font-size:12px;padding:3px 4px;margin-top:3px}.cal-event.cont-l{margin-left:-4px;width:calc(100% + 4px)}.cal-event.cont-r{width:calc(100% + 4px)}.cal-event.cont-l.cont-r{width:calc(100% + 8px)}.cal-dow{font-size:12px;letter-spacing:.5px}.src-groups,.general-sources .src-group{grid-template-columns:1fr}.topic-card{padding:20px}.topic-head{flex-direction:column;gap:6px}.planner-grid{grid-template-columns:1fr}.res-grid{grid-template-columns:1fr}.timer-big{font-size:64px}.committee-nav{flex-wrap:wrap}.page-hero{padding-top:50px}}
 button.button-ghost,button.button-outline{background:transparent;cursor:pointer}
 button.button-primary{cursor:pointer;border:0;color:hsl(0 0% calc(var(--lm) * 100% + var(--lb)))}
 /* Committee pages: same hero language as home */
@@ -1361,3 +1361,13 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
    you can click. */
 h2 span{color:inherit}
 .hero h1 span{color:var(--accent)}
+
+/* The committee card is a whole-card link with a second link inside it, which
+   a link cannot contain, so the card is a box with a cover link stretched over
+   it and the stance link raised above the cover. */
+.committee-card{position:relative}
+.card-cover{position:absolute;inset:0;z-index:1;border-radius:inherit}
+.card-cover:focus-visible{outline:2px solid var(--violet);outline-offset:2px}
+.committee-card .card-stance{position:relative;z-index:2;align-self:auto;padding-bottom:0;border-bottom:0}
+.committee-card .card-bottom .card-stance:hover{text-decoration:underline}
+
