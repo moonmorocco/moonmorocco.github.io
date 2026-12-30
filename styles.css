@@ -1483,3 +1483,15 @@ html[data-theme="camembert"] .brand-mark .lg2{stroke:#a5854f}
 .opp-list span{display:block;font-size:14px;line-height:1.65;color:var(--muted)}
 .opp-list a:hover strong{color:var(--accent)}
 @media(max-width:900px){.opp-list{grid-template-columns:1fr;gap:22px}.opp-list li{padding:0;border-left:0}.opp-list li+li{border-top:1px solid var(--line);padding-top:22px}}
+
+/* ===== Icons =====
+   The menu, the search and the external-link marks were unicode characters
+   standing in for icons, so they took the weight and the baseline of a
+   letter. They are drawn now, at one stroke weight. */
+.menu-toggle{line-height:0;padding:6px;display:none}
+.menu-toggle svg{display:block}
+.search-icon{display:inline-flex;color:var(--muted)}
+.search-icon svg{display:block}
+.resource-list b{display:inline-flex;color:var(--lav)}
+.resource-list b svg{display:block}
+@media(max-width:700px){.menu-toggle{display:inline-flex;align-items:center}}
