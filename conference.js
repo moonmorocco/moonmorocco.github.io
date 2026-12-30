@@ -310,8 +310,7 @@
       : (v.status === 'approved' ? 'On the calendar' : (v.dbId ? (v.status || 'Not on the calendar') : (v.base ? 'On the calendar' : 'From member profiles')))));
 
     $('confRoot').innerHTML =
-      '<div class="c-card"><div class="prof-top"><h2 style="font-size:26px;letter-spacing:-1px">' + esc(name) + '</h2>' +
-        '<span class="mode-badge">' + esc(badge) + '</span></div>' +
+      '<div class="c-card"><div class="prof-top"><span class="mode-badge">' + esc(badge) + '</span></div>' +
         '<p class="prof-since">' + (when ? esc(when) + (place ? ' \u00b7 ' + esc(place) : '') : (place ? esc(place) : 'No dates on the calendar yet')) + '</p>' +
         (v.description && v.listed ? '<p class="prof-bio">' + esc(v.description) + '</p>' : '') +
         '<div class="btn-row">' + seasonBtn(e) + icsBtn + (people.length ? '<a class="button button-ghost button-small" href="people.html?conference=' + encodeURIComponent(name) + '">Search the people here</a>' : '') + siteLink +
