@@ -1,6 +1,6 @@
 (function () {
   'use strict';
-  var KEY = 'moonTheme', html = document.documentElement, AR = html.lang === 'ar';
+  var KEY = 'moonTheme', FOUND_KEY = 'moonThemesFound', html = document.documentElement, AR = html.lang === 'ar';
   var THEMES = [
     { id: 'violet', g: 'dark', m: 'dark', en: 'Violet night', ar: 'بنفسجي ليلي', bg: '#0b0714', ac: '#8d37e7', meta: '#08050f', sw: ['#0b0714', '#8d37e7'] },
     { id: 'blue', g: 'dark', m: 'dark', en: 'Midnight blue', ar: 'أزرق منتصف الليل', bg: '#060d1a', ac: '#2f8cf0', meta: '#050b16', sw: ['#060d1a', '#2f8cf0'] },
@@ -26,10 +26,18 @@
   ];
   var GROUPS = [['dark', 'Dark', 'داكنة'], ['light', 'Light', 'فاتحة'], ['seasonal', 'Seasonal', 'مناسبات'], ['partners', 'Partners', 'شركاء'], ['unhinged', 'Unhinged', 'غير متزنة']];
   function find(id) { for (var i = 0; i < THEMES.length; i++) if (THEMES[i].id === id) return THEMES[i]; return null; }
+  /* A secret theme is not offered until the easter egg unlocks it, and then it stays
+     unlocked for that browser. The list is a plain array of ids in localStorage. */
+  function found() {
+    try { var v = JSON.parse(localStorage.getItem(FOUND_KEY) || '[]'); return Object.prototype.toString.call(v) === '[object Array]' ? v : []; }
+    catch (e) { return []; }
+  }
+  function isFound(t) { return !t.secret || found().indexOf(t.id) > -1; }
+  function offered() { return THEMES.filter(isFound); }
   function stored() { try { return localStorage.getItem(KEY) || 'violet'; } catch (e) { return 'violet'; } }
   function resolve(id) {
     if (id === 'auto') return (window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches) ? 'lviolet' : 'violet';
-    return find(id) ? id : 'violet';
+    var t = find(id); return (t && isFound(t)) ? id : 'violet';
   }
   function apply(id) {
     var t = find(resolve(id));
@@ -37,7 +45,11 @@
     var meta = document.querySelector('meta[name="theme-color"]'); if (meta) meta.setAttribute('content', t.meta);
     return t;
   }
-  var current = stored(); apply(current);
+  var current = stored();
+  /* A secret theme stored before it was unlocked is not a theme this visitor has,
+     so the page falls back to the default rather than showing it. */
+  if (current !== 'auto' && resolve(current) !== current) current = 'violet';
+  apply(current);
 
   document.addEventListener('DOMContentLoaded', function () {
     var host = document.querySelector('.header-actions'); if (!host) return;
@@ -56,7 +68,9 @@
     function optHtml(id, name, style) { return '<button type="button" class="theme-opt" data-id="' + id + '" aria-pressed="false"><i style="' + style + '"></i><span>' + name + '</span></button>'; }
     var h = '<h4>' + (AR ? 'تلقائي' : 'Automatic') + '</h4><div class="theme-grid">' + optHtml('auto', AR ? 'حسب الجهاز' : 'Match my device', bar({ bg: '#0b0714', ac: '#f6f2fc' })) + '</div>';
     GROUPS.forEach(function (g) {
-      h += '<h4>' + (AR ? g[2] : g[1]) + '</h4><div class="theme-grid">' + THEMES.filter(function (t) { return t.g === g[0]; }).map(function (t) { return optHtml(t.id, label(t), bar(t)); }).join('') + '</div>';
+      var list = offered().filter(function (t) { return t.g === g[0]; });
+      if (!list.length) return;
+      h += '<h4>' + (AR ? g[2] : g[1]) + '</h4><div class="theme-grid">' + list.map(function (t) { return optHtml(t.id, label(t), bar(t)); }).join('') + '</div>';
     });
     panel.innerHTML = h;
     function refresh() {
@@ -77,6 +91,19 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
     if (window.matchMedia) { try { matchMedia('(prefers-color-scheme: light)').addEventListener('change', function () { if (current === 'auto') { apply('auto'); refresh(); } }); } catch (e) { /* older browsers */ } }
     wrap.appendChild(btn); wrap.appendChild(panel); host.insertBefore(wrap, host.firstChild); refresh();
+
+    /* Called by the easter egg (egg.js) when a secret theme is found. Unlocking also
+       switches to it: finding it is the point, and the switcher undoes it in a click. */
+    window.moonTheme = {
+      unlock: function (id) {
+        var t = find(id); if (!t) return null;
+        var l = found(); if (l.indexOf(id) < 0) { l.push(id); try { localStorage.setItem(FOUND_KEY, JSON.stringify(l)); } catch (e) { /* ignore */ } }
+        current = id; try { localStorage.setItem(KEY, id); } catch (e) { /* ignore */ }
+        apply(id); buildPanel(); refresh();
+        return t;
+      },
+      apply: apply, find: find, label: label
+    };
   });
 
   /* The service worker lives at the site root. A relative 'sw.js' resolved to
