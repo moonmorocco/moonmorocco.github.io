@@ -1421,3 +1421,19 @@ html[data-theme="camembert"] .brand-mark .lg2{stroke:#a5854f}
   --t-min:11px;
   --space-section:96px;
 }
+
+/* ===== Home hero board (build_hero.py) =====
+   What is open for registration, with the state of every fact. Replaces the
+   glowing planet, which showed nothing a visitor could use. */
+.hero-board{border:1px solid var(--line);border-radius:var(--r-surface);background:var(--panel);padding:26px 26px 22px;max-width:440px;margin-left:auto}
+.hb-label{font-size:13px;font-weight:700;color:var(--lav);margin:0 0 10px}
+.hb-name{display:block;font:800 30px/1.1 var(--font);letter-spacing:-.5px;margin:0 0 6px}
+.hb-name:hover{color:var(--accent)}
+.hb-facts{margin:12px 0 0;padding:0}
+.hb-facts div{display:grid;grid-template-columns:72px 1fr;gap:12px;padding:11px 0;border-top:1px solid var(--line)}
+.hb-facts dt{font-size:13px;color:var(--muted);margin:0}
+.hb-facts dd{margin:0;font-size:14px;line-height:1.5}
+.hb-facts dd span{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+.hb-note{font-size:13px;color:var(--muted);line-height:1.6;margin:14px 0 0}
+.hb-foot{font-size:13px;color:var(--muted);line-height:1.6;margin:16px 0 0;border-top:1px solid var(--line);padding-top:14px}
+@media(max-width:700px){.hero-board{max-width:none;margin:26px 0 0;padding:22px 20px 18px}.hb-name{font-size:26px}}
