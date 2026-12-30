@@ -16,7 +16,7 @@
   function render() {
     var su = mode === 'signup', root = $('authRoot');
     if (recovery) {
-      root.innerHTML = '<div class="eyebrow">NEW PASSWORD</div><form id="authForm" novalidate><label class="c-field">Choose a new password<input id="aPass" type="password" autocomplete="new-password" placeholder="At least 8 characters"></label><p class="form-msg" id="aMsg" role="alert" aria-live="polite"></p><button type="submit" class="button button-primary full" id="aGo">Save new password</button></form>';
+      root.innerHTML = '<div class="eyebrow">New password</div><form id="authForm" novalidate><label class="c-field">Choose a new password<input id="aPass" type="password" autocomplete="new-password" placeholder="At least 8 characters"></label><p class="form-msg" id="aMsg" role="alert" aria-live="polite"></p><button type="submit" class="button button-primary full" id="aGo">Save new password</button></form>';
       $('authForm').addEventListener('submit', async function (e) {
         e.preventDefault(); var r = await A.setPassword($('aPass').value);
         if (r.ok) { location.href = 'profile.html'; } else msg(r.error);
@@ -53,7 +53,7 @@
     btn.disabled = true; btn.textContent = 'Please wait…';
     var r = su ? await A.signup(o) : await A.login(o);
     if (!r.ok) { msg(r.error); btn.disabled = false; btn.textContent = su ? 'Create my account' : 'Log in'; return; }
-    if (r.needsConfirm) { $('authRoot').innerHTML = '<div class="eyebrow">CHECK YOUR EMAIL</div><p class="prof-bio">We sent a confirmation link to <strong>' + A.esc(o.email) + '</strong>. Click it to activate your account, then come back and log in.</p>'; return; }
+    if (r.needsConfirm) { $('authRoot').innerHTML = '<div class="eyebrow">Check your email</div><p class="prof-bio">We sent a confirmation link to <strong>' + A.esc(o.email) + '</strong>. Click it to activate your account, then come back and log in.</p>'; return; }
     location.href = next || (su ? 'profile.html?edit=1' : 'profile.html');
   }
 

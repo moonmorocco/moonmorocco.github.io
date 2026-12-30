@@ -75,7 +75,7 @@
   function renderDetail() {
     var e = EVENTS.filter(function (x) { return x.id === selected; })[0];
     if (!e) {
-      detail.innerHTML = '<div class="eyebrow">DÉTAIL DE LA CONFÉRENCE</div><p class="detail-empty">Choisissez une conférence dans le calendrier pour voir ses dates, ses frais et si vous pouvez vous inscrire.</p>';
+      detail.innerHTML = '<div class="eyebrow">Détail de la conférence</div><p class="detail-empty">Choisissez une conférence dans le calendrier pour voir ses dates, ses frais et si vous pouvez vous inscrire.</p>';
       return;
     }
     var n = e.notes || {};
@@ -88,7 +88,7 @@
       var label = (n.source_labels && n.source_labels[i]) || s.label;
       return '<a class="text-link" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer" hreflang="en">' + esc(label) + '</a>';
     }).join(' \u00b7 ') + '</p>' : '';
-    detail.innerHTML = '<div class="eyebrow">DÉTAIL DE LA CONFÉRENCE</div><h3 class="detail-name">' + esc(e.name) + '</h3>' +
+    detail.innerHTML = '<div class="eyebrow">Détail de la conférence</div><h3 class="detail-name">' + esc(e.name) + '</h3>' +
       '<p class="detail-dates">' + esc(F.range(e.start, e.end)) + '</p><p class="detail-place">\u2316 ' + esc(F.place(e)) + '</p>' +
       '<dl class="detail-facts">' +
         '<div><dt>Dates</dt><dd' + (e.dates_state === 'confirmed' ? '' : ' class="muted"') + '>' + esc(F.datesState(e)) + '</dd></div>' +
@@ -109,7 +109,7 @@
     if (!unconfirmed) return;
     if (!HIDDEN.length) { unconfirmed.hidden = true; unconfirmed.innerHTML = ''; return; }
     unconfirmed.hidden = false;
-    unconfirmed.innerHTML = '<div class="eyebrow">PAS AU CALENDRIER</div>' + HIDDEN.map(function (e) {
+    unconfirmed.innerHTML = '<div class="eyebrow">Pas au calendrier</div>' + HIDDEN.map(function (e) {
       var n = e.notes || {};
       return '<p class="detail-note"><strong>' + esc(e.name) + '</strong> est annoncé ailleurs ' + esc(F.range(e.start, e.end)) + ' à ' + esc(e.city) + '. ' + esc(n.note || '') + '</p>';
     }).join('');

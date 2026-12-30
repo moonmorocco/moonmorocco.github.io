@@ -12,7 +12,7 @@
   var DAY = 86400000, PAGE = 1000, CAP = 20000, CHART_PX = 140;
   var db = null, rows = [], capped = false, span = 30;
 
-  var NOT_SET_UP = '<div class="c-card"><div class="eyebrow">NOT SET UP YET</div>' +
+  var NOT_SET_UP = '<div class="c-card"><div class="eyebrow">Not set up yet</div>' +
     '<h3 class="detail-name">The counter is not on yet.</h3>' +
     '<p class="c-note">Run <strong>supabase-pageviews.sql</strong> in Supabase &gt; SQL Editor &gt; New query, then reload this page. ' +
     'Until then nothing is stored, and the site itself works exactly as it does now.</p></div>';
@@ -101,7 +101,7 @@
         (d.total === 0 ? '<p class="c-note">Nothing has been counted in this window yet. A view is recorded the first time a page loads in a browser; reload this page after a visit to see it.</p>' : '') +
         (capped ? '<p class="c-note">These numbers cover the most recent ' + CAP + ' views only, which is the most this page reads at once.</p>' : '') +
       '</div>' +
-      '<div class="c-card" style="margin-top:16px"><div class="eyebrow">WHAT IS COUNTED</div>' +
+      '<div class="c-card" style="margin-top:16px"><div class="eyebrow">What is counted</div>' +
         '<p class="c-note">One row per page view: the path, the host a visitor arrived from, a random id for that browser tab, and phone, tablet or desktop. ' +
         'No cookie, no IP address, no user agent, no fingerprint, nothing that survives the tab. ' +
         'A visitor whose browser sends Do Not Track is not counted at all, and neither is a visit to the 404 page. ' +

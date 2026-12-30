@@ -142,7 +142,7 @@
 
     root.innerHTML =
       '<div class="c-card season-summary">' +
-        '<div class="eyebrow">THE TOTALS</div>' +
+        '<div class="eyebrow">The totals</div>' +
         (nearest ? '<p class="deadline deadline-' + nearest.dl.tone + '">' + esc(nearest.e.name) + ' ' + esc(nearest.dl.text.charAt(0).toLowerCase() + nearest.dl.text.slice(1)) + '.</p>' : '') +
         '<dl class="detail-facts">' +
           '<div><dt>Conferences</dt><dd>' + list.length + '</dd></div>' +
@@ -161,13 +161,13 @@
         (t.free ? '<p class="c-note">' + t.free + (t.free === 1 ? ' conference is' : ' conferences are') + ' free to attend, so ' + (t.free === 1 ? 'it adds' : 'they add') + ' nothing to the total.</p>' : '') +
       '</div>' +
 
-      '<div class="c-card" style="margin-top:14px"><div class="eyebrow">IN DATE ORDER</div><ul class="season-list">' + ordered.map(row).join('') + '</ul>' +
+      '<div class="c-card" style="margin-top:14px"><div class="eyebrow">In date order</div><ul class="season-list">' + ordered.map(row).join('') + '</ul>' +
         (missing ? '<p class="c-note">A conference you had marked is no longer listed on MOON, so it is not in this list.</p>' : '') +
       '</div>' +
 
       (runs.length
-        ? '<div class="c-card" style="margin-top:14px"><div class="eyebrow">DATE CLASHES</div>' + runs.map(clashBlock).join('') + '</div>'
-        : (dated.length > 1 ? '<div class="c-card" style="margin-top:14px"><div class="eyebrow">DATE CLASHES</div><p class="c-note">No two conferences you marked land on the same days.</p></div>' : ''));
+        ? '<div class="c-card" style="margin-top:14px"><div class="eyebrow">Date clashes</div>' + runs.map(clashBlock).join('') + '</div>'
+        : (dated.length > 1 ? '<div class="c-card" style="margin-top:14px"><div class="eyebrow">Date clashes</div><p class="c-note">No two conferences you marked land on the same days.</p></div>' : ''));
 
     root.querySelectorAll('[data-rm]').forEach(function (b) {
       b.addEventListener('click', function () {

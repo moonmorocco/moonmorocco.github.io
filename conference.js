@@ -238,7 +238,7 @@
   /* ---------- one conference ---------- */
   function factsCard(v) {
     var byOrg = !!v.facts;
-    return '<div class="c-card"><div class="eyebrow">THE FACTS</div><dl class="detail-facts">' +
+    return '<div class="c-card"><div class="eyebrow">The facts</div><dl class="detail-facts">' +
       '<div><dt>Dates</dt><dd' + (v.dates_state === 'confirmed' ? '' : ' class="muted"') + '>' + esc(C.datesStateLabel(v)) + '</dd></div>' +
       '<div><dt>Fee</dt><dd' + (v.fee && (v.fee.state === 'published' || v.fee.state === 'third-party') ? '' : ' class="muted"') + '>' + esc(C.feeLabel(v)) + '</dd></div>' +
       '<div><dt>Registration</dt><dd' + (v.registration && v.registration.state === 'open' ? '' : ' class="muted"') + '>' + esc(C.regLabel(v)) + '</dd></div>' +
@@ -323,9 +323,9 @@
           '<div class="btn-row"><a class="button button-primary button-small" href="profile.html?edit=1">Add my MUN experience</a>' + (v.base ? '' : '<a class="button button-ghost button-small" href="submit-conference.html">Put it on the calendar</a>') + '</div>' +
           (peopleError ? ' <span class="c-note">The people list could not load: ' + esc(peopleError) + '</span>' : '') + '</div>') +
       '</div><div class="conf-side">' +
-        ((v.base || v.facts) ? factsCard(v) : '<div class="c-card"><div class="eyebrow">THE FACTS</div><p class="c-note">This profile exists because members listed the conference in their own MUN experience. It has no entry on the calendar yet, so there are no dates, fee or registration to check. <a class="text-link" href="submit-conference.html">Add it to the calendar</a>.</p></div>') +
+        ((v.base || v.facts) ? factsCard(v) : '<div class="c-card"><div class="eyebrow">The facts</div><p class="c-note">This profile exists because members listed the conference in their own MUN experience. It has no entry on the calendar yet, so there are no dates, fee or registration to check. <a class="text-link" href="submit-conference.html">Add it to the calendar</a>.</p></div>') +
         organiserCard(e, v) +
-        (commKeys.length ? '<div class="c-card"><div class="eyebrow">COMMITTEES</div><div class="committee-bars">' + commKeys.map(function (c) {
+        (commKeys.length ? '<div class="c-card"><div class="eyebrow">Committees</div><div class="committee-bars">' + commKeys.map(function (c) {
           return '<div class="committee-bar"><span>' + esc(c) + '</span><i style="width:' + Math.max(8, Math.round(committees[c] / maxComm * 60)) + 'px"></i><b>' + committees[c] + '</b></div>';
         }).join('') + '</div></div>' : '') +
       '</div></div>';
@@ -343,7 +343,7 @@
      can prove control of the organiser's inbox or Instagram by itself. */
   function organiserCard(e, v) {
     var claim = claimFor(e), refused = refusedClaimFor(e), facts = factsFor(e);
-    var head = '<div class="eyebrow">ORGANISER</div>';
+    var head = '<div class="eyebrow">Organiser</div>';
     var body;
 
     if (factsReady === false) {
@@ -400,7 +400,7 @@
     var regOpts = REG_STATES.map(function (o) {
       return '<option value="' + o[0] + '"' + (regState === o[0] ? ' selected' : '') + '>' + o[1] + '</option>';
     }).join('');
-    return '<div class="eyebrow" style="margin-top:16px">WHAT YOU PUBLISH</div>' +
+    return '<div class="eyebrow" style="margin-top:16px">What you publish</div>' +
       '<p class="c-note">Leave a field empty and the page keeps what it had. Everything you set is shown as the organiser\u2019s own, with the date you set it.</p>' +
       '<div class="two-inputs"><label class="c-field">First day<input id="fxStart" type="date" value="' + esc(day(f.start_date || v.start)) + '"></label><label class="c-field">Last day<input id="fxEnd" type="date" value="' + esc(day(f.end_date || v.end)) + '"></label></div>' +
       '<div class="two-inputs"><label class="c-field">City<input id="fxCity" maxlength="60" value="' + esc(f.city || v.city) + '"></label><label class="c-field">Venue<input id="fxVenue" maxlength="100" value="' + esc(f.venue || v.venue) + '"></label></div>' +

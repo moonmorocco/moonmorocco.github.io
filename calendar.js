@@ -72,7 +72,7 @@
 
   function renderDetail() {
     var e = EVENTS.filter(function (x) { return x.id === selected; })[0];
-    if (!e) { detail.innerHTML = '<div class="eyebrow">EVENT DETAILS</div><p class="detail-empty">Select an event on the calendar to see its dates, its fee and whether you can register.</p>'; return; }
+    if (!e) { detail.innerHTML = '<div class="eyebrow">Event details</div><p class="detail-empty">Select an event on the calendar to see its dates, its fee and whether you can register.</p>'; return; }
     var days = daysUntil(e.end) - daysUntil(e.start) + 1;
     var notes = '';
     if (e.dates_note) notes += '<p class="detail-note muted">Dates: ' + esc(e.dates_note) + '</p>';
@@ -82,7 +82,7 @@
       return '<a class="text-link" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.label) + '</a>';
     }).join(' \u00b7 ') + '</p>' : '';
     var dl = C.deadline(e);
-    detail.innerHTML = '<div class="eyebrow">EVENT DETAILS</div><h3 class="detail-name">' + esc(e.name) + '</h3>' +
+    detail.innerHTML = '<div class="eyebrow">Event details</div><h3 class="detail-name">' + esc(e.name) + '</h3>' +
       '<p class="detail-dates">' + esc(range(e)) + '</p><p class="detail-place">\u2316 ' + esc(place(e)) + '</p>' +
       (dl ? '<p class="deadline deadline-' + dl.tone + '">' + esc(dl.text) + '</p>' : '') +
       '<dl class="detail-facts">' +
@@ -104,7 +104,7 @@
     if (!unconfirmed) return;
     if (!HIDDEN.length) { unconfirmed.hidden = true; unconfirmed.innerHTML = ''; return; }
     unconfirmed.hidden = false;
-    unconfirmed.innerHTML = '<div class="eyebrow">NOT ON THE CALENDAR</div>' + HIDDEN.map(function (e) {
+    unconfirmed.innerHTML = '<div class="eyebrow">Not on the calendar</div>' + HIDDEN.map(function (e) {
       return '<p class="detail-note"><strong>' + esc(e.name) + '</strong> is listed elsewhere as ' + esc(C.rangeLabel(e.start, e.end)) + ' in ' + esc(e.city) + '. ' + esc(e.note) + '</p>';
     }).join('');
   }

@@ -39,14 +39,14 @@
     }
     if (r.error) { msg(/unique|duplicate/i.test(r.error.message) ? 'A conference with this name and start date is already listed.' : 'Could not save: ' + r.error.message); btn.disabled = false; btn.textContent = label; return; }
     if (existing) { location.href = admin ? 'review-conferences.html' : 'submit-conference.html'; return; }
-    $('subRoot').innerHTML = '<div class="c-card"><div class="eyebrow">THANK YOU</div><h3 class="detail-name">' + (row.status === 'approved' ? 'Conference published' : 'Submitted for review') + '</h3><p class="prof-bio">' + esc(row.name) + ' ' + (row.status === 'approved' ? 'is now on the calendar.' : 'will appear on the calendar once the MOON team approves it. You can follow its status below.') + '</p><div class="btn-row"><a class="button button-primary button-small" href="calendar.html">Open the calendar</a><a class="button button-ghost button-small" href="submit-conference.html">Submit another</a></div></div><div id="subMine"></div>';
+    $('subRoot').innerHTML = '<div class="c-card"><div class="eyebrow">Thank you</div><h3 class="detail-name">' + (row.status === 'approved' ? 'Conference published' : 'Submitted for review') + '</h3><p class="prof-bio">' + esc(row.name) + ' ' + (row.status === 'approved' ? 'is now on the calendar.' : 'will appear on the calendar once the MOON team approves it. You can follow its status below.') + '</p><div class="btn-row"><a class="button button-primary button-small" href="calendar.html">Open the calendar</a><a class="button button-ghost button-small" href="submit-conference.html">Submit another</a></div></div><div id="subMine"></div>';
     await mine();
   }
 
   async function mine() {
     var r = await db.from('conferences').select('id,name,start_date,end_date,city,status').eq('submitted_by', me.id).order('created_at', { ascending: false });
     var list = r.data || [], box = $('subMine'); if (!box) return;
-    box.innerHTML = '<div class="c-card"><div class="eyebrow">YOUR SUBMISSIONS</div>' + (list.length ? '<ul class="motion-list">' + list.map(function (c) {
+    box.innerHTML = '<div class="c-card"><div class="eyebrow">Your submissions</div>' + (list.length ? '<ul class="motion-list">' + list.map(function (c) {
       return '<li class="motion-row"><div><strong>' + esc(c.name) + '</strong><small>' + esc(fmt(c.start_date)) + ' – ' + esc(fmt(c.end_date)) + ' · ' + esc(c.city) + '</small></div><div class="q-btns"><span class="res-tag st-' + esc(c.status) + '">' + esc(c.status) + '</span>' +
         (c.status === 'pending' ? '<a class="mini-link" href="submit-conference.html?id=' + encodeURIComponent(c.id) + '">Edit</a><button type="button" data-del="' + esc(c.id) + '">Delete</button>' : '') + '</div></li>';
     }).join('') + '</ul>' : '<p class="empty">You have not submitted any conferences yet.</p>') + '</div>';

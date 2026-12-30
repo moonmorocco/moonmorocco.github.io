@@ -49,7 +49,7 @@
       return d || String(b.created_at).localeCompare(String(a.created_at));
     });
     $('revRoot').innerHTML = '<div class="console-tabs">' + tabs + '</div><div class="c-card"><ul class="motion-list">' + (list.map(row).join('') || '<li class="empty">Nothing here.</li>') + '</ul></div>' +
-      '<div class="c-card" style="margin-top:16px"><div class="eyebrow">ORGANISER CLAIMS</div>' +
+      '<div class="c-card" style="margin-top:16px"><div class="eyebrow">Organiser claims</div>' +
         '<p class="c-note">A claim unlocks the dates, fee, registration state and venue on one conference page for the member who sent it. Check the contact against the organiser\u2019s own page before approving: nothing on the site can verify it automatically.</p>' +
         (claimsReady
           ? '<ul class="motion-list" style="margin-top:12px">' + (claimList.map(claimRow).join('') || '<li class="empty">No claims yet.</li>') + '</ul>'

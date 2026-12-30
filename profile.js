@@ -46,8 +46,8 @@
       '<p class="prof-since">Member since ' + esc(memberSince(user.created)) + '</p>' +
       '<p class="prof-bio">' + (p.bio ? esc(p.bio).replace(/\n/g, '<br>') : '<span class="empty">' + (own ? 'You have not written a bio yet.' : 'No bio yet.') + '</span>') + '</p>' +
       (own ? '<div class="btn-row"><button type="button" class="button button-primary button-small" id="pEdit">Edit profile</button><button type="button" class="button button-ghost button-small" id="pOut">Log out</button></div>' : '') + '</div></div>' +
-      stats(p) + '<div class="c-card"><div class="eyebrow">MUN EXPERIENCE</div><ul class="exp-list">' + list + '</ul></div>' +
-      (own ? '<div class="c-card"><div class="eyebrow">YOUR DATA</div><p class="c-note">' + dataNote + '</p><div class="btn-row"><button type="button" class="button button-ghost button-small" id="pExport">Export profile (.json)</button><label class="button button-ghost button-small file-btn">Import profile<input type="file" id="pImport" accept="application/json" hidden></label><button type="button" class="button button-ghost button-small" id="pDelete">Delete account</button></div><p class="form-msg" id="pMsg" role="status"></p></div>' : '');
+      stats(p) + '<div class="c-card"><div class="eyebrow">MUN experience</div><ul class="exp-list">' + list + '</ul></div>' +
+      (own ? '<div class="c-card"><div class="eyebrow">Your data</div><p class="c-note">' + dataNote + '</p><div class="btn-row"><button type="button" class="button button-ghost button-small" id="pExport">Export profile (.json)</button><label class="button button-ghost button-small file-btn">Import profile<input type="file" id="pImport" accept="application/json" hidden></label><button type="button" class="button button-ghost button-small" id="pDelete">Delete account</button></div><p class="form-msg" id="pMsg" role="status"></p></div>' : '');
   }
 
   function expRow(x) {
@@ -56,12 +56,12 @@
   }
   function editHtml() {
     var lv = LEVELS.map(function (l) { return '<option value="' + l[0] + '"' + (draft.level === l[0] ? ' selected' : '') + '>' + l[1] + '</option>'; }).join('');
-    return '<div class="c-card"><div class="eyebrow">EDIT PROFILE</div>' +
+    return '<div class="c-card"><div class="eyebrow">Edit profile</div>' +
       '<div class="avatar-edit">' + A.avatar({ username: user.username, profile: draft }, 96) + '<div><div class="btn-row"><label class="button button-ghost button-small file-btn">Upload photo<input type="file" id="pPhoto" accept="image/*" hidden></label><button type="button" class="button button-ghost button-small" id="pPhotoRm">Remove photo</button></div><p class="c-note">Square photos work best. Your photo is cropped and resized before saving.</p></div></div>' +
       '<label class="c-field">Username<input value="@' + esc(user.username) + '" disabled></label>' +
       '<label class="c-field">Bio <span class="counter" id="bioCount">' + draft.bio.length + '/300</span><textarea id="pBio" rows="4" maxlength="300" placeholder="Tell the community about yourself: your school, your interests, what you want to learn.">' + esc(draft.bio) + '</textarea></label>' +
       '<label class="c-field">Experience level<select id="pLevel">' + lv + '</select></label>' +
-      '<div class="eyebrow exp-eyebrow">MUN EXPERIENCE</div><div id="expEdit">' + draft.experiences.map(expRow).join('') + '</div>' +
+      '<div class="eyebrow exp-eyebrow">MUN experience</div><div id="expEdit">' + draft.experiences.map(expRow).join('') + '</div>' +
       '<datalist id="confList">' + CONF_NAMES.map(function (n) { return '<option value="' + esc(n) + '"></option>'; }).join('') + '</datalist>' +
       '<button type="button" class="button button-ghost button-small" id="pAddExp">+ Add a conference</button>' +
       '<p class="form-msg" id="pMsg" role="alert" aria-live="polite"></p>' +
