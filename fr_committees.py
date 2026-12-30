@@ -99,7 +99,7 @@ def body(c):
     </div></section>
     <section class="section-wrap committee-body" id="topics">
       <div class="topic-toc"><span>Aller au sujet</span>{toc}</div>
-      <h2 class="eyebrow topics-eyebrow">SUJETS ET ORDRES DU JOUR LES PLUS COURANTS</h2>
+      <h2 class="eyebrow topics-eyebrow">Sujets et ordres du jour les plus courants</h2>
       {stances}
       <div class="topic-list">{''.join(topics)}</div>
       {also}

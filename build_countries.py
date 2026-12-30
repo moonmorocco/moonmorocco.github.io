@@ -65,7 +65,7 @@ UI = {
         "lang": "fr",
         "crumb": "Positions des pays",
         "crumbPick": "Choisir un pays",
-        "eyebrow": "PAYS PAR PAYS",
+        "eyebrow": "Pays par pays",
         "pickTitle": "Où en est votre <span>délégation ?</span>",
         "pickLede": "Choisissez votre pays et voyez, comité par comité, la position de cette délégation sur chaque sujet, avec une source pour chaque entrée.",
         "pickTitleShort": "Choisissez votre pays",
@@ -294,7 +294,7 @@ def page_markup(lang="en"):
          "This page needs JavaScript to show a country. Each committee's country "
          "positions page works without it: <a href=\"academy.html\">all committees</a>."))
     a('      <div class="method">')
-    a('        <div class="eyebrow">%s</div>' % ("COMMENT CETTE PAGE EST FAITE" if lang == "fr"
+    a('        <div class="eyebrow">%s</div>' % ("Comment cette page est faite" if lang == "fr"
                                                else "HOW THIS PAGE WAS BUILT"))
     for para in ui["method"]:
         a('        <p>%s</p>' % esc(para))
