@@ -245,6 +245,9 @@
   }
 
   function addSticker(layer, x, y, sz, rot, shape) {
+    /* a sticker half off the screen reads as a bug, not as a sticker */
+    if (sz > innerWidth - 16) return false;
+    x = Math.min(Math.max(8, x), innerWidth - sz - 8);
     var el = document.createElement('div');
     el.className = 'cmb-sticker';
     el.setAttribute('data-shape', shape);
@@ -298,7 +301,7 @@
            sections, never over a line */
         if (CONFIG.bigSize && s % 3 === 0) {
           var big = Math.round(CONFIG.bigSize * (0.92 + rnd(s + 11, 0.08)));
-          var xs = [L + 18, R - big - 18];
+          var xs = [Math.max(8, Math.min(L + 18, innerWidth - big - 8)), Math.max(8, Math.min(R - big - 18, innerWidth - big - 8))];
           for (var t2 = 0; t2 < 90 && !placed; t2++) {
             var by = top + t2 * 24 + rnd(s + 5, 60);
             if (by + big > bottom) break;
@@ -314,9 +317,14 @@
 
         /* otherwise a whole sticker, sized to the margin: a cut-off one reads
            as a smudge */
-        var sz = Math.max(34, Math.min(CONFIG.stickerSize, gutter - 10)) * (0.88 + rnd(s, 0.12));
         var onLeft = (s + (seed % 2)) % 2 === 0;
+        /* the sticker has to fit between the page edge and the column, with the
+           same 8px of air the text keeps: a bigger one would either hang off the
+           screen or sit on the text */
+        var room = (onLeft ? L - 16 : innerWidth - R - 16);
+        var sz = Math.max(30, Math.min(CONFIG.stickerSize, room)) * (0.88 + rnd(s, 0.12));
         var x = onLeft ? L - sz - 8 : R + 8;
+        x = Math.min(Math.max(8, x), innerWidth - sz - 8);
         var y = top + span * s + rnd(s + 7, Math.max(16, span * 0.55));
         for (var k = 0; k < 8 && !placed; k++) {
           var box = { l: x, t: y + k * 28, r: x + sz, b: y + k * 28 + sz };
@@ -347,6 +355,8 @@
           for (var wIdx = 0; wIdx < widths.length && !done; wIdx++) {
             var nw = widths[wIdx];
             var nx = side2 === 'l' ? L + 6 : side2 === 'r' ? R - nw - 6 : Math.round(L + (R - L) / 2 - nw / 2);
+            if (nw > innerWidth - 16) continue;
+            nx = Math.min(Math.max(8, nx), innerWidth - nw - 8);
             for (var k2 = 0; k2 < 60 && !done; k2++) {
               var ny = (pass === 0 ? nTop + q * step : nTop) + k2 * 28;
               if (ny + 110 > pageH - 110) break;
