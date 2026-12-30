@@ -170,9 +170,35 @@
      the blocks where a gap in the text is still not free ground (tables, the
      calendar, the builder). */
   function protectedRects() {
-    var out = [], sy = window.scrollY || 0;
-    function push(r) {
-      if (r && r.width > 1 && r.height > 1) out.push({ l: r.left, t: r.top + sy, r: r.right, b: r.bottom + sy });
+    var out = [], sy = window.scrollY || 0, clipCache = new Map();
+    /* A row inside a scrolled list or a clipped panel still reports a rect for
+       the part you cannot see, and covering empty space that happens to sit
+       under a hidden row helps nobody. Clip each rect to its scrolling
+       ancestors so only what is really on the page counts. */
+    function clipOf(el) {
+      if (clipCache.has(el)) return clipCache.get(el);
+      var box = null, n = el.parentElement;
+      while (n && n !== document.documentElement) {
+        var cs = getComputedStyle(n);
+        if (cs.overflow !== 'visible' || cs.overflowX !== 'visible' || cs.overflowY !== 'visible') {
+          var pr = n.getBoundingClientRect();
+          if (pr.width > 1 && pr.height > 1) {
+            box = box || { l: -1e6, t: -1e6, r: 1e6, b: 1e6 };
+            box.l = Math.max(box.l, pr.left); box.r = Math.min(box.r, pr.right);
+            box.t = Math.max(box.t, pr.top); box.b = Math.min(box.b, pr.bottom);
+          }
+        }
+        n = n.parentElement;
+      }
+      clipCache.set(el, box);
+      return box;
+    }
+    function push(el, r) {
+      if (!r || r.width < 1 || r.height < 1) return;
+      var l = r.left, t = r.top, rt = r.right, b = r.bottom, c = el ? clipOf(el) : null;
+      if (c) { l = Math.max(l, c.l); rt = Math.min(rt, c.r); t = Math.max(t, c.t); b = Math.min(b, c.b); }
+      if (rt - l < 2 || b - t < 2) return;
+      out.push({ l: l, t: t + sy, r: rt, b: b + sy });
     }
     var walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null);
     var n;
@@ -185,12 +211,12 @@
       var range = document.createRange();
       range.selectNodeContents(n);
       var rects = range.getClientRects();
-      for (var i = 0; i < rects.length; i++) push(rects[i]);
+      for (var i = 0; i < rects.length; i++) push(el, rects[i]);
     }
     var els = document.querySelectorAll('a,button,input,select,textarea,label,img,svg,table,.cal-grid,.cal-card,.cal-side,.table-wrap,.tt-paper,.planner,.tt-build,.tt-gloss-item,.cal-day,.ticker,.site-header,.site-footer,.join-section,.cal-head,.cal-legend');
     for (var j = 0; j < els.length; j++) {
       if (els[j].closest('.cmb-layer')) continue;
-      push(els[j].getBoundingClientRect());
+      push(els[j], els[j].getBoundingClientRect());
     }
     return out;
   }
@@ -311,18 +337,22 @@
         var first = (q + (seed % 2)) % 2 === 0 ? 'l' : 'r';
         var sides = first === 'l' ? ['l', 'r', 'm'] : ['r', 'l', 'm'];
         var done = false;
+        /* first pass keeps the notes spread down the page; a second pass starts
+           again from the top, so a page with one tight seam still gets its
+           lines rather than losing them to a bad guess about where space is */
+        for (var pass = 0; pass < 2 && !done; pass++) {
         for (var sIdx = 0; sIdx < 3 && !done; sIdx++) {
           var side2 = sides[sIdx];
-          var widths = [noteW, Math.round(noteW * 0.82), Math.round(noteW * 0.7)];
+          var widths = [noteW, Math.round(noteW * 0.82), Math.round(noteW * 0.7), Math.round(noteW * 0.56)];
           for (var wIdx = 0; wIdx < widths.length && !done; wIdx++) {
             var nw = widths[wIdx];
             var nx = side2 === 'l' ? L + 6 : side2 === 'r' ? R - nw - 6 : Math.round(L + (R - L) / 2 - nw / 2);
-            for (var k2 = 0; k2 < 40 && !done; k2++) {
-              var ny = nTop + q * step + k2 * 28;
+            for (var k2 = 0; k2 < 60 && !done; k2++) {
+              var ny = (pass === 0 ? nTop + q * step : nTop) + k2 * 28;
               if (ny + 110 > pageH - 110) break;
               var nh = Math.max(54, 42 + 17 * Math.ceil(text.length / 26));
               var nbox = { l: nx, t: ny, r: nx + nw, b: ny + nh };
-              if (!isFree(rects, nbox, 9)) continue;
+              if (!isFree(rects, nbox, 7)) continue;
               if (!isFree(taken, nbox, 18)) continue;
               var note = document.createElement('div');
               note.className = 'cmb-note';
@@ -334,6 +364,7 @@
               done = true;
             }
           }
+        }
         }
       }
     }
