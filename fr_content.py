@@ -52,7 +52,7 @@ HOME = '''  <main>
     </section>
 
     <section class="resource-section" id="resources"><div class="section-wrap resource-layout">
-      <div><h2>La bonne diplomatie<br>commence par <span>une bonne recherche.</span></h2><p class="section-lede">Un point de départ choisi pour une recherche crédible : documents officiels, positions des pays et droit international.</p></div>
+      <div><h2>Les sources que les délégués<br><span>citent vraiment.</span></h2><p class="section-lede">Résolutions, votes, arrêts et mandats, sur les sites qui les publient. Tout est gratuit, sans compte.</p></div>
       <div class="resource-list">
         <a href="https://www.un.org/fr/" target="_blank" rel="noreferrer"><span><strong>Nations unies</strong><small>Actualités, documents et informations officiels de l’ONU</small></span><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a>
         <a href="https://digitallibrary.un.org/" target="_blank" rel="noreferrer"><span><strong>Bibliothèque numérique de l’ONU</strong><small>Résolutions, votes et documents</small></span><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a>
