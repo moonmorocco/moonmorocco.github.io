@@ -74,7 +74,7 @@ def head(fr_slug, en_slug, title, desc, extra=''):
 def header(join_href='index.html#join', join='Rejoindre la communauté', brand_href='index.html'):
     return f'''  <header class="site-header">
     <a class="brand" href="{brand_href}" aria-label="Accueil MOON">{BRAND}</a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" focusable="false"><line x1="3" y1="6" x2="17" y2="6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><line x1="3" y1="10" x2="17" y2="10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><line x1="3" y1="14" x2="17" y2="14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
     <div class="header-actions"><a class="button button-small button-outline" href="{join_href}">{join}</a></div>
   </header>'''
 

@@ -78,28 +78,23 @@ def body(c):
             '<article class="topic-card" id="topic-%d"><div class="topic-head"><span class="topic-num">%s</span><h3>%s</h3></div>'
             '<p class="topic-desc">%s</p>%s<div class="angles"><h4>Angles de débat</h4><ul>%s</ul></div>'
             '<div class="src-groups">%s</div></article>' % (i + 1, t['num'], esc(t['title']), esc(t['desc']), paper_note(t), angles, groups_html(t['src'])))
-    also = ('<div class="general-sources"><div class="eyebrow">AUSSI À PRÉPARER</div><div class="src-group">%s</div></div>'
+    also = ('<div class="general-sources"><h3 class="block-title">Aussi à préparer</h3><div class="src-group">%s</div></div>'
             % src_rows(c['also'])) if c.get('also') else ''
-    useful = ('<div class="general-sources"><div class="eyebrow">UTILE POUR TOUS LES SUJETS</div><div class="src-group">%s</div></div>'
+    useful = ('<div class="general-sources"><h3 class="block-title">Utile pour tous les sujets</h3><div class="src-group">%s</div></div>'
               % src_rows(c['useful'])) if c.get('useful') else ''
     stances = ('<p class="demo-note">%s</p>' % c['stances']) if c.get('stances') else ''
     lang = ''.join('<a class="button button-ghost" href="%s" hreflang="%s" lang="%s">%s</a>' % x for x in c['langs'])
     others = ''.join('<a href="%s">%s</a>' % (x[0], x[1]) for x in c['others'])
     return f'''  <main>
 <section class="hero committee-hero section-wrap" id="home">
-      <div class="hero-copy"><nav class="crumbs" aria-label="Fil d’Ariane"><a href="academie.html">Académie</a> <span>/</span> <span class="crumb-now">{c['code']}</span></nav><div class="eyebrow">COMITÉ {c['index']} SUR 10</div><h1>{c['code']} <span>sujets et ordres du jour.</span></h1><p class="hero-lede"><strong>{c['lead_strong']}</strong> {c['lead']}</p>
+      <div class="hero-copy"><nav class="crumbs" aria-label="Fil d’Ariane"><a href="academie.html">Académie</a> <span>/</span> <span class="crumb-now">{c['code']}</span></nav><h1>{c['code']} <span>sujets et ordres du jour.</span></h1><p class="hero-lede"><strong>{c['lead_strong']}</strong> {c['lead']}</p>
         <div class="hero-buttons"><a class="button button-primary" href="#topics">Aller aux sujets <span>↓</span></a><a class="button button-ghost" href="academie.html">Tous les comités</a>{lang}</div></div>
-      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
-        <div class="planet"><span style="font-size:48px">{c['code']}</span><small>MUN MOROCCO</small></div>
-        <div class="orbit-dot dot-a"></div><div class="orbit-dot dot-b"></div><div class="orbit-dot dot-c"></div>
-        </div>
     </section>
-    <section class="ticker"><div><span>LA COMMUNAUTÉ MUN MAROCAINE</span><span>APPRENDRE AVEC UN BUT</span><span>DIRIGER AVEC IMPACT</span><span>LA COMMUNAUTÉ MUN MAROCAINE</span></div></section>
     <section class="resource-section about-band"><div class="section-wrap committee-body">
       <div class="facts-row">{facts}</div>
       <div class="committee-split">
-        <div><div class="eyebrow">À PROPOS DE CE COMITÉ</div><p class="about-text">{c['about']}</p></div>
-        <div class="tips-card"><div class="eyebrow">COMMENT SE PRÉPARER</div><ul>{tips}</ul></div>
+        <div><p class="about-text">{c['about']}</p></div>
+        <div class="tips-card"><ul>{tips}</ul></div>
       </div>
     </div></section>
     <section class="section-wrap committee-body" id="topics">
@@ -113,7 +108,7 @@ def body(c):
       <div class="committee-nav"><a href="{c['prev']}">← {c['prev_code']}</a><a href="academie.html">Tous les comités</a><a href="{c['next']}">{c['next_code']} →</a></div>
       <div class="other-committees"><span>Autres comités</span>{others}</div>
     </section>
-    <section class="join-section"><div class="section-wrap join-inner"><div class="eyebrow">CONTINUER À EXPLORER</div><h2>Trouvez la salle <span>pour votre voix.</span></h2><p>Choisissez un autre comité, entraînez-vous avec la boîte à outils, ou regardez la prochaine conférence au calendrier.</p><div class="hero-buttons join-buttons"><a class="button button-primary" href="academie.html">Tous les comités</a><a class="button button-ghost" href="calendrier.html">Ouvrir le calendrier</a></div></div></section>
+    <section class="join-section"><div class="section-wrap join-inner"><h2>Trouvez la salle <span>pour votre voix.</span></h2><p>Choisissez un autre comité, entraînez-vous avec la boîte à outils, ou regardez la prochaine conférence au calendrier.</p><div class="hero-buttons join-buttons"><a class="button button-primary" href="academie.html">Tous les comités</a><a class="button button-ghost" href="calendrier.html">Ouvrir le calendrier</a></div></div></section>
   </main>'''
 
 

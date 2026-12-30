@@ -3,31 +3,17 @@
 boîte à outils, articles. Chaque entrée de PAGES devient une page de /fr/."""
 
 HOME = '''  <main>
-    <section class="hero section-wrap" id="home">
+    <section class="hero hero--single section-wrap" id="home">
       <div class="hero-copy">
         <h1>Chaque conférence.<br>Ce qu’elle coûte.<br><span>Qui peut y entrer.</span></h1>
         <p class="hero-lede">La saison MUN marocaine au même endroit. Les dates, les frais et la possibilité réelle de s’inscrire, vérifiés auprès des organisateurs et mis à jour quand ils changent.</p>
         <div class="hero-buttons"><a class="button button-primary" href="calendrier.html">Ouvrir le calendrier</a><a class="button button-ghost" href="academie.html">Découvrir l’académie</a></div>
         <div class="hero-proof"><span>Conçu pour les délégués, les membres du bureau et les organisateurs</span></div>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="night">
-          <i class="star s1 big"></i><i class="star s2"></i><i class="star s3"></i>
-          <i class="star s4"></i><i class="star s5"></i><i class="star s6"></i>
-          <i class="star s7 big"></i><i class="star s8"></i><i class="star s9"></i>
-          <i class="star s10"></i><i class="star s11"></i><i class="star s12"></i>
-          <i class="star s13"></i><i class="star s14"></i><i class="star s15"></i>
-          <i class="star s16"></i><i class="star s17"></i><i class="star s18"></i>
-        </div>
-        <div class="planet"><span>مُون</span><small>MUN MOROCCO</small></div>
-      </div>
     </section>
-
-    <section class="ticker"><div><span>LA COMMUNAUTÉ MUN MAROCAINE</span><span>APPRENDRE AVEC UN BUT</span><span>DIRIGER AVEC IMPACT</span><span>LA COMMUNAUTÉ MUN MAROCAINE</span></div></section>
-
     <section class="section-wrap section-block" id="conferences">
-      <div class="section-heading"><div><div class="eyebrow">TROUVEZ VOTRE PROCHAINE SALLE</div><h2>Les conférences <span>de la saison.</span></h2></div><a class="text-link" href="calendrier.html">Ouvrir tout le calendrier</a></div>
-      <div class="filter-bar"><div class="search-box"><span>⌕</span><input id="conferenceSearch" type="search" placeholder="Rechercher une conférence, une ville ou un comité…" aria-label="Rechercher une conférence"></div></div>
+      <div class="section-heading"><div><h2>Les conférences <span>de la saison.</span></h2></div><a class="text-link" href="calendrier.html">Ouvrir tout le calendrier</a></div>
+      <div class="filter-bar"><div class="search-box"><span class="search-icon" aria-hidden="true"><svg viewBox="0 0 20 20" width="17" height="17" focusable="false"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.7"/><line x1="12.7" y1="12.7" x2="17" y2="17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span><input id="conferenceSearch" type="search" placeholder="Rechercher une conférence, une ville ou un comité…" aria-label="Rechercher une conférence"></div></div>
       <div class="conference-grid" id="conferenceGrid">
         <article class="conference-card is-skeleton" aria-hidden="true"></article>
         <article class="conference-card is-skeleton" aria-hidden="true"></article>
@@ -39,7 +25,7 @@ HOME = '''  <main>
     </section>
 
     <section class="academy-section" id="academy"><div class="section-wrap academy-layout">
-      <div><div class="eyebrow">VOTRE PROCHAINE ÉTAPE COMMENCE ICI</div><h2>Du premier discours<br>à <span>la tête de la salle.</span></h2><p class="section-lede">Que vous prépariez votre premier comité ou que vous construisiez vos compétences de présidence, apprenez à votre rythme avec des guides pratiques faits pour les participants MUN.</p><a class="button button-primary" href="academie.html">Explorer l’académie MUN</a></div>
+      <div><h2>Du premier discours<br>à <span>la tête de la salle.</span></h2><p class="section-lede">Que vous prépariez votre premier comité ou que vous construisiez vos compétences de présidence, apprenez à votre rythme avec des guides pratiques faits pour les participants MUN.</p><a class="button button-primary" href="academie.html">Explorer l’académie MUN</a></div>
       <div class="learning-paths">
         <a class="path-card" href="academie.html"><span class="path-number">01</span><span><strong>Les fondamentaux du MUN</strong><small>Règles, rôles et fonctionnement des comités</small></span></a>
         <a class="path-card" href="academie.html"><span class="path-number">02</span><span><strong>Recherche et notes de position</strong><small>Construire une position nationale claire et crédible</small></span></a>
@@ -49,7 +35,7 @@ HOME = '''  <main>
     </div></section>
 
     <section class="section-wrap section-block" id="toolkit">
-      <div class="section-heading"><div><div class="eyebrow">LES OUTILS DE LA SALLE DE COMITÉ</div><h2>Votre <span>boîte à outils</span> MUN.</h2></div><p class="heading-note">De petits outils. Des simulations plus fluides.</p></div>
+      <div class="section-heading"><div><h2>Votre <span>boîte à outils</span> MUN.</h2></div><p class="heading-note">De petits outils. Des simulations plus fluides.</p></div>
       <div class="tool-grid">
         <article class="tool-card"><div class="tool-icon">◷</div><h3>Minuteur de parole</h3><p>Entraînez-vous à des discours courts et assurés.</p><div class="timer-display" id="timerDisplay">01:00</div><div class="timer-controls"><button id="timerStart">Démarrer</button><button id="timerReset">Réinitialiser</button></div></article>
         <article class="tool-card"><div class="tool-icon">☷</div><h3>Guide des motions</h3><p>Un aide-mémoire des motions de procédure courantes.</p><a class="text-link" href="boite-a-outils.html#motions">Voir le guide</a></article>
@@ -58,16 +44,16 @@ HOME = '''  <main>
     </section>
 
     <section class="resource-section" id="resources"><div class="section-wrap resource-layout">
-      <div><div class="eyebrow">CHERCHER AVEC ASSURANCE</div><h2>La bonne diplomatie<br>commence par <span>une bonne recherche.</span></h2><p class="section-lede">Un point de départ choisi pour une recherche crédible : documents officiels, positions des pays et droit international.</p></div>
+      <div><h2>La bonne diplomatie<br>commence par <span>une bonne recherche.</span></h2><p class="section-lede">Un point de départ choisi pour une recherche crédible : documents officiels, positions des pays et droit international.</p></div>
       <div class="resource-list">
-        <a href="https://www.un.org/fr/" target="_blank" rel="noreferrer"><span class="resource-index">01</span><span><strong>Nations unies</strong><small>Actualités, documents et informations officiels de l’ONU</small></span><b>↗</b></a>
-        <a href="https://digitallibrary.un.org/" target="_blank" rel="noreferrer"><span class="resource-index">02</span><span><strong>Bibliothèque numérique de l’ONU</strong><small>Résolutions, votes et documents</small></span><b>↗</b></a>
-        <a href="https://www.icj-cij.org/fr/accueil" target="_blank" rel="noreferrer"><span class="resource-index">03</span><span><strong>Cour internationale de justice</strong><small>Affaires, arrêts et avis consultatifs</small></span><b>↗</b></a>
-        <a href="https://www.un.org/securitycouncil/fr" target="_blank" rel="noreferrer"><span class="resource-index">04</span><span><strong>Conseil de sécurité de l’ONU</strong><small>Mandats, séances et résolutions</small></span><b>↗</b></a>
+        <a href="https://www.un.org/fr/" target="_blank" rel="noreferrer"><span><strong>Nations unies</strong><small>Actualités, documents et informations officiels de l’ONU</small></span><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a>
+        <a href="https://digitallibrary.un.org/" target="_blank" rel="noreferrer"><span><strong>Bibliothèque numérique de l’ONU</strong><small>Résolutions, votes et documents</small></span><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a>
+        <a href="https://www.icj-cij.org/fr/accueil" target="_blank" rel="noreferrer"><span><strong>Cour internationale de justice</strong><small>Affaires, arrêts et avis consultatifs</small></span><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a>
+        <a href="https://www.un.org/securitycouncil/fr" target="_blank" rel="noreferrer"><span><strong>Conseil de sécurité de l’ONU</strong><small>Mandats, séances et résolutions</small></span><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a>
       </div>
     </div></section>
 
-    <section class="section-wrap section-block" id="opportunities"><div class="section-heading"><div><div class="eyebrow">PRENEZ VOTRE PROCHAIN ÉLAN</div><h2>Les opportunités <span>vous attendent.</span></h2></div><a class="text-link" href="../opportunities.html" hreflang="en">Partager une opportunité</a></div>
+    <section class="section-wrap section-block" id="opportunities"><div class="section-heading"><div><h2>Les opportunités <span>vous attendent.</span></h2></div><a class="text-link" href="../opportunities.html" hreflang="en">Partager une opportunité</a></div>
       <div class="opportunity-grid">
         <article class="opportunity-card"><span class="opportunity-type">RECRUTEMENT AU BUREAU</span><h3>Trouvez votre prochaine présidence</h3><p>Découvrez les appels à présidents, vice-présidents et secrétariats.</p><a href="../opportunities.html" hreflang="en">Explorer les opportunités</a></article>
         <article class="opportunity-card"><span class="opportunity-type">APPRENTISSAGE ET ÉCHANGES</span><h3>Faites sortir la diplomatie de votre campus</h3><p>Trouvez des forums de jeunesse, des débats et des expériences internationales.</p><a href="../opportunities.html" hreflang="en">Explorer les opportunités</a></article>
@@ -76,11 +62,11 @@ HOME = '''  <main>
       <p class="fr-note">Cette rubrique n’existe qu’en anglais pour l’instant, comme l’annuaire des membres, les fiches de conférence et les pages de positions des pays. Les pages de cette édition française le disent quand elles y renvoient.</p>
     </section>
 
-    <section class="join-section" id="join"><div class="section-wrap join-inner"><div class="eyebrow">UNE COMMUNAUTÉ, PAS SEULEMENT UN ANNUAIRE</div><h2>Il y a une place<br><span>pour votre voix.</span></h2><p>MOON est une initiative communautaire indépendante pour l’écosystème MUN marocain. Aidez-nous à rendre les opportunités et les savoirs plus faciles à trouver.</p><a class="button button-primary" href="mailto:hello@moonmunmorocco.org?subject=Rejoindre%20MOON">Participer</a></div></section>
+    <section class="join-section" id="join"><div class="section-wrap join-inner"><h2>Il y a une place<br><span>pour votre voix.</span></h2><p>MOON est une initiative communautaire indépendante pour l’écosystème MUN marocain. Aidez-nous à rendre les opportunités et les savoirs plus faciles à trouver.</p><a class="button button-primary" href="mailto:hello@moonmunmorocco.org?subject=Rejoindre%20MOON">Participer</a></div></section>
   </main>'''
 
 CALENDRIER = '''  <main>
-<section class="section-wrap page-hero"><div class="eyebrow">CALENDRIER MUN</div><h1 class="page-title">Le calendrier MUN <span>marocain.</span></h1><p class="section-lede">Toutes les conférences au même endroit. Choisissez une conférence pour voir ses dates, ses frais, qui peut s’inscrire, et la part de tout cela que l’organisateur a réellement confirmée.</p></section>
+<section class="section-wrap page-hero"><h1 class="page-title">Le calendrier MUN <span>marocain.</span></h1><p class="section-lede">Toutes les conférences au même endroit. Choisissez une conférence pour voir ses dates, ses frais, qui peut s’inscrire, et la part de tout cela que l’organisateur a réellement confirmée.</p></section>
     <section class="section-wrap cal-layout">
       <div class="cal-card">
         <div class="cal-head">
@@ -97,8 +83,7 @@ CALENDRIER = '''  <main>
       </div>
       <aside class="cal-side">
         <div class="cal-card">
-          <div class="eyebrow">À VENIR</div>
-          <div id="calUpcoming" class="upcoming-list"></div>
+<h3 class="block-title">À venir</h3>          <div id="calUpcoming" class="upcoming-list"></div>
         </div>
         <div class="cal-card" id="calDetail" aria-live="polite"></div>
         <div class="cal-card" id="calUnconfirmed" hidden></div>
@@ -110,12 +95,11 @@ CALENDRIER = '''  <main>
   </main>'''
 
 ACADEMIE = '''  <main>
-<section class="section-wrap page-hero"><div class="eyebrow">ACADÉMIE MUN</div><h1 class="page-title">Du premier discours à <span>la tête de la salle.</span></h1><p class="section-lede">Choisissez un comité pour voir ses sujets et ses ordres du jour les plus courants, avec les articles, les vidéos, les sites et les déclarations officielles qui construiront votre recherche.</p></section>
+<section class="section-wrap page-hero"><h1 class="page-title">Du premier discours à <span>la tête de la salle.</span></h1><p class="section-lede">Choisissez un comité pour voir ses sujets et ses ordres du jour les plus courants, avec les articles, les vidéos, les sites et les déclarations officielles qui construiront votre recherche.</p></section>
     <section class="section-wrap section-block tight-top">
-      <div class="section-heading"><div><div class="eyebrow">10 COMITÉS</div><h2>Choisissez votre <span>comité.</span></h2></div><p class="heading-note">Chaque comité a sa propre page.</p></div>
+      <div class="section-heading"><div><h2>Choisissez votre <span>comité.</span></h2></div><p class="heading-note">Chaque comité a sa propre page.</p></div>
       <div class="tips-card country-start">
         <div class="country-start-copy">
-          <div class="eyebrow">PARTIR DE VOTRE PAYS</div>
           <h2>Choisissez votre délégation.</h2>
           <p>Neuf comités ont une vue par pays. Choisissez le vôtre pour voir où il se situe sur chaque sujet, avec une source par entrée.</p>
         </div>
@@ -132,9 +116,9 @@ ACADEMIE = '''  <main>
       <p class="demo-note">Les sujets reprennent les ordres du jour les plus souvent simulés en MUN. Ce ne sont pas les ordres du jour officiels d’une conférence en particulier : suivez toujours le guide de fond de votre conférence.</p>
     </section>
     <section class="academy-section"><div class="section-wrap academy-layout">
-      <div><div class="eyebrow">APPRENDRE LE MÉTIER</div><h2>Des compétences pour <span>chaque rôle.</span></h2><p class="section-lede">La connaissance du comité, c’est la moitié du travail. Construisez l’autre moitié avec des guides sur la procédure, la recherche, la parole et la présidence.</p><a class="button button-primary" href="../resources.html" hreflang="en">Parcourir les ressources</a></div>
+      <div><h2>Des compétences pour <span>chaque rôle.</span></h2><p class="section-lede">La connaissance du comité, c’est la moitié du travail. Construisez l’autre moitié avec des guides sur la procédure, la recherche, la parole et la présidence.</p><a class="button button-primary" href="../resources.html" hreflang="en">Parcourir les ressources</a></div>
       <div class="learning-paths">
-      <a class="path-card" href="https://outreach.un.org/mun/" target="_blank" rel="noopener"><span class="path-number">01</span><span><strong>Les fondamentaux du MUN</strong><small>Règles, rôles et fonctionnement des comités</small></span><b>↗</b></a>
+      <a class="path-card" href="https://outreach.un.org/mun/" target="_blank" rel="noopener"><span class="path-number">01</span><span><strong>Les fondamentaux du MUN</strong><small>Règles, rôles et fonctionnement des comités</small></span><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a>
       <a class="path-card" href="boite-a-outils.html#planner"><span class="path-number">02</span><span><strong>Recherche et notes de position</strong><small>Construire une position nationale claire et crédible</small></span></a>
       <a class="path-card" href="articles.html"><span class="path-number">03</span><span><strong>Prise de parole et débat</strong><small>Guides sur les discours, le caucus et l’art d’être entendu</small></span></a>
       <a class="path-card" href="../chair.html" hreflang="en"><span class="path-number">04</span><span><strong>Présidence et bureau</strong><small>Conduire une séance avec la console de présidence (en anglais)</small></span></a></div>
@@ -144,7 +128,6 @@ ACADEMIE = '''  <main>
 OUTILS = '''
   <main>
     <section class="section-wrap page-hero">
-      <div class="eyebrow">BOÎTE À OUTILS · LA PAGE DE LA SÉANCE</div>
       <h1 class="page-title">Connaître les règles. <span>Mener votre séance.</span></h1>
       <p class="section-lede">Un minuteur de parole, le guide des motions, un constructeur de résolution qui gère la ponctuation et la numérotation, les termes que vous entendez dans les dix premières minutes, une liste de contrôle pour la veille et le planificateur de note de position. Tout fonctionne dans ce navigateur. Pas de compte, rien n’est envoyé, rien de ce que vous tapez ne quitte l’appareil.</p>
     </section>
@@ -152,7 +135,7 @@ OUTILS = '''
     <section class="section-wrap toolkit-body">
 
       <div class="c-card tt-timer" id="timer">
-        <h2 class="eyebrow">MINUTEUR DE PAROLE</h2>
+        <h2 class="card-title">Minuteur de parole</h2>
         <p class="section-lede guide-lede">Réglez le temps de parole et lancez. Les chiffres virent à l’ambre à 15 secondes et au rouge à 5.</p>
         <div class="tt-clock-wrap">
           <div class="timer-big tt-clock" id="ttClock" role="timer" aria-label="Temps restant">1:00</div>
@@ -184,13 +167,13 @@ OUTILS = '''
       </div>
 
       <div class="c-card" id="motions">
-        <h2 class="eyebrow">GUIDE DES MOTIONS</h2>
+        <h2 class="card-title">Guide des motions</h2>
         <p class="section-lede guide-lede">Les motions et les points les plus courants. La formulation et l’ordre varient selon la conférence : suivez votre règlement intérieur.</p>
         <div class="table-wrap"><table class="motion-table"><thead><tr><th>Motion ou point</th><th>Ce qu’elle fait</th><th>Quand l’utiliser</th></tr></thead><tbody><tr><th scope="row">Fixer l’ordre du jour</th><td>Choisit le sujet que le comité débat en premier.</td><td>Au tout début de la séance.</td></tr><tr><th scope="row">Ouvrir la liste des orateurs</th><td>Lance le débat formel, avec des orateurs dans l’ordre.</td><td>Une fois l’ordre du jour fixé.</td></tr><tr><th scope="row">Caucus modéré</th><td>Des discours courts et chronométrés sur un sous-sujet précis. Précisez le sujet, la durée totale et le temps de parole.</td><td>Pendant le débat, pour concentrer la discussion.</td></tr><tr><th scope="row">Caucus non modéré</th><td>Un temps libre pour discuter, négocier et rédiger des textes. Précisez la durée.</td><td>Quand les délégués doivent former des blocs et rédiger.</td></tr><tr><th scope="row">Présenter un document de travail ou un projet de résolution</th><td>Présente des propositions écrites que le comité examine.</td><td>Une fois assez de parrains et de signataires inscrits.</td></tr><tr><th scope="row">Rappel au règlement</th><td>Corrige une erreur de procédure ou un écart aux règles.</td><td>À tout moment, mais seulement sur la procédure.</td></tr><tr><th scope="row">Point de privilège personnel</th><td>Demande un confort matériel : parler plus fort, changer de salle.</td><td>À tout moment ; ne peut pas interrompre un orateur sauf urgence.</td></tr><tr><th scope="row">Question de procédure</th><td>Pose au président une question sur les règles ou sur la suite.</td><td>Quand la parole est ouverte.</td></tr><tr><th scope="row">Point d’information</th><td>Pose une question à l’orateur après son discours.</td><td>Quand l’orateur a cédé son temps aux questions.</td></tr><tr><th scope="row">Droit de réponse</th><td>Répond à une remarque qui a insulté votre pays.</td><td>Juste après la remarque ; le président décide.</td></tr><tr><th scope="row">Clore le débat</th><td>Met fin au débat sur le point en cours et passe au vote.</td><td>Quand la plupart des délégués sont prêts à voter.</td></tr><tr><th scope="row">Lever la séance</th><td>Met fin à la séance jusqu’à la prochaine réunion prévue.</td><td>À la fin d’une séance.</td></tr></tbody></table></div>
       </div>
 
       <div class="c-card tt-res" id="resolution">
-        <h2 class="eyebrow">PROJET DE RÉSOLUTION ET DOCUMENT DE TRAVAIL</h2>
+        <h2 class="card-title">Projet de résolution et document de travail</h2>
         <p class="section-lede guide-lede">Écrivez chaque clause une seule fois. Le constructeur pose la ponctuation, numérote les clauses du dispositif et lettre les sous-clauses (a, b, c). Collez le texte dans un document : les mots d’attaque arrivent en italique.</p>
         <div class="tt-build">
           <div class="tt-editor">
@@ -226,7 +209,7 @@ OUTILS = '''
       </div>
 
       <div class="c-card" id="glossary">
-        <h2 class="eyebrow">GLOSSAIRE</h2>
+        <h2 class="card-title">Glossaire</h2>
         <p class="section-lede guide-lede">Ce que vous entendez dans les dix premières minutes, et ce qu’il faut faire quand vous l’entendez.</p>
         <dl class="tt-gloss">
           <div class="tt-gloss-item">
@@ -281,7 +264,7 @@ OUTILS = '''
       </div>
 
       <div class="c-card" id="checklist">
-        <h2 class="eyebrow">LISTE DE CONTRÔLE DE LA PREMIÈRE CONFÉRENCE</h2>
+        <h2 class="card-title">Liste de contrôle de la première conférence</h2>
         <p class="section-lede guide-lede">Les cases cochées restent dans ce navigateur. Vous retrouvez la liste là où vous l’avez laissée.</p>
         <div class="tt-check">
           <div class="tt-check-group">
@@ -323,7 +306,7 @@ OUTILS = '''
       </div>
 
       <div class="c-card planner" id="planner">
-        <h2 class="eyebrow">PLANIFICATEUR DE NOTE DE POSITION</h2>
+        <h2 class="card-title">Planificateur de note de position</h2>
         <p class="section-lede guide-lede">Remplissez chaque partie, puis copiez ou téléchargez votre plan. Tout reste dans votre navigateur.</p>
         <div class="planner-grid">
           <label>Pays ou délégation<input id="pp-country" placeholder="ex. Maroc"></label>
@@ -347,7 +330,7 @@ OUTILS = '''
 '''
 
 ARTICLES = '''  <main>
-<section class="section-wrap page-hero"><div class="eyebrow">BIBLIOTHÈQUE</div><h1 class="page-title">Lire, apprendre <span>et débattre.</span></h1><p class="section-lede">Les guides écrits par MOON, et les notes de position que nos délégués ont défendues en comité. Chaque entrée se lit ici, en entier, avec son comité, son pays et son sujet.</p></section>
+<section class="section-wrap page-hero"><h1 class="page-title">Lire, apprendre <span>et débattre.</span></h1><p class="section-lede">Les guides écrits par MOON, et les notes de position que nos délégués ont défendues en comité. Chaque entrée se lit ici, en entier, avec son comité, son pays et son sujet.</p></section>
     <section class="section-wrap section-block tight-top">
       <h2 class="sr-only">Tout ce que contient la bibliothèque</h2><div id="artRoot"><noscript><p class="empty">Activez JavaScript pour lire les guides et les notes de position de MOON.</p></noscript></div>
       <p class="fr-note"><strong>Les quatorze guides MOON sont écrits en français.</strong> Ce sont des textes français, pas des traductions mot à mot : même structure, même fond, écrits pour un délégué qui débat en français. Les notes de position, elles, ont été écrites en anglais par leurs délégués : elles figurent ici dans leur langue d’origine, sans traduction, avec la marque <em>EN</em>, comme le reste du site pour un texte anglais. <a href="../articles.html" hreflang="en">Ouvrir la bibliothèque anglaise</a>.</p>
