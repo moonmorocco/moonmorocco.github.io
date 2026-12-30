@@ -1396,3 +1396,13 @@ h2 span{color:inherit}
 .src-tag{letter-spacing:0;text-transform:none;font-weight:600;background:transparent;border:1px solid var(--line);padding:2px 7px;border-radius:var(--r-control)}
 .topic-toc span,.other-committees span{text-transform:none;letter-spacing:.4px;font-weight:600}
 .topic-toc a,.other-committees a{border-radius:var(--r-control)}
+
+/* ===== Small labels, part three =====
+   The last of the tracked capitals: weekday headers, fact labels, table heads,
+   resource tags, the profile level, roster headings and the small print on the
+   forms. Same rule as the rest of the site now: sentence case, tight tracking,
+   weight carrying the emphasis instead of capitals. */
+.cal-dow,.fact small,.motion-table thead th,.motion-table td::before,.res-tag,
+.detail-facts dt,.card-facts dt,.calc-label,.calc-cap,.score-head,
+.person-head small,.roster-group h4,.country-start-form label,.theme-panel h4,
+.tag-now{text-transform:none;letter-spacing:.3px;font-weight:600}
