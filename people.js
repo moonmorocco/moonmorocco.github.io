@@ -219,6 +219,8 @@
     people = (r.data || []).map(normalize);
     loaded = true;
     facets(); render();
-    document.title = (people.length ? people.length + (people.length === 1 ? ' member' : ' members') : 'People') + ' — MOON MUN Morocco';
+    /* The title stays put while the count moves: a directory whose tab reads
+       "1 member" tells a visitor the place is empty before they open it. */
+    document.title = 'Delegates and chairs — MOON MUN Morocco';
   })();
 })();
