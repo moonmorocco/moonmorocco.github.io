@@ -353,14 +353,14 @@ PAGES = {
     'index.html': dict(
         en_slug='index.html',
         title='MOON — MUN Maroc',
-        desc='La saison MUN marocaine en un seul endroit : chaque conférence avec ses dates, ses frais et son état d’inscription, vérifiés auprès des organisateurs, plus les guides par comité, les positions des pays et les textes des délégués.',
+        desc='La saison MUN marocaine en un seul endroit : chaque conférence avec ses dates, ses frais et son état d’inscription, vérifiés auprès des organisateurs.',
         body=HOME,
         extra_scripts=('fr-conferences.js', 'fr-home.js'),
     ),
     'calendrier.html': dict(
         en_slug='calendar.html',
         title='Calendrier MUN — MOON MUN Maroc',
-        desc='Calendrier des conférences Model United Nations au Maroc : les dates, les frais et la possibilité de s’inscrire, avec tout ce que les organisateurs n’ont pas publié signalé comme non publié.',
+        desc='Les conférences MUN au Maroc : les dates, les frais et la possibilité de s’inscrire, et tout ce que les organisateurs n’ont pas publié, signalé comme tel.',
         body=CALENDRIER,
         extra_scripts=('fr-conferences.js', 'fr-calendrier.js'),
     ),
@@ -372,8 +372,8 @@ PAGES = {
     ),
     'boite-a-outils.html': dict(
         en_slug='toolkit.html',
-        title='Boîte à outils MUN : minuteur, motions, résolution, glossaire, liste de contrôle — MOON MUN Maroc',
-        desc='La boîte à outils du délégué en comité : un minuteur de parole avec signaux à 15 et 5 secondes, un constructeur de résolution et de document de travail, un glossaire des termes de procédure, une liste de contrôle pour la première conférence, un guide des motions et un planificateur de note de position. Fonctionne hors ligne.',
+        title='Boîte à outils MUN — MOON MUN Maroc',
+        desc='La boîte à outils du délégué : minuteur de parole, constructeur de résolution, glossaire de procédure, liste de contrôle et planificateur de note. Hors ligne.',
         body=OUTILS,
         extra_scripts=('fr-toolkit.js',),
         extra_head='\n  <link rel="stylesheet" href="../toolkit-tools.css">',
