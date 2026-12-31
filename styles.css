@@ -783,7 +783,7 @@ html[data-theme="morocco"] .side-group a[aria-current="page"]{color:#1b9e55}
   .cal-event.cont-l{margin-left:-4px;width:calc(100% + 4px)}
   .cal-event.cont-r{width:calc(100% + 4px)}
   .cal-event.cont-l.cont-r{width:calc(100% + 8px)}
-  .cal-dow{font-size:11px;letter-spacing:.4px;padding:8px 2px}
+  .cal-dow{font-size:12px;letter-spacing:.4px;padding:8px 2px}
 }
 @media(max-width:700px){.people-grid,.conf-grid{grid-template-columns:1fr}.conf-stats{grid-template-columns:repeat(2,1fr)}.people-filters select{flex:1;min-width:0}}
 
@@ -900,18 +900,18 @@ summary:focus-visible,
   --muted: hsl(calc(268.6 + var(--ha)) calc(11.6% * var(--sa)) calc(var(--lm) * 72% + var(--lb) + var(--la)));
 }
 .demo-note {
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.7;
   color: var(--muted);
 }
 .footer-bottom {
   color: hsl(calc(268.4 + var(--ha)) calc(9% * var(--sa)) calc(var(--lm) * 68% + var(--lb) + var(--la)));
-  font-size: 10px;
+  font-size: 12px;
 }
 .card-year { color: var(--muted); }
 .side-label { opacity: 1; color: var(--muted); }
-.side-foot a { color: var(--muted); font-size: 11px; }
-.hero-proof { color: var(--muted); font-size: 11px; }
+.side-foot a { color: var(--muted); font-size: 12px; }
+.hero-proof { color: var(--muted); font-size: 12px; }
 
 /* --- Phone layout: nothing overflows the viewport ----------------------- */
 @media (max-width: 700px) {
@@ -948,7 +948,7 @@ summary:focus-visible,
   .q-tabs .tab-btn { min-height: 44px; }
   a.button, .button { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
   .text-link { display: inline-block; padding: 8px 0; }
-  .footer-bottom { font-size: 11px; }
+  .footer-bottom { font-size: 12px; }
 }
 
 /* --- Empty states that read as empty, not broken ------------------------ */

@@ -34,7 +34,7 @@
 .method{border-top:1px solid var(--line);margin-top:40px;padding-top:22px}
 .method p{font-size:12px;line-height:1.8;color:hsl(calc(272.7 + var(--ha)) calc(10.2% * var(--sa)) calc(var(--lm) * 57.6% + var(--lb) + var(--la)));max-width:760px;margin:0 0 10px}
 .method a{border-bottom:1px solid hsl(calc(270.7 + var(--ha)) calc(80% * var(--sa)) calc(var(--lm) * 78.4% + var(--lb) + var(--la)) / .4)}
-.roster{font-size:10.5px;line-height:1.75;color:hsl(calc(270 + var(--ha)) calc(13.8% * var(--sa)) calc(var(--lm) * 65.9% + var(--lb) + var(--la)));margin:14px 0 0;max-width:820px}
+.roster{font-size:12px;line-height:1.75;color:hsl(calc(270 + var(--ha)) calc(13.8% * var(--sa)) calc(var(--lm) * 65.9% + var(--lb) + var(--la)));margin:14px 0 0;max-width:820px}
 .roster a{border-bottom:1px solid hsl(calc(270.7 + var(--ha)) calc(80% * var(--sa)) calc(var(--lm) * 78.4% + var(--lb) + var(--la)) / .4)}
 .is-hidden{display:none}
 .topic-card{scroll-margin-top:190px}

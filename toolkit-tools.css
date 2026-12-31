@@ -31,7 +31,7 @@
 .tt-editor .planner-grid{gap:10px}
 .tt-clause-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px}
 .tt-clause-head h3{font-size:12px;font-weight:700;letter-spacing:.3px;text-transform:none;color:hsl(calc(272.4 + var(--ha)) calc(66.2% * var(--sa)) calc(var(--lm) * 71% + var(--lb) + var(--la)));margin:0}
-.tt-add{background:none;border:1px solid var(--line);border-radius:6px;color:hsl(calc(270.7 + var(--ha)) calc(80% * var(--sa)) calc(var(--lm) * 78.4% + var(--lb) + var(--la)));font:700 11px var(--font);padding:6px 11px;cursor:pointer}
+.tt-add{background:none;border:1px solid var(--line);border-radius:6px;color:hsl(calc(270.7 + var(--ha)) calc(80% * var(--sa)) calc(var(--lm) * 78.4% + var(--lb) + var(--la)));font:700 12px var(--font);padding:6px 11px;cursor:pointer}
 .tt-add:hover{border-color:var(--violet)}
 .tt-clauses{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
 .tt-clause{display:flex;flex-direction:column;gap:7px;border:1px solid var(--line);border-radius:9px;padding:9px 10px;background:hsl(calc(270 + var(--hs)) calc(44.4% * var(--ss)) calc(var(--lm) * 7.1% + var(--lb)))}
@@ -60,7 +60,7 @@
 .tt-paper .tt-p-gap{height:10px;margin:0}
 .tt-paper .tt-p-ind{margin-left:22px}
 .tt-paper em{font-style:italic;color:var(--white)}
-.tt-paper .tt-p-empty{color:var(--muted);font-size:11.5px;line-height:1.8}
+.tt-paper .tt-p-empty{color:var(--muted);font-size:13px;line-height:1.8}
 
 /* ---------- glossary ---------- */
 .tt-gloss{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0}
