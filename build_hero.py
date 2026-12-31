@@ -152,10 +152,15 @@ def dates_state_label(row):
 
 
 def ahead(rows, today):
+    """Every conference still to come, whatever its registration state.
+
+    "Ahead this season" is a statement about the calendar, not about who can
+    still apply, so a conference whose applications have closed stays in the
+    count. A row whose dates nobody has confirmed stays in it too, counted
+    apart, because it is still on the calendar below."""
     out = [r for r in rows
            if r.get('start') and r.get('end')
-           and parse(r['end']) >= today
-           and r.get('dates_state') != 'unverified']
+           and parse(r['end']) >= today]
     out.sort(key=lambda r: r['start'])
     return out
 
@@ -192,6 +197,7 @@ def stats(coming):
         'n': len(coming),
         'confirmed': dates.count('confirmed'),
         'listing': dates.count('listing'),
+        'unverified': dates.count('unverified'),
         'fee': fees.count('published'),
     }
 
@@ -223,7 +229,15 @@ def foot_en(st, checked_label):
     if st['confirmed'] == 0:
         dates = 'no date confirmed by an organiser yet, %d from a listing' % st['listing']
     fees = ('%d with a published fee' % st['fee']) if st['fee'] else 'no fee published yet'
-    out = '%d conference%s ahead this season. %s, %s.' % (n, '' if n == 1 else 's', dates, fees)
+    if st.get('unverified'):
+        u = st['unverified']
+        dates += (' and %d announced by the organiser but not yet listed' % u if u > 1
+                  else ' and 1 announced by the organiser but not yet listed')
+        out = '%d conference%s ahead this season. %s. %s.' % (
+            n, '' if n == 1 else 's', dates, fees)
+    else:
+        out = '%d conference%s ahead this season. %s, %s.' % (
+            n, '' if n == 1 else 's', dates, fees)
     if checked_label:
         out += ' Checked %s.' % checked_label
     return out
@@ -231,8 +245,11 @@ def foot_en(st, checked_label):
 
 def desc_en(st, checked_label):
     n = st['n']
+    split = '%d from a listing' % st['listing']
+    if st.get('unverified'):
+        split += ', %d announced but not listed' % st['unverified']
     out = ('Morocco’s MUN season: %d conference%s ahead, %d dates organiser-confirmed, '
-           '%d from a listing, %s.' % (n, '' if n == 1 else 's', st['confirmed'], st['listing'],
+           '%s, %s.' % (n, '' if n == 1 else 's', st['confirmed'], split,
                                        ('%d with a published fee' % st['fee'])
                                        if st['fee'] else 'no fee published yet'))
     if checked_label:
@@ -287,7 +304,10 @@ def build(row, ahead_count, checked, st):
 
 
 def cards(rows, today):
-    coming = ahead(rows, today)[:3]
+    # Same three cards home-events.js draws once the page has loaded: a row
+    # nobody has dated is not one anyone can plan around, so it stays out of
+    # this grid and the hero sentence accounts for it instead.
+    coming = [r for r in ahead(rows, today) if r.get('dates_state') != 'unverified'][:3]
     out = [CARDS_START]
     if not coming:
         out.append('        <p class="demo-note">No upcoming conference is listed yet. '
@@ -367,7 +387,15 @@ def foot_fr(st, checked_label):
     if st['confirmed'] == 0:
         dates = 'aucune date confirmée par un organisateur, %d d\u2019après une annonce' % st['listing']
     fees = ('%d avec des frais publiés' % st['fee']) if st['fee'] else 'aucun frais publié'
-    out = '%d conférence%s à venir cette saison. %s, %s.' % (n, '' if n == 1 else 's', dates, fees)
+    if st.get('unverified'):
+        u = st['unverified']
+        dates += (' et %d annoncées par l\u2019organisateur mais pas encore listées' % u if u > 1
+                  else ' et 1 annoncée par l\u2019organisateur mais pas encore listée')
+        out = '%d conférence%s à venir cette saison. %s. %s.' % (
+            n, '' if n == 1 else 's', dates, fees)
+    else:
+        out = '%d conférence%s à venir cette saison. %s, %s.' % (
+            n, '' if n == 1 else 's', dates, fees)
     if checked_label:
         out += ' Vérifié le %s.' % checked_label
     return out
@@ -375,9 +403,13 @@ def foot_fr(st, checked_label):
 
 def desc_fr(st, checked_label):
     n = st['n']
+    split = '%d d\u2019après une annonce' % st['listing']
+    if st.get('unverified'):
+        split += ', %d annoncée%s mais pas encore listée' % (
+            st['unverified'], '' if st['unverified'] == 1 else 's')
     out = ('La saison MUN marocaine : %d conférence%s à venir, %d dates confirmées par '
-           'l\u2019organisateur, %d d\u2019après une annonce, %s.'
-           % (n, '' if n == 1 else 's', st['confirmed'], st['listing'],
+           'l\u2019organisateur, %s, %s.'
+           % (n, '' if n == 1 else 's', st['confirmed'], split,
               ('%d avec des frais publiés' % st['fee']) if st['fee'] else 'aucun frais publié'))
     if checked_label:
         out += ' Vérifié le %s.' % checked_label
