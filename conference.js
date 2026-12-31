@@ -222,14 +222,14 @@
     var chairs = e.people.filter(function (p) { return p.group === 'Chairs and dais'; }).length;
     var href = 'conference.html?' + (v.dbId && UUID.test(v.dbId) ? 'id=' + encodeURIComponent(v.dbId) : 'name=' + encodeURIComponent(e.name));
     var when = v.start ? (v.listed ? (v.dates_state === 'held' ? 'Held ' : '') + C.rangeLabel(v.start, v.end) : 'Dates unconfirmed') : 'Dates not listed';
-    var place = [v.city, v.venue].filter(Boolean).join(' \u00b7 ');
-    var meta = people ? people + (people === 1 ? ' person' : ' people') + (chairs ? ' \u00b7 ' + chairs + ' chair' + (chairs === 1 ? '' : 's') : '') : '';
+    var place = [v.city, v.venue].filter(Boolean).join(' \u00b7\u00a0');
+    var meta = people ? people + (people === 1 ? ' person' : ' people') + (chairs ? ' \u00b7\u00a0' + chairs + ' chair' + (chairs === 1 ? '' : 's') : '') : '';
     var dl = C.deadline(v);
     return '<article class="conf-card" data-search="' + esc((e.name + ' ' + v.city + ' ' + v.venue).toLowerCase()) + '">' +
       '<a class="conf-card-link" href="' + href + '">' +
         '<h3>' + esc(e.name) + '</h3>' +
-        '<p>' + esc(when) + (place ? ' \u00b7 ' + esc(place) : '') + '</p>' +
-        ((v.base || v.facts) ? '<p>' + esc(C.feeShort(v)) + ' \u00b7 ' + esc(C.regShort(v)) + '</p>' : '') +
+        '<p>' + esc(when) + (place ? ' \u00b7\u00a0' + esc(place) : '') + '</p>' +
+        ((v.base || v.facts) ? '<p>' + esc(C.feeShort(v)) + ' \u00b7\u00a0' + esc(C.regShort(v)) + '</p>' : '') +
         (dl ? '<p class="deadline deadline-' + dl.tone + '">' + esc(dl.text) + '</p>' : '') +
       '</a>' +
       '<div class="conf-card-foot"><span>' + esc(meta) + '</span>' + seasonBtn(e) + '</div></article>';
@@ -250,7 +250,7 @@
       (v.dates_note ? '<p class="c-note">Dates: ' + esc(v.dates_note) + '</p>' : '') +
       (v.fee && v.fee.note ? '<p class="c-note">Fee: ' + esc(v.fee.note) + '</p>' : '') +
       (v.registration && v.registration.note ? '<p class="c-note">Registration: ' + esc(v.registration.note) + '</p>' : '') +
-      ((v.sources || []).length ? '<p class="c-note">Sources: ' + v.sources.map(function (s) { return '<a class="text-link" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.label) + '</a>'; }).join(' \u00b7 ') + '</p>' : '') +
+      ((v.sources || []).length ? '<p class="c-note">Sources: ' + v.sources.map(function (s) { return '<a class="text-link" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.label) + '</a>'; }).join(' \u00b7\u00a0') + '</p>' : '') +
       '<p class="c-note">' + (byOrg
         ? 'Dates, fee, registration and venue published by the organiser on ' + esc(C.shortDate(day(v.facts_updated))) + '.'
         : 'Checked ' + (checked ? C.shortDate(checked) : 'against the organisers') + '. Where a fee or a date is marked as not published, the organiser has not published it.') + '</p>' +
@@ -275,14 +275,14 @@
     var commKeys = Object.keys(committees).sort(function (a, b) { return committees[b] - committees[a] || a.localeCompare(b); });
     var maxComm = commKeys.length ? committees[commKeys[0]] : 1;
     var when = v.start && v.listed ? (v.dates_state === 'held' ? 'Held ' : '') + C.rangeLabel(v.start, v.end) : '';
-    var place = [v.city, v.venue].filter(Boolean).join(' \u00b7 ');
+    var place = [v.city, v.venue].filter(Boolean).join(' \u00b7\u00a0');
     var total = v.listed ? daysBetween(v) : 0;
     var dl = C.deadline(v);
 
     document.title = name + ' \u2014 MOON MUN Morocco';
-    $('confHero').innerHTML = '<div class="eyebrow"><a href="conference.html">Conference profiles</a> \u00b7 ' + esc(name) + '</div>' +
+    $('confHero').innerHTML = '<div class="eyebrow"><a href="conference.html">Conference profiles</a> \u00b7\u00a0' + esc(name) + '</div>' +
       '<h1 class="page-title">' + esc(name) + '</h1>' +
-      '<p class="section-lede">' + (when ? esc(when) : (v.start ? 'Dates unconfirmed' : 'Dates not listed')) + (place ? ' \u00b7 ' + esc(place) : '') + (total > 1 ? ' \u00b7 ' + total + ' days' : '') + '</p>' +
+      '<p class="section-lede">' + (when ? esc(when) : (v.start ? 'Dates unconfirmed' : 'Dates not listed')) + (place ? ' \u00b7\u00a0' + esc(place) : '') + (total > 1 ? ' \u00b7\u00a0' + total + ' days' : '') + '</p>' +
       (dl ? '<p class="deadline deadline-' + dl.tone + '">' + esc(dl.text) + '</p>' : '');
 
     var groups = [
@@ -292,12 +292,12 @@
     ].filter(function (g) { return g.rows.length; });
 
     var rosterHtml = groups.map(function (g) {
-      return '<div class="roster-group"><h4>' + esc(g.title) + ' \u00b7 ' + g.rows.length + '</h4><div class="roster-list">' +
+      return '<div class="roster-group"><h4>' + esc(g.title) + ' \u00b7\u00a0' + g.rows.length + '</h4><div class="roster-list">' +
         g.rows.map(function (p) {
           return '<a class="roster-row" href="profile.html?u=' + encodeURIComponent(p.username) + '">' +
             (A && A.avatar ? A.avatar({ username: p.username, profile: { avatar: p.avatar } }, 32) : '') +
             '<span class="r-main"><b>@' + esc(p.username) + '</b><small>' + esc(roleName(p.role)) +
-            (p.committee ? ' \u00b7 ' + esc(p.committee) : '') + (p.year ? ' \u00b7 ' + esc(p.year) : '') + '</small></span>' +
+            (p.committee ? ' \u00b7\u00a0' + esc(p.committee) : '') + (p.year ? ' \u00b7\u00a0' + esc(p.year) : '') + '</small></span>' +
             (p.award ? '<span class="r-award">' + esc(p.award) + '</span>' : '') + '</a>';
         }).join('') + '</div></div>';
     }).join('');

@@ -42,7 +42,7 @@
     var d = new Date(a.published_at || a.created_at || a.date).toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' });
     var byline = paper
       ? '<em class="tag-now">Position paper</em> ' + esc(d)
-      : esc(d) + (a.author_name ? ' · ' + esc(a.author_name) : '') + ' · ' + M.readMinutes(a.body) + ' min read';
+      : esc(d) + (a.author_name ? ' · ' + esc(a.author_name) : '') + ' · ' + M.readMinutes(a.body) + ' min read';
     $('artView').innerHTML =
       '<a class="text-link back-link" href="articles.html">← Library</a>' +
       '<article class="article' + (rtl ? ' rtl' : '') + (paper ? ' paper' : '') + '"' + (rtl ? ' dir="rtl" lang="ar"' : (a.lang === 'fr' ? ' lang="fr"' : '')) + '>' +

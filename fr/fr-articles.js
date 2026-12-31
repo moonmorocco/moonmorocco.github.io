@@ -74,8 +74,8 @@
     var en = a.lang === 'en';
     var paper = a.kind === 'paper';
     var meta = paper
-      ? '<em class="tag-now">EN</em> ' + esc(frDate(a.date)) + (a.committee ? ' · ' + esc(a.committee) : '') + (a.country ? ' · ' + esc(a.country) : '')
-      : (en ? '<em class="tag-now">EN</em> ' : '') + esc(frDate(a.date)) + (a.author ? ' · ' + esc(a.author) : '');
+      ? '<em class="tag-now">EN</em> ' + esc(frDate(a.date)) + (a.committee ? ' · ' + esc(a.committee) : '') + (a.country ? ' · ' + esc(a.country) : '')
+      : (en ? '<em class="tag-now">EN</em> ' : '') + esc(frDate(a.date)) + (a.author ? ' · ' + esc(a.author) : '');
     var cover = paper
       ? '<div class="art-cover art-cover-empty paper-cover"><span>' + esc(a.committee || 'MOON') + '</span></div>'
       : (a.cover ? '<div class="art-cover"><img src="' + esc(a.cover) + '" alt="" loading="lazy"></div>'

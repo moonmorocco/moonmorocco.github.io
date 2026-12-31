@@ -125,7 +125,7 @@
       default: return 'Non précisé';
     }
   }
-  function place(e) { return e.city + (e.venue ? ' \u00b7 ' + e.venue : ' \u00b7 lieu non précisé'); }
+  function place(e) { return e.city + (e.venue ? ' \u00b7\u00a0' + e.venue : ' \u00b7\u00a0lieu non précisé'); }
   function daysUntil(s) { return Math.round((parse(s) - parse(todayIso())) / 86400000); }
 
   /* Seul un vrai signal de date mérite une étiquette ; l'état des inscriptions

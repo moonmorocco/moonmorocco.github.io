@@ -76,7 +76,7 @@
     var head = '<div class="topic-head"><span class="topic-num">' + pad(ci + 1) + '</span>' +
       '<h3><a href="' + esc(c.stance) + '">' + esc(c.label) + '</a></h3></div>';
     var links = ' <a href="' + esc(c.stance) + '">' +
-      fill(ui.committeeLink, { label: esc(c.label) }) + '</a> \u00b7 <a href="' + esc(c.page) + '">' +
+      fill(ui.committeeLink, { label: esc(c.label) }) + '</a> \u00b7\u00a0<a href="' + esc(c.page) + '">' +
       fill(ui.pageLink, { label: esc(c.label) }) + '</a>';
 
     if (!got) {

@@ -82,7 +82,7 @@
     }).join('');
     var ex = p.ex.slice().sort(function (a, b) { return (Number(b.year) || 0) - (Number(a.year) || 0); }).slice(0, 2);
     var rows = ex.map(function (x) {
-      return '<li><b>' + esc(x.role || 'Participant') + '</b>' + (x.committee ? ' · ' + esc(x.committee) : '') + ' — ' + esc(x.conference) + (x.year ? ' ' + esc(x.year) : '') + (x.award ? ' · ' + esc(x.award) : '') + '</li>';
+      return '<li><b>' + esc(x.role || 'Participant') + '</b>' + (x.committee ? ' · ' + esc(x.committee) : '') + ' — ' + esc(x.conference) + (x.year ? ' ' + esc(x.year) : '') + (x.award ? ' · ' + esc(x.award) : '') + '</li>';
     }).join('');
     var url = 'profile.html?u=' + encodeURIComponent(p.username);
     return '<article class="person-card">' +

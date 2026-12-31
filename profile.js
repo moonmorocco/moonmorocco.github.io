@@ -39,7 +39,7 @@
   function viewHtml() {
     var p = user.profile, ex = (p.experiences || []).slice().sort(function (a, b) { return (Number(b.year) || 0) - (Number(a.year) || 0); });
     var list = ex.map(function (x) {
-      return '<li><div class="exp-year">' + esc(x.year || '—') + '</div><div class="exp-main"><strong>' + (x.conf ? '<a href="conference.html?name=' + encodeURIComponent(x.conf) + '">' + esc(x.conf) + '</a>' : 'Conference') + '</strong><span>' + esc(x.role || '') + (x.committee ? ' · ' + esc(x.committee) : '') + '</span>' + (x.award ? '<em class="award">★ ' + esc(x.award) + '</em>' : '') + '</div></li>';
+      return '<li><div class="exp-year">' + esc(x.year || '—') + '</div><div class="exp-main"><strong>' + (x.conf ? '<a href="conference.html?name=' + encodeURIComponent(x.conf) + '">' + esc(x.conf) + '</a>' : 'Conference') + '</strong><span>' + esc(x.role || '') + (x.committee ? ' · ' + esc(x.committee) : '') + '</span>' + (x.award ? '<em class="award">★ ' + esc(x.award) + '</em>' : '') + '</div></li>';
     }).join('') || '<li class="empty">' + (own ? 'No MUN experience added yet. Click “Edit profile” to add your conferences.' : 'No MUN experience added yet.') + '</li>';
     var dataNote = remote ? 'Your profile is public: anyone who visits MOON can see your username, photo, bio and experience.' : 'Demo mode: your account lives in this browser only, so it will not appear on other devices. Export a backup to move it.';
     return '<div class="c-card prof-hero">' + A.avatar(user, 120) + '<div class="prof-main"><div class="prof-top"><h2>@' + esc(user.username) + '</h2>' + (levelName(p.level) ? '<span class="mode-badge">' + esc(levelName(p.level)) + '</span>' : '') + '</div>' +

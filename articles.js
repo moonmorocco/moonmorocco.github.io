@@ -46,8 +46,8 @@
     var rtl = a.lang === 'ar';
     var paper = a.kind === 'paper';
     var meta = paper
-      ? '<em class="tag-now">Position paper</em> ' + esc(date(a)) + (a.committee ? ' · ' + esc(a.committee) : '') + (a.country ? ' · ' + esc(a.country) : '')
-      : esc(date(a)) + (a.author_name ? ' · ' + esc(a.author_name) : '');
+      ? '<em class="tag-now">Position paper</em> ' + esc(date(a)) + (a.committee ? ' · ' + esc(a.committee) : '') + (a.country ? ' · ' + esc(a.country) : '')
+      : esc(date(a)) + (a.author_name ? ' · ' + esc(a.author_name) : '');
     var cover = paper
       ? '<div class="art-cover art-cover-empty paper-cover"><span>' + esc(a.committee || 'MOON') + '</span></div>'
       : (a.cover_url ? '<div class="art-cover"><img src="' + esc(a.cover_url) + '" alt="" loading="lazy"></div>' : '<div class="art-cover art-cover-empty"><span>' + esc(a.title.charAt(0)) + '</span></div>');

@@ -52,7 +52,7 @@
     if (open) return; open = true; lastFocus = document.activeElement;
     var who = FOUNDER_NAME ? esc(FOUNDER_NAME) + ', Founder of MOON' : 'the Founder of MOON';
     var m = document.createElement('div'); m.className = 'egg-modal'; m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true'); m.setAttribute('aria-label', 'A hidden motion');
-    m.innerHTML = '<div class="egg-card" dir="ltr"><div class="eyebrow"><span class="eyebrow-dot"></span> HIDDEN MOTION · FOUND IT</div>' +
+    m.innerHTML = '<div class="egg-card" dir="ltr"><div class="eyebrow"><span class="eyebrow-dot"></span> HIDDEN MOTION · FOUND IT</div>' +
       '<h2>Motion to recognize <span>' + who + '</span></h2>' +
       '<p class="egg-sub">The Chair recognizes the delegate for one minute. Will the delegate yield the floor?</p>' +
       '<p class="egg-ar" dir="rtl" lang="ar">مُون — صُنع بشغف في المغرب</p>' +

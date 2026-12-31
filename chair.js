@@ -21,14 +21,14 @@
   /* ---------- languages ---------- */
   var STR = {
     en: {
-      eyebrow: 'Chair & co-chair · command space',
+      eyebrow: 'Chair & co-chair · command space',
       h1a: 'Chair console.', h1b: 'The whole session.',
       lede: 'Roll call and quorum, the speakers list and timers, caucuses, motions, points, votes, documents and awards scoring. Everything saves in this browser and keeps working with no connection.',
       barCommittee: 'Committee', barAgenda: 'Agenda item', barPresent: 'Present', barFloor: 'Floor',
       barSeed: 'Load sample committee', barExport: 'Export CSV',
       tabRoll: 'Roll call', tabSpeakers: 'Speakers', tabMotions: 'Motions', tabPoints: 'Points',
       tabVoting: 'Voting', tabDocs: 'Documents', tabScoring: 'Scoring', tabExport: 'Export',
-      shortcuts: 'Chair shortcuts: N next speaker · Space start or pause the timer · R reset the timer · 1 to 8 open a tab.',
+      shortcuts: 'Chair shortcuts: N next speaker · Space start or pause the timer · R reset the timer · 1 to 8 open a tab.',
       // roll call
       roster: 'Roster', rosterCount: 'delegations',
       addDelegate: 'Add', addPlaceholder: 'Delegation name, e.g. France',
@@ -99,14 +99,14 @@
       csvDone: 'CSV downloaded.'
     },
     fr: {
-      eyebrow: 'Présidence et vice-présidence · espace de commande',
+      eyebrow: 'Présidence et vice-présidence · espace de commande',
       h1a: 'Console de la présidence.', h1b: 'Toute la séance.',
       lede: 'Appel et quorum, liste des orateurs et minuteries, caucus, motions, points, votes, documents et notation des prix. Tout est enregistré dans ce navigateur et fonctionne sans connexion.',
       barCommittee: 'Commission', barAgenda: 'Point de l’ordre du jour', barPresent: 'Présents', barFloor: 'À la tribune',
       barSeed: 'Charger la commission exemple', barExport: 'Exporter en CSV',
       tabRoll: 'Appel', tabSpeakers: 'Orateurs', tabMotions: 'Motions', tabPoints: 'Points',
       tabVoting: 'Vote', tabDocs: 'Documents', tabScoring: 'Notation', tabExport: 'Export',
-      shortcuts: 'Raccourcis : N orateur suivant · Espace lancer ou mettre en pause · R remettre à zéro · 1 à 8 ouvrir un onglet.',
+      shortcuts: 'Raccourcis : N orateur suivant · Espace lancer ou mettre en pause · R remettre à zéro · 1 à 8 ouvrir un onglet.',
       roster: 'Liste', rosterCount: 'délégations',
       addDelegate: 'Ajouter', addPlaceholder: 'Nom de la délégation, ex. France',
       allPresent: 'Tous présents', allPV: 'Tous présents et votants', allAbsent: 'Tous absents',
@@ -169,14 +169,14 @@
       csvDone: 'CSV téléchargé.'
     },
     ar: {
-      eyebrow: 'الرئاسة ونائب الرئاسة · مساحة القيادة',
+      eyebrow: 'الرئاسة ونائب الرئاسة · مساحة القيادة',
       h1a: 'لوحة الرئيس.', h1b: 'الجلسة كاملة.',
       lede: 'نداء الحضور والنصاب، قائمة المتحدثين والمؤقتات، جلسات المشاورة، الاقتراحات، النقاط، التصويت، الوثائق وتقييم الجوائز. كل شيء يُحفظ في هذا المتصفح ويعمل دون اتصال.',
       barCommittee: 'اللجنة', barAgenda: 'بند جدول الأعمال', barPresent: 'الحاضرون', barFloor: 'المنصة',
       barSeed: 'تحميل لجنة نموذجية', barExport: 'تصدير CSV',
       tabRoll: 'نداء الحضور', tabSpeakers: 'المتحدثون', tabMotions: 'الاقتراحات', tabPoints: 'النقاط',
       tabVoting: 'التصويت', tabDocs: 'الوثائق', tabScoring: 'التقييم', tabExport: 'التصدير',
-      shortcuts: 'اختصارات الرئيس: N المتحدث التالي · مسافة تشغيل أو إيقاف المؤقت · R إعادة الضبط · 1 إلى 8 فتح تبويب.',
+      shortcuts: 'اختصارات الرئيس: N المتحدث التالي · مسافة تشغيل أو إيقاف المؤقت · R إعادة الضبط · 1 إلى 8 فتح تبويب.',
       roster: 'القائمة', rosterCount: 'وفدًا',
       addDelegate: 'إضافة', addPlaceholder: 'اسم الوفد، مثل فرنسا',
       allPresent: 'الجميع حاضر', allPV: 'الجميع حاضر ومصوّت', allAbsent: 'الجميع غائب',
@@ -347,7 +347,7 @@
       : (S.qtab === 'present' ? c.present + ' ' + T('qPresentLine')
         : (S.qtab === 'half' ? fill(T('qHalfLine'), c.half) : fill(T('qTwoThirdsLine'), c.two)));
     el.innerHTML =
-      '<div class="c-card"><div class="eyebrow">' + esc(T('roster')) + ' · ' + S.delegates.length + ' ' + esc(T('rosterCount')) + '</div>' +
+      '<div class="c-card"><div class="eyebrow">' + esc(T('roster')) + ' · ' + S.delegates.length + ' ' + esc(T('rosterCount')) + '</div>' +
         '<div class="add-row"><input id="fDelegate" placeholder="' + esc(T('addPlaceholder')) + '" autocomplete="off"><button type="button" class="button button-primary button-small" data-act="addDelegate">' + esc(T('addDelegate')) + '</button></div>' +
         '<div class="btn-row"><button type="button" class="button button-ghost button-small" data-act="allPresent">' + esc(T('allPresent')) + '</button>' +
           '<button type="button" class="button button-ghost button-small" data-act="allPV">' + esc(T('allPV')) + '</button>' +
@@ -356,7 +356,7 @@
       '</div>' +
       '<div class="c-card"><div class="eyebrow">' + esc(T('qHalf')) + ' / ' + esc(T('qTwoThirds')) + '</div>' +
         '<div class="q-tabs">' + qt('present', T('qPresent'), c.present) + qt('half', T('qHalf'), c.half) + qt('two', T('qTwoThirds'), c.two) + '</div>' +
-        '<p class="c-note">' + esc(line) + '<br>' + c.present + ' ' + esc(T('present')) + ' · ' + c.pv + ' ' + esc(T('presentVoting')) + ' · ' + c.absent + ' ' + esc(T('absent')) + '</p>' +
+        '<p class="c-note">' + esc(line) + '<br>' + c.present + ' ' + esc(T('present')) + ' · ' + c.pv + ' ' + esc(T('presentVoting')) + ' · ' + c.absent + ' ' + esc(T('absent')) + '</p>' +
       '</div>';
   }
 
@@ -405,7 +405,7 @@
 
     el.innerHTML =
       '<div class="c-card status-card"><span class="mode-badge">' + esc(S.mod ? T('modCaucus') : (S.unmod ? T('unmodCaucus') : T('gsl'))) + '</span>' +
-        '<p class="c-note" style="margin:0">' + c.present + ' / ' + c.total + ' ' + esc(T('present')) + ' · ' + esc(S.agenda || '—') + '</p></div>' +
+        '<p class="c-note" style="margin:0">' + c.present + ' / ' + c.total + ' ' + esc(T('present')) + ' · ' + esc(S.agenda || '—') + '</p></div>' +
       '<div class="c-grid timer-grid">' +
         '<div class="c-card timer-card2"><div class="eyebrow">' + esc(T('floorTimer')) + '</div>' +
           '<div class="spk-name" id="tName">' + esc(S.floor ? nameOf(S.floor.id) : T('noFloor')) + '</div>' +
@@ -523,7 +523,7 @@
     var movers = '<option value="">' + esc(T('chair')) + '</option>' + S.delegates.map(function (d) { return opt(d.id, d.name); }).join('');
     var rows = S.motions.map(function (m) {
       return '<li class="motion-row ' + (m.result === 'pass' ? 'passed' : 'failed') + '"><div><strong>' + esc(T(m.type)) + '</strong>' +
-        '<small>' + esc(m.by ? nameOf(m.by) : T('chair')) + (m.detail ? ' · ' + esc(m.detail) : '') + ' · <time>' + clock(m.ts) + '</time></small></div>' +
+        '<small>' + esc(m.by ? nameOf(m.by) : T('chair')) + (m.detail ? ' · ' + esc(m.detail) : '') + ' · <time>' + clock(m.ts) + '</time></small></div>' +
         '<span class="res-tag ' + (m.result === 'pass' ? 'passed' : 'failed') + '">' + esc(m.result === 'pass' ? T('passed') : T('failed')) + '</span>' +
         '<button type="button" class="x-btn" data-act="rmMotion" data-id="' + esc(m.id) + '" aria-label="' + esc(T('remove')) + '">×</button></li>';
     }).join('');
@@ -545,7 +545,7 @@
     var opt = function (v, l) { return '<option value="' + esc(v) + '">' + esc(l) + '</option>'; };
     var rows = S.points.map(function (p) {
       return '<li class="motion-row"><div><strong>' + esc(T(p.type)) + '</strong>' +
-        '<small>' + esc(p.by ? nameOf(p.by) : T('chair')) + (p.detail ? ' · ' + esc(p.detail) : '') + ' · <time>' + clock(p.ts) + '</time></small></div>' +
+        '<small>' + esc(p.by ? nameOf(p.by) : T('chair')) + (p.detail ? ' · ' + esc(p.detail) : '') + ' · <time>' + clock(p.ts) + '</time></small></div>' +
         '<button type="button" class="x-btn" data-act="rmPoint" data-id="' + esc(p.id) + '" aria-label="' + esc(T('remove')) + '">×</button></li>';
     }).join('');
     el.innerHTML =
@@ -580,7 +580,7 @@
     var form = '<div class="c-card"><div class="eyebrow">' + esc(T('newVote')) + '</div>' +
       '<div class="c-grid two"><label class="c-field">' + esc(T('voteTitle')) + '<input id="fVoteTitle" placeholder="' + esc(T('voteTitlePh')) + '"></label>' +
       '<label class="c-field">' + esc(T('voteKind')) + '<select id="fVoteKind">' + opt('substantive', T('substantive')) + opt('procedural', T('procedural')) + '</select></label>' +
-      '<label class="c-field">' + esc(T('threshold')) + '<select id="fVoteRule">' + opt('half', T('simpleMajority') + ' · ' + c.half) + opt('two', T('twoThirds') + ' · ' + c.two) + '</select></label></div>' +
+      '<label class="c-field">' + esc(T('threshold')) + '<select id="fVoteRule">' + opt('half', T('simpleMajority') + ' · ' + c.half) + opt('two', T('twoThirds') + ' · ' + c.two) + '</select></label></div>' +
       '<div class="btn-row"><button type="button" class="button button-primary button-small" data-act="openVote">' + esc(T('openVote')) + '</button></div></div>';
 
     var open = '';
@@ -594,15 +594,15 @@
           seg(T('abstain'), 'x', cur, 'cast', d.id, 'vb-x') + seg(T('passVote'), 'p', cur, 'cast', d.id, 'vb-x') +
         '</span></div>';
       }).join('');
-      open = '<div class="c-card"><div class="eyebrow">' + esc(T('voteRoll')) + ' · ' + esc(v.title || T('voteTitle')) + '</div>' +
-        '<p class="c-note">' + esc(v.kind === 'procedural' ? T('procedural') : T('substantive')) + ' · ' + esc(v.rule === 'two' ? T('twoThirds') : T('simpleMajority')) + ' · ' +
-          fill(v.kind === 'procedural' ? T('basePV') : T('basePresent'), base) + ' · ' + fill(T('needed'), th) + '</p>' +
+      open = '<div class="c-card"><div class="eyebrow">' + esc(T('voteRoll')) + ' · ' + esc(v.title || T('voteTitle')) + '</div>' +
+        '<p class="c-note">' + esc(v.kind === 'procedural' ? T('procedural') : T('substantive')) + ' · ' + esc(v.rule === 'two' ? T('twoThirds') : T('simpleMajority')) + ' · ' +
+          fill(v.kind === 'procedural' ? T('basePV') : T('basePresent'), base) + ' · ' + fill(T('needed'), th) + '</p>' +
         '<div class="roll-list">' + (pick || '<p class="empty">' + esc(T('noDelegates')) + '</p>') + '</div>' +
         '<div class="tally"><div class="t-for"><small>' + esc(T('forVote')) + '</small><strong>' + t.f + '</strong></div>' +
           '<div class="t-against"><small>' + esc(T('against')) + '</small><strong>' + t.a + '</strong></div>' +
           '<div class="t-abs"><small>' + esc(T('abstain')) + '</small><strong>' + t.x + '</strong></div>' +
           '<div class="t-res ' + (pass ? 'pass' : 'fail') + '"><small>' + esc(T('threshold')) + '</small><strong>' + th + '</strong></div></div>' +
-        '<div class="verdict ' + (pass ? 'pass' : 'fail') + '"><strong>' + esc(pass ? T('carries') : T('doesNotCarry')) + '</strong><small>' + t.f + ' ' + esc(T('forVote')) + ' · ' + esc(fill(T('needed'), th)) + '</small></div>' +
+        '<div class="verdict ' + (pass ? 'pass' : 'fail') + '"><strong>' + esc(pass ? T('carries') : T('doesNotCarry')) + '</strong><small>' + t.f + ' ' + esc(T('forVote')) + ' · ' + esc(fill(T('needed'), th)) + '</small></div>' +
         '<div class="btn-row"><button type="button" class="button button-primary button-small" data-act="finalizeVote">' + esc(T('closeVote')) + '</button>' +
         '<button type="button" class="button button-ghost button-small" data-act="discardVote">' + esc(T('remove')) + '</button></div></div>';
     } else {
@@ -610,7 +610,7 @@
     }
     var hist = S.votes.map(function (v) {
       return '<li class="motion-row ' + (v.result === 'pass' ? 'passed' : 'failed') + '"><div><strong>' + esc(v.title || T('voteTitle')) + '</strong>' +
-        '<small>' + esc(v.kind === 'procedural' ? T('procedural') : T('substantive')) + ' · ' + v.tally.f + '/' + v.tally.a + '/' + v.tally.x + ' · ' + v.tally.f + ' / ' + v.threshold + ' · <time>' + clock(v.ts) + '</time></small></div>' +
+        '<small>' + esc(v.kind === 'procedural' ? T('procedural') : T('substantive')) + ' · ' + v.tally.f + '/' + v.tally.a + '/' + v.tally.x + ' · ' + v.tally.f + ' / ' + v.threshold + ' · <time>' + clock(v.ts) + '</time></small></div>' +
         '<span class="res-tag ' + (v.result === 'pass' ? 'passed' : 'failed') + '">' + esc(v.result === 'pass' ? T('carries') : T('doesNotCarry')) + '</span></li>';
     }).join('');
     el.innerHTML = form + open +
@@ -625,7 +625,7 @@
     var rows = S.docs.map(function (d) {
       return '<li class="motion-row doc-row"><div><strong>' + esc(d.title) + '</strong>' +
         '<small>' + esc(d.kind === 'resolution' ? T('draftResolution') : T('workingPaper')) +
-        (d.result ? ' · ' + esc(T(d.result)) : '') + ' · <time>' + clock(d.ts) + '</time></small></div>' +
+        (d.result ? ' · ' + esc(T(d.result)) : '') + ' · <time>' + clock(d.ts) + '</time></small></div>' +
         '<select data-act="docStatus" data-id="' + esc(d.id) + '">' + opt('draft', T('sDraft'), d.status === 'draft') + opt('intro', T('sIntro'), d.status === 'intro') + opt('debate', T('sDebate'), d.status === 'debate') + opt('voted', T('sVoted'), d.status === 'voted') + '</select>' +
         '<button type="button" class="button button-ghost button-small" data-act="docVote" data-id="' + esc(d.id) + '">' + esc(T('openVoteFor')) + '</button>' +
         '<button type="button" class="x-btn" data-act="rmDoc" data-id="' + esc(d.id) + '" aria-label="' + esc(T('remove')) + '">×</button></li>';
@@ -682,7 +682,7 @@
     }).join('');
     el.innerHTML =
       '<div class="c-card"><div class="eyebrow">' + esc(T('shortlist')) + '</div><div id="shortlistBody">' + shortlistHtml(r) + '</div></div>' +
-      '<div class="c-card"><div class="eyebrow">' + esc(T('tabScoring')) + ' · <span id="scoreCount">' + r.length + ' / ' + S.delegates.length + '</span> ' + esc(T('scored')) + '</div>' +
+      '<div class="c-card"><div class="eyebrow">' + esc(T('tabScoring')) + ' · <span id="scoreCount">' + r.length + ' / ' + S.delegates.length + '</span> ' + esc(T('scored')) + '</div>' +
         (S.delegates.length ? head + rows : '<p class="empty">' + esc(T('noDelegates')) + '</p>') +
         '<div class="btn-row"><button type="button" class="button button-ghost button-small" data-act="clearScores">' + esc(T('clearScores')) + '</button></div></div>';
   }
@@ -761,7 +761,7 @@
     });
     S.docs.forEach(function (d) {
       var st = { draft: T('sDraft'), intro: T('sIntro'), debate: T('sDebate'), voted: T('sVoted') }[d.status] || d.status;
-      rows.push(['document', clock(d.ts), '', d.title, d.kind === 'resolution' ? T('draftResolution') : T('workingPaper'), st + (d.result ? ' · ' + T(d.result) : '')]);
+      rows.push(['document', clock(d.ts), '', d.title, d.kind === 'resolution' ? T('draftResolution') : T('workingPaper'), st + (d.result ? ' · ' + T(d.result) : '')]);
     });
     var r = ranked();
     r.forEach(function (x) {

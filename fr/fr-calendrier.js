@@ -67,7 +67,7 @@
     upcoming.innerHTML = list.map(function (e) {
       var du = F.daysUntil(e.start);
       var when = du < 0 ? 'En cours' : (du === 0 ? 'Aujourd\u2019hui' : (du === 1 ? 'Demain' : 'Dans ' + du + ' jours'));
-      return '<button type="button" class="up-item" data-id="' + esc(e.id) + '"><i class="' + e.cls + '"></i><span><strong>' + esc(e.name) + '</strong><small>' + esc(F.rangeShort(e.start, e.end)) + '</small><small>' + esc(F.place(e)) + '</small><small class="up-fee">' + esc(F.feeShort(e)) + ' \u00b7 ' + esc(F.regShort(e, e.notes)) + '</small></span><em>' + when + '</em></button>';
+      return '<button type="button" class="up-item" data-id="' + esc(e.id) + '"><i class="' + e.cls + '"></i><span><strong>' + esc(e.name) + '</strong><small>' + esc(F.rangeShort(e.start, e.end)) + '</small><small>' + esc(F.place(e)) + '</small><small class="up-fee">' + esc(F.feeShort(e)) + ' \u00b7\u00a0' + esc(F.regShort(e, e.notes)) + '</small></span><em>' + when + '</em></button>';
     }).join('');
     upcoming.querySelectorAll('button').forEach(function (b) { b.addEventListener('click', function () { select(b.dataset.id, true); }); });
   }
@@ -87,7 +87,7 @@
     var sources = (e.sources || []).length ? '<p class="detail-note muted">Sources : ' + e.sources.map(function (s, i) {
       var label = (n.source_labels && n.source_labels[i]) || s.label;
       return '<a class="text-link" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer" hreflang="en">' + esc(label) + '</a>';
-    }).join(' \u00b7 ') + '</p>' : '';
+    }).join(' \u00b7\u00a0') + '</p>' : '';
     detail.innerHTML = '<div class="eyebrow">Détail de la conférence</div><h3 class="detail-name">' + esc(e.name) + '</h3>' +
       '<p class="detail-dates">' + esc(F.range(e.start, e.end)) + '</p><p class="detail-place">' + esc(F.place(e)) + '</p>' +
       '<dl class="detail-facts">' +

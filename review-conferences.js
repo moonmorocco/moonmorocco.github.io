@@ -15,7 +15,7 @@
     if (c.status === 'approved') acts += '<button type="button" data-a="pending" data-id="' + esc(c.id) + '">Unpublish</button>';
     acts += '<a class="mini-link" href="submit-conference.html?id=' + encodeURIComponent(c.id) + '">Edit</a><button type="button" data-del="' + esc(c.id) + '">Delete</button>';
     return '<li class="motion-row"><div><strong>' + esc(c.name) + ' <span class="res-tag st-' + esc(c.status) + '">' + esc(c.status) + '</span></strong>' +
-      '<small>' + esc(fmt(c.start_date)) + ' – ' + esc(fmt(c.end_date)) + ' · ' + esc(c.city) + (c.venue ? ' · ' + esc(c.venue) : '') + ' · by ' + who + '</small>' +
+      '<small>' + esc(fmt(c.start_date)) + ' – ' + esc(fmt(c.end_date)) + ' · ' + esc(c.city) + (c.venue ? ' · ' + esc(c.venue) : '') + ' · by ' + who + '</small>' +
       (c.description ? '<small>' + esc(c.description) + '</small>' : '') +
       (c.website ? '<small><a class="text-link" href="' + esc(c.website) + '" target="_blank" rel="noopener noreferrer">' + esc(c.website) + '</a></small>' : '') + '</div><div class="q-btns">' + acts + '</div></li>';
   }
@@ -32,10 +32,10 @@
     else if (c.status === 'approved') acts = '<button type="button" data-ca="revoked" data-id="' + esc(c.id) + '">Revoke</button>';
     else acts = '<button type="button" data-ca="approved" data-id="' + esc(c.id) + '">Approve anyway</button>';
     return '<li class="motion-row"><div><strong>' + esc(c.conference_name) + ' <span class="res-tag st-' + esc(c.status) + '">' + esc(c.status) + '</span></strong>' +
-      '<small>Claimed by ' + who + ' · ' + esc(c.role || 'role not given') + ' · sent ' + esc(fmt(String(c.created_at).slice(0, 10))) + '</small>' +
+      '<small>Claimed by ' + who + ' · ' + esc(c.role || 'role not given') + ' · sent ' + esc(fmt(String(c.created_at).slice(0, 10))) + '</small>' +
       '<small>Can be checked at: ' + esc(c.contact) + '</small>' +
       (c.evidence ? '<small>' + esc(c.evidence) + '</small>' : '') +
-      '<small>Organiser page: ' + site + ' · <a class="text-link" href="conference.html?name=' + encodeURIComponent(c.conference_name) + '">open the profile</a></small>' +
+      '<small>Organiser page: ' + site + ' · <a class="text-link" href="conference.html?name=' + encodeURIComponent(c.conference_name) + '">open the profile</a></small>' +
       '</div><div class="q-btns">' + acts + '</div></li>';
   }
 

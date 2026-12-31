@@ -16,7 +16,7 @@
   var now = new Date();
   var todayIso = now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' + pad(now.getDate());
   var range = function (e) { return C.rangeLabel(e.start, e.end); };
-  var place = function (e) { return e.city + ' \u00b7 ' + (e.venue || 'venue not stated'); };
+  var place = function (e) { return e.city + ' \u00b7\u00a0' + (e.venue || 'venue not stated'); };
   var daysUntil = function (s) { return Math.round((parse(s) - parse(todayIso)) / 86400000); };
   var profileUrl = function (e) {
     return e.dbId ? 'conference.html?id=' + encodeURIComponent(e.dbId) : 'conference.html?name=' + encodeURIComponent(e.name);
@@ -65,7 +65,7 @@
     upcoming.innerHTML = list.map(function (e) {
       var du = daysUntil(e.start), when = du <= 0 ? 'Happening now' : (du === 1 ? 'Tomorrow' : 'In ' + du + ' days');
       var dl = C.deadline(e);
-      return '<button type="button" class="up-item" data-id="' + esc(e.id) + '"><i class="' + e.cls + '"></i><span><strong>' + esc(e.name) + '</strong><small>' + esc(range(e)) + '</small><small>' + esc(place(e)) + '</small><small class="up-fee">' + esc(C.feeShort(e)) + ' \u00b7 ' + esc(C.regShort(e)) + '</small>' + (dl ? '<small class="deadline deadline-' + dl.tone + '">' + esc(dl.text) + '</small>' : '') + '</span><em>' + when + '</em></button>';
+      return '<button type="button" class="up-item" data-id="' + esc(e.id) + '"><i class="' + e.cls + '"></i><span><strong>' + esc(e.name) + '</strong><small>' + esc(range(e)) + '</small><small>' + esc(place(e)) + '</small><small class="up-fee">' + esc(C.feeShort(e)) + ' \u00b7\u00a0' + esc(C.regShort(e)) + '</small>' + (dl ? '<small class="deadline deadline-' + dl.tone + '">' + esc(dl.text) + '</small>' : '') + '</span><em>' + when + '</em></button>';
     }).join('');
     upcoming.querySelectorAll('button').forEach(function (b) { b.addEventListener('click', function () { select(b.dataset.id, true); }); });
   }
@@ -80,7 +80,7 @@
     if (e.registration && e.registration.note) notes += '<p class="detail-note muted">Registration: ' + esc(e.registration.note) + '</p>';
     var sources = (e.sources || []).length ? '<p class="detail-note muted">Sources: ' + e.sources.map(function (s) {
       return '<a class="text-link" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.label) + '</a>';
-    }).join(' \u00b7 ') + '</p>' : '';
+    }).join(' \u00b7\u00a0') + '</p>' : '';
     var dl = C.deadline(e);
     detail.innerHTML = '<div class="eyebrow">Event details</div><h3 class="detail-name">' + esc(e.name) + '</h3>' +
       '<p class="detail-dates">' + esc(range(e)) + '</p><p class="detail-place">' + esc(place(e)) + '</p>' +

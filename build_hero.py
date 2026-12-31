@@ -251,7 +251,7 @@ def build(row, ahead_count, checked, st):
     name = row.get('name') or ''
     city = row.get('city') or ''
     venue = row.get('venue') or ''
-    where = city + (' \u00b7 ' + venue if venue else '')
+    where = city + (' \u00b7\u00a0' + venue if venue else '')
     checked_label = None
     if checked:
         d = parse(checked)
@@ -298,8 +298,8 @@ def cards(rows, today):
                    '%s'
                    '<h3><a href="%s">%s</a></h3>'
                    '<p class="card-when">%s</p>'
-                   '<p class="card-location">%s \u00b7 %s</p>'
-                   '<p class="card-desc">%s \u00b7 %s</p>'
+                   '<p class="card-location">%s \u00b7\u00a0%s</p>'
+                   '<p class="card-desc">%s \u00b7\u00a0%s</p>'
                    '<div class="card-bottom"><span class="status %s">%s</span>'
                    '<a class="card-arrow" href="%s" aria-label="Open the conference profile">%s</a></div>'
                    '</article>' % (
@@ -390,7 +390,7 @@ def build_fr(row, ahead_count, checked, st):
     name = row.get('name') or ''
     city = row.get('city') or ''
     venue = row.get('venue') or ''
-    where = city + (' \u00b7 ' + venue if venue else '')
+    where = city + (' \u00b7\u00a0' + venue if venue else '')
     checked_label = None
     if checked:
         d = parse(checked)

@@ -17,7 +17,7 @@
   function href(e) {
     return 'conference.html?' + (e.dbId ? 'id=' + encodeURIComponent(e.dbId) : 'name=' + encodeURIComponent(e.name));
   }
-  function place(e) { return [e.city, e.venue].filter(Boolean).join(' \u00b7 '); }
+  function place(e) { return [e.city, e.venue].filter(Boolean).join(' \u00b7\u00a0'); }
   function listWords(names) {
     if (names.length === 1) return names[0];
     if (names.length === 2) return names[0] + ' and ' + names[1];
@@ -97,7 +97,7 @@
     var where = place(e);
     return '<li class="season-row">' +
       '<div class="season-main"><strong><a href="' + esc(href(e)) + '">' + esc(e.name) + '</a></strong>' +
-        '<small>' + esc(when) + (where ? ' \u00b7 ' + esc(where) : '') + '</small>' +
+        '<small>' + esc(when) + (where ? ' \u00b7\u00a0' + esc(where) : '') + '</small>' +
         (dl ? '<span class="deadline deadline-' + dl.tone + '">' + esc(dl.text) + '</span>' : '') +
       '</div>' +
       '<div class="season-side"><b>' + esc(C.feeLabel(e)) + '</b>' +

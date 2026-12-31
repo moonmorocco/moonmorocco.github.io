@@ -47,7 +47,7 @@
     var r = await db.from('conferences').select('id,name,start_date,end_date,city,status').eq('submitted_by', me.id).order('created_at', { ascending: false });
     var list = r.data || [], box = $('subMine'); if (!box) return;
     box.innerHTML = '<div class="c-card"><div class="eyebrow">Your submissions</div>' + (list.length ? '<ul class="motion-list">' + list.map(function (c) {
-      return '<li class="motion-row"><div><strong>' + esc(c.name) + '</strong><small>' + esc(fmt(c.start_date)) + ' – ' + esc(fmt(c.end_date)) + ' · ' + esc(c.city) + '</small></div><div class="q-btns"><span class="res-tag st-' + esc(c.status) + '">' + esc(c.status) + '</span>' +
+      return '<li class="motion-row"><div><strong>' + esc(c.name) + '</strong><small>' + esc(fmt(c.start_date)) + ' – ' + esc(fmt(c.end_date)) + ' · ' + esc(c.city) + '</small></div><div class="q-btns"><span class="res-tag st-' + esc(c.status) + '">' + esc(c.status) + '</span>' +
         (c.status === 'pending' ? '<a class="mini-link" href="submit-conference.html?id=' + encodeURIComponent(c.id) + '">Edit</a><button type="button" data-del="' + esc(c.id) + '">Delete</button>' : '') + '</div></li>';
     }).join('') + '</ul>' : '<p class="empty">You have not submitted any conferences yet.</p>') + '</div>';
     box.querySelectorAll('[data-del]').forEach(function (b) {

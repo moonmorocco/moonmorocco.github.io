@@ -28,8 +28,8 @@
           top +
           '<h3><a href="' + esc(url) + '" hreflang="en">' + esc(c.name) + '</a></h3>' +
           '<p class="card-when">' + esc(F.rangeShort(c.start, c.end)) + '</p>' +
-          '<p class="card-location">' + esc(c.city) + ' \u00b7 ' + esc(c.venue || 'lieu non précisé') + '</p>' +
-          '<p class="card-desc">' + esc(F.feeShort(c)) + ' \u00b7 ' + esc(F.regShort(c, c.notes)) + '</p>' +
+          '<p class="card-location">' + esc(c.city) + ' \u00b7\u00a0' + esc(c.venue || 'lieu non précisé') + '</p>' +
+          '<p class="card-desc">' + esc(F.feeShort(c)) + ' \u00b7\u00a0' + esc(F.regShort(c, c.notes)) + '</p>' +
           '<div class="card-bottom"><span class="status ' + (confirmed ? 'status-open' : 'status-soon') + '">' + esc(F.datesState(c)) + '</span>' +
           '<a class="card-arrow" href="' + esc(url) + '" aria-label="Fiche de la conférence, en anglais" hreflang="en"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></article>';
       }).join('');

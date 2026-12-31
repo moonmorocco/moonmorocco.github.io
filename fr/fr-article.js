@@ -55,11 +55,11 @@
     var paper = a.kind === 'paper';
     var byline = paper
       ? '<em class="tag-now">Note de position</em> ' + esc(frDate(a.published_at || a.date)) +
-        (a.lang && a.lang !== 'fr' ? ' · <em class="tag-now">EN</em>' : '')
+        (a.lang && a.lang !== 'fr' ? ' · <em class="tag-now">EN</em>' : '')
       : (a.published === false ? '<em class="tag-now">Brouillon</em> ' : '') +
-        esc(frDate(a.published_at || a.date)) + (a.author_name ? ' · ' + esc(a.author_name) : '') +
-        ' · ' + M.readMinutes(a.body) + ' min de lecture' +
-        (a.lang && a.lang !== 'fr' && a.lang !== 'ar' ? ' · <em class="tag-now">EN</em>' : '');
+        esc(frDate(a.published_at || a.date)) + (a.author_name ? ' · ' + esc(a.author_name) : '') +
+        ' · ' + M.readMinutes(a.body) + ' min de lecture' +
+        (a.lang && a.lang !== 'fr' && a.lang !== 'ar' ? ' · <em class="tag-now">EN</em>' : '');
     $('artView').innerHTML =
       '<a class="text-link back-link" href="articles.html">← Bibliothèque</a>' +
       '<article class="article' + (rtl ? ' rtl' : '') + (paper ? ' paper' : '') + '"' + (rtl ? ' dir="rtl" lang="ar"' : (a.lang === 'fr' ? ' lang="fr"' : '')) + '>' +
