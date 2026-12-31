@@ -2,7 +2,7 @@
 """Génère l'édition française de MOON sous /fr/.
 
 Chaque page française reprend l'en-tête, le pied de page et les balises
-hreflang du site anglais, avec le même balisage et les mêmes classes : seul le
+hreflang du site anglais, avec le même balisage et les mêmes classes : seul le
 contenu change. Le gabarit est ici pour que les quinze pages restent d'accord
 entre elles (paire hreflang, canonique, fil d'Ariane, liens de langue).
 
@@ -34,7 +34,7 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
 
 
 def head(fr_slug, en_slug, title, desc, extra=''):
-    """fr_slug : 'index.html' ou 'comite-csn.html' ; en_slug : 'index.html' ou 'committee-unsc.html'."""
+    """fr_slug : 'index.html' ou 'comite-csn.html' ; en_slug : 'index.html' ou 'committee-unsc.html'."""
     fr_url = SITE + '/fr/' + ('' if fr_slug == 'index.html' else fr_slug)
     en_url = SITE + '/' + en_slug
     return f'''<!doctype html>
@@ -115,7 +115,7 @@ def write(slug, markup):
 def country_page():
     """La vue par pays, à partir des mêmes données que country.html.
 
-    Le texte des positions n'existe qu'en anglais : la page est en français,
+    Le texte des positions n'existe qu'en anglais : la page est en français,
     les entrées gardent leur source et leur texte anglais, et elle le dit.
     """
     import build_countries as countries
@@ -132,7 +132,7 @@ def main():
     import fr_content
     import fr_committees
     import build_countries as countries
-    print('Pages françaises :')
+    print('Pages françaises :')
     for slug, kwargs in fr_content.PAGES.items():
         kw = dict(kwargs)
         # Les sélecteurs de pays portent la liste écrite par build_countries.py.

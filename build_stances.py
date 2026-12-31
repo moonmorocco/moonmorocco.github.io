@@ -193,7 +193,7 @@ ACADEMY_ORDER = ["unsc", "mps", "unga", "unhrc", "who", "unwomen", "au", "eu", "
 NO_COUNTRY_VIEW = {
     "mps": {
         "en": "MPS simulates the Moroccan parliament, so its delegations are parties, not countries.",
-        "fr": "Le SPM simule le Parlement marocain : ses d\u00e9l\u00e9gations sont des partis, pas des pays.",
+        "fr": "Le SPM simule le Parlement marocain : ses d\u00e9l\u00e9gations sont des partis, pas des pays.",
     }
 }
 

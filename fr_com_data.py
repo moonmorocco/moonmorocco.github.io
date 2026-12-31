@@ -10,7 +10,7 @@ EXTRA = []
 EXTRA.append(dict(
     slug='comite-csn.html', en='committee-unsc.html', code='CSNU', index='01',
     title='CSNU — sujets et ordres du jour — MOON MUN Maroc',
-    desc='Conseil de sécurité des Nations unies : les sujets MUN les plus courants, les ordres du jour et les sources.',
+    desc='Conseil de sécurité des Nations unies : les sujets MUN les plus courants, les ordres du jour et les sources.',
     lead_strong='Conseil de sécurité des Nations unies.',
     lead='L’organe de l’ONU chargé au premier chef du maintien de la paix et de la sécurité internationales.',
     langs=[('../committee-unsc.html', 'en', 'en', 'English')],
@@ -20,11 +20,11 @@ EXTRA.append(dict(
         ('Vote', '9 voix nécessaires, pas de veto des membres permanents'),
         ('Difficulté', 'Avancé'),
     ],
-    about='Le Conseil de sécurité compte 15 membres : cinq membres permanents disposant du droit de veto (la Chine, la France, la Russie, le Royaume-Uni et les États-Unis) et dix membres élus pour deux ans. C’est le seul organe de l’ONU dont les résolutions sont juridiquement contraignantes. Le débat y est rapide, dicté par les crises et façonné par la politique des grandes puissances.',
+    about='Le Conseil de sécurité compte 15 membres : cinq membres permanents disposant du droit de veto (la Chine, la France, la Russie, le Royaume-Uni et les États-Unis) et dix membres élus pour deux ans. C’est le seul organe de l’ONU dont les résolutions sont juridiquement contraignantes. Le débat y est rapide, dicté par les crises et façonné par la politique des grandes puissances.',
     tips=[
-        'Maîtrisez le veto : un seul membre permanent peut bloquer une résolution, donc construisez un texte que le P5 peut accepter.',
+        'Maîtrisez le veto : un seul membre permanent peut bloquer une résolution, donc construisez un texte que le P5 peut accepter.',
         'Lisez les résolutions récentes du Conseil sur votre sujet pour reprendre le langage et les précédents.',
-        'Pensez en mandats : que fait la résolution, pour combien de temps, et qui paie ?',
+        'Pensez en mandats : que fait la résolution, pour combien de temps, et qui paie ?',
     ],
     topics=[
         dict(num='01', title='L’Iran, le détroit d’Ormuz et la liberté de navigation',
@@ -32,7 +32,7 @@ EXTRA.append(dict(
              angles=[
                  'La liberté de navigation et le statut juridique d’un détroit qui transporte environ 38 pour cent du pétrole brut mondial',
                  'La légitime défense au titre de l’article 51, et la question de savoir si le Conseil peut autoriser la force pour rouvrir un passage maritime',
-                 'Ce que coûte un veto : deux textes, deux veto, et un Conseil incapable de s’accorder sur la cause',
+                 'Ce que coûte un veto : deux textes, deux veto, et un Conseil incapable de s’accorder sur la cause',
              ],
              src={
                  'videos': [('video', 'Réunion du Conseil de sécurité sur le détroit d’Ormuz', 'https://www.youtube.com/results?search_query=Security+Council+Strait+of+Hormuz+meeting')],
@@ -46,12 +46,12 @@ EXTRA.append(dict(
                      ('statement', 'Compte rendu de l’ONU, SC/16315, 11 mars 2026 (résolution 2817)', 'https://press.un.org/en/2026/sc16315.doc.htm'),
                  ],
              }),
-        dict(num='02', title='Le Moyen-Orient et la question palestinienne : mettre en œuvre la résolution 2803',
+        dict(num='02', title='Le Moyen-Orient et la question palestinienne : mettre en œuvre la résolution 2803',
              desc='La résolution 2803 du 17 novembre 2025 a entériné le Plan global, le Conseil de paix et une Force internationale de stabilisation temporaire jusqu’au 31 décembre 2027. Un an plus tard, le Hamas n’a pas désarmé, l’Autorité palestinienne est en crise budgétaire, et 1,4 million de personnes à Gaza risquent de connaître une insécurité alimentaire de niveau critique.',
              angles=[
-                 'Le Conseil de paix et la Force de stabilisation : mandat, commandement et consentement',
+                 'Le Conseil de paix et la Force de stabilisation : mandat, commandement et consentement',
                  'L’accès humanitaire, et qui est responsable quand l’aide est détournée ou retardée',
-                 'Le langage des deux États : ce que la résolution dit et ne dit pas, et ce que le Conseil peut y ajouter',
+                 'Le langage des deux États : ce que la résolution dit et ne dit pas, et ce que le Conseil peut y ajouter',
              ],
              src={
                  'websites': [
@@ -68,12 +68,12 @@ EXTRA.append(dict(
         dict(num='03', title='Le Soudan et la protection des civils',
              desc='La guerre commencée en avril 2023 a provoqué des déplacements massifs, un risque de famine et une guerre de drones. La résolution 2841 du 11 décembre 2026 a prolongé le régime de sanctions 1591 et l’embargo sur les armes jusqu’au 12 février 2027, par une troisième reconduction technique, après qu’un membre permanent a menacé d’opposer son veto à des mesures plus fortes.',
              angles=[
-                 'Flux d’armes et drones : ce qu’un embargo peut faire qu’un communiqué ne peut pas',
-                 'Souveraineté contre protection : l’argument qui a bloqué le texte le plus ferme',
-                 'L’arithmétique de la médiation : le Quintette de l’Union africaine, le Quad, et l’écart entre les deux',
+                 'Flux d’armes et drones : ce qu’un embargo peut faire qu’un communiqué ne peut pas',
+                 'Souveraineté contre protection : l’argument qui a bloqué le texte le plus ferme',
+                 'L’arithmétique de la médiation : le Quintette de l’Union africaine, le Quad, et l’écart entre les deux',
              ],
              src={
-                 'articles': [('article', 'International Crisis Group : Soudan', 'https://www.crisisgroup.org/africa/horn-africa/sudan')],
+                 'articles': [('article', 'International Crisis Group : Soudan', 'https://www.crisisgroup.org/africa/horn-africa/sudan')],
                  'websites': [('website', 'OCHA Soudan', 'https://www.unocha.org/sudan')],
                  'statements': [
                      ('statement', 'Compte rendu de l’ONU, SC/15728, 13 juin 2024 (résolution 2736)', 'https://press.un.org/en/2024/sc15728.doc.htm'),
@@ -84,9 +84,9 @@ EXTRA.append(dict(
         dict(num='04', title='La situation dans l’est de la République démocratique du Congo',
              desc='La résolution 2845 du 18 décembre 2026 a renouvelé la MONUSCO jusqu’au 20 décembre 2027, en gardant la protection des civils comme tâche principale, en ajoutant de la souplesse pour suivre les Forces démocratiques alliées et un rôle d’appui au cessez-le-feu. Le M23 a été remplacé le 12 octobre 2026 par le Front pour la refondation de la nation.',
              angles=[
-                 'Surveiller un cessez-le-feu quand il n’y en a pas : l’argument de la Russie contre le nouveau mandat',
-                 'Qui soutient qui : appuis extérieurs, drones et processus de Washington et de Doha',
-                 'Un État hôte au Conseil : comment la RDC plaide son propre dossier',
+                 'Surveiller un cessez-le-feu quand il n’y en a pas : l’argument de la Russie contre le nouveau mandat',
+                 'Qui soutient qui : appuis extérieurs, drones et processus de Washington et de Doha',
+                 'Un État hôte au Conseil : comment la RDC plaide son propre dossier',
              ],
              src={
                  'websites': [
@@ -100,17 +100,17 @@ EXTRA.append(dict(
                  ],
              }),
     ],
-    stances='Positions des pays : où en sont les quinze membres — <a href="../unsc-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
+    stances='Positions des pays : où en sont les quinze membres — <a href="../unsc-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
     also=[
-        ('also', 'L’Afghanistan sous les talibans : CSMUN 2026, Conseil de sécurité', 'https://mun.campion.edu.gr/agenda-2026/'),
-        ('also', 'Les programmes nucléaire et balistique de la RPDC : CSMUN 2026, Conseil de sécurité', 'https://mun.campion.edu.gr/agenda-2026/'),
-        ('also', 'La Somalie et al-Shabaab : sujets CSNU de mymun', 'https://mymun.com/committees/topics'),
-        ('also', 'L’Ukraine et la sécurité européenne : dossier vivant du Conseil, 14 décembre 2026', 'https://press.un.org/en/blog/sc16539'),
+        ('also', 'L’Afghanistan sous les talibans : CSMUN 2026, Conseil de sécurité', 'https://mun.campion.edu.gr/agenda-2026/'),
+        ('also', 'Les programmes nucléaire et balistique de la RPDC : CSMUN 2026, Conseil de sécurité', 'https://mun.campion.edu.gr/agenda-2026/'),
+        ('also', 'La Somalie et al-Shabaab : sujets CSNU de mymun', 'https://mymun.com/committees/topics'),
+        ('also', 'L’Ukraine et la sécurité européenne : dossier vivant du Conseil, 14 décembre 2026', 'https://press.un.org/en/blog/sc16539'),
     ],
     useful=[
         ('video', 'UN Web TV (séances officielles, en direct et archivées)', 'https://webtv.un.org/en'),
-        ('statement', 'Débat général : les déclarations de chaque pays', 'https://gadebate.un.org/en'),
-        ('statement', 'Secrétaire général : déclarations et discours', 'https://www.un.org/sg/en'),
+        ('statement', 'Débat général : les déclarations de chaque pays', 'https://gadebate.un.org/en'),
+        ('statement', 'Secrétaire général : déclarations et discours', 'https://www.un.org/sg/en'),
         ('statement', 'Comptes rendus et communiqués de presse de l’ONU', 'https://press.un.org/en'),
     ],
     others=others('comite-csn.html'), **around('comite-csn.html')
@@ -120,7 +120,7 @@ EXTRA.append(dict(
 EXTRA.append(dict(
     slug='comite-spm.html', en='committee-mps-en.html', code='SPM', index='02',
     title='SPM — sujets et sources — MOON MUN Maroc',
-    desc='Simulation du Parlement marocain : les sujets MUN les plus courants, les ordres du jour et les sources.',
+    desc='Simulation du Parlement marocain : les sujets MUN les plus courants, les ordres du jour et les sources.',
     lead_strong='Simulation du Parlement marocain.',
     lead='Une simulation du parlement marocain à deux chambres, qui débat des projets de loi et des politiques publiques nationales.',
     langs=[('../committee-mps-en.html', 'en', 'en', 'English'), ('../committee-mps.html', 'ar', 'ar', 'العربية')],
@@ -130,10 +130,10 @@ EXTRA.append(dict(
         ('Base juridique', 'Constitution de 2011'),
         ('Difficulté', 'Intermédiaire'),
     ],
-    about='Le Parlement marocain compte deux chambres : la Chambre des représentants, avec 395 membres élus directement pour cinq ans (305 dans des circonscriptions locales et 90 sur des listes nationales réservées aux femmes et aux jeunes), et la Chambre des conseillers, avec 120 membres élus indirectement pour six ans. Le gouvernement comme les parlementaires peuvent proposer des lois, et les textes circulent entre les deux chambres. Le Parlement interroge aussi les ministres et peut créer des commissions d’enquête. Les élections législatives étaient prévues en septembre 2026 : vérifiez sur le site du Parlement la composition actuelle et le programme du gouvernement.',
+    about='Le Parlement marocain compte deux chambres : la Chambre des représentants, avec 395 membres élus directement pour cinq ans (305 dans des circonscriptions locales et 90 sur des listes nationales réservées aux femmes et aux jeunes), et la Chambre des conseillers, avec 120 membres élus indirectement pour six ans. Le gouvernement comme les parlementaires peuvent proposer des lois, et les textes circulent entre les deux chambres. Le Parlement interroge aussi les ministres et peut créer des commissions d’enquête. Les élections législatives étaient prévues en septembre 2026 : vérifiez sur le site du Parlement la composition actuelle et le programme du gouvernement.',
     tips=[
         'Distinguez le projet de loi, qui vient du gouvernement, de la proposition de loi, qui vient d’un parlementaire, et sachez dans quelle chambre un texte commence.',
-        'Citez des documents officiels : la Constitution, le Bulletin officiel et les statistiques des ministères, pas seulement des articles de presse.',
+        'Citez des documents officiels : la Constitution, le Bulletin officiel et les statistiques des ministères, pas seulement des articles de presse.',
         'Argumentez à partir du programme de votre parti ou de votre bloc, et proposez des amendements avec leur coût et leur calendrier.',
         'Beaucoup de sujets nationaux sont sensibles. Restez factuel, respectez le règlement et le président de séance.',
     ],
@@ -173,7 +173,7 @@ EXTRA.append(dict(
                  'websites': [
                      ('website', 'Haut-Commissariat au plan (HCP)', 'https://www.hcp.ma/'),
                      ('website', 'ANAPEC (agence nationale de l’emploi)', 'https://www.anapec.org/'),
-                     ('website', 'Banque mondiale : Maroc', 'https://www.worldbank.org/en/country/morocco'),
+                     ('website', 'Banque mondiale : Maroc', 'https://www.worldbank.org/en/country/morocco'),
                  ],
              }),
         dict(num='03', title='Pénurie d’eau, sécheresse et sécurité alimentaire',
@@ -196,7 +196,7 @@ EXTRA.append(dict(
                  ],
              }),
         dict(num='04', title='Le système de santé et la protection sociale',
-             desc='Le Maroc étend la couverture sanitaire et la protection sociale à davantage de personnes : le débat porte donc sur le financement, la qualité des hôpitaux publics, le personnel et l’accès en milieu rural.',
+             desc='Le Maroc étend la couverture sanitaire et la protection sociale à davantage de personnes : le débat porte donc sur le financement, la qualité des hôpitaux publics, le personnel et l’accès en milieu rural.',
              angles=[
                  'Le financement et la soutenabilité de l’assurance maladie obligatoire',
                  'Médecins, infirmiers et accès en milieu rural',
@@ -205,7 +205,7 @@ EXTRA.append(dict(
              src={
                  'articles': [
                      ('article', 'Medias24', 'https://medias24.com/'),
-                     ('article', 'OMS : Maroc', 'https://www.who.int/countries/mar'),
+                     ('article', 'OMS : Maroc', 'https://www.who.int/countries/mar'),
                  ],
                  'videos': [('video', 'Protection sociale et couverture santé au Maroc', 'https://www.youtube.com/results?search_query=Morocco+social+protection+health+coverage+AMO+explained')],
                  'websites': [
@@ -230,7 +230,7 @@ EXTRA.append(dict(
                  'websites': [
                      ('website', 'Ministère de l’Éducation nationale', 'https://www.men.gov.ma/'),
                      ('website', 'Conseil supérieur de l’éducation, de la formation et de la recherche scientifique', 'https://www.csefrs.ma/'),
-                     ('website', 'Institut de statistique de l’UNESCO : Maroc', 'https://uis.unesco.org/en/country/ma'),
+                     ('website', 'Institut de statistique de l’UNESCO : Maroc', 'https://uis.unesco.org/en/country/ma'),
                  ],
              }),
     ],
@@ -239,8 +239,8 @@ EXTRA.append(dict(
         ('statement', 'Chambre des représentants', 'https://www.chambredesrepresentants.ma/'),
         ('statement', 'Chambre des conseillers', 'https://www.chambredesconseillers.ma/'),
         ('statement', 'Constitution du Maroc, 2011 (texte intégral)', 'https://www.constituteproject.org/constitution/Morocco_2011'),
-        ('statement', 'Secrétariat général du gouvernement : lois et Bulletin officiel', 'https://www.sgg.gov.ma/'),
-        ('website', 'Haut-Commissariat au plan (HCP) : statistiques nationales', 'https://www.hcp.ma/'),
+        ('statement', 'Secrétariat général du gouvernement : lois et Bulletin officiel', 'https://www.sgg.gov.ma/'),
+        ('website', 'Haut-Commissariat au plan (HCP) : statistiques nationales', 'https://www.hcp.ma/'),
     ],
     others=others('comite-spm.html'), **around('comite-spm.html')
 ))
@@ -249,7 +249,7 @@ EXTRA.append(dict(
 EXTRA.append(dict(
     slug='comite-agnu.html', en='committee-unga.html', code='AGNU', index='03',
     title='AGNU — sujets et ordres du jour — MOON MUN Maroc',
-    desc='Assemblée générale des Nations unies : les sujets MUN les plus courants, les ordres du jour et les sources.',
+    desc='Assemblée générale des Nations unies : les sujets MUN les plus courants, les ordres du jour et les sources.',
     lead_strong='Assemblée générale des Nations unies.',
     lead='Le principal organe délibérant, où tous les États membres de l’ONU ont une voix égale.',
     langs=[('../committee-unga.html', 'en', 'en', 'English')],
@@ -261,7 +261,7 @@ EXTRA.append(dict(
     ],
     about='L’Assemblée générale réunit les 193 États membres, chacun avec une voix. Ses résolutions sont des recommandations et non du droit contraignant, mais elles fixent des normes mondiales et montrent où se situe le monde. Ses six grandes commissions couvrent le désarmement, l’économie, les questions sociales, la politique, l’administration et les affaires juridiques.',
     tips=[
-        'Visez un langage consensuel et une longue liste de parrains : ici, une résolution passe par la coalition.',
+        'Visez un langage consensuel et une longue liste de parrains : ici, une résolution passe par la coalition.',
         'Prenez la déclaration de votre pays au Débat général comme colonne vertébrale de votre position.',
         'Reliez chaque proposition à un cadre onusien existant, comme les objectifs de développement durable ou le Pacte pour l’avenir.',
     ],
@@ -274,36 +274,36 @@ EXTRA.append(dict(
                  'Les usages militaires, et là où s’arrête un débat civil sur l’IA',
              ],
              src={
-                 'articles': [('article', 'ONU Info : coopération numérique', 'https://news.un.org/en/')],
+                 'articles': [('article', 'ONU Info : coopération numérique', 'https://news.un.org/en/')],
                  'videos': [('video', 'Débat de l’Assemblée générale sur l’intelligence artificielle', 'https://www.youtube.com/results?search_query=General+Assembly+artificial+intelligence+debate')],
                  'websites': [
                      ('website', 'mymun, sujets MUN 2026-27 (comptage de l’agrégateur)', 'https://mymun.com/committees/topics'),
                      ('website', 'NAMUN 2027, UNESCO (l’IA et le droit à l’éducation)', 'https://www.namun.org/unesco'),
-                     ('website', 'Secrétaire général de l’ONU : déclarations et discours', 'https://www.un.org/sg/en'),
+                     ('website', 'Secrétaire général de l’ONU : déclarations et discours', 'https://www.un.org/sg/en'),
                  ],
              }),
         dict(num='02', title='La réforme du Conseil de sécurité',
-             desc='Chaque délégation a une position sur la réforme du Conseil et presque aucune ne bougera : l’élargissement, le veto, la représentation régionale et les méthodes de travail d’un organe dont la composition date de 1945. C’est le seul point de l’Assemblée où le débat porte sur l’institution elle-même.',
+             desc='Chaque délégation a une position sur la réforme du Conseil et presque aucune ne bougera : l’élargissement, le veto, la représentation régionale et les méthodes de travail d’un organe dont la composition date de 1945. C’est le seul point de l’Assemblée où le débat porte sur l’institution elle-même.',
              angles=[
-                 'Sièges permanents et veto : ce que demande une position africaine',
+                 'Sièges permanents et veto : ce que demande une position africaine',
                  'Représentation régionale contre ambition nationale',
-                 'Méthodes de travail : ce qui peut changer sans réviser la Charte',
+                 'Méthodes de travail : ce qui peut changer sans réviser la Charte',
              ],
              src={
                  'articles': [('article', 'ONU Info', 'https://news.un.org/en/')],
                  'videos': [('video', 'Débat de l’Assemblée générale sur la réforme du Conseil de sécurité', 'https://www.youtube.com/results?search_query=General+Assembly+Security+Council+reform+debate')],
                  'websites': [('website', 'LEMUN 2026, comités et sujets', 'https://www.lemun.org/committees-and-issues-2026/')],
-                 'statements': [('statement', 'Débat général : les déclarations de chaque pays', 'https://gadebate.un.org/en')],
+                 'statements': [('statement', 'Débat général : les déclarations de chaque pays', 'https://gadebate.un.org/en')],
              }),
         dict(num='03', title='Le financement du développement, la dette et les pays les moins avancés',
              desc='Le service de la dette entre désormais en concurrence avec les dépenses de santé et d’éducation dans une grande partie du monde en développement, et le Programme de Doha pour les pays les moins avancés court jusqu’en 2031. Les conférences l’abordent à la fois comme une question de financement et comme une question de souveraineté sur qui fixe les conditions.',
              angles=[
                  'Échanges de dette, restructuration et conditions attachées à l’allègement',
                  'Mobilisation des ressources intérieures et coopération fiscale',
-                 'L’argument du piège de la dette : les faits contre la rhétorique',
+                 'L’argument du piège de la dette : les faits contre la rhétorique',
              ],
              src={
-                 'articles': [('article', 'ONU Info : développement économique', 'https://news.un.org/en/')],
+                 'articles': [('article', 'ONU Info : développement économique', 'https://news.un.org/en/')],
                  'websites': [
                      ('website', 'THIMUN La Haye 2027, les questions à l’ordre du jour', 'https://thehague.thimun.org/wp-content/uploads/2026/09/THIMUN-2027-Conference-Info-Handbook-final-1.pdf'),
                      ('website', 'AMUN 2026, sujets', 'https://amun.org/topics/'),
@@ -314,9 +314,9 @@ EXTRA.append(dict(
         dict(num='04', title='Les systèmes d’armes autonomes létaux',
              desc='Les armes autonomes figurent sur 8 pour cent des ordres du jour des conférences cette saison, contre 6 auparavant, et le débat est passé de la question de savoir s’il faut réguler à celle de savoir ce qu’une règle exigerait. La question à laquelle les délégués reviennent est de savoir si un humain doit toujours décider du tir.',
              angles=[
-                 'Le contrôle humain significatif : ce qu’il exigerait en pratique',
+                 'Le contrôle humain significatif : ce qu’il exigerait en pratique',
                  'La responsabilité quand un système tue des civils',
-                 'La vérification : comment un traité contrôlerait ce que les États testent',
+                 'La vérification : comment un traité contrôlerait ce que les États testent',
              ],
              src={
                  'videos': [('video', 'Débat sur les systèmes d’armes autonomes létaux', 'https://www.youtube.com/results?search_query=lethal+autonomous+weapons+systems+UN+debate')],
@@ -328,15 +328,15 @@ EXTRA.append(dict(
                  ],
              }),
     ],
-    stances='Positions des pays : où en sont 26 délégations, sujet par sujet — <a href="../unga-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
+    stances='Positions des pays : où en sont 26 délégations, sujet par sujet — <a href="../unga-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
     also=[
-        ('also', 'Stratégie de sécurité et de développement au Sahel : THIMUN 2027, AG4', 'https://thehague.thimun.org/wp-content/uploads/2026/09/THIMUN-2027-Conference-Info-Handbook-final-1.pdf'),
-        ('also', 'Insécurité maritime et piraterie : THIMUN 2027, AG1 et AG6', 'https://thehague.thimun.org/wp-content/uploads/2026/09/THIMUN-2027-Conference-Info-Handbook-final-1.pdf'),
+        ('also', 'Stratégie de sécurité et de développement au Sahel : THIMUN 2027, AG4', 'https://thehague.thimun.org/wp-content/uploads/2026/09/THIMUN-2027-Conference-Info-Handbook-final-1.pdf'),
+        ('also', 'Insécurité maritime et piraterie : THIMUN 2027, AG1 et AG6', 'https://thehague.thimun.org/wp-content/uploads/2026/09/THIMUN-2027-Conference-Info-Handbook-final-1.pdf'),
     ],
     useful=[
         ('video', 'UN Web TV (séances officielles, en direct et archivées)', 'https://webtv.un.org/en'),
-        ('statement', 'Débat général : les déclarations de chaque pays', 'https://gadebate.un.org/en'),
-        ('statement', 'Secrétaire général : déclarations et discours', 'https://www.un.org/sg/en'),
+        ('statement', 'Débat général : les déclarations de chaque pays', 'https://gadebate.un.org/en'),
+        ('statement', 'Secrétaire général : déclarations et discours', 'https://www.un.org/sg/en'),
         ('statement', 'Comptes rendus et communiqués de presse de l’ONU', 'https://press.un.org/en'),
     ],
     others=others('comite-agnu.html'), **around('comite-agnu.html')
@@ -346,7 +346,7 @@ EXTRA.append(dict(
 EXTRA.append(dict(
     slug='comite-cdh.html', en='committee-unhrc.html', code='CDH', index='04',
     title='CDH — sujets et ordres du jour — MOON MUN Maroc',
-    desc='Conseil des droits de l’homme des Nations unies : les sujets MUN les plus courants, les ordres du jour et les sources.',
+    desc='Conseil des droits de l’homme des Nations unies : les sujets MUN les plus courants, les ordres du jour et les sources.',
     lead_strong='Conseil des droits de l’homme des Nations unies.',
     lead='L’organe de l’ONU qui promeut et protège les droits de l’homme dans le monde.',
     langs=[('../committee-unhrc.html', 'en', 'en', 'English')],
@@ -359,7 +359,7 @@ EXTRA.append(dict(
     about='Le Conseil des droits de l’homme compte 47 États membres élus par l’Assemblée générale. Il tient trois sessions ordinaires par an, mène l’Examen périodique universel du bilan de chaque pays, nomme des rapporteurs spéciaux et peut créer des organes d’enquête. Ses résolutions ne sont pas contraignantes mais pèsent politiquement.',
     tips=[
         'Citez les traités et la Déclaration universelle des droits de l’homme, et rattachez chaque proposition à un droit précis.',
-        'Distinguez les résolutions par pays des résolutions thématiques : elles se négocient très différemment.',
+        'Distinguez les résolutions par pays des résolutions thématiques : elles se négocient très différemment.',
         'Utilisez les rapports des rapporteurs spéciaux comme preuves faisant autorité pour votre position.',
     ],
     topics=[
@@ -371,11 +371,11 @@ EXTRA.append(dict(
                  'L’exportation de technologies de surveillance et le contrôle des biens à double usage',
              ],
              src={
-                 'articles': [('article', 'ONU Info : droits de l’homme', 'https://news.un.org/en/')],
+                 'articles': [('article', 'ONU Info : droits de l’homme', 'https://news.un.org/en/')],
                  'websites': [
                      ('website', 'LEMUN 2026, comités et sujets', 'https://www.lemun.org/committees-and-issues-2026/'),
                      ('website', 'mymun, sujets MUN 2026-27 (comptage de l’agrégateur)', 'https://mymun.com/committees/topics'),
-                     ('website', 'HCDH : vie privée et droits numériques', 'https://www.ohchr.org/en/topic/privacy'),
+                     ('website', 'HCDH : vie privée et droits numériques', 'https://www.ohchr.org/en/topic/privacy'),
                  ],
              }),
         dict(num='02', title='Migrants et réfugiés, y compris les déplacements de longue durée',
@@ -397,7 +397,7 @@ EXTRA.append(dict(
         dict(num='03', title='La situation des droits de l’homme en Iran',
              desc='L’une des trois situations par pays à l’ordre du jour de la Commission des droits de l’homme de THIMUN 2027, avec la RDC et le Myanmar. Après la guerre de 2026, le dossier couvre les exécutions, les détentions après les manifestations, et la situation des femmes et des minorités.',
              angles=[
-                 'Les résolutions par pays : sélectivité et deux poids deux mesures',
+                 'Les résolutions par pays : sélectivité et deux poids deux mesures',
                  'Mandats d’enquête et accès au terrain',
                  'Ce qu’un Conseil non contraignant peut réellement changer',
              ],
@@ -406,7 +406,7 @@ EXTRA.append(dict(
                  'videos': [('video', 'Débat du Conseil des droits de l’homme sur l’Iran', 'https://www.youtube.com/results?search_query=Human+Rights+Council+Iran+debate')],
                  'websites': [
                      ('website', 'THIMUN La Haye 2027, les questions à l’ordre du jour', 'https://thehague.thimun.org/wp-content/uploads/2026/09/THIMUN-2027-Conference-Info-Handbook-final-1.pdf'),
-                     ('website', 'HCDH : Iran', 'https://www.ohchr.org/en/countries/iran'),
+                     ('website', 'HCDH : Iran', 'https://www.ohchr.org/en/countries/iran'),
                  ],
              }),
         dict(num='04', title='Le changement climatique et le droit à un environnement sain',
@@ -417,23 +417,23 @@ EXTRA.append(dict(
                  'Déplacements climatiques et non-refoulement',
              ],
              src={
-                 'articles': [('article', 'ONU Info : climat', 'https://news.un.org/en/')],
+                 'articles': [('article', 'ONU Info : climat', 'https://news.un.org/en/')],
                  'websites': [
                      ('website', 'mymun, sujets MUN 2026-27 (comptage de l’agrégateur)', 'https://mymun.com/committees/topics'),
-                     ('website', 'HCDH : changement climatique et droits de l’homme', 'https://www.ohchr.org/en/topic/climate-change'),
+                     ('website', 'HCDH : changement climatique et droits de l’homme', 'https://www.ohchr.org/en/topic/climate-change'),
                      ('website', 'CCNUCC', 'https://unfccc.int/'),
                  ],
              }),
     ],
-    stances='Positions des pays : où en sont 21 délégations, sujet par sujet — <a href="../unhrc-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
+    stances='Positions des pays : où en sont 21 délégations, sujet par sujet — <a href="../unhrc-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
     also=[
-        ('also', 'La peine de mort : CSMUN 2026, Conseil des droits de l’homme', 'https://mun.campion.edu.gr/agenda-2026/'),
-        ('also', 'Les droits des personnes LGBTQ+ dans les États théocratiques : CSMUN 2026, Conseil des droits de l’homme', 'https://mun.campion.edu.gr/agenda-2026/'),
+        ('also', 'La peine de mort : CSMUN 2026, Conseil des droits de l’homme', 'https://mun.campion.edu.gr/agenda-2026/'),
+        ('also', 'Les droits des personnes LGBTQ+ dans les États théocratiques : CSMUN 2026, Conseil des droits de l’homme', 'https://mun.campion.edu.gr/agenda-2026/'),
     ],
     useful=[
         ('video', 'UN Web TV (séances officielles, en direct et archivées)', 'https://webtv.un.org/en'),
-        ('statement', 'Débat général : les déclarations de chaque pays', 'https://gadebate.un.org/en'),
-        ('statement', 'Secrétaire général : déclarations et discours', 'https://www.un.org/sg/en'),
+        ('statement', 'Débat général : les déclarations de chaque pays', 'https://gadebate.un.org/en'),
+        ('statement', 'Secrétaire général : déclarations et discours', 'https://www.un.org/sg/en'),
         ('statement', 'Comptes rendus et communiqués de presse de l’ONU', 'https://press.un.org/en'),
     ],
     others=others('comite-cdh.html'), **around('comite-cdh.html')
@@ -443,7 +443,7 @@ EXTRA.append(dict(
 EXTRA.append(dict(
     slug='comite-oms.html', en='committee-who.html', code='OMS', index='05',
     title='OMS — sujets et ordres du jour — MOON MUN Maroc',
-    desc='Organisation mondiale de la Santé : les sujets MUN les plus courants, les ordres du jour et les sources.',
+    desc='Organisation mondiale de la Santé : les sujets MUN les plus courants, les ordres du jour et les sources.',
     lead_strong='Organisation mondiale de la Santé.',
     lead='L’agence de l’ONU qui dirige l’action internationale en santé publique.',
     langs=[('../committee-who.html', 'en', 'en', 'English')],
@@ -457,11 +457,11 @@ EXTRA.append(dict(
     tips=[
         'Appuyez vos propositions sur les données de l’OMS et sur des travaux scientifiques évalués par les pairs.',
         'Équilibrez les objectifs de santé avec le coût, l’accès et les questions de souveraineté.',
-        'Pensez à la mise en œuvre : qui finance, qui exécute, comment mesure-t-on ?',
+        'Pensez à la mise en œuvre : qui finance, qui exécute, comment mesure-t-on ?',
     ],
     topics=[
         dict(num='01', title='Préparation aux pandémies et urgences sanitaires',
-             desc='Les pandémies figurent sur 7 pour cent des ordres du jour cette saison, contre 4 auparavant, et la négociation qui compte porte sur des obligations plutôt que des intentions : la surveillance, le partage des agents pathogènes et des échantillons, et qui paie les capacités dans les pays qui n’en ont pas.',
+             desc='Les pandémies figurent sur 7 pour cent des ordres du jour cette saison, contre 4 auparavant, et la négociation qui compte porte sur des obligations plutôt que des intentions : la surveillance, le partage des agents pathogènes et des échantillons, et qui paie les capacités dans les pays qui n’en ont pas.',
              angles=[
                  'Le partage des agents pathogènes et le marché du partage des avantages',
                  'Les restrictions de voyage et les limites du Règlement sanitaire international',
@@ -472,7 +472,7 @@ EXTRA.append(dict(
                      ('website', 'mymun, sujets MUN 2026-27 (comptage de l’agrégateur)', 'https://mymun.com/committees/topics'),
                      ('website', 'AMUN 2026, sujets', 'https://amun.org/topics/'),
                      ('website', 'CSMUN 2026, ordre du jour', 'https://mun.campion.edu.gr/agenda-2026/'),
-                     ('website', 'OMS : Assemblée mondiale de la Santé', 'https://www.who.int/about/governance/world-health-assembly'),
+                     ('website', 'OMS : Assemblée mondiale de la Santé', 'https://www.who.int/about/governance/world-health-assembly'),
                      ('website', 'Données de l’OMS', 'https://data.who.int/'),
                  ],
              }),
@@ -488,11 +488,11 @@ EXTRA.append(dict(
                  'websites': [
                      ('website', 'LEMUN 2026, comités et sujets', 'https://www.lemun.org/committees-and-issues-2026/'),
                      ('website', 'mymun, sujets MUN 2026-27 (comptage de l’agrégateur)', 'https://mymun.com/committees/topics'),
-                     ('website', 'OMS : médicaments et produits de santé', 'https://www.who.int/teams/health-product-policy-and-standards'),
+                     ('website', 'OMS : médicaments et produits de santé', 'https://www.who.int/teams/health-product-policy-and-standards'),
                  ],
              }),
         dict(num='03', title='L’IA en santé publique et les données des patients',
-             desc='Réguler l’intelligence artificielle en santé publique est désormais un point de l’ordre du jour de l’OMS, et les questions difficiles portent sur les données des patients : qui les détient, qui peut entraîner un modèle dessus, et qui répond quand un modèle se trompe. La protection des données des patients est traitée séparément dans plusieurs conférences.',
+             desc='Réguler l’intelligence artificielle en santé publique est désormais un point de l’ordre du jour de l’OMS, et les questions difficiles portent sur les données des patients : qui les détient, qui peut entraîner un modèle dessus, et qui répond quand un modèle se trompe. La protection des données des patients est traitée séparément dans plusieurs conférences.',
              angles=[
                  'Le consentement et le réemploi des données de santé',
                  'Les biais algorithmiques dans le diagnostic',
@@ -502,7 +502,7 @@ EXTRA.append(dict(
                  'websites': [
                      ('website', 'CSMUN 2026, ordre du jour', 'https://mun.campion.edu.gr/agenda-2026/'),
                      ('website', 'mymun, sujets MUN 2026-27 (comptage de l’agrégateur)', 'https://mymun.com/committees/topics'),
-                     ('website', 'OMS : santé numérique', 'https://www.who.int/health-topics/digital-health'),
+                     ('website', 'OMS : santé numérique', 'https://www.who.int/health-topics/digital-health'),
                      ('website', 'Données de l’OMS', 'https://data.who.int/'),
                  ],
              }),
@@ -518,19 +518,19 @@ EXTRA.append(dict(
                  'websites': [
                      ('website', 'AMUN 2026, sujets', 'https://amun.org/topics/'),
                      ('website', 'mymun, sujets MUN 2026-27 (comptage de l’agrégateur)', 'https://mymun.com/committees/topics'),
-                     ('website', 'OMS : personnel de santé', 'https://www.who.int/health-topics/health-workforce'),
+                     ('website', 'OMS : personnel de santé', 'https://www.who.int/health-topics/health-workforce'),
                  ],
              }),
     ],
-    stances='Positions des pays : où en sont 21 délégations, sujet par sujet — <a href="../who-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
+    stances='Positions des pays : où en sont 21 délégations, sujet par sujet — <a href="../who-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
     also=[
-        ('also', 'Résistance aux antimicrobiens : sur aucun des cinq ordres du jour de conférence échantillonnés ; technique et pauvre en sources', 'https://www.who.int/health-topics/antimicrobial-resistance'),
-        ('also', 'Santé mentale et sur-médication : sujets mymun sur la sur-médication et les GLP-1', 'https://mymun.com/committees/topics'),
+        ('also', 'Résistance aux antimicrobiens : sur aucun des cinq ordres du jour de conférence échantillonnés ; technique et pauvre en sources', 'https://www.who.int/health-topics/antimicrobial-resistance'),
+        ('also', 'Santé mentale et sur-médication : sujets mymun sur la sur-médication et les GLP-1', 'https://mymun.com/committees/topics'),
     ],
     useful=[
         ('video', 'UN Web TV (séances officielles, en direct et archivées)', 'https://webtv.un.org/en'),
-        ('statement', 'Débat général : les déclarations de chaque pays', 'https://gadebate.un.org/en'),
-        ('statement', 'Secrétaire général : déclarations et discours', 'https://www.un.org/sg/en'),
+        ('statement', 'Débat général : les déclarations de chaque pays', 'https://gadebate.un.org/en'),
+        ('statement', 'Secrétaire général : déclarations et discours', 'https://www.un.org/sg/en'),
         ('statement', 'Comptes rendus et communiqués de presse de l’ONU', 'https://press.un.org/en'),
     ],
     others=others('comite-oms.html'), **around('comite-oms.html')
@@ -540,7 +540,7 @@ EXTRA.append(dict(
 EXTRA.append(dict(
     slug='comite-onu-femmes.html', en='committee-unwomen.html', code='ONU Femmes', index='06',
     title='ONU Femmes — sujets et ordres du jour — MOON MUN Maroc',
-    desc='ONU Femmes et la Commission de la condition de la femme : les sujets MUN les plus courants, les ordres du jour et les sources.',
+    desc='ONU Femmes et la Commission de la condition de la femme : les sujets MUN les plus courants, les ordres du jour et les sources.',
     lead_strong='ONU Femmes et la Commission de la condition de la femme.',
     lead='L’entité de l’ONU pour l’égalité des sexes et l’autonomisation des femmes et des filles.',
     langs=[('../committee-unwomen.html', 'en', 'en', 'English')],
@@ -553,12 +553,12 @@ EXTRA.append(dict(
     about='ONU Femmes accompagne les États dans la promotion de l’égalité des sexes, et la Commission de la condition de la femme (CSW) est le principal organe mondial de politique sur le sujet, réuni chaque mois de mars. Le débat relie droits humains, développement et paix, et s’appuie sur la CEDEF et la Déclaration de Beijing.',
     tips=[
         'Fondez vos propositions sur la CEDEF, le Programme d’action de Beijing et l’objectif de développement durable 5.',
-        'Utilisez des données désagrégées pour montrer le problème : les affirmations vagues affaiblissent une position.',
+        'Utilisez des données désagrégées pour montrer le problème : les affirmations vagues affaiblissent une position.',
         'Incluez les hommes, les garçons, les communautés et les institutions dans les solutions, pas seulement les programmes destinés aux femmes.',
     ],
     topics=[
         dict(num='01', title='L’accès à la justice pour les femmes et les filles',
-             desc='C’est le thème prioritaire de la CSW70 de mars 2026, mot pour mot : des systèmes juridiques inclusifs et équitables, l’élimination des lois discriminatoires, et les obstacles structurels qui maintiennent les droits sur le papier. C’est le texte en négociation de l’année, ce qui en fait le sujet le plus solide que ce comité puisse porter.',
+             desc='C’est le thème prioritaire de la CSW70 de mars 2026, mot pour mot : des systèmes juridiques inclusifs et équitables, l’élimination des lois discriminatoires, et les obstacles structurels qui maintiennent les droits sur le papier. C’est le texte en négociation de l’année, ce qui en fait le sujet le plus solide que ce comité puisse porter.',
              angles=[
                  'Le droit de la famille discriminatoire et les limites d’une réforme menée de l’intérieur',
                  'L’aide juridictionnelle, le coût et la distance comme obstacles',
@@ -569,62 +569,62 @@ EXTRA.append(dict(
                      ('website', 'ONU Femmes', 'https://www.unwomen.org/'),
                      ('website', 'CEDEF', 'https://www.ohchr.org/en/treaty-bodies/cedaw'),
                  ],
-                 'statements': [('statement', 'CSW70 (2026) : thème prioritaire', 'https://www.unwomen.org/en/how-we-work/commission-on-the-status-of-women/csw70-2026')],
+                 'statements': [('statement', 'CSW70 (2026) : thème prioritaire', 'https://www.unwomen.org/en/how-we-work/commission-on-the-status-of-women/csw70-2026')],
              }),
         dict(num='02', title='Mettre fin aux violences faites aux femmes et aux filles, y compris la violence en ligne et les hypertrucages',
              desc='La violence s’est déplacée en ligne plus vite que le droit, et les images de femmes générées par intelligence artificielle sont désormais un outil de campagne. Les conférences traitent ce sujet à la fois comme une question de violence et comme une question de technologie, et une résolution peut viser en même temps les plateformes, la police et les tribunaux.',
              angles=[
                  'La violence fondée sur l’image et la responsabilité des plateformes',
                  'Les hébergements d’urgence, le signalement et le coût de partir',
-                 'Données et mesure : qu’est-ce qui compte comme violence',
+                 'Données et mesure : qu’est-ce qui compte comme violence',
              ],
              src={
                  'articles': [('article', 'ONU Info', 'https://news.un.org/en/')],
                  'websites': [
                      ('website', 'mymun, sujets MUN 2026-27 (comptage de l’agrégateur)', 'https://mymun.com/committees/topics'),
-                     ('website', 'ONU Femmes : mettre fin à la violence à l’égard des femmes', 'https://www.unwomen.org/en/what-we-do/ending-violence-against-women'),
+                     ('website', 'ONU Femmes : mettre fin à la violence à l’égard des femmes', 'https://www.unwomen.org/en/what-we-do/ending-violence-against-women'),
                      ('website', 'Campagne Tous unis', 'https://www.unwomen.org/en/what-we-do/ending-violence-against-women/unite'),
                  ],
              }),
         dict(num='03', title='L’autonomisation économique des femmes et l’économie du soin',
-             desc='Le travail de soin non rémunéré est la raison pour laquelle l’écart de participation persiste, et le débat porte sur qui paie pour le combler. C’est le sujet le plus susceptible d’aboutir dans ce comité : crèches, congés parentaux, socles de protection sociale et économie informelle prennent tous un langage concret.',
+             desc='Le travail de soin non rémunéré est la raison pour laquelle l’écart de participation persiste, et le débat porte sur qui paie pour le combler. C’est le sujet le plus susceptible d’aboutir dans ce comité : crèches, congés parentaux, socles de protection sociale et économie informelle prennent tous un langage concret.',
              angles=[
                  'Reconnaître, réduire et redistribuer le soin non rémunéré',
                  'La protection sociale des travailleurs de l’informel',
                  'L’inclusion financière et la propriété des biens',
              ],
              src={
-                 'articles': [('article', 'ONU Info : femmes', 'https://news.un.org/en/')],
+                 'articles': [('article', 'ONU Info : femmes', 'https://news.un.org/en/')],
                  'websites': [
                      ('website', 'mymun, sujets MUN 2026-27 (comptage de l’agrégateur)', 'https://mymun.com/committees/topics'),
-                     ('website', 'ONU Femmes : autonomisation économique', 'https://www.unwomen.org/en/what-we-do/economic-empowerment'),
+                     ('website', 'ONU Femmes : autonomisation économique', 'https://www.unwomen.org/en/what-we-do/economic-empowerment'),
                      ('website', 'OIT', 'https://www.ilo.org/'),
                  ],
              }),
-        dict(num='04', title='Femmes, paix et sécurité : otages, détention et violences sexuelles liées aux conflits',
+        dict(num='04', title='Femmes, paix et sécurité : otages, détention et violences sexuelles liées aux conflits',
              desc='AMUN traite de la libération des femmes et des enfants pris en otage dans les conflits armés, ce qui relève du programme femmes, paix et sécurité et touche au travail du Conseil de sécurité. C’est ici le sujet au cadre juridique le plus clair et à la couverture politique la plus mince.',
              angles=[
                  'Otages, détention et accès aux prisonniers',
                  'Les violences sexuelles liées aux conflits comme crime de guerre',
-                 'Les femmes à la table : la participation comme prévention',
+                 'Les femmes à la table : la participation comme prévention',
              ],
              src={
                  'articles': [('article', 'ONU Info', 'https://news.un.org/en/')],
                  'websites': [
                      ('website', 'AMUN 2026, sujets', 'https://amun.org/topics/'),
-                     ('website', 'ONU Femmes : paix et sécurité', 'https://www.unwomen.org/en/what-we-do/peace-and-security'),
+                     ('website', 'ONU Femmes : paix et sécurité', 'https://www.unwomen.org/en/what-we-do/peace-and-security'),
                      ('website', 'Bureau de la Représentante spéciale sur les violences sexuelles dans les conflits', 'https://www.un.org/sexualviolenceinconflict/'),
                  ],
              }),
     ],
-    stances='Positions des pays : où en sont 23 délégations, sujet par sujet — <a href="../unwomen-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
+    stances='Positions des pays : où en sont 23 délégations, sujet par sujet — <a href="../unwomen-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
     also=[
-        ('also', 'Les femmes dans le leadership et la participation politique : LEMUN 2026 AG3 ; mymun', 'https://www.lemun.org/committees-and-issues-2026/'),
+        ('also', 'Les femmes dans le leadership et la participation politique : LEMUN 2026 AG3 ; mymun', 'https://www.lemun.org/committees-and-issues-2026/'),
     ],
     useful=[
         ('video', 'UN Web TV (séances officielles, en direct et archivées)', 'https://webtv.un.org/en'),
-        ('statement', 'Débat général : les déclarations de chaque pays', 'https://gadebate.un.org/en'),
-        ('statement', 'Secrétaire général : déclarations et discours', 'https://www.un.org/sg/en'),
+        ('statement', 'Débat général : les déclarations de chaque pays', 'https://gadebate.un.org/en'),
+        ('statement', 'Secrétaire général : déclarations et discours', 'https://www.un.org/sg/en'),
         ('statement', 'Comptes rendus et communiqués de presse de l’ONU', 'https://press.un.org/en'),
     ],
     others=others('comite-onu-femmes.html'), **around('comite-onu-femmes.html')
@@ -634,7 +634,7 @@ EXTRA.append(dict(
 EXTRA.append(dict(
     slug='comite-ua.html', en='committee-au.html', code='UA', index='07',
     title='UA — sujets et ordres du jour — MOON MUN Maroc',
-    desc='Union africaine : les sujets MUN les plus courants, les ordres du jour et les sources.',
+    desc='Union africaine : les sujets MUN les plus courants, les ordres du jour et les sources.',
     lead_strong='Union africaine.',
     lead='L’organisation continentale de 55 États membres, qui œuvre à l’unité, à la paix et au développement en Afrique.',
     langs=[('../committee-au.html', 'en', 'en', 'English')],
@@ -647,12 +647,12 @@ EXTRA.append(dict(
     about='L’Union africaine réunit les 55 États membres du continent. Ses principaux organes comprennent la Conférence des chefs d’État, le Conseil exécutif, la Commission et le Conseil de paix et de sécurité. Son plan à long terme est l’Agenda 2063, et le débat mêle souvent sécurité, commerce, développement et la voix de l’Afrique dans les instances mondiales.',
     tips=[
         'Ancrez votre position dans l’Agenda 2063 et dans l’Acte constitutif de l’Union.',
-        'Soulignez l’appropriation africaine : « des solutions africaines aux problèmes africains ».',
+        'Soulignez l’appropriation africaine : « des solutions africaines aux problèmes africains ».',
         'Utilisez les communiqués et les décisions de l’Union africaine comme sources primaires.',
     ],
     topics=[
         dict(num='01', title='Coups d’État, changements anticonstitutionnels de gouvernement et recul démocratique',
-             desc='OLMUN a fait de ce sujet le seul sujet Union africaine de 2026, et TechMUN le présente comme un déficit de légitimité : plus de 10 pour cent des États membres sont suspendus après des prises de pouvoir militaires, et plus de 60 pour cent du budget de programme de l’Union vient encore de bailleurs extérieurs.',
+             desc='OLMUN a fait de ce sujet le seul sujet Union africaine de 2026, et TechMUN le présente comme un déficit de légitimité : plus de 10 pour cent des États membres sont suspendus après des prises de pouvoir militaires, et plus de 60 pour cent du budget de programme de l’Union vient encore de bailleurs extérieurs.',
              angles=[
                  'La suspension comme sanction, et ce qui se passe quand elle échoue',
                  'La reconnaissance des gouvernements et les limites des normes continentales',
@@ -667,14 +667,14 @@ EXTRA.append(dict(
                  ],
              }),
         dict(num='02', title='Les opérations de paix menées par l’UA et qui les paie',
-             desc='Les opérations de paix de l’Union africaine sont désormais en partie financées par des contributions obligatoires au titre de la résolution 2719, que le Conseil de sécurité réexamine trois ans après. Le débat porte sur l’argent, sur le commandement, et sur ce que « mené par l’Afrique » signifie réellement.',
+             desc='Les opérations de paix de l’Union africaine sont désormais en partie financées par des contributions obligatoires au titre de la résolution 2719, que le Conseil de sécurité réexamine trois ans après. Le débat porte sur l’argent, sur le commandement, et sur ce que « mené par l’Afrique » signifie réellement.',
              angles=[
                  'Les contributions obligatoires et les conditions qui les accompagnent',
                  'L’AUSSOM et le recul des opérations de paix de l’ONU',
                  'Commandement, responsabilité et respect des droits humains',
              ],
              src={
-                 'articles': [('article', 'Security Council Report : la résolution 2719, trois ans après', 'https://www.securitycouncilreport.org/monthly-forecast/2026-12/resolution-2719-three-years-on-where-to-from-here.php')],
+                 'articles': [('article', 'Security Council Report : la résolution 2719, trois ans après', 'https://www.securitycouncilreport.org/monthly-forecast/2026-12/resolution-2719-three-years-on-where-to-from-here.php')],
                  'websites': [
                      ('website', 'TechMUN, guide de fond UA', 'https://gtmun.gatech.edu/wp-content/uploads/2026/TECHMUN-BGG/African%20Union.pdf'),
                      ('website', 'Conseil de paix et de sécurité de l’UA', 'https://www.peaceau.org/'),
@@ -682,14 +682,14 @@ EXTRA.append(dict(
                  ],
              }),
         dict(num='03', title='La rupture AES-CEDEAO et l’intégration continentale',
-             desc='Le Mali, le Burkina Faso et le Niger ont formé l’Alliance des États du Sahel et quitté la CEDEAO, et l’Union africaine doit décider s’il s’agit d’un bloc rival ou d’une réalité régionale à intégrer. La question commerciale suit : la ZLECAf suppose un continent qui continue pourtant de se diviser en clubs.',
+             desc='Le Mali, le Burkina Faso et le Niger ont formé l’Alliance des États du Sahel et quitté la CEDEAO, et l’Union africaine doit décider s’il s’agit d’un bloc rival ou d’une réalité régionale à intégrer. La question commerciale suit : la ZLECAf suppose un continent qui continue pourtant de se diviser en clubs.',
              angles=[
                  'Reconnaissance et dialogue avec les nouveaux blocs',
                  'Libre circulation et coût de la fermeture des frontières',
                  'Revendications de souveraineté face aux investisseurs extérieurs',
              ],
              src={
-                 'articles': [('article', 'ONU Info : Afrique', 'https://news.un.org/en/news/region/africa')],
+                 'articles': [('article', 'ONU Info : Afrique', 'https://news.un.org/en/news/region/africa')],
                  'websites': [
                      ('website', 'TechMUN, guide de fond UA (étude de cas AES)', 'https://gtmun.gatech.edu/wp-content/uploads/2026/TECHMUN-BGG/African%20Union.pdf'),
                      ('website', 'LEMUN 2026, comité UA', 'https://www.lemun.org/committees-and-issues-2026/'),
@@ -697,14 +697,14 @@ EXTRA.append(dict(
                  ],
              }),
         dict(num='04', title='Pénurie d’eau et sécurité alimentaire en Afrique',
-             desc='LEMUN traite de l’accès à l’eau douce comme d’une question d’Union africaine, et c’est sa place : bassins partagés, barrages en amont et en aval, et les systèmes alimentaires qui en dépendent. C’est aussi le sujet qui relie l’agenda de développement de l’Union à son agenda de sécurité.',
+             desc='LEMUN traite de l’accès à l’eau douce comme d’une question d’Union africaine, et c’est sa place : bassins partagés, barrages en amont et en aval, et les systèmes alimentaires qui en dépendent. C’est aussi le sujet qui relie l’agenda de développement de l’Union à son agenda de sécurité.',
              angles=[
                  'Bassins transfrontaliers et obligation de notification',
                  'Irrigation, sécurité alimentaire et eau virtuelle',
                  'Demande urbaine contre offre rurale',
              ],
              src={
-                 'articles': [('article', 'ONU Info : Afrique', 'https://news.un.org/en/news/region/africa')],
+                 'articles': [('article', 'ONU Info : Afrique', 'https://news.un.org/en/news/region/africa')],
                  'websites': [
                      ('website', 'LEMUN 2026, comité UA', 'https://www.lemun.org/committees-and-issues-2026/'),
                      ('website', 'FAO', 'https://www.fao.org/'),
@@ -712,14 +712,14 @@ EXTRA.append(dict(
                  ],
              }),
     ],
-    stances='Positions des pays : où en sont 14 États membres, sujet par sujet — <a href="../au-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
+    stances='Positions des pays : où en sont 14 États membres, sujet par sujet — <a href="../au-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
     also=[
-        ('also', 'L’Agenda 2063 et la voix de l’Afrique dans la gouvernance mondiale : trop abstrait pour être débattu ; renvoyé aux sujets 02 et 03', 'https://au.int/en/agenda2063/overview'),
+        ('also', 'L’Agenda 2063 et la voix de l’Afrique dans la gouvernance mondiale : trop abstrait pour être débattu ; renvoyé aux sujets 02 et 03', 'https://au.int/en/agenda2063/overview'),
     ],
     useful=[
         ('video', 'UN Web TV (séances officielles, en direct et archivées)', 'https://webtv.un.org/en'),
-        ('statement', 'Débat général : les déclarations de chaque pays', 'https://gadebate.un.org/en'),
-        ('statement', 'Secrétaire général : déclarations et discours', 'https://www.un.org/sg/en'),
+        ('statement', 'Débat général : les déclarations de chaque pays', 'https://gadebate.un.org/en'),
+        ('statement', 'Secrétaire général : déclarations et discours', 'https://www.un.org/sg/en'),
         ('statement', 'Comptes rendus et communiqués de presse de l’ONU', 'https://press.un.org/en'),
     ],
     others=others('comite-ua.html'), **around('comite-ua.html')
@@ -729,7 +729,7 @@ EXTRA.append(dict(
 EXTRA.append(dict(
     slug='comite-ue.html', en='committee-eu.html', code='UE', index='08',
     title='UE — sujets et ordres du jour — MOON MUN Maroc',
-    desc='Union européenne (Conseil de l’UE) : les sujets MUN les plus courants, les ordres du jour et les sources.',
+    desc='Union européenne (Conseil de l’UE) : les sujets MUN les plus courants, les ordres du jour et les sources.',
     lead_strong='Union européenne (Conseil de l’UE).',
     lead='L’Union de 27 États membres, qui façonne le droit et les politiques d’un marché unique et au-delà.',
     langs=[('../committee-eu.html', 'en', 'en', 'English')],
@@ -741,7 +741,7 @@ EXTRA.append(dict(
     ],
     about='Le Conseil de l’Union européenne réunit les ministres des 27 États membres pour adopter les lois et coordonner les politiques, aux côtés du Parlement européen et de la Commission. Les simulations MUN portent sur la négociation entre intérêts nationaux et objectifs européens communs. Les décisions exigent souvent la majorité qualifiée ou l’unanimité, selon le domaine.',
     tips=[
-        'Sachez quelle règle de vote s’applique à votre sujet : elle décide qui peut bloquer un accord.',
+        'Sachez quelle règle de vote s’applique à votre sujet : elle décide qui peut bloquer un accord.',
         'Citez les traités et les règlements existants comme précédents.',
         'Équilibrez l’intérêt national et le compromis nécessaire pour réunir 27 voix.',
     ],
@@ -749,8 +749,8 @@ EXTRA.append(dict(
         dict(num='01', title='L’élargissement et la réforme de la prise de décision avant lui',
              desc='Le cycle Model EU 2027 traite de la réforme de la prise de décision avant tout nouvel élargissement, avec une adhésion associée proposée comme statut intermédiaire. Une Union de plus de trente membres ne peut pas garder l’unanimité en politique étrangère, et le marchandage porte sur le vote à la majorité contre des garanties pour les petits États.',
              angles=[
-                 'La majorité qualifiée en politique étrangère : qu’est-ce qui remplace le veto',
-                 'L’adhésion associée : une étape ou une destination',
+                 'La majorité qualifiée en politique étrangère : qu’est-ce qui remplace le veto',
+                 'L’adhésion associée : une étape ou une destination',
                  'Des garanties pour les petits États membres',
              ],
              src={
@@ -758,11 +758,11 @@ EXTRA.append(dict(
                      ('website', 'West Coast Model EU 2027, sujets', 'https://jsis.washington.edu/euwesteurope/wp-content/uploads/sites/11/2026/10/WCMEU-2027-Topics-FINAL.pdf'),
                      ('website', 'LEMUN 2026, Conseil européen des affaires étrangères', 'https://www.lemun.org/committees-and-issues-2026/'),
                      ('website', 'Conseil européen', 'https://www.consilium.europa.eu/en/'),
-                     ('website', 'Commission européenne : élargissement', 'https://enlargement.ec.europa.eu/'),
+                     ('website', 'Commission européenne : élargissement', 'https://enlargement.ec.europa.eu/'),
                  ],
              }),
         dict(num='02', title='La défense européenne et l’article 42.7',
-             desc='LEMUN traite de l’interprétation et de la mise en œuvre possible de l’article 42.7, la clause de défense mutuelle qui n’a jamais été invoquée. C’est la question constitutionnelle la plus tranchante de l’Union : qui décide, ce qui est dû, et si elle remplace l’OTAN ou s’ajoute à elle.',
+             desc='LEMUN traite de l’interprétation et de la mise en œuvre possible de l’article 42.7, la clause de défense mutuelle qui n’a jamais été invoquée. C’est la question constitutionnelle la plus tranchante de l’Union : qui décide, ce qui est dû, et si elle remplace l’OTAN ou s’ajoute à elle.',
              angles=[
                  'L’article 42.7 face à l’article 5 du traité de l’OTAN',
                  'Qui décide qu’une agression armée a eu lieu',
@@ -777,9 +777,9 @@ EXTRA.append(dict(
                  ],
              }),
         dict(num='03', title='Migration, asile et sécurité des frontières',
-             desc='La sécurité des frontières et la gestion des réfugiés figurent à l’ordre du jour de plusieurs conseils Model EU cette saison, et le débat porte autant sur la compétence que sur la politique : qui décide des retours, ce que la solidarité oblige un État membre à accepter, et ce qui se passe à la frontière extérieure.',
+             desc='La sécurité des frontières et la gestion des réfugiés figurent à l’ordre du jour de plusieurs conseils Model EU cette saison, et le débat porte autant sur la compétence que sur la politique : qui décide des retours, ce que la solidarité oblige un État membre à accepter, et ce qui se passe à la frontière extérieure.',
              angles=[
-                 'La solidarité entre États membres : relocalisation ou paiement',
+                 'La solidarité entre États membres : relocalisation ou paiement',
                  'Externaliser les frontières et la légalité des retours',
                  'Procédures d’asile et droit de recours',
              ],
@@ -792,7 +792,7 @@ EXTRA.append(dict(
                  ],
              }),
         dict(num='04', title='L’IA, les marchés numériques et la régulation des plateformes',
-             desc='L’Union a le corpus de règles le plus développé sur les plateformes et écrit maintenant celui sur l’intelligence artificielle. Les conférences la traitent comme une régulation de marché, et c’est le bon cadre : le débat porte sur les contrôleurs d’accès, l’interopérabilité, et la capacité des entreprises européennes à être compétitives sous des règles européennes.',
+             desc='L’Union a le corpus de règles le plus développé sur les plateformes et écrit maintenant celui sur l’intelligence artificielle. Les conférences la traitent comme une régulation de marché, et c’est le bon cadre : le débat porte sur les contrôleurs d’accès, l’interopérabilité, et la capacité des entreprises européennes à être compétitives sous des règles européennes.',
              angles=[
                  'Contrôleurs d’accès, interopérabilité et définition du marché',
                  'Responsabilité de l’IA et obligations de transparence',
@@ -802,19 +802,19 @@ EXTRA.append(dict(
                  'websites': [
                      ('website', 'LEMUN 2026, Conseil européen des affaires européennes', 'https://www.lemun.org/committees-and-issues-2026/'),
                      ('website', 'West Coast Model EU 2027, sujets (fonds pour la technologie souveraine)', 'https://jsis.washington.edu/euwesteurope/wp-content/uploads/sites/11/2026/10/WCMEU-2027-Topics-FINAL.pdf'),
-                     ('website', 'Commission européenne : stratégie numérique', 'https://digital-strategy.ec.europa.eu/en'),
+                     ('website', 'Commission européenne : stratégie numérique', 'https://digital-strategy.ec.europa.eu/en'),
                      ('website', 'mymun, sujets MUN 2026-27 (comptage de l’agrégateur)', 'https://mymun.com/committees/topics'),
                  ],
              }),
     ],
-    stances='Positions des pays : où en sont 19 États membres, sujet par sujet — <a href="../eu-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
+    stances='Positions des pays : où en sont 19 États membres, sujet par sujet — <a href="../eu-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
     also=[
-        ('also', 'Le Pacte vert européen et la neutralité climatique : le climat relève du PNUE et de l’AGNU cette saison ; aucun ordre du jour européen de l’échantillon ne le porte', 'https://climate.ec.europa.eu/index_en'),
+        ('also', 'Le Pacte vert européen et la neutralité climatique : le climat relève du PNUE et de l’AGNU cette saison ; aucun ordre du jour européen de l’échantillon ne le porte', 'https://climate.ec.europa.eu/index_en'),
     ],
     useful=[
         ('video', 'UN Web TV (séances officielles, en direct et archivées)', 'https://webtv.un.org/en'),
-        ('statement', 'Débat général : les déclarations de chaque pays', 'https://gadebate.un.org/en'),
-        ('statement', 'Secrétaire général : déclarations et discours', 'https://www.un.org/sg/en'),
+        ('statement', 'Débat général : les déclarations de chaque pays', 'https://gadebate.un.org/en'),
+        ('statement', 'Secrétaire général : déclarations et discours', 'https://www.un.org/sg/en'),
         ('statement', 'Comptes rendus et communiqués de presse de l’ONU', 'https://press.un.org/en'),
     ],
     others=others('comite-ue.html'), **around('comite-ue.html')
@@ -824,7 +824,7 @@ EXTRA.append(dict(
 EXTRA.append(dict(
     slug='comite-unesco.html', en='committee-unesco.html', code='UNESCO', index='09',
     title='UNESCO — sujets et ordres du jour — MOON MUN Maroc',
-    desc='UNESCO : les sujets MUN les plus courants, les ordres du jour et les sources.',
+    desc='UNESCO : les sujets MUN les plus courants, les ordres du jour et les sources.',
     lead_strong='UNESCO.',
     lead='L’agence de l’ONU pour l’éducation, les sciences, la culture et la communication.',
     langs=[('../committee-unesco.html', 'en', 'en', 'English')],
@@ -836,28 +836,28 @@ EXTRA.append(dict(
     ],
     about='L’UNESCO promeut la coopération internationale dans l’éducation, les sciences, la culture et l’information. Elle est connue pour la Liste du patrimoine mondial, le suivi mondial de l’éducation et les normes éthiques sur les technologies émergentes. Les comités produisent surtout des recommandations, des conventions et des plans d’action.',
     tips=[
-        'Donnez des exemples concrets : des sites, des programmes et des pays nommés rendent un discours mémorable.',
+        'Donnez des exemples concrets : des sites, des programmes et des pays nommés rendent un discours mémorable.',
         'Reliez vos propositions sur la culture et l’éducation aux objectifs de développement durable, en particulier l’objectif 4.',
         'Utilisez les conventions de l’UNESCO comme base juridique de vos solutions.',
     ],
     topics=[
         dict(num='01', title='L’éthique de l’IA et l’IA dans l’éducation',
-             desc='L’intelligence artificielle dans l’éducation est le dossier de l’UNESCO qui avance le plus vite : moins de 10 pour cent des établissements interrogés avaient une politique en la matière quand les lignes directrices ont été écrites, et la question est maintenant de savoir si l’éducation s’adapte à la technologie ou lui fixe des conditions.',
+             desc='L’intelligence artificielle dans l’éducation est le dossier de l’UNESCO qui avance le plus vite : moins de 10 pour cent des établissements interrogés avaient une politique en la matière quand les lignes directrices ont été écrites, et la question est maintenant de savoir si l’éducation s’adapte à la technologie ou lui fixe des conditions.',
              angles=[
                  'La dépendance cognitive et la finalité de l’évaluation',
                  'La formation des enseignants et les achats',
-                 'Des recommandations plutôt qu’une régulation : ce que l’UNESCO peut réellement faire',
+                 'Des recommandations plutôt qu’une régulation : ce que l’UNESCO peut réellement faire',
              ],
              src={
                  'articles': [('article', 'ONU Info', 'https://news.un.org/en/')],
                  'websites': [
                      ('website', 'NAMUN 2027, UNESCO', 'https://www.namun.org/unesco'),
-                     ('website', 'UNESCO : intelligence artificielle', 'https://www.unesco.org/en/artificial-intelligence'),
+                     ('website', 'UNESCO : intelligence artificielle', 'https://www.unesco.org/en/artificial-intelligence'),
                      ('website', 'mymun, sujets MUN 2026-27 (comptage de l’agrégateur)', 'https://mymun.com/committees/topics'),
                  ],
              }),
         dict(num='02', title='Le patrimoine culturel dans les conflits',
-             desc='Le patrimoine est détruit délibérément en Ukraine, au Soudan, à Gaza et au Sahel, et les outils de l’UNESCO sont juridiques plutôt que militaires : les conventions de 1954 et de 1970, la liste de protection renforcée, et la documentation qui rend la reconstruction possible.',
+             desc='Le patrimoine est détruit délibérément en Ukraine, au Soudan, à Gaza et au Sahel, et les outils de l’UNESCO sont juridiques plutôt que militaires : les conventions de 1954 et de 1970, la liste de protection renforcée, et la documentation qui rend la reconstruction possible.',
              angles=[
                  'La protection renforcée et ce qu’elle impose',
                  'Le trafic illicite et les pays de marché',
@@ -867,7 +867,7 @@ EXTRA.append(dict(
                  'articles': [('article', 'ONU Info', 'https://news.un.org/en/')],
                  'websites': [
                      ('website', 'CSMUN 2026, ordre du jour', 'https://mun.campion.edu.gr/agenda-2026/'),
-                     ('website', 'UNESCO : patrimoine et conflits armés', 'https://www.unesco.org/en/heritage-armed-conflicts'),
+                     ('website', 'UNESCO : patrimoine et conflits armés', 'https://www.unesco.org/en/heritage-armed-conflicts'),
                      ('website', 'Centre du patrimoine mondial de l’UNESCO', 'https://whc.unesco.org/'),
                  ],
              }),
@@ -882,7 +882,7 @@ EXTRA.append(dict(
                  'articles': [('article', 'ONU Info', 'https://news.un.org/en/')],
                  'websites': [
                      ('website', 'NAMUN 2027, UNESCO', 'https://www.namun.org/unesco'),
-                     ('website', 'UNESCO : décennie des langues autochtones', 'https://www.unesco.org/en/decades/indigenous-languages'),
+                     ('website', 'UNESCO : décennie des langues autochtones', 'https://www.unesco.org/en/decades/indigenous-languages'),
                  ],
              }),
         dict(num='04', title='L’accès à l’éducation et la fracture numérique',
@@ -893,22 +893,22 @@ EXTRA.append(dict(
                  'Ressources éducatives libres et droit d’auteur',
              ],
              src={
-                 'articles': [('article', 'ONU Info : éducation', 'https://news.un.org/en/')],
+                 'articles': [('article', 'ONU Info : éducation', 'https://news.un.org/en/')],
                  'websites': [
                      ('website', 'CSMUN 2026, ordre du jour', 'https://mun.campion.edu.gr/agenda-2026/'),
                      ('website', 'mymun, sujets MUN 2026-27 (comptage de l’agrégateur)', 'https://mymun.com/committees/topics'),
-                     ('website', 'UNESCO : éducation', 'https://www.unesco.org/en/education'),
+                     ('website', 'UNESCO : éducation', 'https://www.unesco.org/en/education'),
                  ],
              }),
     ],
-    stances='Positions des pays : où en sont 14 États membres, sujet par sujet — <a href="../unesco-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
+    stances='Positions des pays : où en sont 14 États membres, sujet par sujet — <a href="../unesco-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
     also=[
-        ('also', 'La liberté de la presse et la sécurité des journalistes : un programme permanent de l’UNESCO', 'https://www.unesco.org/en/safety-journalists'),
+        ('also', 'La liberté de la presse et la sécurité des journalistes : un programme permanent de l’UNESCO', 'https://www.unesco.org/en/safety-journalists'),
     ],
     useful=[
         ('video', 'UN Web TV (séances officielles, en direct et archivées)', 'https://webtv.un.org/en'),
-        ('statement', 'Débat général : les déclarations de chaque pays', 'https://gadebate.un.org/en'),
-        ('statement', 'Secrétaire général : déclarations et discours', 'https://www.un.org/sg/en'),
+        ('statement', 'Débat général : les déclarations de chaque pays', 'https://gadebate.un.org/en'),
+        ('statement', 'Secrétaire général : déclarations et discours', 'https://www.un.org/sg/en'),
         ('statement', 'Comptes rendus et communiqués de presse de l’ONU', 'https://press.un.org/en'),
     ],
     others=others('comite-unesco.html'), **around('comite-unesco.html')
@@ -918,7 +918,7 @@ EXTRA.append(dict(
 EXTRA.append(dict(
     slug='comite-pnue.html', en='committee-unep.html', code='PNUE', index='10',
     title='PNUE — sujets et ordres du jour — MOON MUN Maroc',
-    desc='Programme des Nations unies pour l’environnement : les sujets MUN les plus courants, les ordres du jour et les sources.',
+    desc='Programme des Nations unies pour l’environnement : les sujets MUN les plus courants, les ordres du jour et les sources.',
     lead_strong='Programme des Nations unies pour l’environnement.',
     lead='L’autorité mondiale de référence sur l’environnement au sein du système onusien.',
     langs=[('../committee-unep.html', 'en', 'en', 'English')],
@@ -930,22 +930,22 @@ EXTRA.append(dict(
     ],
     about='Le PNUE fixe l’agenda environnemental mondial par l’Assemblée des Nations unies pour l’environnement, où tous les États membres se réunissent. Il appuie les politiques sur le climat, la biodiversité, la pollution et les océans, et travaille en lien étroit avec les secrétariats de conventions comme la CCNUCC et la Convention sur la diversité biologique.',
     tips=[
-        'Utilisez les rapports du GIEC et du PNUE pour les chiffres : la crédibilité scientifique renforce une position.',
-        'Distinguez les responsabilités : émissions historiques, capacités et vulnérabilité diffèrent selon les pays.',
+        'Utilisez les rapports du GIEC et du PNUE pour les chiffres : la crédibilité scientifique renforce une position.',
+        'Distinguez les responsabilités : émissions historiques, capacités et vulnérabilité diffèrent selon les pays.',
         'Associez chaque ambition à un mécanisme de financement et de suivi.',
     ],
     topics=[
         dict(num='01', title='Un traité mondial contre la pollution plastique',
-             desc='Le comité intergouvernemental de négociation est toujours ouvert, avec une session supplémentaire prévue après l’échec des tours précédents à surmonter le clivage sur les limites de production. Cet échec est le débat : un traité qui plafonne la quantité de plastique produite, ou seulement ce qu’on en fait.',
+             desc='Le comité intergouvernemental de négociation est toujours ouvert, avec une session supplémentaire prévue après l’échec des tours précédents à surmonter le clivage sur les limites de production. Cet échec est le débat : un traité qui plafonne la quantité de plastique produite, ou seulement ce qu’on en fait.',
              angles=[
                  'Plafonds de production contre gestion des déchets',
                  'Les substances chimiques préoccupantes et la conception des produits',
                  'Financement et transfert de technologie',
              ],
              src={
-                 'articles': [('article', 'ONU Info : environnement', 'https://news.un.org/en/')],
+                 'articles': [('article', 'ONU Info : environnement', 'https://news.un.org/en/')],
                  'websites': [
-                     ('website', 'PNUE : comité intergouvernemental de négociation', 'https://www.unep.org/inc-plastic-pollution'),
+                     ('website', 'PNUE : comité intergouvernemental de négociation', 'https://www.unep.org/inc-plastic-pollution'),
                      ('website', 'AMUN 2026, sujets', 'https://amun.org/topics/'),
                      ('website', 'mymun, sujets MUN 2026-27 (comptage de l’agrégateur)', 'https://mymun.com/committees/topics'),
                  ],
@@ -968,7 +968,7 @@ EXTRA.append(dict(
         dict(num='03', title='Biodiversité et protection de la nature',
              desc='L’objectif mondial pour la nature à l’horizon 2030 est le cadre que reprennent les conférences, et l’écart entre les engagements et la gestion réelle des aires protégées en est la substance. C’est aussi là que l’argument sur qui paie la conservation pèse le plus lourd sur les pays en développement.',
              angles=[
-                 'Trente pour trente : la surface contre l’efficacité',
+                 'Trente pour trente : la surface contre l’efficacité',
                  'La gestion autochtone et les droits fonciers',
                  'Les crédits de biodiversité et leurs risques',
              ],
@@ -988,7 +988,7 @@ EXTRA.append(dict(
                  'Recyclage, substitution et conception circulaire',
              ],
              src={
-                 'articles': [('article', 'ONU Info : environnement', 'https://news.un.org/en/')],
+                 'articles': [('article', 'ONU Info : environnement', 'https://news.un.org/en/')],
                  'websites': [
                      ('website', 'LEMUN 2026, Assemblée des Nations unies pour l’environnement', 'https://www.lemun.org/committees-and-issues-2026/'),
                      ('website', 'THIMUN La Haye 2027, les questions à l’ordre du jour', 'https://thehague.thimun.org/wp-content/uploads/2026/09/THIMUN-2027-Conference-Info-Handbook-final-1.pdf'),
@@ -996,14 +996,14 @@ EXTRA.append(dict(
                  ],
              }),
     ],
-    stances='Positions des pays : où en sont 14 délégations, sujet par sujet — <a href="../unep-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
+    stances='Positions des pays : où en sont 14 délégations, sujet par sujet — <a href="../unep-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
     also=[
-        ('also', 'L’exploitation minière en haute mer et l’obsolescence programmée : CSMUN 2026, Commission de l’environnement ; LEMUN 2026, ANUE', 'https://www.isa.org.jm/'),
+        ('also', 'L’exploitation minière en haute mer et l’obsolescence programmée : CSMUN 2026, Commission de l’environnement ; LEMUN 2026, ANUE', 'https://www.isa.org.jm/'),
     ],
     useful=[
         ('video', 'UN Web TV (séances officielles, en direct et archivées)', 'https://webtv.un.org/en'),
-        ('statement', 'Débat général : les déclarations de chaque pays', 'https://gadebate.un.org/en'),
-        ('statement', 'Secrétaire général : déclarations et discours', 'https://www.un.org/sg/en'),
+        ('statement', 'Débat général : les déclarations de chaque pays', 'https://gadebate.un.org/en'),
+        ('statement', 'Secrétaire général : déclarations et discours', 'https://www.un.org/sg/en'),
         ('statement', 'Comptes rendus et communiqués de presse de l’ONU', 'https://press.un.org/en'),
     ],
     others=others('comite-pnue.html'), **around('comite-pnue.html')

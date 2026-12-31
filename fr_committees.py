@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Les dix pages de comité, en français.
 
-Chaque comité est une donnée : les mêmes faits, les mêmes sujets, les mêmes
+Chaque comité est une donnée : les mêmes faits, les mêmes sujets, les mêmes
 sources que la page anglaise, écrits en français. Le rendu est ici, une fois,
 pour que les dix pages aient la même structure et les mêmes liens croisés.
 """
@@ -13,7 +13,7 @@ ORDER = ['articles', 'videos', 'websites', 'statements']
 
 COMMITTEES = []
 
-# L'ordre de l'académie : sert au fil précédent / suivant et à la liste des
+# L'ordre de l'académie : sert au fil précédent / suivant et à la liste des
 # autres comités, en bas de chaque page.
 ALL = [
     ('comite-csn.html', 'CSNU'), ('comite-spm.html', 'SPM'), ('comite-agnu.html', 'AGNU'),
@@ -58,11 +58,11 @@ def groups_html(src):
 
 def paper_note(t):
     """Le lien vers la note de position, quand le sujet vient d'un délégué.
-    La note est en anglais : le lien le dit, et porte hreflang."""
+    La note est en anglais : le lien le dit, et porte hreflang."""
     p = t.get('paper')
     if not p:
         return ''
-    return ('<p class="demo-note"><strong>Note de position :</strong> '
+    return ('<p class="demo-note"><strong>Note de position :</strong> '
             '<a href="../%s" hreflang="en">%s</a></p>' % (p[0], esc(p[1])))
 
 
@@ -87,7 +87,7 @@ def body(c):
     others = ''.join('<a href="%s">%s</a>' % (x[0], x[1]) for x in c['others'])
     return f'''  <main>
 <section class="hero committee-hero section-wrap" id="home">
-      <div class="hero-copy"><nav class="crumbs" aria-label="Fil d’Ariane"><a href="academie.html">Académie</a> <span>/</span> <span class="crumb-now">{c['code']}</span></nav><h1>{c['code']} <span>sujets et ordres du jour.</span></h1><p class="hero-lede"><strong>{c['lead_strong']}</strong> {c['lead']}</p>
+      <div class="hero-copy"><nav class="crumbs" aria-label="Fil d’Ariane"><a href="academie.html">Académie</a> <span>/</span> <span class="crumb-now">{c['code']}</span></nav><h1>{c['code']} : <span>sujets et ordres du jour.</span></h1><p class="hero-lede"><strong>{c['lead_strong']}</strong> {c['lead']}</p>
         <div class="hero-buttons"><a class="button button-primary" href="#topics">Aller aux sujets <span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" focusable="false"><path d="M8 3.5v9M4.5 9 8 12.5 11.5 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="button button-ghost" href="academie.html">Tous les comités</a>{lang}</div></div>
     </section>
     <section class="resource-section about-band"><div class="section-wrap committee-body">
@@ -104,7 +104,7 @@ def body(c):
       <div class="topic-list">{''.join(topics)}</div>
       {also}
       {useful}
-      <p class="demo-note">Les liens ouvrent des sources officielles ou reconnues, en anglais le plus souvent. Les sujets évoluent vite : vérifiez chaque source pour les derniers développements avant d’écrire votre position.</p>
+      <p class="demo-note">Les liens ouvrent des sources officielles ou reconnues, en anglais le plus souvent. Les sujets évoluent vite : vérifiez chaque source pour les derniers développements avant d’écrire votre position.</p>
       <div class="committee-nav"><a href="{c['prev']}">← {c['prev_code']}</a><a href="academie.html">Tous les comités</a><a href="{c['next']}">{c['next_code']} →</a></div>
       <div class="other-committees"><span>Autres comités</span>{others}</div>
     </section>

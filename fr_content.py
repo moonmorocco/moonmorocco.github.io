@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Contenu des cinq pages françaises de base : accueil, calendrier, académie,
+"""Contenu des cinq pages françaises de base : accueil, calendrier, académie,
 boîte à outils, articles. Chaque entrée de PAGES devient une page de /fr/."""
 
 HOME = '''  <main>
@@ -22,11 +22,11 @@ HOME = '''  <main>
       </div>
       <noscript><p class="demo-note">Le calendrier a besoin de JavaScript. <a class="text-link" href="calendrier.html">Ouvrez-le ici</a>.</p></noscript>
       <p class="demo-note">Les dates, les frais et les inscriptions sont vérifiés auprès des organisateurs et des annonces qui les publient, le plus récemment le 29 décembre 2026. Chaque fiche dit qui a confirmé quoi. Confirmez auprès de l’organisateur avant de payer ou de vous déplacer.</p>
-      <p class="fr-note">Les fiches détaillées de chaque conférence n’existent qu’en anglais pour l’instant : les cartes ci-dessus ouvrent la page anglaise. <a href="calendrier.html">Le calendrier français</a> donne les mêmes dates, les mêmes frais et le même état des inscriptions.</p>
+      <p class="fr-note">Les fiches détaillées de chaque conférence n’existent qu’en anglais pour l’instant : les cartes ci-dessus ouvrent la page anglaise. <a href="calendrier.html">Le calendrier français</a> donne les mêmes dates, les mêmes frais et le même état des inscriptions.</p>
     </section>
 
     <section class="academy-section" id="academy"><div class="section-wrap academy-layout">
-      <div><h2>Des guides pour les délégués<br>et <span>les présidents.</span></h2><p class="section-lede">Quatre parcours courts : le fonctionnement d’un comité, la recherche sur un pays, la prise de parole et la présidence. Chacun réunit des guides pratiques à suivre à votre rythme.</p><a class="button button-primary" href="academie.html">Explorer l’académie MUN</a></div>
+      <div><h2>Des guides pour les délégués<br>et <span>les présidents.</span></h2><p class="section-lede">Quatre parcours courts : le fonctionnement d’un comité, la recherche sur un pays, la prise de parole et la présidence. Chacun réunit des guides pratiques à suivre à votre rythme.</p><a class="button button-primary" href="academie.html">Explorer l’académie MUN</a></div>
       <div class="learning-paths">
         <a class="path-card" href="academie.html"><span class="path-number">01</span><span><strong>Les fondamentaux du MUN</strong><small>Règles, rôles et fonctionnement des comités</small></span></a>
         <a class="path-card" href="academie.html"><span class="path-number">02</span><span><strong>Recherche et notes de position</strong><small>Construire une position nationale claire et crédible</small></span></a>
@@ -46,7 +46,7 @@ HOME = '''  <main>
         </article>
         <ul class="tool-list">
           <li><a href="boite-a-outils.html#motions"><strong>Guide des motions</strong><span>Quoi dire, et quand, pour un rappel au règlement, une motion de suspension du débat, et le reste de la procédure qu’un président attend.</span></a></li>
-          <li><a href="boite-a-outils.html#planner"><strong>Planificateur de note de position</strong><span>Quatre questions à remplir avant d’écrire : ce que votre pays a fait, ce qu’il veut, qui est d’accord avec lui, et ce qu’il échangera.</span></a></li>
+          <li><a href="boite-a-outils.html#planner"><strong>Planificateur de note de position</strong><span>Quatre questions à remplir avant d’écrire : ce que votre pays a fait, ce qu’il veut, qui est d’accord avec lui, et ce qu’il échangera.</span></a></li>
         </ul>
       </div>
     </section>
@@ -70,7 +70,7 @@ HOME = '''  <main>
       <p class="fr-note">Cette rubrique n’existe qu’en anglais pour l’instant, comme l’annuaire des membres, les fiches de conférence et les pages de positions des pays. Les pages de cette édition française le disent quand elles y renvoient.</p>
     </section>
 
-    <section class="join-section" id="join"><div class="section-wrap join-inner"><h2>Envoyez-nous une conférence,<br>ou <span>écrivez pour MOON.</span></h2><p>MOON est une initiative communautaire indépendante pour l’écosystème MUN marocain. Si vous organisez une conférence, envoyez les dates et les frais : nous les vérifions. Si vous écrivez, nous publions les textes des délégués.</p><a class="button button-primary" href="mailto:hello@moonmunmorocco.org?subject=Rejoindre%20MOON">Participer</a></div></section>
+    <section class="join-section" id="join"><div class="section-wrap join-inner"><h2>Envoyez-nous une conférence,<br>ou <span>écrivez pour MOON.</span></h2><p>MOON est une initiative communautaire indépendante pour l’écosystème MUN marocain. Si vous organisez une conférence, envoyez les dates et les frais : nous les vérifions. Si vous écrivez, nous publions les textes des délégués.</p><a class="button button-primary" href="mailto:hello@moonmunmorocco.org?subject=Rejoindre%20MOON">Participer</a></div></section>
   </main>'''
 
 CALENDRIER = '''  <main>
@@ -121,7 +121,7 @@ ACADEMIE = '''  <main>
         </form>
       </div>
       <div class="conference-grid committee-grid"><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-csn.html" aria-label="CSNU"></a><div class="card-top"><span class="card-tag">7 sujets</span><span class="card-year">Avancé</span></div><h3>CSNU</h3><p class="card-location">Conseil de sécurité des Nations unies</p><p class="card-desc">L’organe de l’ONU chargé au premier chef du maintien de la paix et de la sécurité internationales.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../unsc-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-spm.html" aria-label="SPM"></a><div class="card-top"><span class="card-tag">5 sujets · arabe</span><span class="card-year">Intermédiaire</span></div><h3>SPM</h3><p class="card-location">Simulation du Parlement marocain</p><p class="card-desc">Une simulation du parlement marocain à deux chambres, qui débat des projets de loi et des politiques publiques nationales.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../mps-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-agnu.html" aria-label="AGNU"></a><div class="card-top"><span class="card-tag">5 sujets</span><span class="card-year">Débutant à intermédiaire</span></div><h3>AGNU</h3><p class="card-location">Assemblée générale des Nations unies</p><p class="card-desc">Le principal organe délibérant, où tous les États membres de l’ONU ont une voix égale.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../unga-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-cdh.html" aria-label="CDH"></a><div class="card-top"><span class="card-tag">4 sujets</span><span class="card-year">Intermédiaire</span></div><h3>CDH</h3><p class="card-location">Conseil des droits de l’homme des Nations unies</p><p class="card-desc">L’organe de l’ONU qui promeut et protège les droits de l’homme dans le monde.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../unhrc-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-oms.html" aria-label="OMS"></a><div class="card-top"><span class="card-tag">5 sujets</span><span class="card-year">Intermédiaire</span></div><h3>OMS</h3><p class="card-location">Organisation mondiale de la Santé</p><p class="card-desc">L’agence de l’ONU qui dirige l’action internationale en santé publique.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../who-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-onu-femmes.html" aria-label="ONU Femmes"></a><div class="card-top"><span class="card-tag">4 sujets</span><span class="card-year">Débutant à intermédiaire</span></div><h3>ONU Femmes</h3><p class="card-location">ONU Femmes et la Commission de la condition de la femme</p><p class="card-desc">L’entité de l’ONU pour l’égalité des sexes et l’autonomisation des femmes et des filles.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../unwomen-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-ua.html" aria-label="UA"></a><div class="card-top"><span class="card-tag">5 sujets</span><span class="card-year">Intermédiaire</span></div><h3>UA</h3><p class="card-location">Union africaine</p><p class="card-desc">L’organisation continentale de 55 États membres, qui œuvre à l’unité, à la paix et au développement en Afrique.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../au-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-ue.html" aria-label="UE"></a><div class="card-top"><span class="card-tag">4 sujets</span><span class="card-year">Intermédiaire à avancé</span></div><h3>UE</h3><p class="card-location">Union européenne (Conseil de l’UE)</p><p class="card-desc">L’Union de 27 États membres, qui façonne le droit et les politiques d’un marché unique et au-delà.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../eu-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-unesco.html" aria-label="UNESCO"></a><div class="card-top"><span class="card-tag">4 sujets</span><span class="card-year">Débutant à intermédiaire</span></div><h3>UNESCO</h3><p class="card-location">UNESCO</p><p class="card-desc">L’agence de l’ONU pour l’éducation, les sciences, la culture et la communication.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../unesco-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-pnue.html" aria-label="PNUE"></a><div class="card-top"><span class="card-tag">4 sujets</span><span class="card-year">Débutant à intermédiaire</span></div><h3>PNUE</h3><p class="card-location">Programme des Nations unies pour l’environnement</p><p class="card-desc">L’autorité mondiale de référence sur l’environnement au sein du système onusien.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../unep-stances.html" hreflang="en">Positions des pays</a></div></div></div></div>
-      <p class="demo-note">Les sujets reprennent les ordres du jour les plus souvent simulés en MUN. Ce ne sont pas les ordres du jour officiels d’une conférence en particulier : suivez toujours le guide de fond de votre conférence.</p>
+      <p class="demo-note">Les sujets reprennent les ordres du jour les plus souvent simulés en MUN. Ce ne sont pas les ordres du jour officiels d’une conférence en particulier : suivez toujours le guide de fond de votre conférence.</p>
     </section>
     <section class="academy-section"><div class="section-wrap academy-layout">
       <div><h2>Des compétences pour <span>chaque rôle.</span></h2><p class="section-lede">La connaissance du comité, c’est la moitié du travail. Construisez l’autre moitié avec des guides sur la procédure, la recherche, la parole et la présidence.</p><a class="button button-primary" href="../resources.html" hreflang="en">Parcourir les ressources</a></div>
@@ -176,13 +176,13 @@ OUTILS = '''
 
       <div class="c-card" id="motions">
         <h2 class="card-title">Guide des motions</h2>
-        <p class="section-lede guide-lede">Les motions et les points les plus courants. La formulation et l’ordre varient selon la conférence : suivez votre règlement intérieur.</p>
-        <div class="table-wrap"><table class="motion-table"><thead><tr><th>Motion ou point</th><th>Ce qu’elle fait</th><th>Quand l’utiliser</th></tr></thead><tbody><tr><th scope="row">Fixer l’ordre du jour</th><td>Choisit le sujet que le comité débat en premier.</td><td>Au tout début de la séance.</td></tr><tr><th scope="row">Ouvrir la liste des orateurs</th><td>Lance le débat formel, avec des orateurs dans l’ordre.</td><td>Une fois l’ordre du jour fixé.</td></tr><tr><th scope="row">Caucus modéré</th><td>Des discours courts et chronométrés sur un sous-sujet précis. Précisez le sujet, la durée totale et le temps de parole.</td><td>Pendant le débat, pour concentrer la discussion.</td></tr><tr><th scope="row">Caucus non modéré</th><td>Un temps libre pour discuter, négocier et rédiger des textes. Précisez la durée.</td><td>Quand les délégués doivent former des blocs et rédiger.</td></tr><tr><th scope="row">Présenter un document de travail ou un projet de résolution</th><td>Présente des propositions écrites que le comité examine.</td><td>Une fois assez de parrains et de signataires inscrits.</td></tr><tr><th scope="row">Rappel au règlement</th><td>Corrige une erreur de procédure ou un écart aux règles.</td><td>À tout moment, mais seulement sur la procédure.</td></tr><tr><th scope="row">Point de privilège personnel</th><td>Demande un confort matériel : parler plus fort, changer de salle.</td><td>À tout moment ; ne peut pas interrompre un orateur sauf urgence.</td></tr><tr><th scope="row">Question de procédure</th><td>Pose au président une question sur les règles ou sur la suite.</td><td>Quand la parole est ouverte.</td></tr><tr><th scope="row">Point d’information</th><td>Pose une question à l’orateur après son discours.</td><td>Quand l’orateur a cédé son temps aux questions.</td></tr><tr><th scope="row">Droit de réponse</th><td>Répond à une remarque qui a insulté votre pays.</td><td>Juste après la remarque ; le président décide.</td></tr><tr><th scope="row">Clore le débat</th><td>Met fin au débat sur le point en cours et passe au vote.</td><td>Quand la plupart des délégués sont prêts à voter.</td></tr><tr><th scope="row">Lever la séance</th><td>Met fin à la séance jusqu’à la prochaine réunion prévue.</td><td>À la fin d’une séance.</td></tr></tbody></table></div>
+        <p class="section-lede guide-lede">Les motions et les points les plus courants. La formulation et l’ordre varient selon la conférence : suivez votre règlement intérieur.</p>
+        <div class="table-wrap"><table class="motion-table"><thead><tr><th>Motion ou point</th><th>Ce qu’elle fait</th><th>Quand l’utiliser</th></tr></thead><tbody><tr><th scope="row">Fixer l’ordre du jour</th><td>Choisit le sujet que le comité débat en premier.</td><td>Au tout début de la séance.</td></tr><tr><th scope="row">Ouvrir la liste des orateurs</th><td>Lance le débat formel, avec des orateurs dans l’ordre.</td><td>Une fois l’ordre du jour fixé.</td></tr><tr><th scope="row">Caucus modéré</th><td>Des discours courts et chronométrés sur un sous-sujet précis. Précisez le sujet, la durée totale et le temps de parole.</td><td>Pendant le débat, pour concentrer la discussion.</td></tr><tr><th scope="row">Caucus non modéré</th><td>Un temps libre pour discuter, négocier et rédiger des textes. Précisez la durée.</td><td>Quand les délégués doivent former des blocs et rédiger.</td></tr><tr><th scope="row">Présenter un document de travail ou un projet de résolution</th><td>Présente des propositions écrites que le comité examine.</td><td>Une fois assez de parrains et de signataires inscrits.</td></tr><tr><th scope="row">Rappel au règlement</th><td>Corrige une erreur de procédure ou un écart aux règles.</td><td>À tout moment, mais seulement sur la procédure.</td></tr><tr><th scope="row">Point de privilège personnel</th><td>Demande un confort matériel : parler plus fort, changer de salle.</td><td>À tout moment ; ne peut pas interrompre un orateur sauf urgence.</td></tr><tr><th scope="row">Question de procédure</th><td>Pose au président une question sur les règles ou sur la suite.</td><td>Quand la parole est ouverte.</td></tr><tr><th scope="row">Point d’information</th><td>Pose une question à l’orateur après son discours.</td><td>Quand l’orateur a cédé son temps aux questions.</td></tr><tr><th scope="row">Droit de réponse</th><td>Répond à une remarque qui a insulté votre pays.</td><td>Juste après la remarque ; le président décide.</td></tr><tr><th scope="row">Clore le débat</th><td>Met fin au débat sur le point en cours et passe au vote.</td><td>Quand la plupart des délégués sont prêts à voter.</td></tr><tr><th scope="row">Lever la séance</th><td>Met fin à la séance jusqu’à la prochaine réunion prévue.</td><td>À la fin d’une séance.</td></tr></tbody></table></div>
       </div>
 
       <div class="c-card tt-res" id="resolution">
         <h2 class="card-title">Projet de résolution et document de travail</h2>
-        <p class="section-lede guide-lede">Écrivez chaque clause une seule fois. Le constructeur pose la ponctuation, numérote les clauses du dispositif et lettre les sous-clauses (a, b, c). Collez le texte dans un document : les mots d’attaque arrivent en italique.</p>
+        <p class="section-lede guide-lede">Écrivez chaque clause une seule fois. Le constructeur pose la ponctuation, numérote les clauses du dispositif et lettre les sous-clauses (a, b, c). Collez le texte dans un document : les mots d’attaque arrivent en italique.</p>
         <div class="tt-build">
           <div class="tt-editor">
             <div class="planner-grid">
@@ -209,7 +209,7 @@ OUTILS = '''
           <div class="tt-preview">
             <h3 class="tt-preview-head">Aperçu</h3>
             <div class="tt-paper" id="rsPreview"></div>
-            <p class="demo-note">Style onusien : une virgule après chaque clause du préambule, un point-virgule après chaque clause du dispositif, un point final à la fin. Un projet qui n’a qu’une seule clause du dispositif n’est pas numéroté. Certaines conférences soulignent les mots d’attaque au lieu de les mettre en italique. Dans d’autres guides, les clauses du dispositif s’appellent clauses opératives.</p>
+            <p class="demo-note">Style onusien : une virgule après chaque clause du préambule, un point-virgule après chaque clause du dispositif, un point final à la fin. Un projet qui n’a qu’une seule clause du dispositif n’est pas numéroté. Certaines conférences soulignent les mots d’attaque au lieu de les mettre en italique. Dans d’autres guides, les clauses du dispositif s’appellent clauses opératives.</p>
           </div>
         </div>
         <datalist id="ttPreVerbs"><option>Affirmant</option><option>Alarmé par</option><option>Approuvant</option><option>Ayant adopté</option><option>Ayant entendu</option><option>Ayant examiné</option><option>Ayant reçu</option><option>Ayant étudié</option><option>Cherchant à</option><option>Conscient de</option><option>Considérant</option><option>Convaincu</option><option>Croyant</option><option>Déclarant</option><option>Déplorant</option><option>Désireux de</option><option>Exprimant sa reconnaissance</option><option>Gardant à l’esprit</option><option>Gardant présent à l’esprit</option><option>Guidé par</option><option>Insistant sur</option><option>Mettant l’accent sur</option><option>Notant</option><option>Notant avec préoccupation</option><option>Notant avec reconnaissance</option><option>Notant avec regret</option><option>Notant avec satisfaction</option><option>Observant</option><option>Pleinement conscient</option><option>Prenant conscience de</option><option>Prenant en compte</option><option>Prenant note</option><option>Profondément préoccupé</option><option>Profondément regrettant</option><option>Rappelant</option><option>Reconnaissant</option><option>Regrettant</option><option>Remplissant</option><option>Réaffirmant</option><option>Sachant</option><option>Se félicitant de</option><option>Se référant à</option><option>Soucieux de</option><option>Soulignant</option></datalist>
@@ -230,15 +230,15 @@ OUTILS = '''
           </div>
           <div class="tt-gloss-item">
             <dt>Rappel au règlement</dt>
-            <dd><p>Vous dites que le président ou le comité a enfreint une règle de procédure.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Dites « Rappel au règlement » pour interrompre, puis attendez d’avoir la parole. Nommez la règle en une phrase. Ce n’est pas un moyen de contester ce qu’un orateur a dit.</p></dd>
+            <dd><p>Vous dites que le président ou le comité a enfreint une règle de procédure.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Dites « Rappel au règlement » pour interrompre, puis attendez d’avoir la parole. Nommez la règle en une phrase. Ce n’est pas un moyen de contester ce qu’un orateur a dit.</p></dd>
           </div>
           <div class="tt-gloss-item">
             <dt>Question de procédure</dt>
-            <dd><p>Une question posée au président sur les règles, ou sur ce qui va suivre.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Levez votre pancarte et posez une question courte : « Cette motion doit-elle être appuyée ? »</p></dd>
+            <dd><p>Une question posée au président sur les règles, ou sur ce qui va suivre.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Levez votre pancarte et posez une question courte : « Cette motion doit-elle être appuyée ? »</p></dd>
           </div>
           <div class="tt-gloss-item">
             <dt>Motion de prolongation</dt>
-            <dd><p>Demande plus de temps pour un caucus, ou un temps de parole plus long, avant la fin du temps imparti.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Dites quoi et combien de temps : « Motion de prolongation du caucus modéré de cinq minutes. » La plupart des règlements exigent la majorité simple, et certains limitent la prolongation à la durée du caucus d’origine.</p></dd>
+            <dd><p>Demande plus de temps pour un caucus, ou un temps de parole plus long, avant la fin du temps imparti.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Dites quoi et combien de temps : « Motion de prolongation du caucus modéré de cinq minutes. » La plupart des règlements exigent la majorité simple, et certains limitent la prolongation à la durée du caucus d’origine.</p></dd>
           </div>
           <div class="tt-gloss-item">
             <dt>Signataire</dt>
@@ -254,7 +254,7 @@ OUTILS = '''
           </div>
           <div class="tt-gloss-item">
             <dt>Vote par appel nominal</dt>
-            <dd><p>Le président appelle le rôle et chaque délégation répond à son nom, au lieu de lever la pancarte.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Répondez oui, non, abstention, ou « passage ». Si vous passez, vous votez au second tour et vous ne pouvez pas vous abstenir. Si vous votez contre la position annoncée de votre pays, demandez à expliquer votre vote, puis faites-le.</p></dd>
+            <dd><p>Le président appelle le rôle et chaque délégation répond à son nom, au lieu de lever la pancarte.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Répondez oui, non, abstention, ou « passage ». Si vous passez, vous votez au second tour et vous ne pouvez pas vous abstenir. Si vous votez contre la position annoncée de votre pays, demandez à expliquer votre vote, puis faites-le.</p></dd>
           </div>
           <div class="tt-gloss-item">
             <dt>Pancarte</dt>
@@ -266,7 +266,7 @@ OUTILS = '''
           </div>
           <div class="tt-gloss-item">
             <dt>Bloc</dt>
-            <dd><p>Un groupe de délégations aux positions proches, qui se concertent et rédigent ensemble.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Rejoignez le bloc le plus proche de la position de votre pays dès le premier caucus non modéré. Arrivez avec une clause que vous savez défendre : c’est ainsi qu’on entre sur une liste de parrains.</p></dd>
+            <dd><p>Un groupe de délégations aux positions proches, qui se concertent et rédigent ensemble.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Rejoignez le bloc le plus proche de la position de votre pays dès le premier caucus non modéré. Arrivez avec une clause que vous savez défendre : c’est ainsi qu’on entre sur une liste de parrains.</p></dd>
           </div>
         </dl>
       </div>
@@ -291,9 +291,9 @@ OUTILS = '''
             <h3>La veille</h3>
             <ul>
               <li><label><input type="checkbox" data-k="night-read"> Lisez votre note de position à voix haute une fois, en vous chronométrant. Ramenez-la au temps de parole de votre comité.</label></li>
-              <li><label><input type="checkbox" data-k="night-speech"> Écrivez le discours d’ouverture : une accroche, la position de votre pays, une proposition concrète, une demande d’appui.</label></li>
+              <li><label><input type="checkbox" data-k="night-speech"> Écrivez le discours d’ouverture : une accroche, la position de votre pays, une proposition concrète, une demande d’appui.</label></li>
               <li><label><input type="checkbox" data-k="night-clauses"> Rédigez deux ou trois clauses que vous pouvez poser sur la table dès le premier caucus non modéré.</label></li>
-              <li><label><input type="checkbox" data-k="night-redlines"> Fixez vos lignes rouges : ce que vous n’accepterez pas dans un texte, et ce que vous pouvez négocier.</label></li>
+              <li><label><input type="checkbox" data-k="night-redlines"> Fixez vos lignes rouges : ce que vous n’accepterez pas dans un texte, et ce que vous pouvez négocier.</label></li>
               <li><label><input type="checkbox" data-k="night-allies"> Listez les cinq délégations à qui parler en premier, et pourquoi chacune.</label></li>
               <li><label><input type="checkbox" data-k="night-agenda"> Sachez quel sujet votre pays veut débattre en premier, pour savoir comment voter sur l’ordre du jour.</label></li>
               <li><label><input type="checkbox" data-k="night-charge"> Chargez tout et téléchargez ce qu’il vous faut. Partez du principe qu’il n’y aura pas de wifi.</label></li>
@@ -303,7 +303,7 @@ OUTILS = '''
             <h3>Les cinq premières minutes</h3>
             <ul>
               <li><label><input type="checkbox" data-k="five-seat"> Asseyez-vous là où vous voyez le bureau et l’écran, et posez votre pancarte avant l’appel.</label></li>
-              <li><label><input type="checkbox" data-k="five-roll"> Répondez clairement à l’appel : « présent », ou « présent et votant » si vous ne comptez vous abstenir sur aucun vote de fond.</label></li>
+              <li><label><input type="checkbox" data-k="five-roll"> Répondez clairement à l’appel : « présent », ou « présent et votant » si vous ne comptez vous abstenir sur aucun vote de fond.</label></li>
               <li><label><input type="checkbox" data-k="five-times"> Notez le temps de parole et les règles de caucus annoncés par le président. Ils changent d’une conférence à l’autre.</label></li>
               <li><label><input type="checkbox" data-k="five-agenda"> Notez l’ordre du jour proposé par le président, et comment vous allez voter.</label></li>
               <li><label><input type="checkbox" data-k="five-list"> Levez votre pancarte à l’ouverture de la liste des orateurs. Parler tôt donne le ton pour votre délégation.</label></li>
@@ -320,17 +320,17 @@ OUTILS = '''
           <label>Pays ou délégation<input id="pp-country" placeholder="ex. Maroc"></label>
           <label>Comité<input id="pp-committee" placeholder="ex. CDH"></label>
           <label class="wide">Sujet<input id="pp-topic" placeholder="ex. Liberté d’expression et droits numériques"></label>
-          <label class="wide">1. Contexte : quel est le problème, et pourquoi compte-t-il ?<textarea id="pp-bg" rows="4"></textarea></label>
-          <label class="wide">2. Action internationale passée : traités, résolutions, programmes<textarea id="pp-past" rows="4"></textarea></label>
-          <label class="wide">3. Position de votre pays : déclarations, lois, votes<textarea id="pp-pos" rows="4"></textarea></label>
-          <label class="wide">4. Solutions proposées : précises, financées et mesurables<textarea id="pp-sol" rows="4"></textarea></label>
-          <label class="wide">5. Sources : liens et documents utilisés<textarea id="pp-src" rows="3"></textarea></label>
+          <label class="wide">1. Contexte : quel est le problème, et pourquoi compte-t-il ?<textarea id="pp-bg" rows="4"></textarea></label>
+          <label class="wide">2. Action internationale passée : traités, résolutions, programmes<textarea id="pp-past" rows="4"></textarea></label>
+          <label class="wide">3. Position de votre pays : déclarations, lois, votes<textarea id="pp-pos" rows="4"></textarea></label>
+          <label class="wide">4. Solutions proposées : précises, financées et mesurables<textarea id="pp-sol" rows="4"></textarea></label>
+          <label class="wide">5. Sources : liens et documents utilisés<textarea id="pp-src" rows="3"></textarea></label>
         </div>
         <div class="timer-actions"><button type="button" class="button button-primary" id="ppCopy">Copier le plan</button><button type="button" class="button button-ghost" id="ppDownload">Télécharger en .txt</button><button type="button" class="button button-ghost" id="ppClear">Effacer</button></div>
       </div>
 
       <div class="c-card chair-link">
-        <p>Vous présidez la séance ? La console de présidence a sa propre page.</p>
+        <p>Vous présidez la séance ? La console de présidence a sa propre page.</p>
         <a class="button button-outline button-small" href="../chair.html" hreflang="en">Ouvrir la console de présidence (en anglais)</a>
       </div>
     </section>
@@ -341,7 +341,7 @@ ARTICLES = '''  <main>
 <section class="section-wrap page-hero"><h1 class="page-title">Les guides de MOON, et les notes des délégués.</h1><p class="section-lede">Les guides écrits par MOON, et les notes de position que nos délégués ont défendues en comité. Chaque entrée se lit ici, en entier, avec son comité, son pays et son sujet.</p></section>
     <section class="section-wrap section-block tight-top">
       <h2 class="sr-only">Tout ce que contient la bibliothèque</h2><div id="artRoot"><noscript><p class="empty">Activez JavaScript pour lire les guides et les notes de position de MOON.</p></noscript></div>
-      <p class="fr-note"><strong>Les quatorze guides MOON sont écrits en français.</strong> Ce sont des textes français, pas des traductions mot à mot : même structure, même fond, écrits pour un délégué qui débat en français. Les notes de position, elles, ont été écrites en anglais par leurs délégués : elles figurent ici dans leur langue d’origine, sans traduction, avec la marque <em>EN</em>, comme le reste du site pour un texte anglais. <a href="../articles.html" hreflang="en">Ouvrir la bibliothèque anglaise</a>.</p>
+      <p class="fr-note"><strong>Les quatorze guides MOON sont écrits en français.</strong> Ce sont des textes français, pas des traductions mot à mot : même structure, même fond, écrits pour un délégué qui débat en français. Les notes de position, elles, ont été écrites en anglais par leurs délégués : elles figurent ici dans leur langue d’origine, sans traduction, avec la marque <em>EN</em>, comme le reste du site pour un texte anglais. <a href="../articles.html" hreflang="en">Ouvrir la bibliothèque anglaise</a>.</p>
     </section>
   </main>'''
 
@@ -353,14 +353,14 @@ PAGES = {
     'index.html': dict(
         en_slug='index.html',
         title='MOON — MUN Maroc',
-        desc='La saison MUN marocaine en un seul endroit : chaque conférence avec ses dates, ses frais et son état d’inscription, vérifiés auprès des organisateurs.',
+        desc='La saison MUN marocaine en un seul endroit : chaque conférence avec ses dates, ses frais et son état d’inscription, vérifiés auprès des organisateurs.',
         body=HOME,
         extra_scripts=('fr-conferences.js', 'fr-home.js'),
     ),
     'calendrier.html': dict(
         en_slug='calendar.html',
         title='Calendrier MUN — MOON MUN Maroc',
-        desc='Les conférences MUN au Maroc : les dates, les frais et la possibilité de s’inscrire, et tout ce que les organisateurs n’ont pas publié, signalé comme tel.',
+        desc='Les conférences MUN au Maroc : les dates, les frais et la possibilité de s’inscrire, et tout ce que les organisateurs n’ont pas publié, signalé comme tel.',
         body=CALENDRIER,
         extra_scripts=('fr-conferences.js', 'fr-calendrier.js'),
     ),
@@ -373,7 +373,7 @@ PAGES = {
     'boite-a-outils.html': dict(
         en_slug='toolkit.html',
         title='Boîte à outils MUN — MOON MUN Maroc',
-        desc='La boîte à outils du délégué : minuteur de parole, constructeur de résolution, glossaire de procédure, liste de contrôle et planificateur de note. Hors ligne.',
+        desc='La boîte à outils du délégué : minuteur de parole, constructeur de résolution, glossaire de procédure, liste de contrôle et planificateur de note. Hors ligne.',
         body=OUTILS,
         extra_scripts=('fr-toolkit.js',),
         extra_head='\n  <link rel="stylesheet" href="../toolkit-tools.css">',
@@ -381,14 +381,14 @@ PAGES = {
     'articles.html': dict(
         en_slug='articles.html',
         title='Bibliothèque — MOON MUN Maroc',
-        desc='La bibliothèque de MOON : les guides sur les Model United Nations, et les notes de position écrites par ses délégués pour leurs comités.',
+        desc='La bibliothèque de MOON : les guides sur les Model United Nations, et les notes de position écrites par ses délégués pour leurs comités.',
         body=ARTICLES,
         extra_scripts=('../md.js', '../guides.js', '../papers.js', 'fr-guides.js', 'fr-articles.js'),
     ),
     'article.html': dict(
         en_slug='article.html',
         title='Bibliothèque — MOON MUN Maroc',
-        desc='Lire une entrée de la bibliothèque MOON : un guide en français, ou une note de position de délégué.',
+        desc='Lire une entrée de la bibliothèque MOON : un guide en français, ou une note de position de délégué.',
         body=ARTICLE,
         extra_scripts=('../md.js', '../guides.js', '../papers.js', 'fr-guides.js', 'fr-article.js'),
     ),

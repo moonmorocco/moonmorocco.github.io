@@ -2,7 +2,7 @@
 """Construit le haut de la page d'accueil à partir des données.
 
 Deux blocs, tous les deux écrits depuis conferences-2026-27.json, donc ils ne
-peuvent pas contredire le calendrier :
+peuvent pas contredire le calendrier :
 
   <!-- hero-board:start -->       la prochaine conférence où l'on peut
                                   s'inscrire, avec l'état de chaque fait
@@ -369,7 +369,7 @@ def foot_fr(st, checked_label):
 
 def desc_fr(st, checked_label):
     n = st['n']
-    out = ('La saison MUN marocaine : %d conférence%s à venir, %d dates confirmées par '
+    out = ('La saison MUN marocaine : %d conférence%s à venir, %d dates confirmées par '
            'l\u2019organisateur, %d d\u2019après une annonce, %s.'
            % (n, '' if n == 1 else 's', st['confirmed'], st['listing'],
               ('%d avec des frais publiés' % st['fee']) if st['fee'] else 'aucun frais publié'))

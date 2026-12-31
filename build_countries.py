@@ -66,7 +66,7 @@ UI = {
         "crumb": "Positions des pays",
         "crumbPick": "Choisir un pays",
         "eyebrow": "Pays par pays",
-        "pickTitle": "Où en est votre <span>délégation ?</span>",
+        "pickTitle": "Où en est votre <span>délégation ?</span>",
         "pickLede": "Choisissez votre pays et voyez, comité par comité, la position de cette délégation, sujet par sujet, avec une source pour chaque entrée.",
         "pickTitleShort": "Choisissez votre pays",
         "titleTpl": "<span>{name}</span> : la position de la délégation.",
@@ -90,12 +90,12 @@ UI = {
         "pickList": "Toutes les délégations couvertes",
         "ofTotal": "{n} sur {total}",
         "and": "et",
-        "mpsNote": "Le SPM n’est pas sur cette page : il simule le Parlement marocain, donc ses délégations sont des partis, pas des pays.",
+        "mpsNote": "Le SPM n’est pas sur cette page : il simule le Parlement marocain, donc ses délégations sont des partis, pas des pays.",
         "method": [
-            "Chaque entrée est reprise de la page des positions du comité : même position, même source unique, rien d’ajouté. La page est générée à partir de ces dix pages ; une correction faite là-bas apparaît ici.",
+            "Chaque entrée est reprise de la page des positions du comité : même position, même source unique, rien d’ajouté. La page est générée à partir de ces dix pages ; une correction faite là-bas apparaît ici.",
             "Un comité où la délégation n’apparaît pas est signalé comme non couvert, et un sujet sans entrée l’est aussi. Rien n’est complété pour faire croire à une délégation complète.",
-            "Le SPM simule le Parlement marocain : ses huit délégations sont des partis, pas des pays. Il n’a pas de vue par pays et n’est pas compté dans les neuf ci-dessus.",
-            "Les positions elles-mêmes ne sont publiées qu’en anglais : le texte des entrées reste donc en anglais, sous les intitulés français.",
+            "Le SPM simule le Parlement marocain : ses huit délégations sont des partis, pas des pays. Il n’a pas de vue par pays et n’est pas compté dans les neuf ci-dessus.",
+            "Les positions elles-mêmes ne sont publiées qu’en anglais : le texte des entrées reste donc en anglais, sous les intitulés français.",
         ],
         "demoNote": "Cette page porte ses propres données et n’a besoin d’aucune connexion une fois chargée. Rien ici ne vous suit.",
     },
@@ -292,7 +292,7 @@ def page_markup(lang="en"):
     a('      <div class="topic-list" id="cvList"></div>')
     a('      <noscript><p class="detail-empty">%s</p></noscript>'
       % ("Cette page a besoin de JavaScript pour afficher un pays. Chaque page de "
-         "positions d’un comité fonctionne sans : <a href=\"academie.html\">tous les comités</a>."
+         "positions d’un comité fonctionne sans : <a href=\"academie.html\">tous les comités</a>."
          if lang == "fr" else
          "This page needs JavaScript to show a country. Each committee’s country "
          "positions page works without it: <a href=\"academy.html\">all committees</a>."))
