@@ -109,7 +109,7 @@ ACADEMIE = '''  <main>
       <div class="tips-card country-start">
         <div class="country-start-copy">
           <h2>Choisissez votre délégation.</h2>
-          <p>Neuf comités ont une vue par pays. Choisissez le vôtre pour voir où il se situe sur chaque sujet, avec une source par entrée.</p>
+          <p>Neuf comités ont une vue par pays. Choisissez le vôtre pour voir où il se situe, sujet par sujet, avec une source par entrée.</p>
         </div>
         <form class="country-start-form" action="positions-pays.html" method="get">
           <label for="startCountry">Votre pays</label>
