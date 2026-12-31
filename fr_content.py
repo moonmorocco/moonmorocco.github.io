@@ -2,6 +2,28 @@
 """Contenu des cinq pages françaises de base : accueil, calendrier, académie,
 boîte à outils, articles. Chaque entrée de PAGES devient une page de /fr/."""
 
+import json as _json
+import os as _os
+
+_MONTHS_FR = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet',
+              'août', 'septembre', 'octobre', 'novembre', 'décembre']
+
+
+def _checked_fr():
+    """The date the conference data was last re-checked, read from the data file."""
+    path = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'conferences-2026-27.json')
+    try:
+        with open(path, encoding='utf-8') as fh:
+            iso = _json.load(fh).get('checked') or ''
+        year, month, day = [int(part) for part in iso.split('-')]
+        return '%d %s %d' % (day, _MONTHS_FR[month - 1], year)
+    except Exception:
+        return ''
+
+
+CHECKED_FR = _checked_fr()
+CHECKED_FR_NOTE = ('le plus récemment le ' + CHECKED_FR) if CHECKED_FR else 'à jour'
+
 HOME = '''  <main>
     <section class="hero section-wrap" id="home">
       <div class="hero-copy">
@@ -21,7 +43,7 @@ HOME = '''  <main>
         <article class="conference-card is-skeleton" aria-hidden="true"></article>
       </div>
       <noscript><p class="demo-note">Le calendrier a besoin de JavaScript. <a class="text-link" href="calendrier.html">Ouvrez-le ici</a>.</p></noscript>
-      <p class="demo-note">Les dates, les frais et les inscriptions sont vérifiés auprès des organisateurs et des annonces qui les publient, le plus récemment le 29 décembre 2026. Chaque fiche dit qui a confirmé quoi. Confirmez auprès de l’organisateur avant de payer ou de vous déplacer.</p>
+      <p class="demo-note">Les dates, les frais et les inscriptions sont vérifiés auprès des organisateurs et des annonces qui les publient, ''' + CHECKED_FR_NOTE + '''. Chaque fiche dit qui a confirmé quoi. Confirmez auprès de l’organisateur avant de payer ou de vous déplacer.</p>
       <p class="fr-note">Les fiches détaillées de chaque conférence n’existent qu’en anglais pour l’instant : les cartes ci-dessus ouvrent la page anglaise. <a href="calendrier.html">Le calendrier français</a> donne les mêmes dates, les mêmes frais et le même état des inscriptions.</p>
     </section>
 
@@ -97,7 +119,7 @@ CALENDRIER = '''  <main>
         <div class="cal-card" id="calUnconfirmed" hidden></div>
       </aside>
     </section>
-    <section class="section-wrap cal-actions"><div class="btn-row"><a class="button button-primary button-small" href="../submit-conference.html" hreflang="en">+ Proposer une conférence</a></div><p class="demo-note">Les dates, les frais et les inscriptions sont vérifiés auprès des organisateurs et des annonces qui les portent, le plus récemment le 29 décembre 2026. Quand un organisateur n’a publié aucun frais, la fiche le dit au lieu de l’omettre. Confirmez auprès de l’organisateur avant de payer ou de vous déplacer.</p>
+    <section class="section-wrap cal-actions"><div class="btn-row"><a class="button button-primary button-small" href="../submit-conference.html" hreflang="en">+ Proposer une conférence</a></div><p class="demo-note">Les dates, les frais et les inscriptions sont vérifiés auprès des organisateurs et des annonces qui les portent, ''' + CHECKED_FR_NOTE + '''. Quand un organisateur n’a publié aucun frais, la fiche le dit au lieu de l’omettre. Confirmez auprès de l’organisateur avant de payer ou de vous déplacer.</p>
       <p class="fr-note">Ce calendrier est la liste vérifiée du dépôt, la même que celle de la page anglaise. <strong>Les fiches détaillées de chaque conférence et le formulaire de proposition n’existent qu’en anglais pour l’instant</strong> ; les liens de cette page y mènent et le disent.</p>
     </section>
   </main>'''

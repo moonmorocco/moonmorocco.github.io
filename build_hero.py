@@ -26,6 +26,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, 'conferences-2026-27.json')
 INDEX = os.path.join(ROOT, 'index.html')
 INDEX_FR = os.path.join(ROOT, 'fr', 'index.html')
+CALENDAR_FR = os.path.join(ROOT, 'fr', 'calendrier.html')
 
 START = '<!-- hero-board:start -->'
 END = '<!-- hero-board:end -->'
@@ -264,9 +265,14 @@ def build(row, ahead_count, checked, st):
         lines.append('          <div><dt>%s</dt><dd>%s%s</dd></div>' % (
             key, value, (' <span>%s</span>' % note) if note else ''))
     reg = reg_note(row)
+    listing_reg = ((row.get('registration') or {}).get('source') == 'listing')
+    label = ('Taking registrations, per a listing' if listing_reg
+             else 'Open for registration')
+    aria = ('The next conference taking registrations' if listing_reg
+            else 'The next conference you can register for')
     out = [START,
-           '      <aside class="hero-board" aria-label="The next conference you can register for">',
-           '        <p class="hb-label">Open for registration</p>',
+           '      <aside class="hero-board" aria-label="%s">' % aria,
+           '        <p class="hb-label">%s</p>' % label,
            '        <a class="hb-name" href="conference.html?name=%s">%s</a>' % (
                name.replace(' ', '%%20'), name),
            '        <dl class="hb-facts">']
@@ -398,9 +404,14 @@ def build_fr(row, ahead_count, checked, st):
     facts = [('Quand', fr_when_label(row['start'], row['end']), fr_dates_note(row)),
              ('Frais', fee_text(row), fr_fee_note(row)),
              ('Lieu', where, 'lieu non précisé' if not venue else '')]
+    listing_reg = ((row.get('registration') or {}).get('source') == 'listing')
+    label = ('Ouverte aux inscriptions, d’après une annonce' if listing_reg
+             else 'Ouverte aux inscriptions')
+    aria = ('La prochaine conférence qui prend les inscriptions' if listing_reg
+            else 'La prochaine conférence où l’on peut s’inscrire')
     out = [START,
-           '      <aside class="hero-board" aria-label="La prochaine conférence où l’on peut s’inscrire">',
-           '        <p class="hb-label">Ouverte aux inscriptions</p>',
+           '      <aside class="hero-board" aria-label="%s">' % aria,
+           '        <p class="hb-label">%s</p>' % label,
            '        <a class="hb-name" href="../conference.html?name=%s" hreflang="en">%s</a>' % (
                name.replace(' ', '%%20'), name),
            '        <dl class="hb-facts">']
@@ -418,6 +429,36 @@ def replace_block(page, start, end, block):
     if start not in page or end not in page:
         raise SystemExit('markers not found: %s' % start)
     return re.sub(re.escape(start) + r'.*?' + re.escape(end), block, page, flags=re.S)
+
+
+CALENDAR = os.path.join(ROOT, 'calendar.html')
+
+# The two prose lines that carry the "last checked" date on the home and
+# calendar pages. They are written by hand, so keep them in step with the data
+# file instead of letting the date drift.
+CHECKED_NOTES = (
+    (INDEX, 'most recently on '),
+    (CALENDAR, 'most recently on '),
+    (INDEX_FR, 'le plus récemment le '),
+    (CALENDAR_FR, 'le plus récemment le '),
+)
+
+
+def sync_checked_notes(en_label, fr_label):
+    """Rewrite the "last checked" date in the home and calendar prose."""
+    for path, lead in CHECKED_NOTES:
+        label = fr_label if path in (INDEX_FR, CALENDAR_FR) else en_label
+        if not label:
+            continue
+        try:
+            with open(path, encoding='utf-8') as fh:
+                text = fh.read()
+        except FileNotFoundError:
+            continue
+        patched = re.sub(re.escape(lead) + r'\d{1,2} [^\s.,;:]+ \d{4}', lead + label, text)
+        if patched != text:
+            with open(path, 'w', encoding='utf-8') as fh:
+                fh.write(patched)
 
 
 def main():
@@ -441,6 +482,7 @@ def main():
     page_fr = replace_desc(page_fr, desc_fr(st, checked_label_fr(checked)))
     with open(INDEX_FR, 'w', encoding='utf-8') as fh:
         fh.write(page_fr)
+    sync_checked_notes(checked_label_en(checked), checked_label_fr(checked))
     print('hero board:', row.get('name') if row else 'none', '| ahead:', count)
 
 

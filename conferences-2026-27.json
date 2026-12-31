@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29",
+  "checked": "2026-12-31",
   "about": "Moroccan MUN conferences for the 2026-27 season. Every row was checked on 29 December 2026 against the organiser’s own page where one exists, and otherwise against the listings that carry it. dates_state says who confirmed the dates: the organiser, a listing site, nobody. fee.state says whether the organiser published a fee. registration.state says whether you can apply today and through whom. Rows in the conferences table on Supabase still win where they exist; this file fills in the rest and supplies the state of every fact.",
   "conferences": [
     {
@@ -112,8 +112,8 @@
       "audience": "Unknown",
       "start": "2027-01-29",
       "end": "2027-01-31",
-      "dates_state": "confirmed",
-      "dates_note": "The organiser’s own Instagram gives 29–31 January in Rabat, and the registration form it links to gives the year, 2027.",
+      "dates_state": "unverified",
+      "dates_note": "The organiser’s own Instagram gives 29–31 January in Rabat, and the registration form it links to gives the year, 2027. No listing site carries it: a second pass over the aggregators on 31 December 2026 found nothing. The organiser’s account is the only source.",
       "fee": {
         "state": "not-published"
       },
@@ -133,9 +133,13 @@
         {
           "label": "Ayman Hazzam’s LinkedIn profile, naming him President and Founder of VoxMUN",
           "url": "https://www.linkedin.com/in/ayman-hazzam-153117371"
+        },
+        {
+          "label": "The founder’s post on the first edition, 13–15 February 2026",
+          "url": "https://www.linkedin.com/posts/ayman-hazzam-153117371_five-months-ago-voxmun-was-just-an-idea-activity-7430274161022873600-8kcB"
         }
       ],
-      "note": "The organiser’s Instagram, @vox.mun, announces a second edition for 29–31 January 2027 in Rabat and has not announced a venue. UIR, the venue on the site’s listing, hosted part of the first edition on 13–15 February 2026 alongside Mohammed V University. Same-name events in Athens (February 2025) and Punjab (July 2025) are unrelated."
+      "note": "The organiser’s Instagram, @vox.mun, announces a second edition for 29–31 January 2027 in Rabat and has not announced a venue. The first edition ran 13–15 February 2026, with Mohammed V University hosting the main venue and UIR providing part of it, per the founder’s own post. Same-name events in Athens (February 2025) and Punjab (July 2025) are unrelated."
     },
     {
       "id": "pulsemun",
@@ -163,6 +167,7 @@
       },
       "registration": {
         "state": "open",
+        "source": "listing",
         "note": "Listed as taking registrations on byn.app. No organiser form or page was found."
       },
       "website": "https://byn.app/c/conferences/l/rabat",
@@ -345,9 +350,8 @@
         "note": "Free to attend, per its mymun listing."
       },
       "registration": {
-        "state": "opens",
-        "opens": "2026-12-29",
-        "note": "Its mymun listing says applications open on 29 December 2026; at 14:00 that day mymun still showed them as opening rather than open. The school runs the applications itself, not mymun."
+        "state": "not-open",
+        "note": "mymun still shows the badge “Apply from Dec 29, 2026”, but the school publishes no application window, no committees and no venue of its own, and Gavelling (updated 26 December 2026) also lists the committees as unpublished. Announced, not open: checked 31 December 2026."
       },
       "website": "https://mymun.com/conferences/odpmun-2027",
       "sources": [
