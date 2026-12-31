@@ -191,6 +191,9 @@ html[dir=rtl]{overflow-x:hidden}
 .c-card button.button{cursor:pointer;font-family:inherit}
 .c-card button.button:disabled{opacity:.4;cursor:not-allowed;transform:none}
 .c-note{font-size:13px;line-height:1.7;color:hsl(calc(272.7 + var(--ha)) calc(10.2% * var(--sa)) calc(var(--lm) * 57.6% + var(--lb) + var(--la)));margin:10px 0 0}
+.c-src a.text-link{display:inline-block}
+.c-src a.text-link::after{content:"\00a0\00b7"}
+.c-src a.text-link:last-child::after{content:none}
 .empty{font-size:13px;color:hsl(calc(268.8 + var(--ha)) calc(10.7% * var(--sa)) calc(var(--lm) * 54.3% + var(--lb) + var(--la)));list-style:none}
 .chips{display:flex;flex-wrap:wrap;gap:6px;max-height:210px;overflow-y:auto;margin-top:6px}
 .chip{display:inline-flex;align-items:center;gap:6px;background:hsl(calc(262.5 + var(--hs)) calc(50% * var(--ss)) calc(var(--lm) * 12.5% + var(--lb)));border:1px solid var(--line);border-radius:var(--r-surface);padding:5px 6px 5px 12px;font-size:13px;color:hsl(calc(267.3 + var(--ha)) calc(36.7% * var(--sa)) calc(var(--lm) * 88.2% + var(--lb) + var(--la)))}
@@ -952,6 +955,8 @@ summary:focus-visible,
   .q-tabs .tab-btn { min-height: 44px; }
   a.button, .button { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
   .text-link { display: inline-block; padding: 8px 0; }
+  .c-src a.text-link { display: block; }
+  .c-src a.text-link::after { content: none; }
   .footer-bottom { font-size: 12px; }
 }
 

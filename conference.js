@@ -250,7 +250,7 @@
       (v.dates_note ? '<p class="c-note">Dates: ' + esc(v.dates_note) + '</p>' : '') +
       (v.fee && v.fee.note ? '<p class="c-note">Fee: ' + esc(v.fee.note) + '</p>' : '') +
       (v.registration && v.registration.note ? '<p class="c-note">Registration: ' + esc(v.registration.note) + '</p>' : '') +
-      ((v.sources || []).length ? '<p class="c-note">Sources: ' + v.sources.map(function (s) { return '<a class="text-link" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.label) + '</a>'; }).join(' \u00b7\u00a0') + '</p>' : '') +
+      ((v.sources || []).length ? '<p class="c-note c-src">Sources: ' + v.sources.map(function (s) { return '<a class="text-link" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.label) + '</a>'; }).join('') + '</p>' : '') +
       '<p class="c-note">' + (byOrg
         ? 'Dates, fee, registration and venue published by the organiser on ' + esc(C.shortDate(day(v.facts_updated))) + '.'
         : 'Checked ' + (checked ? C.shortDate(checked) : 'against the organisers') + '. Where a fee or a date is marked as not published, the organiser has not published it.') + '</p>' +
