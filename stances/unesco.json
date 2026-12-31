@@ -34,13 +34,13 @@
       "n": "01",
       "short": "AI ethics and education",
       "title": "AI ethics and AI in education",
-      "desc": "On 8 September 2026, at Digital Learning Week in Paris, ministers and designated representatives from 23 states adopted a ministerial statement, Sustaining education as a common good in the age of AI. It builds on UNESCO's 2021 Recommendation on the Ethics of AI and the 2019 Beijing Consensus on AI in education, and commits signatories to eight priorities, from human-centred governance to counting the full cost of ownership before adopting a system.",
+      "desc": "On 8 September 2026, at Digital Learning Week in Paris, ministers and designated representatives from 23 states adopted a ministerial statement, Sustaining education as a common good in the age of AI. It builds on UNESCO’s 2021 Recommendation on the Ethics of AI and the 2019 Beijing Consensus on AI in education, and commits signatories to eight priorities, from human-centred governance to counting the full cost of ownership before adopting a system.",
       "stances": [
         {
           "country": "nigeria",
           "name": "Nigeria",
           "bloc": "African Group · ECOWAS · signatory",
-          "text": "Nigeria's education minister told the roundtable that the question is not theoretical at home: some Nigerian learners use AI every day while others lack a reliable device or connection, so any solution has to close that gap rather than widen it. She pointed to the National AI Strategy and the Data Protection Act as the foundation, and to the AskFME initiative and the Naija Teacher AI pilot, which has put 50,000 teachers on tools built for mobile and offline use. Every tool used in a Nigerian classroom, she said, must be assessed for accuracy, curriculum alignment, age suitability and data protection, and corrected or withdrawn if it keeps failing.",
+          "text": "Nigeria’s education minister told the roundtable that the question is not theoretical at home: some Nigerian learners use AI every day while others lack a reliable device or connection, so any solution has to close that gap rather than widen it. She pointed to the National AI Strategy and the Data Protection Act as the foundation, and to the AskFME initiative and the Naija Teacher AI pilot, which has put 50,000 teachers on tools built for mobile and offline use. Every tool used in a Nigerian classroom, she said, must be assessed for accuracy, curriculum alignment, age suitability and data protection, and corrected or withdrawn if it keeps failing.",
           "src": "https://newpostafrica.com/nigerias-education-minister-of-state-joins-unesco-roundtable-on-ai-in-education/",
           "src_label": "New Post Africa, 9 September 2026"
         },
@@ -93,7 +93,7 @@
           "country": "ukraine",
           "name": "Ukraine",
           "bloc": "Eastern Europe · EU candidate · state party to the Hague Convention",
-          "text": "Culture Minister Tetiana Berezhna called on UNESCO to identify Russia clearly as the culprit behind the destruction of Ukrainian heritage, noting that UNESCO records losses and uses phrasing such as damaged or destroyed without naming who carried out the attack. Her line was that everyone knows Russia did this, so UNESCO should learn to call things by their proper names. She also acknowledged UNESCO's support for restoring monuments in Kharkiv and Odesa, which is the tension in the file: Ukraine needs the agency and wants it to attribute blame.",
+          "text": "Culture Minister Tetiana Berezhna called on UNESCO to identify Russia clearly as the culprit behind the destruction of Ukrainian heritage, noting that UNESCO records losses and uses phrasing such as damaged or destroyed without naming who carried out the attack. Her line was that everyone knows Russia did this, so UNESCO should learn to call things by their proper names. She also acknowledged UNESCO’s support for restoring monuments in Kharkiv and Odesa, which is the tension in the file: Ukraine needs the agency and wants it to attribute blame.",
           "src": "https://unn.ua/en/news/we-wish-for-unesco-to-learn-to-call-things-by-their-proper-names-berezhna-on-russian-attacks-on-cultural-heritage-in-ukraine",
           "src_label": "UNN, 16 June 2026"
         },
@@ -101,7 +101,7 @@
           "country": "sudan",
           "name": "Sudan",
           "bloc": "African Group · Arab Group · three World Heritage sites",
-          "text": "Sudan is the state whose heritage is being destroyed fastest, and its position is a request for mobilisation rather than a legal argument: UNESCO has documented over 100 damaged cultural sites, at least 22 museums looted or destroyed, and a 30-million-dollar funding gap, and has recovered 570 objects looted from the Sudan National Museum with national partners. Sudan's case is that heritage protection in war is a financing problem before it is a normative one. If you want a test of whether the committee's text has money in it, use Sudan.",
+          "text": "Sudan is the state whose heritage is being destroyed fastest, and its position is a request for mobilisation rather than a legal argument: UNESCO has documented over 100 damaged cultural sites, at least 22 museums looted or destroyed, and a 30-million-dollar funding gap, and has recovered 570 objects looted from the Sudan National Museum with national partners. Sudan’s case is that heritage protection in war is a financing problem before it is a normative one. If you want a test of whether the committee’s text has money in it, use Sudan.",
           "src": "https://www.unesco.org/en/articles/unesco-stands-people-sudan-it-enters-its-fourth-year-war-and-calls-greater-mobilisation",
           "src_label": "UNESCO, 15 April 2026"
         }
@@ -127,7 +127,7 @@
           "country": "nigeria",
           "name": "Nigeria",
           "bloc": "African Group · national action plan",
-          "text": "Nigeria is among the 17 states with a finalised national action plan for the Decade, which commits it to language documentation, education and digital inclusion. It is also one of the signatories of the AI-in-education statement that emphasises local languages in AI systems and training data. Nigeria therefore sits at the intersection of the language and technology files, which is where the committee's hardest drafting is.",
+          "text": "Nigeria is among the 17 states with a finalised national action plan for the Decade, which commits it to language documentation, education and digital inclusion. It is also one of the signatories of the AI-in-education statement that emphasises local languages in AI systems and training data. Nigeria therefore sits at the intersection of the language and technology files, which is where the committee’s hardest drafting is.",
           "src": "https://www.unesco.org/en/decades/indigenous-languages/idil-actions/national-action-plans",
           "src_label": "UNESCO, Action Plans for Indigenous Languages, updated 14 August 2026",
           "flag": "action plan"
@@ -136,7 +136,7 @@
           "country": "philippines",
           "name": "Philippines",
           "bloc": "Asia-Pacific · archipelagic state · national action plan",
-          "text": "The Philippines has finalised a national action plan under the Decade, in a country where more than a hundred languages are spoken across islands and where language policy and education policy are the same argument. Manila's interest is in the digital side of the roadmap: whether small languages get tools, keyboards and training data or are left out of the model. It is a useful voice for the multilingualism-in-the-digital-era strand.",
+          "text": "The Philippines has finalised a national action plan under the Decade, in a country where more than a hundred languages are spoken across islands and where language policy and education policy are the same argument. Manila’s interest is in the digital side of the roadmap: whether small languages get tools, keyboards and training data or are left out of the model. It is a useful voice for the multilingualism-in-the-digital-era strand.",
           "src": "https://www.unesco.org/en/decades/indigenous-languages/idil-actions/national-action-plans",
           "src_label": "UNESCO, Action Plans for Indigenous Languages, updated 14 August 2026",
           "flag": "action plan"
@@ -145,7 +145,7 @@
           "country": "canada",
           "name": "Canada",
           "bloc": "North America · national action plan · Indigenous languages legislation",
-          "text": "Canada has finalised a national action plan under the Decade, alongside its own indigenous languages legislation. Ottawa's position is that language revitalisation is a matter of rights held by Indigenous peoples, with the state as funder and partner rather than author. That framing will collide with states that treat language policy as a matter of national unity, and Canada is the delegation that will make the rights argument explicitly.",
+          "text": "Canada has finalised a national action plan under the Decade, alongside its own indigenous languages legislation. Ottawa’s position is that language revitalisation is a matter of rights held by Indigenous peoples, with the state as funder and partner rather than author. That framing will collide with states that treat language policy as a matter of national unity, and Canada is the delegation that will make the rights argument explicitly.",
           "src": "https://www.unesco.org/en/decades/indigenous-languages/idil-actions/national-action-plans",
           "src_label": "UNESCO, Action Plans for Indigenous Languages, updated 14 August 2026",
           "flag": "action plan"
@@ -271,8 +271,8 @@
     ]
   ],
   "method": [
-    "Each entry rests on a dated record: the ministerial statement adopted on 8 September 2026 with its list of participating states, the Decade's register of national action plans, a national statement by a minister, or UNESCO's own reporting on a heritage emergency.",
-    "The four topics are the Academy's 2026-27 UNESCO topics, unchanged: AI ethics and education, cultural heritage in conflict, endangered languages and indigenous knowledge, and access to education with the digital divide.",
+    "Each entry rests on a dated record: the ministerial statement adopted on 8 September 2026 with its list of participating states, the Decade’s register of national action plans, a national statement by a minister, or UNESCO’s own reporting on a heritage emergency.",
+    "The four topics are the Academy’s 2026-27 UNESCO topics, unchanged: AI ethics and education, cultural heritage in conflict, endangered languages and indigenous knowledge, and access to education with the digital divide.",
     "This is the thinnest page of the ten, and the reason is structural. UNESCO works by consensus and programme, so most member states never record a national position on a file: they sign a joint text or adopt a plan. Where an entry rests on a signature or a plan rather than a statement, the flag says so. Two topics carry only two and four entries because that is the extent of the public record.",
     "Where a member state has no clear public position on a topic, it is left out rather than guessed. The 23 states that adopted the ministerial statement are named in its footnote; five are covered here because the others have no additional recorded position to describe."
   ]

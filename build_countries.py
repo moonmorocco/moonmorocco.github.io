@@ -238,6 +238,9 @@ def sync_academy():
 
 def embed(data):
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+    # The site's prose uses a typographic apostrophe. JSON keys are double quoted,
+    # so a plain replace only reaches the text a reader sees.
+    blob = blob.replace("'", "\u2019")
     blob = blob.replace("</", "<\\/")
     return ('<script type="application/json" id="countryData">' + blob + "</script>")
 
@@ -291,7 +294,7 @@ def page_markup(lang="en"):
       % ("Cette page a besoin de JavaScript pour afficher un pays. Chaque page de "
          "positions d’un comité fonctionne sans : <a href=\"academie.html\">tous les comités</a>."
          if lang == "fr" else
-         "This page needs JavaScript to show a country. Each committee's country "
+         "This page needs JavaScript to show a country. Each committee’s country "
          "positions page works without it: <a href=\"academy.html\">all committees</a>."))
     a('      <div class="method">')
     a('        <div class="eyebrow">%s</div>' % ("Comment cette page est faite" if lang == "fr"

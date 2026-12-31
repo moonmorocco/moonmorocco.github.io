@@ -4,14 +4,14 @@
   "committee": "committee-mps.html",
   "committee_label": "MPS",
   "title": "Moroccan Parliament group positions - MOON MUN Morocco",
-  "meta": "Where Morocco's parliamentary groups stand on the five 2026-27 MPS topics: the family code, youth unemployment, water, health and schooling, with one source per entry.",
+  "meta": "Where Morocco’s parliamentary groups stand on the five 2026-27 MPS topics: the family code, youth unemployment, water, health and schooling, with one source per entry.",
   "eyebrow": "MOROCCAN PARLIAMENT - GROUP BY GROUP",
   "h1": "Where the groups <span>stand.</span>",
   "lede": "The five 2026-27 Moroccan Parliament topics, parliamentary group by group, with each stance in two or three sentences you can speak and one source you can open. Filter by topic, then by group.",
   "facts": [
     [
       "Groups",
-      "8 covered of the House's groups"
+      "8 covered of the House’s groups"
     ],
     [
       "Entries",
@@ -40,7 +40,7 @@
           "country": "pps",
           "name": "PPS",
           "bloc": "Progressive left · government coalition tradition",
-          "text": "The Party of Progress and Socialism is one of only two parties whose 2026 programme explicitly calls for abolishing the marriage of minors, and it goes further than most on filiation: it proposes genetic expertise to establish paternity for children born outside marriage, and frames the reform as a modernisation of the family code. PPS is the group that will table the most detailed amendments. If you are drafting the reform's substantive clauses, PPS is your first ally.",
+          "text": "The Party of Progress and Socialism is one of only two parties whose 2026 programme explicitly calls for abolishing the marriage of minors, and it goes further than most on filiation: it proposes genetic expertise to establish paternity for children born outside marriage, and frames the reform as a modernisation of the family code. PPS is the group that will table the most detailed amendments. If you are drafting the reform’s substantive clauses, PPS is your first ally.",
           "src": "https://www.lebrief.ma/code-de-la-famille-les-programmes-electoraux-revelent-de-fortes-divergences-entre-les-partis-100167279/",
           "src_label": "Le Brief, 25 September 2026 (Kif Mama Kif Baba analysis)",
           "flag": "explicit"
@@ -67,7 +67,7 @@
           "country": "rni",
           "name": "RNI",
           "bloc": "Government party · 2021-2026 lead",
-          "text": "The RNI did not mention the family code in its 2026 programme, despite having led the outgoing government. That silence is the position: the group with the most seats and the most responsibility for the reform said nothing about it to voters. In the chamber, the RNI will follow the government's text rather than a party text, and its amendments will be technical.",
+          "text": "The RNI did not mention the family code in its 2026 programme, despite having led the outgoing government. That silence is the position: the group with the most seats and the most responsibility for the reform said nothing about it to voters. In the chamber, the RNI will follow the government’s text rather than a party text, and its amendments will be technical.",
           "src": "https://www.lebrief.ma/code-de-la-famille-les-programmes-electoraux-revelent-de-fortes-divergences-entre-les-partis-100167279/",
           "src_label": "Le Brief, 25 September 2026 (Kif Mama Kif Baba analysis)",
           "flag": "silent"
@@ -76,7 +76,7 @@
           "country": "pam",
           "name": "PAM",
           "bloc": "Government party · large bloc",
-          "text": "The PAM also left the family code out of its 2026 programme. With the RNI, the Istiqlal and the USFP it held 304 of 395 seats in the outgoing House, which means the parties that will decide the reform collectively told voters nothing about it. PAM's position in the chamber will be read from its amendments, not from its manifesto.",
+          "text": "The PAM also left the family code out of its 2026 programme. With the RNI, the Istiqlal and the USFP it held 304 of 395 seats in the outgoing House, which means the parties that will decide the reform collectively told voters nothing about it. PAM’s position in the chamber will be read from its amendments, not from its manifesto.",
           "src": "https://www.lebrief.ma/code-de-la-famille-les-programmes-electoraux-revelent-de-fortes-divergences-entre-les-partis-100167279/",
           "src_label": "Le Brief, 25 September 2026 (Kif Mama Kif Baba analysis)",
           "flag": "silent"
@@ -111,7 +111,7 @@
           "country": "pam",
           "name": "PAM",
           "bloc": "Government party",
-          "text": "The PAM folds youth unemployment into a broader diagnosis about purchasing power and puts it in a programme called the pact for the integration of young people. Its engagement 7 is zero school dropout without an alternative, engagement 8 is a skill for every young person and a first work contract, and it adds decent work conditions and housing. The PAM's approach is a package rather than a single labour measure.",
+          "text": "The PAM folds youth unemployment into a broader diagnosis about purchasing power and puts it in a programme called the pact for the integration of young people. Its engagement 7 is zero school dropout without an alternative, engagement 8 is a skill for every young person and a first work contract, and it adds decent work conditions and housing. The PAM’s approach is a package rather than a single labour measure.",
           "src": "https://fr.le360.ma/politique/pam-istiqlal-pps-ce-que-proposent-les-partis-pour-resorber-le-decrochage-des-neet_O6F2AYZVXNBP7FYUMRLKFLRVGU/",
           "src_label": "Le360, 23 September 2026"
         },
@@ -152,7 +152,7 @@
           "country": "pjd",
           "name": "PJD",
           "bloc": "Islamist opposition",
-          "text": "The PJD's programme is the most complete on governance: accelerated dams, hill lakes, water highways and renewable-powered desalination, plus dredging, reuse, network modernisation, a tariff revision to fight waste, control of illegal pumping from aquifers and mandatory recycling in industry. Its distinct claim is enforcement: the rules exist and are not applied. PJD is the group to quote on illegal abstraction.",
+          "text": "The PJD’s programme is the most complete on governance: accelerated dams, hill lakes, water highways and renewable-powered desalination, plus dredging, reuse, network modernisation, a tariff revision to fight waste, control of illegal pumping from aquifers and mandatory recycling in industry. Its distinct claim is enforcement: the rules exist and are not applied. PJD is the group to quote on illegal abstraction.",
           "src": "https://nechfate.ma/eau-agriculture-et-energie-analyse-des-programmes-des-partis-pour-les-legislatives-2026/",
           "src_label": "Nechfate, 2026 party programme analysis"
         },
@@ -168,7 +168,7 @@
           "country": "pam",
           "name": "PAM",
           "bloc": "Government party",
-          "text": "The PAM's water chapter sits inside a programme built on quantified targets, and its parliamentary group has used questions on the government's drinking water plan to press for delivery dates. The party's overall line is that the infrastructure programme is right and the management of it is not yet. In committee, PAM will support the government's financing and ask for regional detail.",
+          "text": "The PAM’s water chapter sits inside a programme built on quantified targets, and its parliamentary group has used questions on the government’s drinking water plan to press for delivery dates. The party’s overall line is that the infrastructure programme is right and the management of it is not yet. In committee, PAM will support the government’s financing and ask for regional detail.",
           "src": "https://www.chambredesrepresentants.ma/fr/agenda/juste-apres-la-presentation-du-projet-de-loi-ndeg3425-discussion-de-themes-relatifs",
           "src_label": "House of Representatives, committee agenda, 28 April 2026"
         }
@@ -185,7 +185,7 @@
           "country": "rni",
           "name": "RNI",
           "bloc": "Government party · outgoing lead",
-          "text": "The RNI defends the structural reform begun in 2021 and wants territorial health groupings generalised by 2027, 1,600 health centres rehabilitated, rural medicine strengthened through telemedicine, and professional density raised from 30 to 45 per 10,000 by 2030, with university hospitals finished in 2029 and emergency medical assistance built around the 141 number. This is the government's own programme in party form. If you want the status quo defended, this is the text.",
+          "text": "The RNI defends the structural reform begun in 2021 and wants territorial health groupings generalised by 2027, 1,600 health centres rehabilitated, rural medicine strengthened through telemedicine, and professional density raised from 30 to 45 per 10,000 by 2030, with university hospitals finished in 2029 and emergency medical assistance built around the 141 number. This is the government’s own programme in party form. If you want the status quo defended, this is the text.",
           "src": "https://www.lebrief.ma/legislatives-2026-sante-programmes-100165371/",
           "src_label": "Le Brief, 10 September 2026"
         },
@@ -242,7 +242,7 @@
           "country": "pam",
           "name": "PAM",
           "bloc": "Government party",
-          "text": "The PAM's engagement 7 is zero school dropout without an alternative, which turns the schooling debate into a question about what the state owes a child who leaves. It pairs that with engagement 8, a skill for every young person and a first work contract, so the bill is read together with the training and employment system. PAM is the group to ask what the alternative actually is.",
+          "text": "The PAM’s engagement 7 is zero school dropout without an alternative, which turns the schooling debate into a question about what the state owes a child who leaves. It pairs that with engagement 8, a skill for every young person and a first work contract, so the bill is read together with the training and employment system. PAM is the group to ask what the alternative actually is.",
           "src": "https://fr.le360.ma/politique/pam-istiqlal-pps-ce-que-proposent-les-partis-pour-resorber-le-decrochage-des-neet_O6F2AYZVXNBP7FYUMRLKFLRVGU/",
           "src_label": "Le360, 23 September 2026"
         },
@@ -306,8 +306,8 @@
     ]
   ],
   "method": [
-    "Each entry is anchored to a dated record: a party's 2026 electoral programme as analysed by a third party, a parliamentary question filed in the House, or the government programme presented to Parliament in October 2026. Where a group's programme was silent, the entry says so rather than inferring a position.",
-    "The five topics are the Academy's 2026-27 MPS topics, unchanged: family code reform, youth unemployment, water, health and AMO, and the schooling bill.",
+    "Each entry is anchored to a dated record: a party’s 2026 electoral programme as analysed by a third party, a parliamentary question filed in the House, or the government programme presented to Parliament in October 2026. Where a group’s programme was silent, the entry says so rather than inferring a position.",
+    "The five topics are the Academy’s 2026-27 MPS topics, unchanged: family code reform, youth unemployment, water, health and AMO, and the schooling bill.",
     "The delegations here are parliamentary groups, not states, because that is what a parliament simulation debates. Two left formations appear separately, the FGD and the Alliance of the left, because their programmes are distinct documents even though they campaign together.",
     "Coverage is uneven where the record is. Family code positions come from a single comparative study of the 2026 programmes and are the thinnest in terms of chamber record; health and water rest on detailed programme documents. Where a group has no clear public position on a topic, it is left out."
   ]
