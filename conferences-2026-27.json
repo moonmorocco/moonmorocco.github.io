@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-29",
-  "about": "Moroccan MUN conferences for the 2026-27 season. Every row was checked on 29 December 2026 against the organiser's own page where one exists, and otherwise against the listings that carry it. dates_state says who confirmed the dates: the organiser, a listing site, nobody. fee.state says whether the organiser published a fee. registration.state says whether you can apply today and through whom. Rows in the conferences table on Supabase still win where they exist; this file fills in the rest and supplies the state of every fact.",
+  "about": "Moroccan MUN conferences for the 2026-27 season. Every row was checked on 29 December 2026 against the organiser’s own page where one exists, and otherwise against the listings that carry it. dates_state says who confirmed the dates: the organiser, a listing site, nobody. fee.state says whether the organiser published a fee. registration.state says whether you can apply today and through whom. Rows in the conferences table on Supabase still win where they exist; this file fills in the rest and supplies the state of every fact.",
   "conferences": [
     {
       "id": "lmun",
@@ -33,14 +33,14 @@
     {
       "id": "lfiamun",
       "name": "LFIAMUN",
-      "full": "Lycée français international d'Agadir MUN",
+      "full": "Lycée français international d’Agadir MUN",
       "aliases": [
-        "Lycée français international d'Agadir Modèle des Nations Unies"
+        "Lycée français international d’Agadir Modèle des Nations Unies"
       ],
       "city": "Agadir",
-      "venue": "Lycée français international d'Agadir",
+      "venue": "Lycée français international d’Agadir",
       "venue_state": "reported",
-      "organizer": "Club LFIA MUN, the school's MUN club",
+      "organizer": "Club LFIA MUN, the school’s MUN club",
       "audience": "High-school delegations. A school conference, not an open one.",
       "start": "2027-01-08",
       "end": "2027-01-10",
@@ -62,7 +62,7 @@
           "url": "https://mymun.com/conferences/lfiamun-2027"
         }
       ],
-      "note": "The Agadir lycée's own conference, about 300 delegates. Applications closed on 15 December 2026, so this edition is not open to anyone new. No fee is published by the organiser.",
+      "note": "The Agadir lycée’s own conference, about 300 delegates. Applications closed on 15 December 2026, so this edition is not open to anyone new. No fee is published by the organiser.",
       "website_label": "mymun listing"
     },
     {
@@ -77,7 +77,7 @@
       "start": "2027-01-28",
       "end": "2027-01-30",
       "dates_state": "listing",
-      "dates_note": "Two listing sites give 28–30 January 2027. The school's own site still promotes the third edition, 29–31 January 2026, and has no page for 2027.",
+      "dates_note": "Two listing sites give 28–30 January 2027. The school’s own site still promotes the third edition, 29–31 January 2026, and has no page for 2027.",
       "fee": {
         "state": "not-published"
       },
@@ -95,12 +95,12 @@
           "url": "https://gavelling.com/conferences/cermun2027"
         },
         {
-          "label": "The school's own site, still on the 2026 edition",
+          "label": "The school’s own site, still on the 2026 edition",
           "url": "https://cermuniii.com/"
         }
       ],
-      "note": "About 330 delegates, committees in Spanish, French, English and Arabic. The venue above is the one the school published for its third edition; the 2027 venue is not stated. Anyone comparing this row with the school's own site will find last year's dates on it.",
-      "website_label": "The school's site"
+      "note": "About 330 delegates, committees in Spanish, French, English and Arabic. The venue above is the one the school published for its third edition; the 2027 venue is not stated. Anyone comparing this row with the school’s own site will find last year’s dates on it.",
+      "website_label": "The school’s site"
     },
     {
       "id": "voxmun",
@@ -113,7 +113,7 @@
       "start": "2027-01-29",
       "end": "2027-01-31",
       "dates_state": "confirmed",
-      "dates_note": "The organiser's own Instagram gives 29–31 January in Rabat, and the registration form it links to gives the year, 2027.",
+      "dates_note": "The organiser’s own Instagram gives 29–31 January in Rabat, and the registration form it links to gives the year, 2027.",
       "fee": {
         "state": "not-published"
       },
@@ -123,19 +123,19 @@
       "website": null,
       "sources": [
         {
-          "label": "The organiser's Instagram, @vox.mun",
+          "label": "The organiser’s Instagram, @vox.mun",
           "url": "https://www.instagram.com/vox.mun/"
         },
         {
-          "label": "The organiser's post giving 29–31 January in Rabat",
+          "label": "The organiser’s post giving 29–31 January in Rabat",
           "url": "https://www.instagram.com/vox.mun/p/DfApWWljAHK/"
         },
         {
-          "label": "Ayman Hazzam's LinkedIn profile, naming him President and Founder of VoxMUN",
+          "label": "Ayman Hazzam’s LinkedIn profile, naming him President and Founder of VoxMUN",
           "url": "https://www.linkedin.com/in/ayman-hazzam-153117371"
         }
       ],
-      "note": "The organiser's Instagram, @vox.mun, announces a second edition for 29–31 January 2027 in Rabat and has not announced a venue. UIR, the venue on the site's listing, hosted part of the first edition on 13–15 February 2026 alongside Mohammed V University. Same-name events in Athens (February 2025) and Punjab (July 2025) are unrelated."
+      "note": "The organiser’s Instagram, @vox.mun, announces a second edition for 29–31 January 2027 in Rabat and has not announced a venue. UIR, the venue on the site’s listing, hosted part of the first edition on 13–15 February 2026 alongside Mohammed V University. Same-name events in Athens (February 2025) and Punjab (July 2025) are unrelated."
     },
     {
       "id": "pulsemun",
@@ -191,7 +191,7 @@
       "start": "2027-02-04",
       "end": "2027-02-06",
       "dates_state": "confirmed",
-      "dates_note": "The host school's own page gives 4–6 February 2027 with a full programme. tikitino still says 12–14 January, and a duplicate mymun entry says 18–20 March.",
+      "dates_note": "The host school’s own page gives 4–6 February 2027 with a full programme. tikitino still says 12–14 January, and a duplicate mymun entry says 18–20 March.",
       "fee": {
         "state": "published",
         "amount": 850,
@@ -208,7 +208,7 @@
       "website": "https://mymun.com/conferences/jcmun-2027",
       "sources": [
         {
-          "label": "The host school's page on mymun",
+          "label": "The host school’s page on mymun",
           "url": "https://mymun.com/conferences/jcmun-2027"
         },
         {
@@ -217,7 +217,7 @@
         }
       ],
       "note": "Six committees in French, English, Spanish and Arabic, about 100 delegates. If you are not at one of the participating schools or the foundation, there is no route in this year.",
-      "website_label": "The host school's page"
+      "website_label": "The host school’s page"
     },
     {
       "id": "vimun",
@@ -231,13 +231,13 @@
       "start": "2027-03-15",
       "end": "2027-03-20",
       "dates_state": "confirmed",
-      "dates_note": "The organiser's own conference page gives 15–20 March 2027. A partner university's notice of October 2026 says 14–20.",
+      "dates_note": "The organiser’s own conference page gives 15–20 March 2027. A partner university’s notice of October 2026 says 14–20.",
       "fee": {
         "state": "not-published"
       },
       "registration": {
         "state": "not-open",
-        "note": "The organiser's site says the next edition is in the making and asks people to create an account to be notified when applications open (checked 29 December 2026). An October partner notice said applications ran until 20 February 2027."
+        "note": "The organiser’s site says the next edition is in the making and asks people to create an account to be notified when applications open (checked 29 December 2026). An October partner notice said applications ran until 20 February 2027."
       },
       "website": "https://voicesforimpact.eu/",
       "sources": [
@@ -254,8 +254,8 @@
           "url": "https://www.uninsubria.it/sites/default/files/2026-10/VIMUN_2027_Comunicazione_Insubria-3.pdf"
         }
       ],
-      "note": "The second edition, in Marrakech, with seven committees still to be announced. Delegates apply on the organiser's own platform, not on mymun. The two documents above disagree by one day at the start and on whether applications are open, so ask the organiser before you book anything.",
-      "website_label": "The organiser's site"
+      "note": "The second edition, in Marrakech, with seven committees still to be announced. Delegates apply on the organiser’s own platform, not on mymun. The two documents above disagree by one day at the start and on whether applications are open, so ask the organiser before you book anything.",
+      "website_label": "The organiser’s site"
     },
     {
       "id": "mnrabat",
@@ -273,7 +273,7 @@
       "start": "2027-03-19",
       "end": "2027-03-21",
       "dates_state": "listing",
-      "dates_note": "From the mymun listing, which appeared and disappeared on mymun's Morocco page during December 2026.",
+      "dates_note": "From the mymun listing, which appeared and disappeared on mymun’s Morocco page during December 2026.",
       "fee": {
         "state": "not-published"
       },
@@ -332,7 +332,7 @@
       "city": "Dakhla",
       "venue": "École OSUI Odette du Puigaudeau, Dakhla",
       "venue_state": "reported",
-      "organizer": "The school's MUN club. Contact: Israe Mostamsik",
+      "organizer": "The school’s MUN club. Contact: Israe Mostamsik",
       "audience": "Ages 13 to 21.",
       "start": "2027-03-19",
       "end": "2027-03-21",
@@ -379,7 +379,7 @@
       "start": "2027-03-31",
       "end": "2027-04-03",
       "dates_state": "confirmed",
-      "dates_note": "From the association's own site, which counts down to the opening.",
+      "dates_note": "From the association’s own site, which counts down to the opening.",
       "fee": {
         "state": "published",
         "amount": 1500,
@@ -390,7 +390,7 @@
       "registration": {
         "state": "open",
         "who": "Institutions only",
-        "note": "The invitation form on the association's site holds a delegation's place."
+        "note": "The invitation form on the association’s site holds a delegation’s place."
       },
       "website": "https://associationimmun.com/immun-iv",
       "sources": [
@@ -404,7 +404,7 @@
         }
       ],
       "note": "Four days in four working languages, hosted by the Parliament of Morocco. A school or university sends the delegation; students do not apply on their own.",
-      "website_label": "The association's site"
+      "website_label": "The association’s site"
     }
   ]
 }

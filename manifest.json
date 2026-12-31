@@ -1,7 +1,7 @@
 {
   "name": "MOON - MUN Morocco",
   "short_name": "MOON",
-  "description": "Morocco's Model UN season in one place. Dates, fees, and whether you can actually register.",
+  "description": "Morocco’s Model UN season in one place. Dates, fees, and whether you can actually register.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

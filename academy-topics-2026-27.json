@@ -6,7 +6,7 @@
     "Aggregator counts come from mymun, an aggregator of self-published conference agendas. They are counts, not an authority.",
     "MPS rests on the Moroccan parliamentary and government record, not on conference agendas, because the committee is not simulated outside Morocco.",
     "The Academy roster for UNSC is the 2026-27 Council: Bahrain, Colombia, DRC, Latvia and Liberia replaced Algeria, Guyana, the Republic of Korea, Sierra Leone and Slovenia on 1 January 2026.",
-    "The chair console's Load sample committee button still seeds the 2025 roster and needs the same fix.",
+    "The chair console’s Load sample committee button still seeds the 2025 roster and needs the same fix.",
     "Topics 05 to 07 of UNSC, 05 of WHO, UNGA and AU carry status \"delegate\": they come from position papers MOON delegates wrote, not from a conference agenda, so they have no conference count. Each one links to its paper in the Library."
   ],
   "roster_2026_27": [
@@ -266,7 +266,7 @@
         },
         {
           "n": "a2",
-          "title": "The DPRK's nuclear and missile programmes",
+          "title": "The DPRK’s nuclear and missile programmes",
           "status": "alternate",
           "runs": "CSMUN 2026 SC",
           "sources": [
@@ -295,7 +295,7 @@
       "dropped": [
         {
           "title": "Counter-terrorism and security in the Sahel",
-          "reason": "No conference in the sample runs it as a Council topic; terrorism's share fell from 10 to 7 per cent; the Sahel sits at THIMUN GA4 instead."
+          "reason": "No conference in the sample runs it as a Council topic; terrorism’s share fell from 10 to 7 per cent; the Sahel sits at THIMUN GA4 instead."
         }
       ]
     },
@@ -618,7 +618,7 @@
         },
         {
           "n": "03",
-          "title": "Women's economic empowerment and the care economy",
+          "title": "Women’s economic empowerment and the care economy",
           "status": "proposed",
           "runs": "mymun economic empowerment and leadership topics",
           "sources": [
@@ -704,7 +704,7 @@
       "alternates": [
         {
           "n": "a1",
-          "title": "Agenda 2063 and Africa's voice in global governance",
+          "title": "Agenda 2063 and Africa’s voice in global governance",
           "status": "alternate",
           "runs": "Too abstract to debate; folded into 02 and 03",
           "sources": []
@@ -816,7 +816,7 @@
           "n": "a1",
           "title": "Freedom of the press and the safety of journalists",
           "status": "alternate",
-          "runs": "UNESCO's own standing programme",
+          "runs": "UNESCO’s own standing programme",
           "sources": []
         }
       ]
