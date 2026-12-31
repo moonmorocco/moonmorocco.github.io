@@ -89,7 +89,7 @@ def fee_text(row):
 def fee_note(row):
     f = row.get('fee') or {}
     if f.get('state') == 'third-party':
-        return 'from a listing site, not the organiser'
+        return 'from a listing, not the organiser'
     if f.get('state') == 'not-published':
         return 'the organiser has not published one'
     return ''
