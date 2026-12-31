@@ -237,3 +237,20 @@ width against the viewport, the number of `h1`s, and every visible text node set
   numbers cannot drift from the data; the hero lede and the section note say where each
   line came from. The opportunities page lost "each one checked" for the same reason: it
   lists programs MOON does not run. The calendar page already did this and was the model.
+- **The country-position notes stopped claiming full coverage.** Each committee page said
+  "where 26 delegations stand on each topic". The stances are a sample: UNESCO has 15
+  entries across 4 topics from 14 delegations, the AU 17, the EU 25. The counts were right;
+  the words "on each topic" were not. They now read "topic by topic", in English, French
+  ("sujet par sujet") and the Arabic note on the MPS page.
+- **The apostrophes are typographic everywhere.** The first sweep fixed visible prose; the
+  meta descriptions, the 404 body, the French card notes and the French hero's
+  screen-reader label still carried the typewriter one. A share card is text someone reads,
+  so it counts.
+- **Cards in a row end on the same line.** A card's footer line ("From a listing, not the
+  organiser", "Open the calendar") floated up or down depending on whether that card had a
+  two-line venue or a closed registration, so a row of three looked hand-assembled. The
+  grid already stretches every card to the tallest; the footer is now pinned to the bottom
+  of its card instead of to the end of its text. Same fix on the profile cards.
+- **Icons are drawn, not typed.** The calendar's month arrows were `←` and `→` characters,
+  and the profile card's link ended in a typed arrow, while every other arrow on the site
+  is a stroke SVG. Both are drawn now, in the same 16-unit stroke as the card arrows.
