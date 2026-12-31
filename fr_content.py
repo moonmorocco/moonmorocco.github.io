@@ -353,7 +353,7 @@ PAGES = {
     'index.html': dict(
         en_slug='index.html',
         title='MOON — MUN Maroc',
-        desc='MOON — la plateforme communautaire du Maroc pour les Model United Nations. Trouvez les conférences, développez vos compétences et rencontrez la communauté MUN marocaine.',
+        desc='La saison MUN marocaine en un seul endroit : chaque conférence avec ses dates, ses frais et son état d’inscription, vérifiés auprès des organisateurs, plus les guides par comité, les positions des pays et les textes des délégués.',
         body=HOME,
         extra_scripts=('fr-conferences.js', 'fr-home.js'),
     ),
