@@ -23,6 +23,7 @@
     'calendar.html': 'fr/calendrier.html',
     'academy.html': 'fr/academie.html',
     'toolkit.html': 'fr/boite-a-outils.html',
+    'country.html': 'fr/positions-pays.html',
     'articles.html': 'fr/articles.html',
     'article.html': 'fr/article.html',
     'committee-unsc.html': 'fr/comite-csn.html',

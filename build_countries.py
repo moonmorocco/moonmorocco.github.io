@@ -316,12 +316,16 @@ def build_page():
             "with one source for every entry.")
     head = S.rewrite_head(head, title=title, desc=desc, path=PAGE, other=FR_PAGE,
                           other_lang="fr", lang="en")
+    head = head.replace('<link rel="stylesheet" href="styles.css">',
+                        '<link rel="stylesheet" href="styles.css">\n'
+                        '  <link rel="stylesheet" href="fr/fr.css">')
     head = head.replace('<link rel="stylesheet" href="stances.css">',
                         '<link rel="stylesheet" href="stances.css">\n'
                         '  <script src="country-view.js" defer></script>')
     tail = ("\n  <footer class=\"site-footer\">" + footer.split('<footer class="site-footer">', 1)[1]
             + "\n  <div class=\"toast\" id=\"toast\" role=\"status\" aria-live=\"polite\"></div>\n"
             "  <script src=\"nav.js\"></script>\n"
+            "  <script src=\"fr/fr-nav.js\"></script>\n"
             "  <script src=\"supabase-config.js\"></script>\n"
             "  <script src=\"views.js\"></script>\n</body>\n</html>\n")
     return (head + "</head>\n<body>\n  " + header + "\n  <main>\n"
