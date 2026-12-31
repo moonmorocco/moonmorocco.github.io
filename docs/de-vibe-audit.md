@@ -189,7 +189,7 @@ instead of naming, and treatments that repeated a template shape.
   list. The list items now share a baseline: dot, title and the "In 29 days" count sit
   on one line.
 - **The French edition matches.** Its radii come from the same three tokens, two 9.5px
-  badges were raised to 11px, and the French eyebrow override no longer undoes the new
+  badges were raised to 12px, and the French eyebrow override no longer undoes the new
   card-header rule.
 - **Leftovers.** Seven compiled Python files came out of the repository and `.gitignore`
   keeps them out.
@@ -204,3 +204,29 @@ instead of naming, and treatments that repeated a template shape.
   visual one.
 - Every change above was rendered at 1280 and at a real 390 and looked at. Nothing was
   committed from the CSS alone.
+
+### Late pass
+
+A second sweep ran later the same night, driven by measurements rather than by eye: an
+automated pass loaded every page at a true 390 and at 1280, and reported the document
+width against the viewport, the number of `h1`s, and every visible text node set below
+12px.
+
+- **Nothing on the page is below 12px now.** The demo notes, the footer line, the side
+  menu footer, the hero proof line, the mobile weekday row, the roster line, the toolkit's
+  add button and the page-views chart were all between 7 and 11.5px. The chart could not
+  simply grow: thirty day labels do not fit side by side at a readable size, so it shows
+  every fifth one, at 12px, on both widths.
+- **The language switch reaches the two pages it was missing.** `calendar.html` and
+  `country.html` both have a French edition, and neither offered a way to it:
+  `calendar.html` loaded neither the switch script nor its stylesheet, and
+  `fr/positions-pays.html` was the one French page absent from the pairs table, so the
+  French side dead-ended too. `article.html` gained the `hreflang` pair its French twin
+  already declared.
+- **Page titles use one separator.** The ten country-position pages and the 404 used a
+  hyphen where every other page uses an em dash.
+- **The member directory's tab stops advertising how empty it is.** It read "1 member —
+  MOON MUN Morocco", which is true, unwelcoming and changes with the data. The count stays
+  on the page.
+- **Every internal reference resolves.** A crawl of all 58 pages found no `href` or `src`
+  pointing at a file that is not there.
