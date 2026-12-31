@@ -311,7 +311,7 @@ def page_markup(lang="en"):
 def build_page():
     """country.html, in the site's own head, header and footer."""
     head, header, footer = S.load_template()[0], S.load_template()[1], S.load_footer()
-    title = "Country positions - every delegation, committee by committee - MOON MUN Morocco"
+    title = "Country positions — every delegation, committee by committee — MOON MUN Morocco"
     desc = ("Pick your delegation and see where it stands on each committee's topics, "
             "with one source for every entry.")
     head = S.rewrite_head(head, title=title, desc=desc, path=PAGE, other=FR_PAGE,
