@@ -108,7 +108,7 @@ def body(c):
       <div class="committee-nav"><a href="{c['prev']}">← {c['prev_code']}</a><a href="academie.html">Tous les comités</a><a href="{c['next']}">{c['next_code']} →</a></div>
       <div class="other-committees"><span>Autres comités</span>{others}</div>
     </section>
-    <section class="join-section"><div class="section-wrap join-inner"><h2>Trouvez la salle <span>pour votre voix.</span></h2><p>Choisissez un autre comité, entraînez-vous avec la boîte à outils, ou regardez la prochaine conférence au calendrier.</p><div class="hero-buttons join-buttons"><a class="button button-primary" href="academie.html">Tous les comités</a><a class="button button-ghost" href="calendrier.html">Ouvrir le calendrier</a></div></div></section>
+    <section class="join-section"><div class="section-wrap join-inner"><h2>Trouvez la salle <span>pour votre voix.</span></h2><p>Choisissez un autre comité, entraînez-vous avec les commandes de séance, ou regardez la prochaine conférence au calendrier.</p><div class="hero-buttons join-buttons"><a class="button button-primary" href="academie.html">Tous les comités</a><a class="button button-ghost" href="calendrier.html">Ouvrir le calendrier</a></div></div></section>
   </main>'''
 
 
@@ -122,5 +122,12 @@ def pages():
 from fr_com_data import EXTRA  # noqa: E402
 from fr_papers_data import PAPER_TOPICS  # noqa: E402
 COMMITTEES.extend(EXTRA)
+
+# Le cinquième sujet des cinq comités qui n'en avaient que quatre. Il s'ajoute
+# après les sujets existants, donc en position 05 ; aucun de ces comités n'a de
+# note de position, sinon la note passerait après lui.
+from fr_topics_2026_31 import EXTRA_TOPICS  # noqa: E402
+for _c in COMMITTEES:
+    _c['topics'].extend(EXTRA_TOPICS.get(_c['slug'], []))
 
 PAGES = pages()
