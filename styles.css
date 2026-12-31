@@ -60,6 +60,7 @@
 .tips-card ul{margin:14px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:10px;font-size:13px;line-height:1.7;color:hsl(calc(268.7 + var(--ha)) calc(15.9% * var(--sa)) calc(var(--lm) * 71.6% + var(--lb) + var(--la)))}
 .topic-toc,.other-committees{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:34px 0 26px}
 .topic-toc span,.other-committees span{font-size:13px;letter-spacing:1.5px;color:hsl(calc(270 + var(--ha)) calc(10.6% * var(--sa)) calc(var(--lm) * 55.7% + var(--lb) + var(--la)));text-transform:uppercase;margin-right:6px}
+.country-toc span{flex-basis:100%;margin-bottom:4px}
 .topic-toc a,.other-committees a{font-size:13px;padding:8px 13px;border:1px solid var(--line);border-radius:var(--r-pill);color:hsl(calc(268.8 + var(--ha)) calc(28.1% * var(--sa)) calc(var(--lm) * 82.5% + var(--lb) + var(--la)));transition:.2s}
 .topic-toc a:hover,.other-committees a:hover{border-color:var(--violet);color:hsl(0 0% calc(var(--lm) * 100% + var(--lb)))}
 .topics-eyebrow{margin-bottom:18px}
