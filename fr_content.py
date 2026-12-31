@@ -70,7 +70,7 @@ HOME = '''  <main>
       <p class="fr-note">Cette rubrique n’existe qu’en anglais pour l’instant, comme l’annuaire des membres, les fiches de conférence et les pages de positions des pays. Les pages de cette édition française le disent quand elles y renvoient.</p>
     </section>
 
-    <section class="join-section" id="join"><div class="section-wrap join-inner"><h2>Il y a une place<br><span>pour votre voix.</span></h2><p>MOON est une initiative communautaire indépendante pour l’écosystème MUN marocain. Aidez-nous à rendre les opportunités et les savoirs plus faciles à trouver.</p><a class="button button-primary" href="mailto:hello@moonmunmorocco.org?subject=Rejoindre%20MOON">Participer</a></div></section>
+    <section class="join-section" id="join"><div class="section-wrap join-inner"><h2>Envoyez-nous une conférence,<br>ou <span>écrivez pour MOON.</span></h2><p>MOON est une initiative communautaire indépendante pour l’écosystème MUN marocain. Si vous organisez une conférence, envoyez les dates et les frais : nous les vérifions. Si vous écrivez, nous publions les textes des délégués.</p><a class="button button-primary" href="mailto:hello@moonmunmorocco.org?subject=Rejoindre%20MOON">Participer</a></div></section>
   </main>'''
 
 CALENDRIER = '''  <main>
