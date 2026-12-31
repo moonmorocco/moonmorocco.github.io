@@ -254,3 +254,33 @@ width against the viewport, the number of `h1`s, and every visible text node set
 - **Icons are drawn, not typed.** The calendar's month arrows were `←` and `→` characters,
   and the profile card's link ended in a typed arrow, while every other arrow on the site
   is a stroke SVG. Both are drawn now, in the same 16-unit stroke as the card arrows.
+- **The academy and the country picker say "topic by topic" too.** The committee pages
+  were fixed first and the two pages that repeat the same sentence were missed: the
+  academy's topic cards and the country picker's intro both claimed coverage on each
+  topic. Both now use the same wording, so a reader meets one claim, not three versions
+  of it.
+- **The data files carry the typographic apostrophe.** The prose pass fixed the pages;
+  `conferences-2026-27.json`, `academy-topics-2026-27.json` and the install manifest still
+  held the typewriter one, so any rebuild would have put it back on the page. The library
+  articles and the essays had the same problem for a different reason: their text lives in
+  `papers.js` and `guides.js`, not in HTML, so a page-by-page search never reached them.
+  Both fixed at the source.
+- **The no-script fallback stopped taking a band of the page.** Every JavaScript page
+  ended with its fallback message in a section of its own, and a section carries 105px of
+  padding above and below whether or not it has content. With scripting on, that was an
+  empty band before the footer, which is what made the shorter pages (write, submit,
+  review, insights) look half-built. The message now sits inside the page it belongs to,
+  where a reader without scripting still meets it.
+- **The log-in page centres its card.** It sat hard against the left edge of a 1160px
+  column, with two thirds of the screen empty beside it. A 480px card centred under a
+  centred heading is what this page type looks like when someone finished it.
+- **The French pages break lines the way French does.** A colon, a question mark and an
+  exclamation mark take a no-break space before them, and guillemets take one inside. The
+  pages used a plain space, so a line could start with ":" on its own. Fixed in the
+  generators and in the generated pages, 274 places. The French committee heading also
+  read "CSNU sujets et ordres du jour.", which is not French word order; it is
+  "CSNU : sujets et ordres du jour." now.
+- **A separator cannot end a line.** The dot between two facts ("Fee not published ·
+  Closed") could land at the end of a line on a phone, leaving the second fact orphaned
+  and the dot dangling. The dot now binds to the fact after it, in every list the site
+  renders.
