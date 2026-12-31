@@ -230,7 +230,7 @@ def foot_en(st, checked_label):
 
 def desc_en(st, checked_label):
     n = st['n']
-    out = ("Morocco's MUN season: %d conference%s ahead, %d dates organiser-confirmed, "
+    out = ('Morocco’s MUN season: %d conference%s ahead, %d dates organiser-confirmed, '
            '%d from a listing, %s.' % (n, '' if n == 1 else 's', st['confirmed'], st['listing'],
                                        ('%d with a published fee' % st['fee'])
                                        if st['fee'] else 'no fee published yet'))
@@ -339,16 +339,16 @@ def fr_when_label(a, b):
 def fr_fee_note(row):
     state = (row.get('fee') or {}).get('state')
     if state == 'third-party':
-        return "d'après une annonce, pas l'organisateur"
+        return "d’après une annonce, pas l’organisateur"
     if state == 'not-published':
-        return "l'organisateur n'en a pas publié"
+        return "l’organisateur n’en a pas publié"
     return ''
 
 
 def fr_dates_note(row):
     return {
-        'confirmed': "confirmées par l'organisateur",
-        'listing': "d'après une annonce, pas l'organisateur",
+        'confirmed': 'confirmées par l’organisateur',
+        'listing': 'd’après une annonce, pas l’organisateur',
         'held': 'rapportées après coup',
     }.get(row.get('dates_state'), 'non vérifiées')
 
@@ -399,7 +399,7 @@ def build_fr(row, ahead_count, checked, st):
              ('Frais', fee_text(row), fr_fee_note(row)),
              ('Lieu', where, 'lieu non précisé' if not venue else '')]
     out = [START,
-           '      <aside class="hero-board" aria-label="La prochaine conférence où l\'on peut s\'inscrire">',
+           '      <aside class="hero-board" aria-label="La prochaine conférence où l’on peut s’inscrire">',
            '        <p class="hb-label">Ouverte aux inscriptions</p>',
            '        <a class="hb-name" href="../conference.html?name=%s" hreflang="en">%s</a>' % (
                name.replace(' ', '%%20'), name),
