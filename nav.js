@@ -3,7 +3,7 @@
    The menu is written once, here, so adding a page or renaming a link is a
    single edit that reaches every page at once.
    Desktop: a fixed column on the left, the header starts to its right.
-   Small screens: a drawer opened by the header's menu button. */
+   Small screens: a drawer opened by the header’s menu button. */
 (function () {
   'use strict';
   var AR = document.documentElement.lang === 'ar';
@@ -194,7 +194,7 @@
   window.addEventListener('resize', onBreakpoint);
 })();
 
-/* The two O's in MOON are eyes. Written here so every page gets them without
+/* The two O’s in MOON are eyes. Written here so every page gets them without
    touching its markup; the pupils drift and the letters blink a few times a
    minute, and nothing moves if the visitor asked for reduced motion. */
 (function () {

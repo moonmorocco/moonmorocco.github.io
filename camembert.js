@@ -22,7 +22,7 @@
        big ones off and leaves only the margin stickers. */
     bigSize: 128,
     /* which stickers to use, in order. Add a shape name to repeat it.
-       'box' is the round box seen from above: our own box, not anybody's. */
+       'box' is the round box seen from above: our own box, not anybody’s. */
     shapes: ['wheel', 'wedge', 'knife', 'box', 'slice', 'round', 'wedge', 'wheel', 'box', 'knife', 'slice', 'round'],
 
     /* what the box lid says. One line for the script across the paper band,
@@ -35,12 +35,12 @@
        apostrophes and all. Do not tidy these, and do not add anything that is
        not here: this is a public page and she is anonymous on purpose. */
     lines: [
-      "i'm known as Camembert",
+      "i’m known as Camembert",
       "wait you can code?",
-      "Scratch that, do you think what i'm building is good?",
-      "they truly don't check their mails..",
+      "Scratch that, do you think what i’m building is good?",
+      "they truly don’t check their mails..",
       "Do you see the hole in the mun community?",
-      "i'm coming for the MUN community",
+      "i’m coming for the MUN community",
       "The 600dh delegate fees?",
       "outperform gavelling",
       "How good is your computer",
@@ -50,27 +50,27 @@
       "Works?",
       "Done?",
       "You can talk",
-      "Don't answer yet",
+      "Don’t answer yet",
       "Send me the link again",
       "Did you update the repo yet?",
-      "my english is good isn't it :(",
+      "my english is good isn’t it :(",
       "PISS ME OFFFFF",
       "classyyyyyyy",
-      "lowkey, what's the derivative of x*ln(x)",
+      "lowkey, what’s the derivative of x*ln(x)",
       "Hey :(",
-      "Nvm don't pay attention to what i sent",
+      "Nvm don’t pay attention to what i sent",
       "How cute :)",
       "i won 4 awards",
-      "it's intimate don't you think?",
-      "we're missing a lot of practicality",
-      "I'm impressed, but there's still more work to do",
-      "Don't push one thing, look at multiple holes, fill them and then push.",
+      "it’s intimate don’t you think?",
+      "we’re missing a lot of practicality",
+      "I’m impressed, but there’s still more work to do",
+      "Don’t push one thing, look at multiple holes, fill them and then push.",
       "you know me and what i like",
       "Every second that passes i realize how many problems moon solves",
-      "There's no competition in morocco",
+      "There’s no competition in morocco",
       "okay you keep working while i study math",
       "i want this to be built with love and intention",
-      "we'll work on it together",
+      "we’ll work on it together",
       "Just wait",
       "i know i can"
     ],
@@ -78,16 +78,16 @@
     /* Which lines land on which page. The key is matched against the page
        address; anything unmatched takes the next few lines from the list. */
     pageLines: {
-      'index': ["i'm known as Camembert", "wait you can code?", "classyyyyyyy", "Hey :(", "Nvm don't pay attention to what i sent"],
+      'index': ["i’m known as Camembert", "wait you can code?", "classyyyyyyy", "Hey :(", "Nvm don’t pay attention to what i sent"],
       'calendar': ["The 600dh delegate fees?", "Taking a tad bit long", "Okay nvm"],
       'toolkit': ["i want this to be built with love and intention", "So moon can work offline?", "Works?", "Done?", "You can talk"],
-      'boite-a-outils': ["How good is your computer", "Don't answer yet", "Send me the link again", "Did you update the repo yet?"],
-      'articles': ["my english is good isn't it :(", "it's intimate don't you think?", "lowkey, what's the derivative of x*ln(x)", "How cute :)"],
-      'committee': ["i'm coming for the MUN community", "i won 4 awards", "PISS ME OFFFFF", "outperform gavelling", "Do you see the hole in the mun community?"]
+      'boite-a-outils': ["How good is your computer", "Don’t answer yet", "Send me the link again", "Did you update the repo yet?"],
+      'articles': ["my english is good isn’t it :(", "it’s intimate don’t you think?", "lowkey, what’s the derivative of x*ln(x)", "How cute :)"],
+      'committee': ["i’m coming for the MUN community", "i won 4 awards", "PISS ME OFFFFF", "outperform gavelling", "Do you see the hole in the mun community?"]
     }
   };
 
-  /* ---- the stickers: five die-cut shapes, drawn in the theme's palette ---- */
+  /* ---- the stickers: five die-cut shapes, drawn in the theme’s palette ---- */
   var INK = '#2B2013', RIND = '#FFFDF6', PASTE = '#F2E3BE', CREAM = '#F2ECE4',
       STRAW = '#D8BF8C', GOLD = '#C9A34A', BRONZE = '#8A6A2F', HANDLE = '#6B4A26';
 

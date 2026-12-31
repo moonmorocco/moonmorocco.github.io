@@ -44,7 +44,7 @@
       }
     } catch (e) { ref = ''; }
 
-    /* The site's own breakpoints: the phone layout ends at 700px. */
+    /* The site’s own breakpoints: the phone layout ends at 700px. */
     var w = window.innerWidth || document.documentElement.clientWidth || 0;
     var device = w < 700 ? 'phone' : (w < 1024 ? 'tablet' : 'desktop');
 

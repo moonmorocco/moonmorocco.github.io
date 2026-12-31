@@ -57,7 +57,7 @@
     var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'theme-btn'; btn.id = 'themeBtn';
     btn.setAttribute('aria-haspopup', 'true'); btn.setAttribute('aria-expanded', 'false');
     var panel = document.createElement('div'); panel.className = 'theme-panel'; panel.id = 'themePanel'; panel.hidden = true;
-    /* Every option reads as a line of the theme's real colours. Two-tone
+    /* Every option reads as a line of the theme’s real colours. Two-tone
        themes become a gradient; a palette with more stops shows them all. */
     function bar(t) {
       var c = (t.sw && t.sw.length > 1) ? t.sw : [t.bg, t.ac];

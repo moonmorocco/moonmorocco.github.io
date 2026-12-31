@@ -5,10 +5,10 @@
    a guide, plus the committee facts a reader needs: committee, country, topic
    and delegate. `body` is Markdown, rendered by md.js like every other entry.
 
-   The text is the delegate's own. It is reproduced as written, spelling and
+   The text is the delegate’s own. It is reproduced as written, spelling and
    all: only line breaks are joined, and the source lists at the end of each
    paper are formatted as lists. Do not rewrite a paper here without the
-   delegate's word.
+   delegate’s word.
 
    `kind: 'paper'` is what makes the Library show the committee block on the
    entry page and the committee label on the card. Keep the ids stable:
@@ -62,7 +62,7 @@ The paper lists these sources by title:
     id: "position-paper-france-unsc-nonstate-actors",
     kind: "paper",
     title: "Addressing the Growing Threat of Non-State Armed Actors and Their Impact on International Peace and Security",
-    summary: "France on non-state armed actors: cut off the money, share the intelligence, build the fragile state's own institutions, and hold private military companies to the law.",
+    summary: "France on non-state armed actors: cut off the money, share the intelligence, build the fragile state’s own institutions, and hold private military companies to the law.",
     committee: "UNSC",
     committee_label: "United Nations Security Council",
     committee_page: "committee-unsc.html",
@@ -86,7 +86,7 @@ France is already mobilized against terrorism at home and abroad. While as a Sta
 
 As a permanent member of the United Nations Security Council, We strongly support and emphasize the central role that the United Nations plays in coordinating global responses to non-state armed actors. The Republic of France remains committed to the implementation of the United Nations Global Counter-Terrorism Strategy and relevant Security Council resolutions addressing terrorist financing, foreign terrorist fighters, and international cooperation against violent extremism. The delegation further emphasizes the importance of respecting the sovereignty of Member States while recognizing that transnational armed groups frequently exploit weak institutions and ungoverned territories, necessitating coordinated international action under the framework of the UN Charter.
 
-One of France's foremost priorities and proposed solutions is disrupting the financial and logistical networks that sustain non-state armed actors. Terrorist organizations derive significant resources from illicit trafficking, kidnapping for ransom, and transnational organized crime. France therefore advocates for enhanced international cooperation between financial intelligence units, strengthened implementation of targeted sanctions, and improved monitoring of illicit financial flows. Our republic also encourages closer cooperation among Member States to combat illicit arms trafficking and prevent the transfer of weapons to terrorist and insurgent groups, all for the well-being of our civilians that reside on this planet that we call home. France equally recognizes that fragile states require sustained support to build resilient institutions capable of addressing security challenges independently. We strongly believe that in order to achieve global peace we must first look to enhance our communication and intelligence sharing.
+One of France’s foremost priorities and proposed solutions is disrupting the financial and logistical networks that sustain non-state armed actors. Terrorist organizations derive significant resources from illicit trafficking, kidnapping for ransom, and transnational organized crime. France therefore advocates for enhanced international cooperation between financial intelligence units, strengthened implementation of targeted sanctions, and improved monitoring of illicit financial flows. Our republic also encourages closer cooperation among Member States to combat illicit arms trafficking and prevent the transfer of weapons to terrorist and insurgent groups, all for the well-being of our civilians that reside on this planet that we call home. France equally recognizes that fragile states require sustained support to build resilient institutions capable of addressing security challenges independently. We strongly believe that in order to achieve global peace we must first look to enhance our communication and intelligence sharing.
 
 The delegation of Libya stands more than ready to work and collaborate with other delegations in this committee concerning this matter, and is in full support of the UNSC aspirations and goals.
 
@@ -109,7 +109,7 @@ The delegation of France believes that financial networks constitute the backbon
 
 Honorable Chair,
 
-Terrorist organizations operate across borders, yet intelligence often remains confined within them. France firmly believes that intelligence sharing must become faster, more coordinated, and more reliable. Effective information exchange regarding terrorist financing, foreign terrorist fighters, illicit arms trafficking, and extremist recruitment enables Member States to prevent attacks before they occur. France therefore supports expanding UN-facilitated intelligence cooperation while fully respecting state sovereignty and national security concerns. In today's interconnected world, fragmented intelligence benefits only those who seek to undermine international peace.
+Terrorist organizations operate across borders, yet intelligence often remains confined within them. France firmly believes that intelligence sharing must become faster, more coordinated, and more reliable. Effective information exchange regarding terrorist financing, foreign terrorist fighters, illicit arms trafficking, and extremist recruitment enables Member States to prevent attacks before they occur. France therefore supports expanding UN-facilitated intelligence cooperation while fully respecting state sovereignty and national security concerns. In today’s interconnected world, fragmented intelligence benefits only those who seek to undermine international peace.
 
 ## Capacity building in fragile states
 
@@ -134,7 +134,7 @@ Accountability is non-negotiable. France will continue to lead by example, ensur
     id: "position-paper-france-unsc-multipolar",
     kind: "paper",
     title: "The Future of the UN Security Council in a Multipolar World",
-    summary: "France on the Council's future: about 25 members, new permanent seats for the G4 and two for Africa, and a veto treated as a responsibility rather than a privilege.",
+    summary: "France on the Council’s future: about 25 members, new permanent seats for the G4 and two for Africa, and a veto treated as a responsibility rather than a privilege.",
     committee: "UNSC",
     committee_label: "United Nations Security Council",
     committee_page: "committee-unsc.html",
@@ -146,15 +146,15 @@ Accountability is non-negotiable. France will continue to lead by example, ensur
     lang: "en",
     author_name: "Malak Labiad",
     tags: ["position paper", "unsc", "reform"],
-    body: `> « Le véto n'est pas un privilège discrétionnaire mais une responsabilité particulière. La France n'y a pas eu recours depuis 1989 et s'est engagée à renoncer à tout usage en cas d'atrocités de masse. »
+    body: `> « Le véto n’est pas un privilège discrétionnaire mais une responsabilité particulière. La France n’y a pas eu recours depuis 1989 et s’est engagée à renoncer à tout usage en cas d’atrocités de masse. »
 >
-> Ministre de l'Europe et des Affaires étrangères de France.
+> Ministre de l’Europe et des Affaires étrangères de France.
 
 For centuries, the world has been in constant chaos, we have been subject to pandemics, wars, economical crises, educational reforms and a lot more. These issues which include WW1 and WW2 losses have led us to establish the United Nations, an International Organ that defends the safety and rights of the people that reside on this planet. Our responsibilities have varied over the years, ranging from peace-keeping missions to environmental agendas, and our results have kept the world in stability.
 
-After all that's been said, a question remains crucial to answer according to France's stance. What is the future of the UN Security Council in a multipolar world?
+After all that’s been said, a question remains crucial to answer according to France’s stance. What is the future of the UN Security Council in a multipolar world?
 
-First, France views the future of the UN Security Council in a multipolar world as requiring urgent reform to enhance its legitimacy, representativeness, and effectiveness while preserving its core decision-making capacity. According to our officials, including our president, the UNSC must expand to approximately 25 members, including new permanent seats for Germany, Brazil, India, Japan (members of G4), and two for African states, to better reflect today's global power dynamics and address underrepresented regions like Africa. This reform is understood to be essential to maintain the Council's authority amid rising multipolarity, with the delegation of France advocating responsible veto use, such as but not limited to its own pledge not to use veto power in cases of mass atrocities, and immediate negotiations based on a concrete text.
+First, France views the future of the UN Security Council in a multipolar world as requiring urgent reform to enhance its legitimacy, representativeness, and effectiveness while preserving its core decision-making capacity. According to our officials, including our president, the UNSC must expand to approximately 25 members, including new permanent seats for Germany, Brazil, India, Japan (members of G4), and two for African states, to better reflect today’s global power dynamics and address underrepresented regions like Africa. This reform is understood to be essential to maintain the Council’s authority amid rising multipolarity, with the delegation of France advocating responsible veto use, such as but not limited to its own pledge not to use veto power in cases of mass atrocities, and immediate negotiations based on a concrete text.
 
 On an important note and according to France, the main obstacles blocking UN Security Council reform include the stringent procedural requirements of the UN Charter, which demand a two-thirds majority in the General Assembly and ratification by all five permanent members, effectively granting them veto power over changes. Divergent national interests among member states, particularly disagreements on membership expansion (permanent vs non-permanent seats), regional representation (such as Africa), and veto regulation, prevent consensus and stall negotiations.
 
@@ -162,7 +162,7 @@ The delegation of France believes that veto power should not be used for the ben
 
 - Integrating non permanent members as permanent members to better represent the UNSC and the shifting global dynamics. These countries according to frances analogy would be Germany, Japan, Brazil and two African countries as mentioned previously
 - Adopting a new set of clauses that regulate the usage of veto power and prohibits any abuse of the given power, as well as voluntary and collective veto suspension by P5 members in cases of mass atrocities (via the France-Mexico initiative, supported by over 100 states to prevent paralysis on humanitarian crises.
-- strengthening the UN Secretary-General's role, such as granting direct appointment powers for special envoys and sanctions experts without Council approval, alongside mechanisms like Article 99 referrals to trigger veto restraint.
+- strengthening the UN Secretary-General’s role, such as granting direct appointment powers for special envoys and sanctions experts without Council approval, alongside mechanisms like Article 99 referrals to trigger veto restraint.
 - France calls for improved Council working methods, enhancing transparency through balanced public-private sessions, greater inclusivity, and efficiency to adapt in multipolar challenges while preserving decisiveness.
 
 The delegation of France remains open to suggestions made by other delegations, we also are open to working with every country concerning this matter.
@@ -206,7 +206,7 @@ We cant jump straight to solutions without discussing the core problem.`
 >
 > Yasuyuki Shimizu, Executive Director of the Japan Suicide Countermeasures Promotion Center.
 
-In an age where technology is evolving at an unprecedented rate, the question of how it affects mental health has never been more pertinent. In recent decades, mental health challenges have become increasingly present due to social pressure, economic stress, demographic changes, and the long-term effects of global crises such as the COVID-19 pandemic, however a rising factor has been more prominent in our world, this factor being the continuous development of technology as a whole, we can say that it's a double edged sword recognizing its importance and advantages attributed but moreover its negative impact with the never-ending mental health illness rate increase, that is indeed where the WHO steps in to regulate and to provide solutions and ways to navigate and maintain the usage of technology.
+In an age where technology is evolving at an unprecedented rate, the question of how it affects mental health has never been more pertinent. In recent decades, mental health challenges have become increasingly present due to social pressure, economic stress, demographic changes, and the long-term effects of global crises such as the COVID-19 pandemic, however a rising factor has been more prominent in our world, this factor being the continuous development of technology as a whole, we can say that it’s a double edged sword recognizing its importance and advantages attributed but moreover its negative impact with the never-ending mental health illness rate increase, that is indeed where the WHO steps in to regulate and to provide solutions and ways to navigate and maintain the usage of technology.
 
 For decades, Japan has faced significant challenges related to depression, suicide, and mental illness. Although the situation has improved in recent years due to government reforms, it remains a crucial national priority. Japan has addressed these concerns through comprehensive suicide prevention legislation, workplace reforms aimed at reducing excessive overtime, and mental-health screening systems such as mandatory workplace stress checks. Japan has also expanded youth counseling programs and early intervention policies to address the growing mental-health pressures faced by younger generations.
 
@@ -214,7 +214,7 @@ Additionally, Japan recognizes the growing role of digitalization in shaping men
 
 The government of Japan has taken significant steps to address mental-health challenges through national legislation, workplace reforms, and expanded support systems. In 2006, Japan adopted the Basic Act on Suicide Countermeasures, which established a comprehensive national framework for suicide prevention through public awareness campaigns, counseling services, and cooperation between national and local governments. Additionally, Japan introduced the Stress Check System in 2015, requiring companies to regularly assess employee stress levels to promote early detection of mental-health concerns and improve workplace conditions.
 
-Japan has strongly supported multilateral cooperation through organizations such as the World Health Organization and the United Nations Children's Fund to strengthen global mental-health frameworks. Japan has also supported global awareness initiatives and knowledge sharing efforts aligned with WHO mental health action plans and with approximately 700,000 suicide deaths reported globally each year according to WHO data, Japan affirms that mental health is a transnational challenge that requires collective action, particularly in prevention, education, and access to affordable care.
+Japan has strongly supported multilateral cooperation through organizations such as the World Health Organization and the United Nations Children’s Fund to strengthen global mental-health frameworks. Japan has also supported global awareness initiatives and knowledge sharing efforts aligned with WHO mental health action plans and with approximately 700,000 suicide deaths reported globally each year according to WHO data, Japan affirms that mental health is a transnational challenge that requires collective action, particularly in prevention, education, and access to affordable care.
 
 Japan also emphasizes the importance of youth engagement in line with UN youth strategies, recognizing that young people must be included in designing mental-health policies that affect their generation. Through international dialogue and cooperation.
 
@@ -282,7 +282,7 @@ In conclusion, the delegation asks Member States to join hands and build a futur
     id: "position-paper-libya-au-sovereignty",
     kind: "paper",
     title: "African Sovereignty in a Multipolar World",
-    summary: "Libya on African sovereignty in a multipolar world: process the continent's own resources at home, refuse dependence on big powers, and negotiate as one bloc. With the delegation's own Q&A script for the committee.",
+    summary: "Libya on African sovereignty in a multipolar world: process the continent’s own resources at home, refuse dependence on big powers, and negotiate as one bloc. With the delegation’s own Q&A script for the committee.",
     committee: "AU",
     committee_label: "African Union",
     committee_page: "committee-au.html",
@@ -294,13 +294,13 @@ In conclusion, the delegation asks Member States to join hands and build a futur
     lang: "en",
     author_name: "",
     tags: ["position paper", "au", "sovereignty"],
-    body: `In the past few decades, Africa's sovereignty has been dangerously fragile and with growing geopolitical tensions, it is a serious matter to take into account. African sovereignty allows the continent to have full control of political decisions, natural resources, economic policies and security priorities, which, if taken away, will have a rather big negative impact on our continent, and for that sole reason, it is indefinitely important for the African Union to discuss this issue and work on coherent solutions that will allow this continent to live up to its potential and thrive without dependence on big nations.
+    body: `In the past few decades, Africa’s sovereignty has been dangerously fragile and with growing geopolitical tensions, it is a serious matter to take into account. African sovereignty allows the continent to have full control of political decisions, natural resources, economic policies and security priorities, which, if taken away, will have a rather big negative impact on our continent, and for that sole reason, it is indefinitely important for the African Union to discuss this issue and work on coherent solutions that will allow this continent to live up to its potential and thrive without dependence on big nations.
 
-The Libyan crisis has deteriorated the country of Libya as a whole, ever since 2011, there has been a humanitarian crisis and political/military instability which led to two major civil wars, which eventually led to the falling of the Libyan government on the 13th of August 2024. Libya has struggled with its sovereignty for decades, and for that reason, the agenda at hand holds an immense value, not just for Libya, but for all of Africa's nations. The delegation of Libya believes that Africa's sovereignty, unity and stability are a non negotiable, as mentioned in a 2025 address to the United Nations, Africa has shown great potential, especially since it holds a significant amount of resources, the country of Morocco holds 70% of the world's phosphate reserves, Libya also encompasses petrol reserves, which are in high demand, as well as mineral resources that come from mines. However we often export these resources, and we end up depending on other states and nations, which impacts our sovereignty negatively.
+The Libyan crisis has deteriorated the country of Libya as a whole, ever since 2011, there has been a humanitarian crisis and political/military instability which led to two major civil wars, which eventually led to the falling of the Libyan government on the 13th of August 2024. Libya has struggled with its sovereignty for decades, and for that reason, the agenda at hand holds an immense value, not just for Libya, but for all of Africa’s nations. The delegation of Libya believes that Africa’s sovereignty, unity and stability are a non negotiable, as mentioned in a 2025 address to the United Nations, Africa has shown great potential, especially since it holds a significant amount of resources, the country of Morocco holds 70% of the world’s phosphate reserves, Libya also encompasses petrol reserves, which are in high demand, as well as mineral resources that come from mines. However we often export these resources, and we end up depending on other states and nations, which impacts our sovereignty negatively.
 
 The delegation of Libya believes we should utilize these resources correctly, produce products in high demand with them, and sell them for a higher profit. Along with this proposed solution, the delegation of Libya insists on independence from global powerful nations. We must in addition strive to improve the sectors of healthcare and education in efforts to boost our GDP and life expectancy rate. Libya encourages the consideration of a non aligned strategy, as we believe it could drive our sovereignty forward.
 
-The delegation of Libya stands more than ready to work and collaborate with other delegations in this committee concerning this matter, and is in full support of the African Union's aspirations and goals.
+The delegation of Libya stands more than ready to work and collaborate with other delegations in this committee concerning this matter, and is in full support of the African Union’s aspirations and goals.
 
 ## Sources
 
@@ -318,7 +318,7 @@ The delegation of Libya stands more than ready to work and collaborate with othe
 
 ## Q&A script, prepared by the delegation
 
-The delegation wrote a set of answers for the committee's questions on this topic. It is kept here with the paper: the numbered questions are the ones the answers respond to.
+The delegation wrote a set of answers for the committee’s questions on this topic. It is kept here with the paper: the numbered questions are the ones the answers respond to.
 
 ### Question 1
 

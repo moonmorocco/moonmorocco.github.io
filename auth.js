@@ -1,6 +1,6 @@
 /* MOON accounts.
    - If supabase-config.js has a Project URL and key, accounts and profiles are stored in Supabase (shared, real accounts).
-   - If not, the site runs in local demo mode: accounts live in each visitor's browser only.
+   - If not, the site runs in local demo mode: accounts live in each visitor’s browser only.
    The pages only talk to window.MoonAuth, and every function returns a Promise. */
 (function () {
   'use strict';

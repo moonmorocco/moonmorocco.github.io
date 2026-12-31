@@ -20,8 +20,8 @@
       (c.website ? '<small><a class="text-link" href="' + esc(c.website) + '" target="_blank" rel="noopener noreferrer">' + esc(c.website) + '</a></small>' : '') + '</div><div class="q-btns">' + acts + '</div></li>';
   }
 
-  /* A claim is checked against the organiser's own page, so the reviewer sees
-     that page next to what the claimant wrote: the calendar entry's website,
+  /* A claim is checked against the organiser’s own page, so the reviewer sees
+     that page next to what the claimant wrote: the calendar entry’s website,
      or the conference profile with its sources. */
   function claimRow(c) {
     var onCalendar = all.filter(function (x) { return key(x.name) === c.conference_key; })[0];

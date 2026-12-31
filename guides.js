@@ -1,4 +1,4 @@
-/* MOON guides: the site's own articles, shipped with the repository so the
+/* MOON guides: the site’s own articles, shipped with the repository so the
    Articles page always has content, whether or not Supabase answers.
 
    Loaded by articles.html and article.html. Each guide is a plain object;
@@ -20,17 +20,17 @@ window.MOON_GUIDES = [
 
 ## Start from the topic, not the country
 
-Most delegates open a browser, type the country name, and drown. Reverse it. Read the committee's study guide first, because that is the document the dais used to build the agenda. If the conference did not publish one, read the most recent resolution the committee adopted on the topic and the latest report the relevant UN body issued on it. You are looking for the specific fight: who is asking for money, who is refusing to be monitored, which paragraph was the contested one.
+Most delegates open a browser, type the country name, and drown. Reverse it. Read the committee’s study guide first, because that is the document the dais used to build the agenda. If the conference did not publish one, read the most recent resolution the committee adopted on the topic and the latest report the relevant UN body issued on it. You are looking for the specific fight: who is asking for money, who is refusing to be monitored, which paragraph was the contested one.
 
-Write down the fight in one sentence. For a disarmament committee it might be: "Whether a new treaty should verify warhead numbers, and who pays for the inspectors." That sentence is your whole evening's compass. Everything you read now either helps you answer it or gets closed.
+Write down the fight in one sentence. For a disarmament committee it might be: "Whether a new treaty should verify warhead numbers, and who pays for the inspectors." That sentence is your whole evening’s compass. Everything you read now either helps you answer it or gets closed.
 
 ## Then the country, in four passes
 
-**Pass one, the position.** Find the country's own words. Every permanent mission publishes statements, and the foreign ministry publishes its national positions. Read the last two statements the country gave on this topic, in this body if possible. Quote nothing you cannot open again. Copy the document symbol, the date, and one sentence.
+**Pass one, the position.** Find the country’s own words. Every permanent mission publishes statements, and the foreign ministry publishes its national positions. Read the last two statements the country gave on this topic, in this body if possible. Quote nothing you cannot open again. Copy the document symbol, the date, and one sentence.
 
 **Pass two, the record.** What has the country actually done, as opposed to said? Treaties it ratified, programmes it funds, votes it cast, operations it joined. The UN Treaty Collection and the UN Digital Library answer most of this. A country that ratified a convention in 1993 and has not reported on it since is a different actor from one that ratified last year and hosts a training centre, and only the record shows the difference.
 
-**Pass three, the interest.** This is the pass delegates skip. Ask what the country gets out of the topic economically, strategically, and politically. For Morocco, an honest answer usually runs through water and agriculture, energy imports and the solar programme, migration and the kingdom's role as a transit and host country, phosphate and fertilizer exports, tourism receipts, and the diplomatic weight of being a stable partner in the Sahel and a bridge to West Africa. Those are the levers. When another delegation proposes something, you now know within seconds whether it helps or costs your country.
+**Pass three, the interest.** This is the pass delegates skip. Ask what the country gets out of the topic economically, strategically, and politically. For Morocco, an honest answer usually runs through water and agriculture, energy imports and the solar programme, migration and the kingdom’s role as a transit and host country, phosphate and fertilizer exports, tourism receipts, and the diplomatic weight of being a stable partner in the Sahel and a bridge to West Africa. Those are the levers. When another delegation proposes something, you now know within seconds whether it helps or costs your country.
 
 **Pass four, the constraints.** Two red lines and two flexibilities. Red lines are things the country has never accepted and will not accept in a committee room: external monitoring without consent, language that implies sovereignty is conditional, obligations that treat a regional dispute as settled by someone else. Flexibilities are where you can actually trade. Every delegation has them, and finding them is what makes you a good negotiator rather than a loud one.
 
@@ -51,9 +51,9 @@ That last block matters more than the other five. Delegates who arrive with a cl
 
 ## What to ignore
 
-Do not read another delegate's position paper from last year and call it research. Do not build an argument on a blog post, a news summary, or a video. Those are indexes, useful for finding the real document, useless as evidence. If a number appears in your notes without a source you can open, delete it. In committee, a chair or a rival will ask where it comes from, and "I read it somewhere" costs you more than the number was worth.
+Do not read another delegate’s position paper from last year and call it research. Do not build an argument on a blog post, a news summary, or a video. Those are indexes, useful for finding the real document, useless as evidence. If a number appears in your notes without a source you can open, delete it. In committee, a chair or a rival will ask where it comes from, and "I read it somewhere" costs you more than the number was worth.
 
-Do not try to memorise the country's history. Nobody is scored on the 1961 coup. You are scored on whether your delegation moves the committee toward a text.
+Do not try to memorise the country’s history. Nobody is scored on the 1961 coup. You are scored on whether your delegation moves the committee toward a text.
 
 ## The last twenty minutes
 
@@ -62,20 +62,20 @@ Read your own sheet once, out loud, standing up. Time it. If you cannot deliver 
   {
     id: "write-a-position-paper",
     title: "How to write a position paper",
-    summary: "The four blocks every chair reads for, how to write in your country's voice, and the sourcing rule that keeps a paper out of trouble.",
+    summary: "The four blocks every chair reads for, how to write in your country’s voice, and the sourcing rule that keeps a paper out of trouble.",
     tags: ["writing", "preparation"],
     lang: "en",
     author_name: "MOON",
     published: true,
     date: "2026-12-29",
     published_at: "2026-12-29T09:00:00Z",
-    body: `A position paper is the document you submit to the dais before the conference starts. In most circuits it is one to two pages, written from your country's point of view, on the committee's topic. It is also the first thing a chair reads from you, and in many conferences it counts toward the research award. Treat it as a letter to a reader who is tired, has forty of these, and is looking for a reason to remember yours.
+    body: `A position paper is the document you submit to the dais before the conference starts. In most circuits it is one to two pages, written from your country’s point of view, on the committee’s topic. It is also the first thing a chair reads from you, and in many conferences it counts toward the research award. Treat it as a letter to a reader who is tired, has forty of these, and is looking for a reason to remember yours.
 
 ## The four blocks
 
 Almost every conference brief describes the same four parts, sometimes with different names. Write them in this order and the paper builds itself.
 
-**The issue.** Two short paragraphs. What the problem is, in concrete terms, and why it matters now. One number with a source. Then the sentence that turns the topic into your country's problem: not "climate change affects everyone" but "for Morocco, water scarcity is an agricultural and urban question before it is an atmospheric one, and the country's adaptation spending is already committed to it."
+**The issue.** Two short paragraphs. What the problem is, in concrete terms, and why it matters now. One number with a source. Then the sentence that turns the topic into your country’s problem: not "climate change affects everyone" but "for Morocco, water scarcity is an agricultural and urban question before it is an atmospheric one, and the country’s adaptation spending is already committed to it."
 
 **The national position.** What your country has said and done. Treaties ratified, votes cast, programmes funded, statements delivered. Name them. "Morocco ratified the Paris Agreement and hosted the conference that adopted the Global Compact for Migration in Marrakech in 2018" is a position. "Morocco supports international cooperation" is not.
 
@@ -83,7 +83,7 @@ Almost every conference brief describes the same four parts, sometimes with diff
 
 **The conclusion.** Three sentences. Restate what your country wants, name what it will not accept, and close with an invitation to work together. No new arguments.
 
-## Write in the country's voice, in the third person
+## Write in the country’s voice, in the third person
 
 Position papers are formal and impersonal. "The Delegation of Morocco considers that..." is the register. Do not write "I think", and do not write a school essay with a hook. The paper is a position, not a performance.
 
@@ -121,7 +121,7 @@ Finally, check the paper against what you will say in committee. If your paper c
 
 ## Do not open with a greeting
 
-"Honourable chair, honourable delegates, my country thanks the chair for this opportunity and wishes to express its deep appreciation..." By the time you reach your argument, thirty seconds are gone and the room is reading the next delegate's placard.
+"Honourable chair, honourable delegates, my country thanks the chair for this opportunity and wishes to express its deep appreciation..." By the time you reach your argument, thirty seconds are gone and the room is reading the next delegate’s placard.
 
 You may greet the room. Do it in one clause and move: "Honourable delegates, Morocco comes to this committee with a proposal, not a position." That is a greeting and a hook in one sentence.
 
@@ -146,7 +146,7 @@ That is roughly 90 to 110 words. Use the rest for a single line of evidence, the
 
 **The contrast.** "This committee agrees on the diagnosis and disagrees on the invoice. My delegation wants to talk about the invoice." One sentence, and the room knows exactly where you stand.
 
-**The concession.** "My delegation does not come here to defend the record of the last ten years. We come to propose what replaces it." Use this when your country's record is weak and everyone in the room knows it. Owning it costs one sentence and buys you credibility for the rest.
+**The concession.** "My delegation does not come here to defend the record of the last ten years. We come to propose what replaces it." Use this when your country’s record is weak and everyone in the room knows it. Owning it costs one sentence and buys you credibility for the rest.
 
 Avoid the question hook ("Have you ever wondered...?"). It reads as a school presentation, and in a committee room with fifty people it invites eye contact with nobody.
 
@@ -162,7 +162,7 @@ Stand still for the first sentence. Movement reads as nerves at the start of a s
 
 ## Where the rules bite
 
-Speech time, whether you may yield your remaining time to another delegate or to questions, and whether points of information are allowed after a speech all vary by conference and sometimes by committee. Read your conference's rules of procedure before the first session, and listen to the chair's first explanation of the speaking rules, because that explanation is what will actually be enforced for the weekend. If you have thirty seconds left and you are not sure whether yielding is permitted, do not yield. Sit down and save it for caucus.`
+Speech time, whether you may yield your remaining time to another delegate or to questions, and whether points of information are allowed after a speech all vary by conference and sometimes by committee. Read your conference’s rules of procedure before the first session, and listen to the chair’s first explanation of the speaking rules, because that explanation is what will actually be enforced for the weekend. If you have thirty seconds left and you are not sure whether yielding is permitted, do not yield. Sit down and save it for caucus.`
   },
   {
     id: "unmoderated-caucus",
@@ -253,7 +253,7 @@ Then apply the Monday morning test. Read the clause and ask what literally happe
 
 Any clause that creates something has a cost, and a committee that ignores the cost produces a text that reads well and cannot be implemented. Name the mechanism: assessed contributions, a voluntary trust fund, an existing programme budget, a partnership with a body that already does this work. You do not need a number. You need a line that shows you thought about it, because the delegate who asks "and who pays for this?" will otherwise ask it in front of the whole committee, and the room will remember that nobody had an answer.
 
-The second killer is obligation. Many delegations, Morocco's included, will not accept language that binds states to accept external monitoring, inspection, or adjudication without consent. If your draft says "shall submit to review", expect a fight. If it says "is invited to submit to review on a voluntary basis", you lose the teeth but you keep the signature. Decide which you want before caucus, and write the version you can defend.
+The second killer is obligation. Many delegations, Morocco’s included, will not accept language that binds states to accept external monitoring, inspection, or adjudication without consent. If your draft says "shall submit to review", expect a fight. If it says "is invited to submit to review on a voluntary basis", you lose the teeth but you keep the signature. Decide which you want before caucus, and write the version you can defend.
 
 ## Merge before you are merged
 
@@ -269,7 +269,7 @@ If someone offers you an amendment you cannot accept, do not argue about the pri
 
 ## Version control
 
-Keep one document, one pen holder, and a version number in the file name. The classic committee disaster is two delegates editing two copies of the same paper and reading out two different paragraph fours in front of the chair. Save a screenshot or a PDF of the final text you submitted, with the time, because if the dais's copy and yours disagree at voting time, the timestamp is the only thing that settles it.
+Keep one document, one pen holder, and a version number in the file name. The classic committee disaster is two delegates editing two copies of the same paper and reading out two different paragraph fours in front of the chair. Save a screenshot or a PDF of the final text you submitted, with the time, because if the dais’s copy and yours disagree at voting time, the timestamp is the only thing that settles it.
 
 Finally, print or write the sponsor list in the order it will be read aloud. The dais will read it into the record, and the delegate whose country is misspelled will remember it.`
   },
@@ -283,7 +283,7 @@ Finally, print or write the sponsor list in the order it will be read aloud. The
     published: true,
     date: "2026-12-29",
     published_at: "2026-12-29T09:00:00Z",
-    body: `Rules of procedure are the traffic laws of a committee. You do not need to memorise them. You need to know which motion to raise, when, and what it will do to the room. Everything below is standard across most conferences, and every item varies in detail from one conference to the next. Your handbook is the authority. The chair's ruling is the final one.
+    body: `Rules of procedure are the traffic laws of a committee. You do not need to memorise them. You need to know which motion to raise, when, and what it will do to the room. Everything below is standard across most conferences, and every item varies in detail from one conference to the next. Your handbook is the authority. The chair’s ruling is the final one.
 
 ## Motions, and what each one buys you
 
@@ -323,20 +323,20 @@ A **simple majority** is more than half of those present and voting. A **two-thi
 
 ## The mechanics of a vote
 
-Voting is usually by placard first. A **roll-call vote** goes country by country, and delegates may answer yes, no, abstain, or pass. Passing means you will be called again, and it is useful when you genuinely do not know yet. A **division of the question** splits a resolution into parts so each can be voted on separately, which is how a good clause gets saved from a bad paper. A **right of reply** lets a delegation answer a personal attack, and it is granted at the chair's discretion.
+Voting is usually by placard first. A **roll-call vote** goes country by country, and delegates may answer yes, no, abstain, or pass. Passing means you will be called again, and it is useful when you genuinely do not know yet. A **division of the question** splits a resolution into parts so each can be voted on separately, which is how a good clause gets saved from a bad paper. A **right of reply** lets a delegation answer a personal attack, and it is granted at the chair’s discretion.
 
 ## How to use this without being annoying
 
 Raise fewer motions, better aimed. One well-timed motion for a moderated caucus on the funding paragraph, early, does more for your paper than five procedural interventions scattered through the day.
 
-When the chair rules against you, say "Thank you, Chair" and move on. Arguing with a ruling costs you the room's patience and never changes the outcome.
+When the chair rules against you, say "Thank you, Chair" and move on. Arguing with a ruling costs you the room’s patience and never changes the outcome.
 
 And when you genuinely do not know, ask. The delegate who raises a point of parliamentary inquiry and then makes a good speech looks careful. The delegate who invents a motion and gets ruled out of order looks unprepared, and the chair will be slower to recognise them for the rest of the session.`
   },
   {
     id: "chair-a-committee",
     title: "How to chair a committee",
-    summary: "Time, order, record and fairness. A first chair's checklist for running a session that does not fall apart.",
+    summary: "Time, order, record and fairness. A first chair’s checklist for running a session that does not fall apart.",
     tags: ["chairing", "procedure"],
     lang: "en",
     author_name: "MOON",
@@ -347,9 +347,9 @@ And when you genuinely do not know, ask. The delegate who raises a point of parl
 
 ## Before the session
 
-Know the rules better than any delegate in the room. A chair who thinks for five seconds before ruling loses the room's rhythm, and one who rules confidently but wrongly loses its trust. Read the conference's rules of procedure twice and write yourself a one-page cheat sheet: the motions, the majorities they need, and the order of precedence.
+Know the rules better than any delegate in the room. A chair who thinks for five seconds before ruling loses the room’s rhythm, and one who rules confidently but wrongly loses its trust. Read the conference’s rules of procedure twice and write yourself a one-page cheat sheet: the motions, the majorities they need, and the order of precedence.
 
-Then build three things. A seating chart with country names spelled correctly, because you will read them aloud. A speaker's list template, on paper or in a spreadsheet, with columns for country, time taken, and points raised. And a script for the opening ten minutes: the call to order, the announcement of the agenda, the explanation of the speaking rules, and the first motion.
+Then build three things. A seating chart with country names spelled correctly, because you will read them aloud. A speaker’s list template, on paper or in a spreadsheet, with columns for country, time taken, and points raised. And a script for the opening ten minutes: the call to order, the announcement of the agenda, the explanation of the speaking rules, and the first motion.
 
 Keep the opening remarks to two minutes. Nobody came to hear the chair. Say what the committee is doing today, how you will run it, and what you expect from the room.
 
@@ -361,7 +361,7 @@ When a motion is raised, restate it before you act on it: "There is a motion for
 
 Take votes by placard count unless the rules require a roll call. Count visibly, from one side of the room to the other, and write the number down before you announce it. Announcing a number and then correcting it is the fastest way to lose authority.
 
-## Timekeeping is the chair's job
+## Timekeeping is the chair’s job
 
 Do not rely on delegates to time themselves. Keep the clock yourself, and give a fifteen-second warning every time. "Delegate, fifteen seconds." Then, at zero: "Delegate, your time has expired." Say it the same way to everyone, including the delegate from the host school and the delegate who is winning the room.
 
@@ -373,7 +373,7 @@ Rule on points quickly. State the rule you are applying in one sentence, then mo
 
 Correct misconduct privately first. A note through the dais, or a quiet word in caucus, is usually enough for a delegate who talks over others. Public correction is for what continues after the private one, and it should be one factual sentence: "The delegate will observe the speaking time."
 
-You are also managing fairness. Rotate the speaker's list so the same four delegations do not speak every round. Call on quiet delegations by name, because the delegate who has not spoken since the first session will not raise their placard on their own. And keep the awards conversation honest: write down, during the session, who moved a text, who brought a delegation in, who answered a point of information cleanly. Chairs who try to reconstruct the weekend from memory at the end always reward the loudest delegates, which is the opposite of what the awards are for.
+You are also managing fairness. Rotate the speaker’s list so the same four delegations do not speak every round. Call on quiet delegations by name, because the delegate who has not spoken since the first session will not raise their placard on their own. And keep the awards conversation honest: write down, during the session, who moved a text, who brought a delegation in, who answered a point of information cleanly. Chairs who try to reconstruct the weekend from memory at the end always reward the loudest delegates, which is the opposite of what the awards are for.
 
 ## Voting, and the record
 
@@ -385,7 +385,7 @@ Keep a written record of every motion, vote, and ruling. If a delegate disputes 
 
 ## When it goes wrong
 
-Something will go wrong: a projection fails, two blocs start shouting, a draft resolution has two different paragraph fours. Slow down, state what is happening, and give the room one instruction. "The committee will return to its seats. We will take two minutes of silence, then resume with the speaker's list." Panic in a chair is contagious. A calm, specific instruction is not.
+Something will go wrong: a projection fails, two blocs start shouting, a draft resolution has two different paragraph fours. Slow down, state what is happening, and give the room one instruction. "The committee will return to its seats. We will take two minutes of silence, then resume with the speaker’s list." Panic in a chair is contagious. A calm, specific instruction is not.
 
 And when you make a mistake, say so in one sentence and correct it. "The chair miscounted. The motion fails, nine to eleven. We will proceed to the next speaker." Delegates forgive a corrected error far faster than a defended one.`
   },
@@ -415,14 +415,14 @@ Then stop speaking for a while. Let the proposal work. Delegates who talk consta
 
 In every committee there is a moment when a working paper has been circulated and nobody has read it properly. Read it. All of it, including the annexes and the footnotes.
 
-Then say the one thing nobody else noticed: two clauses that contradict each other, a funding line that points at a fund that does not exist, a paragraph copied from another committee's paper with the wrong body's name still in it, a sponsor list with a country that has left the room. Delivered quietly to the pen holder, that observation makes you indispensable. Delivered to the whole committee during debate, it makes you look like a rival. Choose the first.
+Then say the one thing nobody else noticed: two clauses that contradict each other, a funding line that points at a fund that does not exist, a paragraph copied from another committee’s paper with the wrong body’s name still in it, a sponsor list with a country that has left the room. Delivered quietly to the pen holder, that observation makes you indispensable. Delivered to the whole committee during debate, it makes you look like a rival. Choose the first.
 
 ## Ask better questions
 
 A point of information is the cheapest way to be visible with substance. One sentence, closed, answerable:
 
-- "Does the delegate's mechanism include a reporting deadline, or is it open-ended?"
-- "Which fund would the delegate's programme draw on?"
+- "Does the delegate’s mechanism include a reporting deadline, or is it open-ended?"
+- "Which fund would the delegate’s programme draw on?"
 - "Would the delegate accept 'invites' in place of 'urges'?"
 
 A good question shows you read the text and understood the politics. A bad question, which is most of them, restates the speech that was just given and asks the speaker to agree with themselves. Do not do that.
@@ -433,7 +433,7 @@ Notes through the dais are the quiet channel, and most of them say "we agree wit
 
 "We can support three of your four clauses. Clause four needs a funding line before we sponsor."
 "Senegal and Ghana are drafting a rival paper on the same paragraph. Merge before the next caucus."
-"Your second clause duplicates the operative paragraph in last year's resolution. The chair will notice."
+"Your second clause duplicates the operative paragraph in last year’s resolution. The chair will notice."
 
 A delegate who sends two of those a session becomes the person others check with. That reputation is worth more than any single speech.
 
@@ -483,7 +483,7 @@ Pick your bloc by what it will sign.
 
 ## The first approach
 
-Approach one delegation at a time, in the first unmoderated caucus, before the big groups have hardened. The first five minutes of the first caucus decide the shape of the committee, and a delegate who spends them standing next to their own school's table has already spent them.
+Approach one delegation at a time, in the first unmoderated caucus, before the big groups have hardened. The first five minutes of the first caucus decide the shape of the committee, and a delegate who spends them standing next to their own school’s table has already spent them.
 
 Say what you are doing in one sentence, then ask a question. "We are drafting on adaptation finance with a reporting mechanism attached. What does your delegation need in the text?" Not "do you want to join our bloc", which asks for a commitment before you have offered anything. Not a summary of your position either, which they can hear in formal debate for free.
 
@@ -497,13 +497,13 @@ A clause. If you arrived with one written clause, other delegations have a reaso
 
 A signature. Sponsorship is cheap for you and expensive for a delegate who needs five sponsors by the deadline.
 
-A sentence in your speech. Naming another delegation's priority in formal debate, once, in a speech the whole room hears, is worth more than a promise in caucus. "Morocco supports the Senegalese proposal on fisheries data and would co-sponsor it."
+A sentence in your speech. Naming another delegation’s priority in formal debate, once, in a speech the whole room hears, is worth more than a promise in caucus. "Morocco supports the Senegalese proposal on fisheries data and would co-sponsor it."
 
 Information. Who is drafting what, which paragraph is contested, which delegation is about to walk out. Delegations that know things get invited into rooms.
 
 ## The three ways a bloc falls apart
 
-**It never had a text.** Five delegations agreed on a theme in caucus, nobody wrote clauses, and by the third session they are standing in the same corner agreeing again while somebody else's paper collects signatures.
+**It never had a text.** Five delegations agreed on a theme in caucus, nobody wrote clauses, and by the third session they are standing in the same corner agreeing again while somebody else’s paper collects signatures.
 
 **One member was never asked.** A delegate joined because they were standing nearby, was never given a clause, and leaves the moment a rival paper offers one. Give every member a line of the text, even a short one. Ownership is the cheapest glue there is.
 
@@ -515,11 +515,11 @@ It will happen, usually as a friendly offer: merge with us, you will be a sponso
 
 Then ask three questions. Which of your clauses survive, in their words or yours? Where is your delegation in the sponsor list? And who holds the pen after the merge? If the answers are "we will see", "you will be listed", and "we will", you are being absorbed, not merged.
 
-Merge if you keep the clause and the name. If you cannot keep both, keep the clause. A named sponsor of a paper that dropped your paragraph has a line on a document. The delegate who held out has a paragraph in the final text and the room's attention. There is a whole guide on this, and the short version is that arithmetic beats pride.
+Merge if you keep the clause and the name. If you cannot keep both, keep the clause. A named sponsor of a paper that dropped your paragraph has a line on a document. The delegate who held out has a paragraph in the final text and the room’s attention. There is a whole guide on this, and the short version is that arithmetic beats pride.
 
 ## Keep it alive between sessions
 
-A bloc that does not meet between sessions is a bloc that gets merged while its members are eating lunch. Agree on one place and one time before you leave the room, and agree on who brings what. A single page of agreed clauses, carried by one person, is worth more than everyone's separate notes.
+A bloc that does not meet between sessions is a bloc that gets merged while its members are eating lunch. Agree on one place and one time before you leave the room, and agree on who brings what. A single page of agreed clauses, carried by one person, is worth more than everyone’s separate notes.
 
 Then send one note per session to each member, even when there is nothing to report. The note that says "your clause is in paragraph six, unchanged" costs ten seconds and buys a delegate who defends the text as their own.
 
@@ -537,7 +537,7 @@ How many sponsors a working paper needs, whether a delegation may sponsor more t
     published: true,
     date: "2026-12-29",
     published_at: "2026-12-29T09:00:00Z",
-    body: `A moderated caucus is the chair's instrument. Delegates motion for it, but you set the terms, you hold the clock, and you decide what the room walks out with. Chairs who treat it as a break from running the speaker's list produce twenty minutes of speeches that could have been given in formal debate.
+    body: `A moderated caucus is the chair’s instrument. Delegates motion for it, but you set the terms, you hold the clock, and you decide what the room walks out with. Chairs who treat it as a break from running the speaker’s list produce twenty minutes of speeches that could have been given in formal debate.
 
 ## The motion is only half the decision
 
@@ -575,7 +575,7 @@ At zero, every time, without exception, unless your rules give a yield the deleg
 
 Cut off immediately, and once only, for a personal attack on another delegate, for reading a text that is not theirs, or for speaking on a different topic entirely. Say what the intervention is for and move on: "The delegate will confine remarks to the caucus topic." No lecture, no sarcasm.
 
-Do not cut a delegate off for being wrong, boring, or badly prepared. That is the room's problem, and the vote is where it gets solved.
+Do not cut a delegate off for being wrong, boring, or badly prepared. That is the room’s problem, and the vote is where it gets solved.
 
 ## Closing it so the room got somewhere
 
@@ -585,7 +585,7 @@ That sentence is the difference between a caucus that produced a clause and twen
 
 ## Where the rules bite
 
-Whether the chair may amend a motion's terms, how many moderated caucuses may be held in a row, whether the mover speaks first, and whether a caucus can be extended all vary by conference. Some handbooks require the mover to speak first and last. Some forbid extension entirely. Read the rules before the first session and state the convention you are using once, at the start, so the room is not learning it from your rulings.`
+Whether the chair may amend a motion’s terms, how many moderated caucuses may be held in a row, whether the mover speaks first, and whether a caucus can be extended all vary by conference. Some handbooks require the mover to speak first and last. Some forbid extension entirely. Read the rules before the first session and state the convention you are using once, at the start, so the room is not learning it from your rulings.`
   },
   {
     id: "crisis-committees",
@@ -611,9 +611,9 @@ Read the background guide if there is one, and assume it is thin. Then build a s
 
 Who are you, precisely? A minister, an ambassador, a general, a rebel commander, an adviser to a monarch. What can you actually order? A finance minister can move money. A defence minister can move troops. A backbencher can move nothing and has to persuade. What do you need from someone else in the room? And what is the one thing your character cannot survive politically?
 
-Then the world. Who are the other actors in the scenario, what do they want, and where are they weak? If the scenario is historical, read the real history it is drawn from. If it is contemporary, read the country's actual institutions: who appoints the central bank governor, who commands the presidential guard, and what the constitution says about emergency powers.
+Then the world. Who are the other actors in the scenario, what do they want, and where are they weak? If the scenario is historical, read the real history it is drawn from. If it is contemporary, read the country’s actual institutions: who appoints the central bank governor, who commands the presidential guard, and what the constitution says about emergency powers.
 
-Moroccan delegates have an advantage here. A cabinet crisis set in a North African or Sahelian state rewards knowing how the region's politics work: the weight of the interior ministry, the army's place in budget decisions, the way water and phosphate revenue shape a government's room to manoeuvre, and the fact that legitimacy often runs through rural constituencies rather than through parliament. Use that. Most of the room does not have it.
+Moroccan delegates have an advantage here. A cabinet crisis set in a North African or Sahelian state rewards knowing how the region’s politics work: the weight of the interior ministry, the army’s place in budget decisions, the way water and phosphate revenue shape a government’s room to manoeuvre, and the fact that legitimacy often runs through rural constituencies rather than through parliament. Use that. Most of the room does not have it.
 
 ## Notes
 
@@ -623,7 +623,7 @@ Four rules. Keep them short: three lines, one ask. Make them specific: "Can you 
 
 ## Directives
 
-A directive is the crisis committee's version of an operative clause: a short order to the scenario. Most are one page: a title, the actors it addresses, and a numbered set of instructions with the resources attached.
+A directive is the crisis committee’s version of an operative clause: a short order to the scenario. Most are one page: a title, the actors it addresses, and a numbered set of instructions with the resources attached.
 
 Write directives the way you write clauses, with the same four questions: who acts, what they do, by when, and with what. "The Ministry of the Interior will deploy two gendarmerie companies to the Souss plain within forty-eight hours, drawing on the reserve budget line, and report to the cabinet at the next session." That directive can be executed. "The government will restore order" cannot, and the crisis staff will treat it as noise.
 
@@ -667,7 +667,7 @@ If your paper has five sponsors and theirs has nine, you are not merging as equa
 
 The pen holder talks to the pen holder. Not the loudest delegate in each bloc, not whoever happens to be standing nearest. If two people who did not write the drafts negotiate the merge, they will agree to something the writers cannot implement.
 
-If you are not the pen holder, your job is different. Work out which of your bloc's clauses the other side is likely to reject, and tell your pen holder before the conversation, not during it.
+If you are not the pen holder, your job is different. Work out which of your bloc’s clauses the other side is likely to reject, and tell your pen holder before the conversation, not during it.
 
 Talk in that order: pen holders alone first, five minutes. Then one other person from each side. A merge negotiated in a circle of nine produces a text nobody can defend.
 
@@ -699,7 +699,7 @@ There is a middle path delegates forget: merge with the smaller of the two rival
 
 ## Say what the paper does
 
-The merged paper needs one sentence that both sides can say out loud, in the same words, on the floor. Write it in the merge meeting, not afterwards. "This committee is being asked to fund a mechanism it has already agreed to." Delegates who can describe the paper in one sentence recruit for it. Delegates who need four paragraphs sound like they are reading someone else's document.
+The merged paper needs one sentence that both sides can say out loud, in the same words, on the floor. Write it in the merge meeting, not afterwards. "This committee is being asked to fund a mechanism it has already agreed to." Delegates who can describe the paper in one sentence recruit for it. Delegates who need four paragraphs sound like they are reading someone else’s document.
 
 ## Where the rules bite
 
@@ -743,7 +743,7 @@ Run two sessions a week, ninety minutes each. One is research, with a laptop and
 
 The most useful exercise is a one-minute speech, delivered standing, timed, followed by one question from the group. Students who have spoken in front of their own delegation are a different species in the committee room from students who have not.
 
-Set an internal deadline a week before the conference's own deadline for position papers. You need the week to read them.
+Set an internal deadline a week before the conference’s own deadline for position papers. You need the week to read them.
 
 ## What parents ask
 
@@ -765,7 +765,7 @@ If the freeze continues into the second session, change the plan instead of figh
 
 ## Money, paperwork, and the unglamorous part
 
-Collect permission slips and medical details early, with a phone number for a parent who will actually answer during the weekend. Carry a paper list of every delegate's name, room, and the adult responsible for them, in two copies. Conference wifi fails at the moment you need a shared document.
+Collect permission slips and medical details early, with a phone number for a parent who will actually answer during the weekend. Carry a paper list of every delegate’s name, room, and the adult responsible for them, in two copies. Conference wifi fails at the moment you need a shared document.
 
 Agree in advance who pays if a delegate cancels late. Conferences rarely refund, and that argument is worse after the weekend than before it.
 
@@ -801,9 +801,9 @@ A delegation holding all three can settle an argument in caucus in one sentence.
 
 For the General Assembly, the UN Digital Library holds voting records for plenary and for committee votes. Search by resolution symbol, then open the record: it lists the vote by country, with yes, no, abstention, and absence as separate categories. Absence is not abstention and abstention is not opposition, and the difference matters the moment you start describing a bloc.
 
-For the Security Council, the record shows the vote and, crucially, the veto. A resolution that fails because of one negative vote is a different fact from one that never reached the floor, and the Council's own documentation keeps them apart.
+For the Security Council, the record shows the vote and, crucially, the veto. A resolution that fails because of one negative vote is a different fact from one that never reached the floor, and the Council’s own documentation keeps them apart.
 
-For the Human Rights Council, votes on resolutions and votes on amendments are recorded separately, and the amendments are where the real fights are. Governing bodies of funds, programmes, and specialised agencies publish their own records and are less standardised about it. Start from the body's documentation page rather than from a search engine.
+For the Human Rights Council, votes on resolutions and votes on amendments are recorded separately, and the amendments are where the real fights are. Governing bodies of funds, programmes, and specialised agencies publish their own records and are less standardised about it. Start from the body’s documentation page rather than from a search engine.
 
 Read a vote with three questions. Did it pass, and by what threshold? Who voted against, and does the pattern follow a region, a bloc, or a single patron? And who abstained, because abstentions are where the undecided delegations sit, and those are the delegations a committee can actually move.
 
@@ -817,13 +817,13 @@ Check what the resolution asks for and who it asks. "Requests the Secretary-Gene
 
 ## National statements
 
-Statements live on the permanent mission's site, the foreign ministry's site, and in the body's own meeting records. The meeting record is the most reliable, because it is the version that entered the official documentation, and it usually includes the explanation of vote a delegation delivered after the vote. Those explanations are the most useful documents in the file: a country that votes yes and then explains at length why the text is inadequate has told you exactly how to draft for it next time.
+Statements live on the permanent mission’s site, the foreign ministry’s site, and in the body’s own meeting records. The meeting record is the most reliable, because it is the version that entered the official documentation, and it usually includes the explanation of vote a delegation delivered after the vote. Those explanations are the most useful documents in the file: a country that votes yes and then explains at length why the text is inadequate has told you exactly how to draft for it next time.
 
 Where a statement and a vote disagree, believe the vote for what the country did and the statement for what it will say next time. That gap is not hypocrisy to be exposed in a speech. It is the room a delegation has to move in, and where your clause has to fit.
 
 ## Moroccan delegates, specifically
 
-Your own country's record is the one you will be asked about, so know it precisely: which conventions Morocco has ratified and when, how it has voted on the resolutions your committee will discuss, and what it has said in the body you are simulating. A delegate who can cite their own country's vote, with the session and the date, is treated as a source for the rest of the weekend. A delegate who guesses is treated as a risk.
+Your own country’s record is the one you will be asked about, so know it precisely: which conventions Morocco has ratified and when, how it has voted on the resolutions your committee will discuss, and what it has said in the body you are simulating. A delegate who can cite their own country’s vote, with the session and the date, is treated as a source for the rest of the weekend. A delegate who guesses is treated as a risk.
 
 ## Do this in fifteen minutes
 

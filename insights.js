@@ -22,7 +22,7 @@
   var plural = function (n) { return n === 1 ? ' view' : ' views'; };
   function say(html) { root.innerHTML = html; }
 
-  /* The last `days` calendar days, oldest first, in the visitor's own timezone
+  /* The last `days` calendar days, oldest first, in the visitor’s own timezone
      (created_at comes back as UTC; the browser turns it into local days). */
   function daysBack(days) {
     var now = new Date(), out = [], i, d;

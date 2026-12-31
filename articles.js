@@ -5,7 +5,7 @@
   var esc = M.esc, all = [], tag = '', q = '', admin = false;
   var date = function (a) { return new Date(a.published_at || a.created_at || a.date).toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' }); };
 
-  /* The Library ships with the page: the site's own guides (guides.js) and the
+  /* The Library ships with the page: the site’s own guides (guides.js) and the
      delegate position papers (papers.js), so the list renders on first paint,
      with no network and no waiting on the articles table. Community articles
      from Supabase are merged in when they arrive. */

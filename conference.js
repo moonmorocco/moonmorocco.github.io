@@ -343,11 +343,11 @@
     bindOrganiser(e, v);
   }
 
-  /* ---------- the organiser's side of the page ---------- */
+  /* ---------- the organiser’s side of the page ---------- */
   /* A claim is a request tied to a real account, and MOON checks it by hand
-     against the organiser's published contact before the page unlocks. That is
+     against the organiser’s published contact before the page unlocks. That is
      the strongest check a static site with no server can make: nothing here
-     can prove control of the organiser's inbox or Instagram by itself. */
+     can prove control of the organiser’s inbox or Instagram by itself. */
   function organiserCard(e, v) {
     var claim = claimFor(e), refused = refusedClaimFor(e), facts = factsFor(e);
     var head = '<div class="eyebrow">Organiser</div>';
