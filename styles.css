@@ -279,6 +279,9 @@ html[dir=rtl]{overflow-x:hidden}
 .avatar{display:inline-grid;place-items:center;border-radius:50%;overflow:hidden;flex:none;background:linear-gradient(135deg,hsl(calc(265.2 + var(--ha)) calc(81.8% * var(--sa)) calc(var(--lm) * 50.4% + var(--lb) + var(--la))),hsl(calc(276.9 + var(--ha)) calc(87.4% * var(--sa)) calc(var(--lm) * 53.3% + var(--lb) + var(--la))));font-family:var(--font);font-weight:800;border:1px solid hsl(calc(263.5 + var(--ha)) calc(52.6% * var(--sa)) calc(var(--lm) * 81% + var(--lb) + var(--la)) / 0.3)}
 .avatar img{width:100%;height:100%;object-fit:cover;display:block}
 .auth-wrap{max-width:480px;margin:0}
+.auth-page .page-hero{text-align:center}
+.auth-page .page-hero .section-lede{margin-left:auto;margin-right:auto}
+.auth-page .auth-wrap{margin:0 auto}
 .demo-banner{background:hsl(calc(262.5 + var(--hs)) calc(50% * var(--ss)) calc(var(--lm) * 12.5% + var(--lb)));border:1px solid hsl(calc(267.4 + var(--ha)) calc(45.5% * var(--sa)) calc(var(--lm) * 30.2% + var(--lb) + var(--la)));border-radius:var(--r-surface);padding:14px 16px;font-size:13px;line-height:1.7;color:hsl(calc(268.8 + var(--ha)) calc(26.3% * var(--sa)) calc(var(--lm) * 81.4% + var(--lb) + var(--la)));margin-bottom:16px}
 .auth-tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:hsl(calc(265.7 + var(--hs)) calc(41.2% * var(--ss)) calc(var(--lm) * 6.7% + var(--lb)));border:1px solid var(--line);border-radius:var(--r-surface);padding:4px;margin-bottom:20px}
 .auth-tabs button{background:none;border:0;border-radius:var(--r-control);color:hsl(calc(264.8 + var(--ha)) calc(17.4% * var(--sa)) calc(var(--lm) * 67.3% + var(--lb) + var(--la)));font:700 13px var(--font);padding:11px;cursor:pointer}
