@@ -1480,3 +1480,12 @@ button.tag-chip.on{background:none;border-color:var(--accent);color:var(--accent
 
 /* The search field carries a drawn magnifier, not a typed glyph. */
 .search-box .search-ico { flex: 0 0 auto; display: block; opacity: .75; }
+
+/* Cards in a row end on the same line. A footer that floats up because one
+   card has a two-line venue or a closed date reads as unfinished; the grid
+   already stretches every card to the tallest, so the footer is pinned to the
+   bottom of its card instead of to the end of its text. */
+.conference-card{display:flex;flex-direction:column}
+.conference-card>.card-bottom{margin-top:auto}
+.opportunity-card{display:flex;flex-direction:column}
+.opportunity-card a{margin-top:auto}
