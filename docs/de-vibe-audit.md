@@ -284,3 +284,7 @@ width against the viewport, the number of `h1`s, and every visible text node set
   Closed") could land at the end of a line on a phone, leaving the second fact orphaned
   and the dot dangling. The dot now binds to the fact after it, in every list the site
   renders.
+- **The country page's list of delegations has its label back.** "Every delegation this
+  page covers" was set as the first item of a wrapping flex row, so it sat on the same
+  baseline as the first twelve country chips and read as one of them. It takes its own
+  line now, above the list it names.
