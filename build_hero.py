@@ -159,6 +159,42 @@ def ahead(rows, today):
     return out
 
 
+def checked_label_en(checked):
+    if not checked:
+        return None
+    d = parse(checked)
+    return '%d %s %d' % (d.day, MONTHS[d.month - 1], d.year)
+
+
+def checked_label_fr(checked):
+    if not checked:
+        return None
+    d = parse(checked)
+    return '%d %s %d' % (d.day, FR_MONTHS[d.month - 1], d.year)
+
+
+def replace_desc(page, text):
+    """The share card says what the page says, counted from the same data."""
+    text = text.replace('"', '&quot;')
+    page = re.sub(r'(<meta name="description" content=")[^"]*(")',
+                  lambda m: m.group(1) + text + m.group(2), page, count=1)
+    page = re.sub(r'(<meta property="og:description" content=")[^"]*(")',
+                  lambda m: m.group(1) + text + m.group(2), page, count=1)
+    return page
+
+
+def stats(coming):
+    """What the hero and the share card are allowed to claim, counted from the data."""
+    dates = [r.get('dates_state') for r in coming]
+    fees = [(r.get('fee') or {}).get('state') for r in coming]
+    return {
+        'n': len(coming),
+        'confirmed': dates.count('confirmed'),
+        'listing': dates.count('listing'),
+        'fee': fees.count('published'),
+    }
+
+
 def pick(rows, today):
     """The next conference you can act on, and how many are still ahead."""
     coming = ahead(rows, today)
@@ -179,13 +215,37 @@ ARROW = ('<svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" foc
          'stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>')
 
 
-def build(row, ahead_count, checked):
+def foot_en(st, checked_label):
+    n = st['n']
+    dates = ('%d date%s confirmed by the organiser, %d from a listing'
+             % (st['confirmed'], '' if st['confirmed'] == 1 else 's', st['listing']))
+    if st['confirmed'] == 0:
+        dates = 'no date confirmed by an organiser yet, %d from a listing' % st['listing']
+    fees = ('%d with a published fee' % st['fee']) if st['fee'] else 'no fee published yet'
+    out = '%d conference%s ahead this season. %s, %s.' % (n, '' if n == 1 else 's', dates, fees)
+    if checked_label:
+        out += ' Checked %s.' % checked_label
+    return out
+
+
+def desc_en(st, checked_label):
+    n = st['n']
+    out = ("Morocco's MUN season: %d conference%s ahead, %d dates organiser-confirmed, "
+           '%d from a listing, %s.' % (n, '' if n == 1 else 's', st['confirmed'], st['listing'],
+                                       ('%d with a published fee' % st['fee'])
+                                       if st['fee'] else 'no fee published yet'))
+    if checked_label:
+        out += ' Checked %s.' % checked_label
+    return out
+
+
+def build(row, ahead_count, checked, st):
     if not row:
         return (START + '\n'
                 '      <aside class="hero-board">\n'
                 '        <p class="hb-label">No conference is open for registration yet</p>\n'
-                '        <p class="hb-foot">Dates and fees are checked against the organisers. '
-                '<a class="text-link" href="calendar.html">Open the calendar</a>.</p>\n'
+                '        <p class="hb-foot">Dates and fees come from the organiser or from a listing, '
+                'and each line says which. <a class="text-link" href="calendar.html">Open the calendar</a>.</p>\n'
                 '      </aside>\n'
                 '      ' + END)
     name = row.get('name') or ''
@@ -214,9 +274,7 @@ def build(row, ahead_count, checked):
     out.append('        </dl>')
     if reg:
         out.append('        <p class="hb-note">%s</p>' % reg)
-    out.append('        <p class="hb-foot">%d conference%s ahead this season%s.</p>' % (
-        ahead_count, '' if ahead_count == 1 else 's',
-        ', every date and fee checked on ' + checked_label if checked_label else ''))
+    out.append('        <p class="hb-foot">%s</p>' % foot_en(st, checked_label))
     out.append('      </aside>')
     out.append('      ' + END)
     return '\n'.join(out)
@@ -295,13 +353,38 @@ def fr_dates_note(row):
     }.get(row.get('dates_state'), 'non vérifiées')
 
 
-def build_fr(row, ahead_count, checked):
+def foot_fr(st, checked_label):
+    n = st['n']
+    dates = ('%d date%s confirmée%s par l\u2019organisateur, %d d\u2019après une annonce'
+             % (st['confirmed'], '' if st['confirmed'] == 1 else 's',
+                '' if st['confirmed'] == 1 else 's', st['listing']))
+    if st['confirmed'] == 0:
+        dates = 'aucune date confirmée par un organisateur, %d d\u2019après une annonce' % st['listing']
+    fees = ('%d avec des frais publiés' % st['fee']) if st['fee'] else 'aucun frais publié'
+    out = '%d conférence%s à venir cette saison. %s, %s.' % (n, '' if n == 1 else 's', dates, fees)
+    if checked_label:
+        out += ' Vérifié le %s.' % checked_label
+    return out
+
+
+def desc_fr(st, checked_label):
+    n = st['n']
+    out = ('La saison MUN marocaine : %d conférence%s à venir, %d dates confirmées par '
+           'l\u2019organisateur, %d d\u2019après une annonce, %s.'
+           % (n, '' if n == 1 else 's', st['confirmed'], st['listing'],
+              ('%d avec des frais publiés' % st['fee']) if st['fee'] else 'aucun frais publié'))
+    if checked_label:
+        out += ' Vérifié le %s.' % checked_label
+    return out
+
+
+def build_fr(row, ahead_count, checked, st):
     if not row:
         return (START + '\n'
                 '      <aside class="hero-board">\n'
                 '        <p class="hb-label">Aucune conférence ouverte aux inscriptions</p>\n'
-                '        <p class="hb-foot">Les dates et les frais sont vérifiés auprès des '
-                'organisateurs. <a class="text-link" href="calendrier.html">Ouvrir le calendrier</a>.</p>\n'
+                '        <p class="hb-foot">Les dates et les frais viennent de l\u2019organisateur ou d\u2019une '
+                'annonce, et chaque ligne dit lequel. <a class="text-link" href="calendrier.html">Ouvrir le calendrier</a>.</p>\n'
                 '      </aside>\n'
                 '      ' + END)
     name = row.get('name') or ''
@@ -325,9 +408,7 @@ def build_fr(row, ahead_count, checked):
         out.append('          <div><dt>%s</dt><dd>%s%s</dd></div>' % (
             key, value, (' <span>%s</span>' % note) if note else ''))
     out.append('        </dl>')
-    out.append('        <p class="hb-foot">%d conférence%s à venir cette saison%s.</p>' % (
-        ahead_count, '' if ahead_count == 1 else 's',
-        ', dates et frais vérifiés le ' + checked_label if checked_label else ''))
+    out.append('        <p class="hb-foot">%s</p>' % foot_fr(st, checked_label))
     out.append('      </aside>')
     out.append('      ' + END)
     return '\n'.join(out)
@@ -345,15 +426,19 @@ def main():
     rows = data.get('conferences') or []
     today = datetime.date.today()
     row, count = pick(rows, today)
+    st = stats(ahead(rows, today))
+    checked = data.get('checked')
     with open(INDEX, encoding='utf-8') as fh:
         page = fh.read()
-    page = replace_block(page, START, END, build(row, count, data.get('checked')))
+    page = replace_block(page, START, END, build(row, count, checked, st))
+    page = replace_desc(page, desc_en(st, checked_label_en(checked)))
     page = replace_block(page, CARDS_START, CARDS_END, cards(rows, today))
     with open(INDEX, 'w', encoding='utf-8') as fh:
         fh.write(page)
     with open(INDEX_FR, encoding='utf-8') as fh:
         page_fr = fh.read()
-    page_fr = replace_block(page_fr, START, END, build_fr(row, count, data.get('checked')))
+    page_fr = replace_block(page_fr, START, END, build_fr(row, count, checked, st))
+    page_fr = replace_desc(page_fr, desc_fr(st, checked_label_fr(checked)))
     with open(INDEX_FR, 'w', encoding='utf-8') as fh:
         fh.write(page_fr)
     print('hero board:', row.get('name') if row else 'none', '| ahead:', count)

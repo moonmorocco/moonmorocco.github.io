@@ -6,7 +6,7 @@ HOME = '''  <main>
     <section class="hero section-wrap" id="home">
       <div class="hero-copy">
         <h1>Chaque conférence.<br>Ce qu’elle coûte.<br><span>Qui peut y entrer.</span></h1>
-        <p class="hero-lede">La saison MUN marocaine au même endroit. Les dates, les frais et la possibilité réelle de s’inscrire, vérifiés auprès des organisateurs et mis à jour quand ils changent.</p>
+        <p class="hero-lede">La saison MUN marocaine au même endroit. Les dates, les frais et la possibilité réelle de s’inscrire, chaque ligne indiquant si elle vient de l’organisateur ou d’une annonce.</p>
         <div class="hero-buttons"><a class="button button-primary" href="calendrier.html">Ouvrir le calendrier</a><a class="button button-ghost" href="academie.html">Découvrir l’académie</a></div>
         <div class="hero-proof"><span>Conçu pour les délégués, les membres du bureau et les organisateurs</span></div>
       </div>
@@ -21,7 +21,7 @@ HOME = '''  <main>
         <article class="conference-card is-skeleton" aria-hidden="true"></article>
       </div>
       <noscript><p class="demo-note">Le calendrier a besoin de JavaScript. <a class="text-link" href="calendrier.html">Ouvrez-le ici</a>.</p></noscript>
-      <p class="demo-note">Les dates, les frais et les inscriptions sont vérifiés auprès des organisateurs, et chaque fiche dit qui a confirmé quoi. Confirmez auprès de l’organisateur avant de payer ou de vous déplacer.</p>
+      <p class="demo-note">Les dates, les frais et les inscriptions sont vérifiés auprès des organisateurs et des annonces qui les publient, le plus récemment le 29 décembre 2026. Chaque fiche dit qui a confirmé quoi. Confirmez auprès de l’organisateur avant de payer ou de vous déplacer.</p>
       <p class="fr-note">Les fiches détaillées de chaque conférence n’existent qu’en anglais pour l’instant : les cartes ci-dessus ouvrent la page anglaise. <a href="calendrier.html">Le calendrier français</a> donne les mêmes dates, les mêmes frais et le même état des inscriptions.</p>
     </section>
 

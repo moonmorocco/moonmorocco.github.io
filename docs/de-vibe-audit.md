@@ -230,3 +230,10 @@ width against the viewport, the number of `h1`s, and every visible text node set
   on the page.
 - **Every internal reference resolves.** A crawl of all 58 pages found no `href` or `src`
   pointing at a file that is not there.
+- **The home page stopped promising more than the data.** Its share description and hero
+  foot said every date and fee was "checked with the organisers". Four dates are
+  organiser-confirmed, six come from a listing, and three rows publish a fee. Both lines
+  now count from `conferences-2026-27.json` and are written by `build_hero.py`, so the
+  numbers cannot drift from the data; the hero lede and the section note say where each
+  line came from. The opportunities page lost "each one checked" for the same reason: it
+  lists programs MOON does not run. The calendar page already did this and was the model.
