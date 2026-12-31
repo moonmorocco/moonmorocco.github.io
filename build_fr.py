@@ -9,7 +9,8 @@ entre elles (paire hreflang, canonique, fil d'Ariane, liens de langue).
     python3 build_fr.py
 
 Écrit fr/index.html, fr/calendrier.html, fr/academie.html,
-fr/boite-a-outils.html, fr/articles.html et les dix pages de comité.
+fr/boite-a-outils.html et les dix pages de comité, plus les deux pages de
+renvoi (fr/articles.html, qui rejoint l'académie).
 """
 import html
 import os
@@ -82,7 +83,7 @@ def header(join_href='index.html#join', join='Rejoindre la communauté', brand_h
 def footer():
     return f'''  <footer class="site-footer"><div class="footer-top"><a class="brand" href="index.html" aria-label="Accueil MOON">{BRAND}</a></div>
     
-    <nav class="footer-nav" aria-label="Pied de page"><a href="index.html">Accueil</a><a href="calendrier.html">Calendrier</a><a href="academie.html">Académie</a><a href="boite-a-outils.html">Boîte à outils</a><a href="articles.html">Bibliothèque</a><a href="../resources.html" hreflang="en">Ressources</a><a href="../opportunities.html" hreflang="en">Opportunités</a><a href="../people.html" hreflang="en">Membres</a></nav>
+    <nav class="footer-nav" aria-label="Pied de page"><a href="index.html">Accueil</a><a href="calendrier.html">Conférences</a><a href="academie.html">Académie</a><a href="boite-a-outils.html">Commandes de séance</a><a href="../resources.html" hreflang="en">Ressources</a><a href="../people.html" hreflang="en">Membres</a></nav>
     <div class="footer-bottom"><span>© <span id="year"></span> MOON — MUN Morocco. Projet communautaire indépendant. <a href="../index.html" hreflang="en">Édition anglaise</a></span></div></footer>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>'''
 
@@ -128,6 +129,31 @@ def country_page():
     return markup.replace('</main>', '</main>\n  ' + countries.embed(countries.payload('fr')), 1)
 
 
+def redirect(slug, target, title, line):
+    """Une page qui n'existe plus et qui renvoie, sans perdre les liens déjà partagés."""
+    markup = f'''<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{html.escape(title)}</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="{SITE}/{target}">
+  <meta http-equiv="refresh" content="0; url={target}">
+  <script>location.replace('{target}');</script>
+  <style>body{{margin:0;background:#0b0714;color:#f6f2fc;font:16px/1.7 system-ui,sans-serif}}main{{max-width:36rem;margin:18vh auto;padding:0 6%}}a{{color:#c9b5e8}}</style>
+</head>
+<body>
+  <main>
+    <h1>{html.escape(title)}</h1>
+    <p>{line}</p>
+  </main>
+</body>
+</html>
+'''
+    write(slug, markup)
+
+
 def main():
     import fr_content
     import fr_committees
@@ -142,6 +168,10 @@ def main():
     for slug, kwargs in fr_committees.PAGES.items():
         write(slug, page(slug, **kwargs))
     write('positions-pays.html', country_page())
+    # La bibliothèque est passée dans l'académie : la page reste, en renvoi.
+    redirect('articles.html', 'academie.html#library',
+             'La bibliothèque est maintenant dans l’académie',
+             'Les guides et les notes de position sont désormais sur la page de l’académie, avec les guides de comité. <a href="academie.html#library">Ouvrir l’académie</a>.')
     # Le bandeau du haut est écrit par build_hero.py dans les deux éditions.
     # Ce script réécrit fr/index.html, donc on le relance ici pour que le
     # bandeau ne disparaisse pas à chaque génération.

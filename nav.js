@@ -8,23 +8,27 @@
   'use strict';
   var AR = document.documentElement.lang === 'ar';
   var T = AR ? {
-    home: 'الرئيسية', calendar: 'تقويم MUN', conferences: 'ملفات المؤتمرات', season: 'موسمي', people: 'الأعضاء',
-    academy: 'الأكاديمية', toolkit: 'الأدوات', resources: 'المصادر', library: 'المكتبة', opportunities: 'الفرص',
-    community: 'المجتمع', learn: 'التعلّم', more: 'المزيد',
+    home: 'الرئيسية', conferences: 'المؤتمرات', season: 'موسمي', people: 'الأعضاء',
+    academy: 'الأكاديمية', toolkit: 'أوامر الجلسة', resources: 'المصادر',
+    community: 'المجتمع', learn: 'التعلّم',
     search: 'ابحث عن مندوب أو رئيس لجنة', close: 'إغلاق القائمة', open: 'فتح القائمة',
     searchBtn: 'بحث عن الأعضاء', login: 'تسجيل الدخول', profile: 'ملفي', nav: 'التنقل الرئيسي'
   } : {
-    home: 'Home', calendar: 'MUN Calendar', conferences: 'Conference profiles', season: 'My season', people: 'People',
-    academy: 'Academy', toolkit: 'Toolkit', resources: 'Resources', library: 'Library', opportunities: 'Opportunities',
-    community: 'Community', learn: 'Learn', more: 'More',
+    home: 'Home', conferences: 'Conferences', season: 'My season', people: 'People',
+    academy: 'Academy', toolkit: 'Session command', resources: 'Resources',
+    community: 'Community', learn: 'Learn',
     search: 'Search delegates & chairs', close: 'Close menu', open: 'Open navigation',
     searchBtn: 'Search people', login: 'Log in', profile: 'My profile', nav: 'Main navigation'
   };
 
+  /* Two groups, and Home standing on its own above them: Home is not a
+     community, and a group holding one link is a label doing nothing. The
+     Library is inside the Academy, so it is not a link of its own. */
   var GROUPS = [
+    { label: null, items: [
+      { href: 'index.html', label: T.home }
+    ] },
     { label: T.community, items: [
-      { href: 'index.html', label: T.home },
-      { href: 'calendar.html', label: T.calendar },
       { href: 'conference.html', label: T.conferences },
       { href: 'season.html', label: T.season },
       { href: 'people.html', label: T.people }
@@ -32,22 +36,21 @@
     { label: T.learn, items: [
       { href: 'academy.html', label: T.academy },
       { href: 'toolkit.html', label: T.toolkit },
-      { href: 'resources.html', label: T.resources },
-      { href: 'articles.html', label: T.library }
-    ] },
-    { label: T.more, items: [
-      { href: 'opportunities.html', label: T.opportunities }
+      { href: 'resources.html', label: T.resources }
     ] }
   ];
 
   var file = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
   function isActive(href) {
     if (href === 'index.html') return file === '' || file === 'index.html';
-    if (href === 'academy.html') return file === 'academy.html' || /^committee-/.test(file) || file === 'unsc-stances.html';
-    if (href === 'articles.html') return /^articles?\.html$/.test(file) || file === 'write.html';
+    /* The Academy now holds the committee guides, the country positions and
+       the Library, so every one of those pages keeps its link lit. */
+    if (href === 'academy.html') return file === 'academy.html' || file === 'articles.html' ||
+      /^committee-/.test(file) || /-stances\.html$/.test(file) || file === 'country.html';
     if (href === 'toolkit.html') return file === 'toolkit.html' || file === 'chair.html';
     if (href === 'people.html') return file === 'people.html' || file === 'profile.html' || file === 'login.html';
-    if (href === 'conference.html') return file === 'conference.html' || file === 'submit-conference.html';
+    /* One Conferences page carries the calendar and the profiles. */
+    if (href === 'conference.html') return file === 'conference.html' || file === 'calendar.html' || file === 'submit-conference.html';
     return file === href;
   }
 
@@ -55,7 +58,7 @@
 
   function linksHtml() {
     return GROUPS.map(function (g) {
-      return '<div class="side-group"><span class="side-label">' + g.label + '</span>' + g.items.map(function (it) {
+      return '<div class="side-group">' + (g.label ? '<span class="side-label">' + g.label + '</span>' : '') + g.items.map(function (it) {
         var on = isActive(it.href);
         return '<a href="' + it.href + '"' + (on ? ' aria-current="page"' : '') + '>' + it.label + '</a>';
       }).join('') + '</div>';

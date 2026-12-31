@@ -58,7 +58,7 @@ HOME = '''  <main>
     </div></section>
 
     <section class="section-wrap section-block" id="toolkit">
-      <div class="section-heading"><div><h2>Votre <span>boîte à outils</span> MUN.</h2></div></div>
+      <div class="section-heading"><div><h2>Vos <span>commandes de séance.</span></h2></div></div>
       <div class="toolkit-layout">
         <article class="tool-feature">
           <h3>Minuteur de parole</h3>
@@ -83,20 +83,17 @@ HOME = '''  <main>
       </div>
     </div></section>
 
-    <section class="section-wrap section-block" id="opportunities"><div class="section-heading"><div><h2>Présider un comité, ou candidater à un programme.</h2></div><a class="text-link" href="../opportunities.html" hreflang="en">Tout ce qui est ouvert</a></div>
-      <ul class="opp-list">
-        <li><a href="../opportunities.html" hreflang="en"><strong>Recrutement au bureau</strong><span>Appels à présidents, vice-présidents et secrétariats des conférences de la saison.</span></a></li>
-        <li><a href="../opportunities.html" hreflang="en"><strong>Programmes officiels</strong><span>UN Youth Office, UN Volunteers, stages à l’ONU, échanges Erasmus+. Nous ne les organisons pas, donc vérifiez l’éligibilité auprès de l’organisateur.</span></a></li>
-        <li><a href="../opportunities.html#share" hreflang="en"><strong>Publier le vôtre</strong><span>Envoyez-nous une conférence, un appel ou une offre et nous la publions, avec la date de vérification.</span></a></li>
-      </ul>
-      <p class="fr-note">Cette rubrique n’existe qu’en anglais pour l’instant, comme l’annuaire des membres, les fiches de conférence et les pages de positions des pays. Les pages de cette édition française le disent quand elles y renvoient.</p>
-    </section>
-
     <section class="join-section" id="join"><div class="section-wrap join-inner"><h2>Envoyez-nous une conférence,<br>ou <span>écrivez pour MOON.</span></h2><p>MOON est une initiative communautaire indépendante pour l’écosystème MUN marocain. Si vous organisez une conférence, envoyez les dates et les frais : nous les vérifions. Si vous écrivez, nous publions les textes des délégués.</p><a class="button button-primary" href="mailto:hello@moonmunmorocco.org?subject=Rejoindre%20MOON">Participer</a></div></section>
   </main>'''
 
 CALENDRIER = '''  <main>
-<section class="section-wrap page-hero"><h1 class="page-title">Le calendrier MUN <span>marocain.</span></h1><p class="section-lede">Toutes les conférences au même endroit. Choisissez une conférence pour voir ses dates, ses frais, qui peut s’inscrire, et la part de tout cela que l’organisateur a réellement confirmée.</p></section>
+<section class="section-wrap page-hero" id="confHero"><h1 class="page-title">Toutes les conférences, <span>au calendrier et en fiche.</span></h1><p class="section-lede">Les dates de chaque conférence MUN marocaine sur un seul calendrier, et une fiche par conférence : les frais, la possibilité de s’inscrire, le lieu, et la part de tout cela que l’organisateur a réellement confirmée.</p>
+      <div class="conf-view-switch seg" role="group" aria-label="Comment voir les conférences">
+        <button type="button" data-view="calendar" class="on" aria-pressed="true">Calendrier</button>
+        <button type="button" data-view="list" aria-pressed="false">Liste</button>
+      </div>
+    </section>
+    <div id="viewCalendar">
     <section class="section-wrap cal-layout">
       <div class="cal-card">
         <div class="cal-head">
@@ -122,10 +119,18 @@ CALENDRIER = '''  <main>
     <section class="section-wrap cal-actions"><div class="btn-row"><a class="button button-primary button-small" href="../submit-conference.html" hreflang="en">+ Proposer une conférence</a></div><p class="demo-note">Les dates, les frais et les inscriptions sont vérifiés auprès des organisateurs et des annonces qui les portent, ''' + CHECKED_FR_NOTE + '''. Quand un organisateur n’a publié aucun frais, la fiche le dit au lieu de l’omettre. Confirmez auprès de l’organisateur avant de payer ou de vous déplacer.</p>
       <p class="fr-note">Ce calendrier est la liste vérifiée du dépôt, la même que celle de la page anglaise. <strong>Les fiches détaillées de chaque conférence et le formulaire de proposition n’existent qu’en anglais pour l’instant</strong> ; les liens de cette page y mènent et le disent.</p>
     </section>
+    </div>
+    <section class="section-wrap section-block tight-top" id="viewList" hidden>
+      <h2 class="sr-only">Les conférences, en liste</h2>
+      <div class="filter-bar"><div class="search-box"><svg class="search-ico" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="4.2"/><path d="M10.2 10.2 14 14"/></svg><input id="frConfSearch" type="search" placeholder="Chercher une conférence ou une ville…" aria-label="Chercher une conférence"></div></div>
+      <p class="people-count" id="frConfCount"></p>
+      <div class="conf-grid" id="frConfList"><p class="empty">Chargement…</p></div>
+      <p class="fr-note">Chaque carte dit ce que l’organisateur a confirmé et ce qui vient d’une annonce. <strong>Les fiches détaillées n’existent qu’en anglais</strong> : la carte ouvre la page anglaise de la conférence.</p>
+    </section>
   </main>'''
 
 ACADEMIE = '''  <main>
-<section class="section-wrap page-hero"><h1 class="page-title">Des guides pour les délégués et <span>les présidents.</span></h1><p class="section-lede">Choisissez un comité pour voir ses sujets et ses ordres du jour les plus courants, avec les articles, les vidéos, les sites et les déclarations officielles qui construiront votre recherche.</p></section>
+<section class="section-wrap page-hero"><h1 class="page-title">Le comité, le pays, <span>et les guides.</span></h1><p class="section-lede">Dix comités avec les sujets réellement débattus et une source pour chacun, la position de chaque pays sur ces sujets, les guides que MOON écrit sur la procédure et la recherche, et les notes de position que ses délégués ont défendues en comité.</p></section>
     <section class="section-wrap section-block tight-top">
       <div class="section-heading"><div><h2>Choisissez votre <span>comité.</span></h2></div><p class="heading-note">Chaque comité a sa propre page.</p></div>
       <div class="tips-card country-start">
@@ -142,15 +147,20 @@ ACADEMIE = '''  <main>
           <button class="button button-small button-primary" type="submit">Voir ma délégation</button>
         </form>
       </div>
-      <div class="conference-grid committee-grid"><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-csn.html" aria-label="CSNU"></a><div class="card-top"><span class="card-tag">7 sujets</span><span class="card-year">Avancé</span></div><h3>CSNU</h3><p class="card-location">Conseil de sécurité des Nations unies</p><p class="card-desc">L’organe de l’ONU chargé au premier chef du maintien de la paix et de la sécurité internationales.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../unsc-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-spm.html" aria-label="SPM"></a><div class="card-top"><span class="card-tag">5 sujets · arabe</span><span class="card-year">Intermédiaire</span></div><h3>SPM</h3><p class="card-location">Simulation du Parlement marocain</p><p class="card-desc">Une simulation du parlement marocain à deux chambres, qui débat des projets de loi et des politiques publiques nationales.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../mps-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-agnu.html" aria-label="AGNU"></a><div class="card-top"><span class="card-tag">5 sujets</span><span class="card-year">Débutant à intermédiaire</span></div><h3>AGNU</h3><p class="card-location">Assemblée générale des Nations unies</p><p class="card-desc">Le principal organe délibérant, où tous les États membres de l’ONU ont une voix égale.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../unga-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-cdh.html" aria-label="CDH"></a><div class="card-top"><span class="card-tag">4 sujets</span><span class="card-year">Intermédiaire</span></div><h3>CDH</h3><p class="card-location">Conseil des droits de l’homme des Nations unies</p><p class="card-desc">L’organe de l’ONU qui promeut et protège les droits de l’homme dans le monde.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../unhrc-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-oms.html" aria-label="OMS"></a><div class="card-top"><span class="card-tag">5 sujets</span><span class="card-year">Intermédiaire</span></div><h3>OMS</h3><p class="card-location">Organisation mondiale de la Santé</p><p class="card-desc">L’agence de l’ONU qui dirige l’action internationale en santé publique.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../who-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-onu-femmes.html" aria-label="ONU Femmes"></a><div class="card-top"><span class="card-tag">4 sujets</span><span class="card-year">Débutant à intermédiaire</span></div><h3>ONU Femmes</h3><p class="card-location">ONU Femmes et la Commission de la condition de la femme</p><p class="card-desc">L’entité de l’ONU pour l’égalité des sexes et l’autonomisation des femmes et des filles.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../unwomen-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-ua.html" aria-label="UA"></a><div class="card-top"><span class="card-tag">5 sujets</span><span class="card-year">Intermédiaire</span></div><h3>UA</h3><p class="card-location">Union africaine</p><p class="card-desc">L’organisation continentale de 55 États membres, qui œuvre à l’unité, à la paix et au développement en Afrique.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../au-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-ue.html" aria-label="UE"></a><div class="card-top"><span class="card-tag">4 sujets</span><span class="card-year">Intermédiaire à avancé</span></div><h3>UE</h3><p class="card-location">Union européenne (Conseil de l’UE)</p><p class="card-desc">L’Union de 27 États membres, qui façonne le droit et les politiques d’un marché unique et au-delà.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../eu-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-unesco.html" aria-label="UNESCO"></a><div class="card-top"><span class="card-tag">4 sujets</span><span class="card-year">Débutant à intermédiaire</span></div><h3>UNESCO</h3><p class="card-location">UNESCO</p><p class="card-desc">L’agence de l’ONU pour l’éducation, les sciences, la culture et la communication.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../unesco-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-pnue.html" aria-label="PNUE"></a><div class="card-top"><span class="card-tag">4 sujets</span><span class="card-year">Débutant à intermédiaire</span></div><h3>PNUE</h3><p class="card-location">Programme des Nations unies pour l’environnement</p><p class="card-desc">L’autorité mondiale de référence sur l’environnement au sein du système onusien.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../unep-stances.html" hreflang="en">Positions des pays</a></div></div></div></div>
+      <div class="conference-grid committee-grid"><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-csn.html" aria-label="CSNU"></a><div class="card-top"><span class="card-tag">7 sujets</span><span class="card-year">Avancé</span></div><h3>CSNU</h3><p class="card-location">Conseil de sécurité des Nations unies</p><p class="card-desc">L’organe de l’ONU chargé au premier chef du maintien de la paix et de la sécurité internationales.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../unsc-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-spm.html" aria-label="SPM"></a><div class="card-top"><span class="card-tag">5 sujets · arabe</span><span class="card-year">Intermédiaire</span></div><h3>SPM</h3><p class="card-location">Simulation du Parlement marocain</p><p class="card-desc">Une simulation du parlement marocain à deux chambres, qui débat des projets de loi et des politiques publiques nationales.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../mps-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-agnu.html" aria-label="AGNU"></a><div class="card-top"><span class="card-tag">5 sujets</span><span class="card-year">Débutant à intermédiaire</span></div><h3>AGNU</h3><p class="card-location">Assemblée générale des Nations unies</p><p class="card-desc">Le principal organe délibérant, où tous les États membres de l’ONU ont une voix égale.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../unga-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-cdh.html" aria-label="CDH"></a><div class="card-top"><span class="card-tag">5 sujets</span><span class="card-year">Intermédiaire</span></div><h3>CDH</h3><p class="card-location">Conseil des droits de l’homme des Nations unies</p><p class="card-desc">L’organe de l’ONU qui promeut et protège les droits de l’homme dans le monde.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../unhrc-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-oms.html" aria-label="OMS"></a><div class="card-top"><span class="card-tag">5 sujets</span><span class="card-year">Intermédiaire</span></div><h3>OMS</h3><p class="card-location">Organisation mondiale de la Santé</p><p class="card-desc">L’agence de l’ONU qui dirige l’action internationale en santé publique.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../who-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-onu-femmes.html" aria-label="ONU Femmes"></a><div class="card-top"><span class="card-tag">5 sujets</span><span class="card-year">Débutant à intermédiaire</span></div><h3>ONU Femmes</h3><p class="card-location">ONU Femmes et la Commission de la condition de la femme</p><p class="card-desc">L’entité de l’ONU pour l’égalité des sexes et l’autonomisation des femmes et des filles.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../unwomen-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-ua.html" aria-label="UA"></a><div class="card-top"><span class="card-tag">5 sujets</span><span class="card-year">Intermédiaire</span></div><h3>UA</h3><p class="card-location">Union africaine</p><p class="card-desc">L’organisation continentale de 55 États membres, qui œuvre à l’unité, à la paix et au développement en Afrique.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../au-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-ue.html" aria-label="UE"></a><div class="card-top"><span class="card-tag">5 sujets</span><span class="card-year">Intermédiaire à avancé</span></div><h3>UE</h3><p class="card-location">Union européenne (Conseil de l’UE)</p><p class="card-desc">L’Union de 27 États membres, qui façonne le droit et les politiques d’un marché unique et au-delà.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../eu-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-unesco.html" aria-label="UNESCO"></a><div class="card-top"><span class="card-tag">5 sujets</span><span class="card-year">Débutant à intermédiaire</span></div><h3>UNESCO</h3><p class="card-location">UNESCO</p><p class="card-desc">L’agence de l’ONU pour l’éducation, les sciences, la culture et la communication.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../unesco-stances.html" hreflang="en">Positions des pays</a></div></div></div><div class="committee-item"><div class="conference-card committee-card"><a class="card-cover" href="comite-pnue.html" aria-label="PNUE"></a><div class="card-top"><span class="card-tag">5 sujets</span><span class="card-year">Débutant à intermédiaire</span></div><h3>PNUE</h3><p class="card-location">Programme des Nations unies pour l’environnement</p><p class="card-desc">L’autorité mondiale de référence sur l’environnement au sein du système onusien.</p><div class="card-bottom"><span class="status status-soon">Sujets, ordres du jour et sources</span><a class="card-stance" href="../unep-stances.html" hreflang="en">Positions des pays</a></div></div></div></div>
       <p class="demo-note">Les sujets reprennent les ordres du jour les plus souvent simulés en MUN. Ce ne sont pas les ordres du jour officiels d’une conférence en particulier : suivez toujours le guide de fond de votre conférence.</p>
     </section>
+    <section class="section-wrap section-block tight-top" id="library">
+      <div class="section-heading"><div><h2>La <span>bibliothèque.</span></h2></div><p class="heading-note">Les guides écrits par MOON, et les notes de position de ses délégués.</p></div>
+      <h3 class="sr-only">Guides et notes de position</h3><div id="artRoot"><noscript><p class="empty">Activez JavaScript pour lire les guides et les notes de position de MOON.</p></noscript></div>
+      <p class="fr-note"><strong>Les quatorze guides MOON sont écrits en français.</strong> Ce sont des textes français, pas des traductions mot à mot : même structure, même fond, écrits pour un délégué qui débat en français. Les notes de position, elles, ont été écrites en anglais par leurs délégués : elles figurent ici dans leur langue d’origine, sans traduction, avec la marque <em>EN</em>, comme le reste du site pour un texte anglais. <a href="../academy.html#library" hreflang="en">Ouvrir la bibliothèque anglaise</a>.</p>
+    </section>
     <section class="academy-section"><div class="section-wrap academy-layout">
-      <div><h2>Des compétences pour <span>chaque rôle.</span></h2><p class="section-lede">La connaissance du comité, c’est la moitié du travail. Construisez l’autre moitié avec des guides sur la procédure, la recherche, la parole et la présidence.</p><a class="button button-primary" href="../resources.html" hreflang="en">Parcourir les ressources</a></div>
+      <div><h2>Des compétences pour <span>chaque rôle.</span></h2><p class="section-lede">La connaissance du comité, c’est la moitié du travail. L’autre moitié, c’est la procédure, la recherche, la parole et la présidence, et les guides pour cela sont ci-dessus et dans les commandes de séance.</p><a class="button button-primary" href="../resources.html" hreflang="en">Parcourir les ressources</a></div>
       <div class="learning-paths">
       <a class="path-card" href="https://outreach.un.org/mun/" target="_blank" rel="noopener"><span class="path-number">01</span><span><strong>Les fondamentaux du MUN</strong><small>Règles, rôles et fonctionnement des comités</small></span><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a>
       <a class="path-card" href="boite-a-outils.html#planner"><span class="path-number">02</span><span><strong>Recherche et notes de position</strong><small>Construire une position nationale claire et crédible</small></span></a>
-      <a class="path-card" href="articles.html"><span class="path-number">03</span><span><strong>Prise de parole et débat</strong><small>Guides sur les discours, le caucus et l’art d’être entendu</small></span></a>
+      <a class="path-card" href="#library"><span class="path-number">03</span><span><strong>Prise de parole et débat</strong><small>Guides sur les discours, le caucus et l’art d’être entendu</small></span></a>
       <a class="path-card" href="../chair.html" hreflang="en"><span class="path-number">04</span><span><strong>Présidence et bureau</strong><small>Conduire une séance avec la console de présidence (en anglais)</small></span></a></div>
     </div></section>
   </main>'''
@@ -159,9 +169,9 @@ OUTILS = '''
   <main>
     <section class="section-wrap page-hero">
       <h1 class="page-title">Connaître les règles. <span>Mener votre séance.</span></h1>
-      <p class="section-lede">Un minuteur de parole, le guide des motions, un constructeur de résolution qui gère la ponctuation et la numérotation, les termes que vous entendez dans les dix premières minutes, une liste de contrôle pour la veille et le planificateur de note de position. Tout fonctionne dans ce navigateur. Pas de compte, rien n’est envoyé, rien de ce que vous tapez ne quitte l’appareil.</p>
+      <p class="section-lede">Les commandes de séance : un minuteur de parole, le guide des motions, un constructeur de résolution qui gère la ponctuation et la numérotation, les termes que vous entendez dans les dix premières minutes, une liste de contrôle pour la veille et le planificateur de note de position. Tout fonctionne dans ce navigateur. Pas de compte, rien n’est envoyé, rien de ce que vous tapez ne quitte l’appareil.</p>
     </section>
-    <div class="section-wrap"><nav class="topic-toc" aria-label="Sections de la boîte à outils"><a href="#timer">Minuteur de parole</a><a href="#motions">Motions</a><a href="#resolution">Constructeur de résolution</a><a href="#glossary">Glossaire</a><a href="#checklist">Liste de contrôle</a><a href="#planner">Note de position</a></nav></div>
+    <div class="section-wrap"><nav class="topic-toc" aria-label="Sections des commandes de séance"><a href="#timer">Minuteur de parole</a><a href="#motions">Motions</a><a href="#resolution">Constructeur de résolution</a><a href="#glossary">Glossaire</a><a href="#checklist">Liste de contrôle</a><a href="#planner">Note de position</a></nav></div>
     <section class="section-wrap toolkit-body">
 
       <div class="c-card tt-timer" id="timer">
@@ -359,14 +369,6 @@ OUTILS = '''
   </main>
 '''
 
-ARTICLES = '''  <main>
-<section class="section-wrap page-hero"><h1 class="page-title">Les guides de MOON, et les notes des délégués.</h1><p class="section-lede">Les guides écrits par MOON, et les notes de position que nos délégués ont défendues en comité. Chaque entrée se lit ici, en entier, avec son comité, son pays et son sujet.</p></section>
-    <section class="section-wrap section-block tight-top">
-      <h2 class="sr-only">Tout ce que contient la bibliothèque</h2><div id="artRoot"><noscript><p class="empty">Activez JavaScript pour lire les guides et les notes de position de MOON.</p></noscript></div>
-      <p class="fr-note"><strong>Les quatorze guides MOON sont écrits en français.</strong> Ce sont des textes français, pas des traductions mot à mot : même structure, même fond, écrits pour un délégué qui débat en français. Les notes de position, elles, ont été écrites en anglais par leurs délégués : elles figurent ici dans leur langue d’origine, sans traduction, avec la marque <em>EN</em>, comme le reste du site pour un texte anglais. <a href="../articles.html" hreflang="en">Ouvrir la bibliothèque anglaise</a>.</p>
-    </section>
-  </main>'''
-
 ARTICLE = '''  <main>
     <section class="section-wrap section-block page-hero" style="padding-top:50px"><div id="artView"><noscript><p class="empty">Activez JavaScript pour lire les guides MOON.</p></noscript></div></section>
   </main>'''
@@ -380,32 +382,26 @@ PAGES = {
         extra_scripts=('fr-conferences.js', 'fr-home.js'),
     ),
     'calendrier.html': dict(
-        en_slug='calendar.html',
-        title='Calendrier MUN — MOON MUN Maroc',
-        desc='Les conférences MUN au Maroc : les dates, les frais et la possibilité de s’inscrire, et tout ce que les organisateurs n’ont pas publié, signalé comme tel.',
+        en_slug='conference.html',
+        title='Conférences — MOON MUN Maroc',
+        desc='Les conférences MUN au Maroc : les dates sur un calendrier, et pour chacune les frais, la possibilité de s’inscrire et le lieu, avec tout ce que les organisateurs n’ont pas publié signalé comme tel.',
         body=CALENDRIER,
-        extra_scripts=('fr-conferences.js', 'fr-calendrier.js'),
+        extra_scripts=('fr-conferences.js', 'fr-calendrier.js', 'fr-conf-list.js', 'fr-conf-views.js'),
     ),
     'academie.html': dict(
         en_slug='academy.html',
-        title='Académie MUN — MOON MUN Maroc',
-        desc='Dix comités MUN incontournables, avec leurs sujets les plus courants, leurs ordres du jour et leurs sources.',
+        title='Académie MUN — comités, guides et notes — MOON MUN Maroc',
+        desc='L’académie MOON : dix comités MUN avec leurs sujets et leurs sources, la position de chaque pays, les guides écrits par MOON et les notes de position de ses délégués.',
         body=ACADEMIE,
+        extra_scripts=('../md.js', '../guides.js', '../papers.js', 'fr-guides.js', 'fr-articles.js'),
     ),
     'boite-a-outils.html': dict(
         en_slug='toolkit.html',
-        title='Boîte à outils MUN — MOON MUN Maroc',
-        desc='La boîte à outils du délégué : minuteur de parole, constructeur de résolution, glossaire de procédure, liste de contrôle et planificateur de note. Hors ligne.',
+        title='Commandes de séance — MOON MUN Maroc',
+        desc='Les commandes de séance du délégué : minuteur de parole, constructeur de résolution, glossaire de procédure, liste de contrôle et planificateur de note. Hors ligne.',
         body=OUTILS,
         extra_scripts=('fr-toolkit.js',),
         extra_head='\n  <link rel="stylesheet" href="../toolkit-tools.css">',
-    ),
-    'articles.html': dict(
-        en_slug='articles.html',
-        title='Bibliothèque — MOON MUN Maroc',
-        desc='La bibliothèque de MOON : les guides sur les Model United Nations, et les notes de position écrites par ses délégués pour leurs comités.',
-        body=ARTICLES,
-        extra_scripts=('../md.js', '../guides.js', '../papers.js', 'fr-guides.js', 'fr-articles.js'),
     ),
     'article.html': dict(
         en_slug='article.html',

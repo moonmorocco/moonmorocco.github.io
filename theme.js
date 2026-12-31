@@ -5,7 +5,6 @@
     { id: 'violet', g: 'dark', m: 'dark', en: 'Violet night', ar: 'بنفسجي ليلي', bg: '#0b0714', ac: '#8d37e7', meta: '#08050f', sw: ['#0b0714', '#8d37e7'] },
     { id: 'blue', g: 'dark', m: 'dark', en: 'Midnight blue', ar: 'أزرق منتصف الليل', bg: '#060d1a', ac: '#2f8cf0', meta: '#050b16', sw: ['#060d1a', '#2f8cf0'] },
     { id: 'red', g: 'dark', m: 'dark', en: 'Red & black', ar: 'أحمر وأسود', bg: '#120707', ac: '#e5333f', meta: '#0e0505', sw: ['#120707', '#e5333f'] },
-    { id: 'green', g: 'dark', m: 'dark', en: 'Emerald & black', ar: 'أخضر وأسود', bg: '#06120c', ac: '#18b86a', meta: '#050f09', sw: ['#06120c', '#18b86a'] },
     { id: 'gold', g: 'dark', m: 'dark', en: 'Gold & black', ar: 'ذهبي وأسود', bg: '#0f0c05', ac: '#e0a62b', meta: '#0b0904', sw: ['#0f0c05', '#e0a62b'] },
     { id: 'mono', g: 'dark', m: 'dark', en: 'Black & white', ar: 'أسود وأبيض', bg: '#000', ac: '#ffffff', meta: '#000000', sw: ['#000000', '#ffffff'] },
     { id: 'lviolet', g: 'light', m: 'light', en: 'White & violet', ar: 'أبيض وبنفسجي', bg: '#f6f2fc', ac: '#7019e8', meta: '#f6f2fc', sw: ['#f6f2fc', '#7019e8'] },

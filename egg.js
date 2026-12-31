@@ -12,7 +12,7 @@
   var open = false, lastFocus = null;
 
 
-  var COLORS = { violet: '#8d37e7', blue: '#2f8cf0', red: '#e5333f', green: '#18b86a', gold: '#e0a62b', mono: '#ffffff', lviolet: '#7019e8', lblue: '#2f8cf0', lred: '#d92b3a', lgreen: '#14a05c', lmono: '#111111', christmas: '#d42a2a', ramadan: '#e8b830', eid: '#1f9d63', morocco: '#1b9e55', camembert: '#b98a3c' };
+  var COLORS = { violet: '#8d37e7', blue: '#2f8cf0', red: '#e5333f', gold: '#e0a62b', mono: '#ffffff', lviolet: '#7019e8', lblue: '#2f8cf0', lred: '#d92b3a', lgreen: '#14a05c', lmono: '#111111', christmas: '#d42a2a', ramadan: '#e8b830', eid: '#1f9d63', morocco: '#1b9e55', camembert: '#b98a3c' };
   /* A theme can bring its own confetti instead of the default fall of paper.
      Camembert does: straw, pale gold, rind and ivory, with the two browns to hold
      it down, so the confetti matches the theme it was found in. */

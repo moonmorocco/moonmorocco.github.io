@@ -44,7 +44,7 @@
       ? '<em class="tag-now">Position paper</em> ' + esc(d)
       : esc(d) + (a.author_name ? ' · ' + esc(a.author_name) : '') + ' · ' + M.readMinutes(a.body) + ' min read';
     $('artView').innerHTML =
-      '<a class="text-link back-link" href="articles.html">← Library</a>' +
+      '<a class="text-link back-link" href="academy.html#library">← Library</a>' +
       '<article class="article' + (rtl ? ' rtl' : '') + (paper ? ' paper' : '') + '"' + (rtl ? ' dir="rtl" lang="ar"' : (a.lang === 'fr' ? ' lang="fr"' : '')) + '>' +
       '<div class="art-meta">' + (a.published === false ? '<em class="tag-now">Draft</em> ' : '') + byline + '</div>' +
       '<h1>' + esc(a.title) + '</h1>' +
@@ -63,10 +63,10 @@
   }
 
   function notFound() {
-    $('artView').innerHTML = '<p class="empty">This entry could not be found, or it is not published yet. <a class="text-link" href="articles.html">Back to the Library</a></p>';
+    $('artView').innerHTML = '<p class="empty">This entry could not be found, or it is not published yet. <a class="text-link" href="academy.html#library">Back to the Library</a></p>';
   }
 
-  if (!id) { $('artView').innerHTML = '<p class="empty">Nothing selected. <a class="text-link" href="articles.html">Back to the Library</a></p>'; return; }
+  if (!id) { $('artView').innerHTML = '<p class="empty">Nothing selected. <a class="text-link" href="academy.html#library">Back to the Library</a></p>'; return; }
 
   /* The guides and the position papers are in the page (guides.js, papers.js),
      so they render at once, offline and before any request. Only unknown ids
@@ -89,7 +89,7 @@
       if (!armed) { armed = true; del.textContent = 'Click again to delete'; setTimeout(function () { armed = false; del.textContent = 'Delete'; }, 4000); return; }
       var x = await db.from('articles').delete().eq('id', a.id);
       if (x.error) { window.showToast && window.showToast('Could not delete: ' + x.error.message); return; }
-      location.href = 'articles.html';
+      location.href = 'academy.html#library';
     });
   })();
 })();

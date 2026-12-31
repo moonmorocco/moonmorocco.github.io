@@ -319,7 +319,6 @@ button.full{width:100%;border:0;font-family:inherit;cursor:pointer}
 html[data-mode=dark]{color-scheme:dark}html[data-mode=light]{color-scheme:light}
 html[data-theme="blue"]{--hs:-60;--ha:-60}
 html[data-theme="red"]{--hs:90;--ha:90;--ss:.55}
-html[data-theme="green"]{--hs:-120;--ha:-120;--ss:.6}
 html[data-theme="gold"]{--hs:135;--ha:135;--ss:.4;--la:6%;--on-accent:#1a1200}
 html[data-theme="mono"]{--ss:0;--sa:0;--la:20%;--on-accent:#000}
 html[data-theme="lviolet"]{--lm:-1;--lb:100%;--ss:.45}
@@ -1503,3 +1502,13 @@ button.tag-chip.on{background:none;border-color:var(--accent);color:var(--accent
    the themed animations already do. Without the preference stated, a jump link
    moves instantly, which is the honest default. */
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+/* The Conferences page: one page, a calendar view and a list view.
+   The switch is the same segmented control the chair console uses, so it needs
+   no new shape; only the on state and the two panels are new. */
+.conf-view-switch { margin-top: 22px }
+.conf-view-switch button.on { background: var(--accent); color: var(--on-accent) }
+.conf-view-switch button.on:hover:not(:disabled) { background: var(--accent); color: var(--on-accent) }
+#viewCalendar[hidden], #viewList[hidden] { display: none !important }
+#viewList .conf-grid { margin-top: 4px }
+@media (max-width: 700px) { .conf-view-switch { margin-top: 18px } }

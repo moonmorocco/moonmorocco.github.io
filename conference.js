@@ -321,7 +321,7 @@
         since +
         (v.description && v.listed ? '<p class="prof-bio">' + esc(v.description) + '</p>' : '') +
         '<div class="btn-row">' + seasonBtn(e) + icsBtn + (people.length ? '<a class="button button-ghost button-small" href="people.html?conference=' + encodeURIComponent(name) + '">Search the people here</a>' : '') + siteLink +
-        '<a class="button button-ghost button-small" href="calendar.html">Open the calendar</a></div></div>' +
+        '<a class="button button-ghost button-small" href="conference.html?view=calendar">Open the calendar</a></div></div>' +
       (people.length
         ? '<div class="stat-row conf-stats" style="margin-top:14px"><div><small>People</small><strong>' + people.length + '</strong></div><div><small>Delegates</small><strong>' + delegates.length + '</strong></div><div><small>Chairs and dais</small><strong>' + chairs.length + '</strong></div><div><small>Awards</small><strong>' + awards + '</strong></div></div>'
         : '') +

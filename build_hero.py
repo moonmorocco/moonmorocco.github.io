@@ -263,7 +263,7 @@ def build(row, ahead_count, checked, st):
                 '      <aside class="hero-board">\n'
                 '        <p class="hb-label">No conference is open for registration yet</p>\n'
                 '        <p class="hb-foot">Dates and fees come from the organiser or from a listing, '
-                'and each line says which. <a class="text-link" href="calendar.html">Open the calendar</a>.</p>\n'
+                'and each line says which. <a class="text-link" href="conference.html?view=calendar">Open the calendar</a>.</p>\n'
                 '      </aside>\n'
                 '      ' + END)
     name = row.get('name') or ''
@@ -463,7 +463,7 @@ def replace_block(page, start, end, block):
     return re.sub(re.escape(start) + r'.*?' + re.escape(end), block, page, flags=re.S)
 
 
-CALENDAR = os.path.join(ROOT, 'calendar.html')
+CALENDAR = os.path.join(ROOT, 'conference.html')
 
 # The two prose lines that carry the "last checked" date on the home and
 # calendar pages. They are written by hand, so keep them in step with the data

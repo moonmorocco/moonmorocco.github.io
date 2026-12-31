@@ -6,13 +6,13 @@
   <meta name="theme-color" content="#08050f">
   <link rel="icon" href="../favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../icon-192.png">
-  <meta name="description" content="Les conférences MUN au Maroc : les dates, les frais et la possibilité de s’inscrire, et tout ce que les organisateurs n’ont pas publié, signalé comme tel.">
+  <meta name="description" content="Les conférences MUN au Maroc : les dates sur un calendrier, et pour chacune les frais, la possibilité de s’inscrire et le lieu, avec tout ce que les organisateurs n’ont pas publié signalé comme tel.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MOON - MUN Morocco">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:locale:alternate" content="en_GB">
-  <meta property="og:title" content="Calendrier MUN — MOON MUN Maroc">
-  <meta property="og:description" content="Les conférences MUN au Maroc : les dates, les frais et la possibilité de s’inscrire, et tout ce que les organisateurs n’ont pas publié, signalé comme tel.">
+  <meta property="og:title" content="Conférences — MOON MUN Maroc">
+  <meta property="og:description" content="Les conférences MUN au Maroc : les dates sur un calendrier, et pour chacune les frais, la possibilité de s’inscrire et le lieu, avec tout ce que les organisateurs n’ont pas publié signalé comme tel.">
   <meta property="og:url" content="https://moonmorocco.github.io/fr/calendrier.html">
   <meta property="og:image" content="https://moonmorocco.github.io/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -20,9 +20,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://moonmorocco.github.io/fr/calendrier.html">
   <link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/calendrier.html">
-  <link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/calendar.html">
-  <link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/calendar.html">
-  <title>Calendrier MUN — MOON MUN Maroc</title>
+  <link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/conference.html">
+  <link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/conference.html">
+  <title>Conférences — MOON MUN Maroc</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap">
@@ -40,7 +40,13 @@
     <div class="header-actions"><a class="button button-small button-outline" href="index.html#join">Rejoindre la communauté</a></div>
   </header>
   <main>
-<section class="section-wrap page-hero"><h1 class="page-title">Le calendrier MUN <span>marocain.</span></h1><p class="section-lede">Toutes les conférences au même endroit. Choisissez une conférence pour voir ses dates, ses frais, qui peut s’inscrire, et la part de tout cela que l’organisateur a réellement confirmée.</p></section>
+<section class="section-wrap page-hero" id="confHero"><h1 class="page-title">Toutes les conférences, <span>au calendrier et en fiche.</span></h1><p class="section-lede">Les dates de chaque conférence MUN marocaine sur un seul calendrier, et une fiche par conférence : les frais, la possibilité de s’inscrire, le lieu, et la part de tout cela que l’organisateur a réellement confirmée.</p>
+      <div class="conf-view-switch seg" role="group" aria-label="Comment voir les conférences">
+        <button type="button" data-view="calendar" class="on" aria-pressed="true">Calendrier</button>
+        <button type="button" data-view="list" aria-pressed="false">Liste</button>
+      </div>
+    </section>
+    <div id="viewCalendar">
     <section class="section-wrap cal-layout">
       <div class="cal-card">
         <div class="cal-head">
@@ -66,15 +72,25 @@
     <section class="section-wrap cal-actions"><div class="btn-row"><a class="button button-primary button-small" href="../submit-conference.html" hreflang="en">+ Proposer une conférence</a></div><p class="demo-note">Les dates, les frais et les inscriptions sont vérifiés auprès des organisateurs et des annonces qui les portent, le plus récemment le 31 décembre 2026. Quand un organisateur n’a publié aucun frais, la fiche le dit au lieu de l’omettre. Confirmez auprès de l’organisateur avant de payer ou de vous déplacer.</p>
       <p class="fr-note">Ce calendrier est la liste vérifiée du dépôt, la même que celle de la page anglaise. <strong>Les fiches détaillées de chaque conférence et le formulaire de proposition n’existent qu’en anglais pour l’instant</strong> ; les liens de cette page y mènent et le disent.</p>
     </section>
+    </div>
+    <section class="section-wrap section-block tight-top" id="viewList" hidden>
+      <h2 class="sr-only">Les conférences, en liste</h2>
+      <div class="filter-bar"><div class="search-box"><svg class="search-ico" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="4.2"/><path d="M10.2 10.2 14 14"/></svg><input id="frConfSearch" type="search" placeholder="Chercher une conférence ou une ville…" aria-label="Chercher une conférence"></div></div>
+      <p class="people-count" id="frConfCount"></p>
+      <div class="conf-grid" id="frConfList"><p class="empty">Chargement…</p></div>
+      <p class="fr-note">Chaque carte dit ce que l’organisateur a confirmé et ce qui vient d’une annonce. <strong>Les fiches détaillées n’existent qu’en anglais</strong> : la carte ouvre la page anglaise de la conférence.</p>
+    </section>
   </main>
   <footer class="site-footer"><div class="footer-top"><a class="brand" href="index.html" aria-label="Accueil MOON"><span class="brand-mark" aria-hidden="true"><svg viewBox="6 2 60 60" xmlns="http://www.w3.org/2000/svg" focusable="false"><circle class="lg" cx="30" cy="36" r="22" fill="none" stroke-width="2.5"/><ellipse class="lg" cx="30" cy="36" rx="9" ry="22" fill="none" stroke-width="2.5"/><line class="lg" x1="8" y1="36" x2="52" y2="36" stroke-width="2.5"/><path class="lg2" d="M12,27 Q30,32 48,27 M12,45 Q30,40 48,45" fill="none" stroke-width="2"/><g transform="translate(10.5,-2.6) scale(0.3)"><path class="lm" d="M155,29 A34 34 0 1 0 155,95 A40 40 0 0 1 155,29 Z"/></g></svg></span><span class="brand-copy"><strong>MOON</strong><small>MUN MOROCCO</small></span></a></div>
     
-    <nav class="footer-nav" aria-label="Pied de page"><a href="index.html">Accueil</a><a href="calendrier.html">Calendrier</a><a href="academie.html">Académie</a><a href="boite-a-outils.html">Boîte à outils</a><a href="articles.html">Bibliothèque</a><a href="../resources.html" hreflang="en">Ressources</a><a href="../opportunities.html" hreflang="en">Opportunités</a><a href="../people.html" hreflang="en">Membres</a></nav>
+    <nav class="footer-nav" aria-label="Pied de page"><a href="index.html">Accueil</a><a href="calendrier.html">Conférences</a><a href="academie.html">Académie</a><a href="boite-a-outils.html">Commandes de séance</a><a href="../resources.html" hreflang="en">Ressources</a><a href="../people.html" hreflang="en">Membres</a></nav>
     <div class="footer-bottom"><span>© <span id="year"></span> MOON — MUN Morocco. Projet communautaire indépendant. <a href="../index.html" hreflang="en">Édition anglaise</a></span></div></footer>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="fr-nav.js"></script>
   <script src="fr-conferences.js"></script>
   <script src="fr-calendrier.js"></script>
+  <script src="fr-conf-list.js"></script>
+  <script src="fr-conf-views.js"></script>
   <script src="../supabase-config.js"></script>
   <script src="../views.js"></script>
 </body>

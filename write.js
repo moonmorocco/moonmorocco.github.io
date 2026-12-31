@@ -42,7 +42,7 @@
       '<textarea id="wBody" rows="18" placeholder="Write your article here…">' + esc(a.body) + '</textarea><div class="art-body preview-box" id="wPreview" hidden></div></div>' +
       '<label class="check-row"><input type="checkbox" id="wPub"' + (a.published ? ' checked' : '') + '> Published (visible to everyone). Untick to keep it as a draft only you can see.</label>' +
       '<p class="form-msg" id="wMsg" role="alert" aria-live="polite"></p>' +
-      '<div class="btn-row"><button type="button" class="button button-primary" id="wSave">' + (existing ? 'Save changes' : 'Save article') + '</button><a class="button button-ghost" href="' + (existing ? 'article.html?id=' + encodeURIComponent(id) : 'articles.html') + '">Cancel</a></div></div>';
+      '<div class="btn-row"><button type="button" class="button button-primary" id="wSave">' + (existing ? 'Save changes' : 'Save article') + '</button><a class="button button-ghost" href="' + (existing ? 'article.html?id=' + encodeURIComponent(id) : 'academy.html#library') + '">Cancel</a></div></div>';
   }
   function drawCover() {
     $('coverBox').innerHTML = (cover ? '<img src="' + esc(cover) + '" alt="">' : '<span class="muted">No cover image</span>') +

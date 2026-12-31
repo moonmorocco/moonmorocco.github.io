@@ -2,17 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://moonmorocco.github.io/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://moonmorocco.github.io/calendar.html</loc>
-    <lastmod>2026-12-29</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://moonmorocco.github.io/conference.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -27,28 +22,18 @@
   </url>
   <url>
     <loc>https://moonmorocco.github.io/academy.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://moonmorocco.github.io/toolkit.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://moonmorocco.github.io/resources.html</loc>
     <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://moonmorocco.github.io/articles.html</loc>
-    <lastmod>2026-12-29</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://moonmorocco.github.io/opportunities.html</loc>
-    <lastmod>2026-12-29</lastmod>
-    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://moonmorocco.github.io/chair.html</loc>
@@ -172,7 +157,7 @@
   </url>
   <url>
     <loc>https://moonmorocco.github.io/fr/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/"/>
@@ -180,7 +165,7 @@
   </url>
   <url>
     <loc>https://moonmorocco.github.io/fr/academie.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/academie.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/academy.html"/>
@@ -188,19 +173,11 @@
   </url>
   <url>
     <loc>https://moonmorocco.github.io/fr/boite-a-outils.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/boite-a-outils.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/toolkit.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/toolkit.html"/>
-  </url>
-  <url>
-    <loc>https://moonmorocco.github.io/fr/articles.html</loc>
-    <lastmod>2026-12-29</lastmod>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/articles.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/articles.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/articles.html"/>
   </url>
   <url>
     <loc>https://moonmorocco.github.io/fr/comite-csn.html</loc>
@@ -284,7 +261,7 @@
   </url>
   <url>
     <loc>https://moonmorocco.github.io/fr/calendrier.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/calendrier.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/calendar.html"/>
@@ -306,4 +283,5 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/country.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/country.html"/>
   </url>
+
 </urlset>

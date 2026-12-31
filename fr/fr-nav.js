@@ -147,9 +147,9 @@
   /* ---------- le menu français ---------- */
   var FR = document.documentElement.lang === 'fr';
   var T = {
-    home: 'Accueil', calendar: 'Calendrier MUN', conferences: 'Profils des conférences', people: 'Annuaire',
-    academy: 'Académie', toolkit: 'Boîte à outils', resources: 'Ressources', library: 'Bibliothèque', opportunities: 'Opportunités',
-    community: 'Communauté', learn: 'Apprendre', more: 'Plus',
+    home: 'Accueil', conferences: 'Conférences', people: 'Annuaire',
+    academy: 'Académie', toolkit: 'Commandes de séance', resources: 'Ressources',
+    community: 'Communauté', learn: 'Apprendre',
     search: 'Rechercher un délégué ou un président', searchBtn: 'Rechercher dans l\u2019annuaire',
     close: 'Fermer le menu', open: 'Ouvrir le menu', nav: 'Navigation principale',
     directory: 'Annuaire des membres', profile: 'Mon profil', en: 'Cette page est en anglais',
@@ -157,21 +157,22 @@
   };
 
   /* `en: true` marque une page qui n'existe qu'en anglais. */
+  /* Deux groupes, et l'accueil seul au-dessus : l'accueil n'est pas une
+     communauté, et un groupe d'un seul lien n'est qu'une étiquette. La
+     bibliothèque est dans l'académie, donc elle n'a plus de lien à elle.
+     Les conférences ont leur page française, calendrier et liste comprises. */
   var GROUPS = [
+    { label: null, items: [
+      { href: 'index.html', label: T.home }
+    ] },
     { label: T.community, items: [
-      { href: 'index.html', label: T.home },
-      { href: 'calendrier.html', label: T.calendar },
-      { href: '../conference.html', label: T.conferences, en: true },
+      { href: 'calendrier.html', label: T.conferences },
       { href: '../people.html', label: T.people, en: true }
     ] },
     { label: T.learn, items: [
       { href: 'academie.html', label: T.academy },
       { href: 'boite-a-outils.html', label: T.toolkit },
-      { href: '../resources.html', label: T.resources, en: true },
-      { href: 'articles.html', label: T.library }
-    ] },
-    { label: T.more, items: [
-      { href: '../opportunities.html', label: T.opportunities, en: true }
+      { href: '../resources.html', label: T.resources, en: true }
     ] }
   ];
 
@@ -179,11 +180,13 @@
   function isActive(href) {
     var name = href.replace('../', '');
     if (name === 'index.html') return file === '' || file === 'index.html';
-    if (name === 'academie.html') return file === 'academie.html' || /^comite-/.test(file);
-    if (name === 'articles.html') return /^articles?\.html$/.test(file);
+    /* L'académie porte désormais les guides, les positions par pays et la
+       bibliothèque : toutes ces pages gardent leur lien allumé. */
+    if (name === 'academie.html') return file === 'academie.html' || file === 'articles.html' ||
+      /^comite-/.test(file) || file === 'positions-pays.html';
     if (name === 'boite-a-outils.html') return file === 'boite-a-outils.html';
     if (name === 'people.html') return file === 'people.html' || file === 'profile.html' || file === 'login.html';
-    if (name === 'conference.html') return file === 'conference.html';
+    if (name === 'calendrier.html') return file === 'calendrier.html' || file === 'conference.html';
     return file === name;
   }
 
@@ -191,7 +194,7 @@
 
   function linksHtml() {
     return GROUPS.map(function (g) {
-      return '<div class="side-group"><span class="side-label">' + g.label + '</span>' + g.items.map(function (it) {
+      return '<div class="side-group">' + (g.label ? '<span class="side-label">' + g.label + '</span>' : '') + g.items.map(function (it) {
         var on = isActive(it.href);
         var badge = it.en ? '<span class="nav-en" title="' + T.en + '">EN</span>' : '';
         return '<a href="' + it.href + '"' + (on ? ' aria-current="page"' : '') + (it.en ? ' hreflang="en"' : '') + '>' + it.label + badge + '</a>';
@@ -353,7 +356,7 @@
     'Theme': 'Thème', 'Automatic': 'Automatique', 'Match my device': 'Suivre mon appareil',
     'Dark': 'Sombres', 'Light': 'Clairs', 'Seasonal': 'Saisons', 'Partners': 'Partenaires',
     'Violet night': 'Nuit violette', 'Midnight blue': 'Bleu de minuit', 'Red & black': 'Rouge et noir',
-    'Emerald & black': 'Émeraude et noir', 'Gold & black': 'Or et noir', 'Black & white': 'Noir et blanc',
+    'Gold & black': 'Or et noir', 'Black & white': 'Noir et blanc',
     'White & violet': 'Blanc et violet', 'Light blue & white': 'Bleu clair et blanc',
     'White & red': 'Blanc et rouge', 'White & green': 'Blanc et vert', 'White & black': 'Blanc et noir',
     'Christmas': 'Noël', 'Ramadan': 'Ramadan', 'Eid': 'Aïd', 'Morocco': 'Maroc', 'Ecology': 'Écologie',
