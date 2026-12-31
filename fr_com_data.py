@@ -328,7 +328,7 @@ EXTRA.append(dict(
                  ],
              }),
     ],
-    stances='Positions des pays : où en sont 26 délégations sur chaque sujet — <a href="../unga-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
+    stances='Positions des pays : où en sont 26 délégations, sujet par sujet — <a href="../unga-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
     also=[
         ('also', 'Stratégie de sécurité et de développement au Sahel : THIMUN 2027, AG4', 'https://thehague.thimun.org/wp-content/uploads/2026/09/THIMUN-2027-Conference-Info-Handbook-final-1.pdf'),
         ('also', 'Insécurité maritime et piraterie : THIMUN 2027, AG1 et AG6', 'https://thehague.thimun.org/wp-content/uploads/2026/09/THIMUN-2027-Conference-Info-Handbook-final-1.pdf'),
@@ -425,7 +425,7 @@ EXTRA.append(dict(
                  ],
              }),
     ],
-    stances='Positions des pays : où en sont 21 délégations sur chaque sujet — <a href="../unhrc-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
+    stances='Positions des pays : où en sont 21 délégations, sujet par sujet — <a href="../unhrc-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
     also=[
         ('also', 'La peine de mort : CSMUN 2026, Conseil des droits de l’homme', 'https://mun.campion.edu.gr/agenda-2026/'),
         ('also', 'Les droits des personnes LGBTQ+ dans les États théocratiques : CSMUN 2026, Conseil des droits de l’homme', 'https://mun.campion.edu.gr/agenda-2026/'),
@@ -522,7 +522,7 @@ EXTRA.append(dict(
                  ],
              }),
     ],
-    stances='Positions des pays : où en sont 21 délégations sur chaque sujet — <a href="../who-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
+    stances='Positions des pays : où en sont 21 délégations, sujet par sujet — <a href="../who-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
     also=[
         ('also', 'Résistance aux antimicrobiens : sur aucun des cinq ordres du jour de conférence échantillonnés ; technique et pauvre en sources', 'https://www.who.int/health-topics/antimicrobial-resistance'),
         ('also', 'Santé mentale et sur-médication : sujets mymun sur la sur-médication et les GLP-1', 'https://mymun.com/committees/topics'),
@@ -617,7 +617,7 @@ EXTRA.append(dict(
                  ],
              }),
     ],
-    stances='Positions des pays : où en sont 23 délégations sur chaque sujet — <a href="../unwomen-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
+    stances='Positions des pays : où en sont 23 délégations, sujet par sujet — <a href="../unwomen-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
     also=[
         ('also', 'Les femmes dans le leadership et la participation politique : LEMUN 2026 AG3 ; mymun', 'https://www.lemun.org/committees-and-issues-2026/'),
     ],
@@ -712,7 +712,7 @@ EXTRA.append(dict(
                  ],
              }),
     ],
-    stances='Positions des pays : où en sont 14 États membres sur chaque sujet — <a href="../au-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
+    stances='Positions des pays : où en sont 14 États membres, sujet par sujet — <a href="../au-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
     also=[
         ('also', 'L’Agenda 2063 et la voix de l’Afrique dans la gouvernance mondiale : trop abstrait pour être débattu ; renvoyé aux sujets 02 et 03', 'https://au.int/en/agenda2063/overview'),
     ],
@@ -807,7 +807,7 @@ EXTRA.append(dict(
                  ],
              }),
     ],
-    stances='Positions des pays : où en sont 19 États membres sur chaque sujet — <a href="../eu-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
+    stances='Positions des pays : où en sont 19 États membres, sujet par sujet — <a href="../eu-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
     also=[
         ('also', 'Le Pacte vert européen et la neutralité climatique : le climat relève du PNUE et de l’AGNU cette saison ; aucun ordre du jour européen de l’échantillon ne le porte', 'https://climate.ec.europa.eu/index_en'),
     ],
@@ -901,7 +901,7 @@ EXTRA.append(dict(
                  ],
              }),
     ],
-    stances='Positions des pays : où en sont 14 États membres sur chaque sujet — <a href="../unesco-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
+    stances='Positions des pays : où en sont 14 États membres, sujet par sujet — <a href="../unesco-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
     also=[
         ('also', 'La liberté de la presse et la sécurité des journalistes : un programme permanent de l’UNESCO', 'https://www.unesco.org/en/safety-journalists'),
     ],
@@ -996,7 +996,7 @@ EXTRA.append(dict(
                  ],
              }),
     ],
-    stances='Positions des pays : où en sont 14 délégations sur chaque sujet — <a href="../unep-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
+    stances='Positions des pays : où en sont 14 délégations, sujet par sujet — <a href="../unep-stances.html" hreflang="en" style="border-bottom:1px solid currentColor">ouvrir les positions des pays (en anglais)</a>.',
     also=[
         ('also', 'L’exploitation minière en haute mer et l’obsolescence programmée : CSMUN 2026, Commission de l’environnement ; LEMUN 2026, ANUE', 'https://www.isa.org.jm/'),
     ],
