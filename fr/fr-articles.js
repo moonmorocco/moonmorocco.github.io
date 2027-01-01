@@ -69,13 +69,20 @@
   };
   function countryAlt(c) { return COUNTRY_FR[String(c || '').toLowerCase()] || ''; }
 
+  /* A library says how long a thing takes before you start it. About 200
+     words a minute, and never under one: a 0-minute read reads as fake. */
+  function minutes(body) {
+    var words = String(body || '').split(/\s+/).filter(Boolean).length;
+    return Math.max(1, Math.round(words / 200));
+  }
+
   function card(a) {
     var rtl = a.lang === 'ar';
     var en = a.lang === 'en';
     var paper = a.kind === 'paper';
     var meta = paper
       ? '<em class="tag-now">EN</em> ' + esc(frDate(a.date)) + (a.committee ? ' · ' + esc(a.committee) : '') + (a.country ? ' · ' + esc(a.country) : '')
-      : (en ? '<em class="tag-now">EN</em> ' : '') + esc(frDate(a.date)) + (a.author ? ' · ' + esc(a.author) : '');
+      : (en ? '<em class="tag-now">EN</em> ' : '') + esc(frDate(a.date)) + (a.author ? ' · ' + esc(a.author) : '') + ' \u00b7 ' + minutes(a.body) + ' min de lecture';
     var cover = paper
       ? '<div class="art-cover art-cover-empty paper-cover"><span>' + esc(a.committee || 'MOON') + '</span></div>'
       : (a.cover ? '<div class="art-cover"><img src="' + esc(a.cover) + '" alt="" loading="lazy"></div>'

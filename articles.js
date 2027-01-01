@@ -42,12 +42,19 @@
     return papers.concat(guides);
   }
 
+  /* A library says how long a thing takes before you start it. About 200
+     words a minute, and never under one: a 0-minute read reads as fake. */
+  function minutes(body) {
+    var words = String(body || '').split(/\s+/).filter(Boolean).length;
+    return Math.max(1, Math.round(words / 200));
+  }
+
   function card(a) {
     var rtl = a.lang === 'ar';
     var paper = a.kind === 'paper';
     var meta = paper
       ? '<em class="tag-now">Position paper</em> ' + esc(date(a)) + (a.committee ? ' · ' + esc(a.committee) : '') + (a.country ? ' · ' + esc(a.country) : '')
-      : esc(date(a)) + (a.author_name ? ' · ' + esc(a.author_name) : '');
+      : esc(date(a)) + (a.author_name ? ' · ' + esc(a.author_name) : '') + ' \u00b7 ' + minutes(a.body) + ' min read';
     var cover = paper
       ? '<div class="art-cover art-cover-empty paper-cover"><span>' + esc(a.committee || 'MOON') + '</span></div>'
       : (a.cover_url ? '<div class="art-cover"><img src="' + esc(a.cover_url) + '" alt="" loading="lazy"></div>' : '<div class="art-cover art-cover-empty"><span>' + esc(a.title.charAt(0)) + '</span></div>');

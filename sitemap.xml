@@ -284,4 +284,49 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/country.html"/>
   </url>
 
+  <url>
+    <loc>https://moonmorocco.github.io/settings.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://moonmorocco.github.io/search.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://moonmorocco.github.io/privacy.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://moonmorocco.github.io/contact.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://moonmorocco.github.io/fr/reglages.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://moonmorocco.github.io/fr/recherche.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://moonmorocco.github.io/fr/confidentialite.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://moonmorocco.github.io/fr/contact.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://moonmorocco.github.io/fr/ressources.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+  </url>
 </urlset>

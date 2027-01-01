@@ -832,5 +832,286 @@ Pick the two resolutions your committee is most likely to reference. For each: o
 ## Where the rules bite
 
 None of this is a rule of procedure, but the way votes are recorded varies. Some bodies record consensus without a count, and some release voting records months after the session. If a record is not available, say so, and do not fill the gap with what a country probably did. The delegate who says "I could not find the vote" is more useful than the one who invents it, and much harder to embarrass.`
+  },
+  {
+    id: "what-a-conference-fee-buys",
+    title: "What a conference fee actually buys",
+    summary: "A fee is a price for a set of things, and most delegates never find out which. The questions to ask before you pay, and how to compare two conferences without comparing two numbers.",
+    tags: ["preparation", "money"],
+    lang: "en",
+    author_name: "MOON",
+    published: true,
+    date: "2027-01-01",
+    published_at: "2027-01-01T09:00:00Z",
+    body: `A conference fee in Morocco usually lands between 400 and 800 dirhams for a delegate, and it is the number everyone quotes and nobody explains. It is not a ticket price. It is a share of a budget, and what sits inside it changes from one conference to the next.
+
+## What the money usually pays for
+
+Across the conferences MOON has looked at, a delegate fee generally covers the venue for two or three days, the badges and printed material, the chairs' and secretariat's travel, the awards, and often one lunch or a coffee break. It rarely covers your transport, your accommodation, or the social evening, and it almost never covers the cost of the people who organised it, who are usually students working for nothing.
+
+None of that is a scandal. It is just the shape of the thing, and knowing it turns a fee from a mystery into a list.
+
+## The six questions
+
+Ask these by email before you pay, and keep the answer. A conference that will not answer them in writing is telling you something too.
+
+1. Is the fee per delegate or per delegation? A school sending six students sometimes pays one fee for the school plus a smaller one each, and the number on the poster is often the smaller one.
+2. Which meals are included, and on which days? "Lunch included" on a two-day conference can mean one lunch.
+3. Is there a separate fee for the social evening, the ceremony, or a delegation photo? These appear at registration more often than on the poster.
+4. What is the cancellation policy, and what happens to your money if the conference is cancelled or postponed? This is the question almost nobody asks and the one that matters most.
+5. Is there a school or faculty fee on top of the delegate fee?
+6. Are position papers required, and does not submitting one affect awards eligibility?
+
+## What a fee does not tell you
+
+Two conferences at 600 dirhams are not the same purchase. One might run four committees over three days with a trained dais and a venue in the city centre; the other might run two committees in a school library with a lunch that arrives at four. The price is identical and the thing is not.
+
+So compare the inclusions, not the number. Committee hours, meals, venue, how many delegates the dais has, whether the chairs have run a committee before. Those are the things a delegate actually receives.
+
+## Where a fee becomes a warning
+
+A fee that is announced as "to be confirmed" two weeks before the conference is a warning. A fee that changes between the listing and the registration form is a worse one. A fee collected in cash with no receipt, or paid to a personal account with no organisation named, is not a warning at all; it is a reason to stop.
+
+The reverse also happens: a conference advertises itself as free, and the fee reappears as a "contribution" at the door. Free is a real state and it should survive contact with the registration desk.
+
+## What MOON does with this
+
+The calendar marks every fee with where it came from: the organiser, a listing, or nobody. When a fee is missing it says missing rather than leaving the line blank, because a blank looks like zero.
+
+A fee calculator exists in this project and is deliberately not published yet. The reason is simple: a calculator that ranks conferences by price would push delegates toward the cheapest option, and the cheapest option is sometimes the one that teaches them least. What matters is the ratio between what you pay and what you get, and that ratio needs the six answers above, not one number.`
+  },
+  {
+    id: "check-a-conference-before-you-pay",
+    title: "How to check a conference before you pay",
+    summary: "Six things you can verify from your phone in ten minutes, and the three that should stop you paying at all. Written for a delegate who has never heard of the conference they just found.",
+    tags: ["preparation", "money"],
+    lang: "en",
+    author_name: "MOON",
+    published: true,
+    date: "2027-01-01",
+    published_at: "2027-01-01T09:00:00Z",
+    body: `Most delegates find a conference through Instagram, a friend, or a forwarded poster. None of those tell you whether the thing is real, well run, or worth the fee. Ten minutes of checking fixes that, and it costs nothing.
+
+## Start with the organiser, not the poster
+
+Every conference has someone behind it: a school club, a university association, a private company, or a group of friends who registered a page last month. Find the name and see whether it exists outside the poster. A club with a page that shows last year's edition, the committees it ran, and photographs of a room with people in it is a different proposition from an account created three weeks ago with a logo and no history.
+
+If no organiser is named anywhere, that is the answer. Not a yellow flag. The answer.
+
+## The five checks
+
+**The venue.** A named venue with an address is worth more than a city. If the venue is still unannounced a month out, ask where it will be and whether it is confirmed with the venue itself.
+
+**The previous edition.** Look for the agenda, the committee list and the awards of last year. A conference in its second or third edition has a record; a conference in its first has only a plan. Neither is disqualifying, but you should know which one you are buying.
+
+**The dais.** Who chairs the committees, and have they done it before? A conference that cannot name its chairs two weeks out is a conference where the session may be run by whoever is available that morning.
+
+**The dates.** Confirm them with the organiser, not only with the listing. A listing site is a useful index and a poor authority, and dates move.
+
+**The money.** Ask what the fee covers and who receives it. An organisation with a bank account in its own name is not the same as a phone number asking for a transfer.
+
+## The three that should stop you
+
+1. No named organiser, and no way to reach anyone except a direct message.
+2. A fee paid to a personal account, with no receipt and no organisation named.
+3. Dates that keep moving while the fee deadline does not.
+
+## Ask two questions in writing
+
+Send one email with two questions: what does the fee cover, and what happens to the money if the conference is cancelled. A serious organiser answers both in a day, because they have thought about both. An organiser who answers only the first has not thought about the second, and that is information.
+
+## Why this is on MOON at all
+
+Every row on this site's calendar carries the source of its dates and its fee, and says plainly when the source is a listing rather than the organiser. That is not caution for its own sake. A delegate who travels to a conference that was never confirmed has lost money, a weekend, and some trust in the whole idea of MUN, and the community loses a person who might have stayed.
+
+So check. It takes ten minutes, and the ten minutes are the cheapest part of the whole weekend.`
+  },
+  {
+    id: "read-a-background-guide",
+    title: "How to read a background guide",
+    summary: "The study guide is the dais telling you what it thinks the committee is about. Read it twice, in two different ways, and you will know more than most of the room.",
+    tags: ["research", "beginner"],
+    lang: "en",
+    author_name: "MOON",
+    published: true,
+    date: "2027-01-01",
+    published_at: "2027-01-01T09:00:00Z",
+    body: `Every committee hands out a background guide, and most delegates read it once, badly, on the bus. It is the single most useful document you will get, because it is the only one written by the people who will decide whether your committee goes anywhere.
+
+## The first read: the frame
+
+Read it once without a pen, to find out what the dais thinks the topic is. Every guide has a shape: a history, a set of actors, a few "current situation" paragraphs, and a list of questions at the end. The shape tells you what the chairs believe matters, and that belief will organise the session.
+
+Notice what the guide spends its pages on. If four of twelve pages are about water rights in one river basin, that is not background, that is the committee's centre of gravity.
+
+## The second read: the questions
+
+The questions at the end of the guide are the agenda in disguise. Chairs write them to point at the fights they want to see. Read each one and ask what the two sides of it are: who wants what, who pays, who refuses.
+
+Then do the thing almost nobody does: answer them for your country, in one sentence each, with a source. That page is your committee.
+
+## Check the sources, at least two
+
+A guide cites documents. Open two of them. Not to verify the chairs, but because the guide compresses and the compression is where the interesting detail disappears: a resolution that "calls upon states" is different from one that "decides" something, and the guide will not always keep the difference.
+
+If a source is dead or a link is broken, that tells you how recently the guide was written, which is useful in itself.
+
+## What the guide leaves out
+
+The gap is a signal. A guide that discusses a conflict without naming a country, or a topic without mentioning the organisation that governs it, is either being diplomatic or being careful, and both are worth noticing. In committee, the thing the guide avoided is often the thing the room argues about.
+
+## Suggested solutions are not neutral
+
+Guides usually end with a list of "possible solutions". Read them as the dais's own preferences, not as a menu of correct answers. Using one of them is fine, but a delegate who arrives with a solution the guide did not mention, and can defend it, gets remembered.
+
+## Build your sheet from its structure
+
+Take the guide's sections and turn them into your one page: the fight in a sentence, five facts with sources, your country's position, two red lines, two things you can offer, and one clause. If the guide has a section you cannot fill, that is your reading for the evening.
+
+One last thing: the guide is not the rules. Procedure lives in the conference's rules of procedure, and the two documents disagree more often than anyone admits. Read the guide for the substance and the rules for the mechanics.`
+  },
+  {
+    id: "when-the-committee-is-going-badly",
+    title: "What to do when the committee is going badly",
+    summary: "You have not spoken in an hour, your bloc is ignoring you, and the resolution is being written without you. Four moves that work, three that do not, and what to do with the rest of the day.",
+    tags: ["strategy", "speaking"],
+    lang: "en",
+    author_name: "MOON",
+    published: true,
+    date: "2027-01-01",
+    published_at: "2027-01-01T09:00:00Z",
+    body: `It happens to almost everyone, usually in the second session: you look up and the committee has organised itself without you. The delegates who recover are not the loudest. They are the ones who change what they are doing instead of doing it harder.
+
+## First, name the problem honestly
+
+There are three different failures and they need different fixes.
+
+You have not spoken. Then the problem is the speakers list, not your ideas.
+You have spoken and nobody responded. Then the problem is what you said, or who you said it to.
+You are in the bloc but your clauses keep disappearing. Then the problem is that you joined a bloc instead of building one.
+
+Decide which one you have. Most people misdiagnose it as the first when it is the third.
+
+## Four moves that work
+
+**Get on the list early, for a small thing.** A thirty-second speech about one specific obstacle is easier to give and easier to answer than a ninety-second speech about the whole topic. Small, concrete, and finished beats broad and unfinished.
+
+**Ask for the caucus you actually need.** A motion for a moderated caucus on the exact sub-question where your country has something to say is the most underused tool in the room. Write the topic line before you raise your placard.
+
+**Trade a clause, not an opinion.** Walk to the bloc that is drafting, ask what their operative clause three says, and offer one sentence that makes it stronger for their sponsors. Delegates who bring text are treated as authors; delegates who bring positions are treated as audience.
+
+**Talk to the chair, properly.** At the break, not during the session: say what your delegation is trying to achieve and ask which part of the debate the dais thinks is missing. Chairs remember the delegate who asked a useful question, and they will call on you when a gap appears.
+
+## Three that do not
+
+Disruption. Points of order used as interruptions cost you the room's patience and the chair's goodwill, and they do not create a speaking slot.
+
+Repetition. Saying your position again, louder, to the same people, produces nothing except a reputation.
+
+Attacking a delegate. It reads as weakness, it makes you the story instead of the issue, and chairs mark it down.
+
+## The second half
+
+Committees are decided in the second half of the last session, when the working papers become drafts and the drafts become votes. If you have been invisible until then, you still have a role: be the delegate who reads the draft carefully and finds the clause that contradicts another clause. That intervention takes forty seconds, it is welcome, and it changes the text.
+
+## When it cannot be saved
+
+Some committees are badly chaired, some rooms are decided before they start, and some sessions simply do not go your way. It is allowed to have a bad conference. What is not allowed is to leave with nothing: write down what you would do differently, keep the two people you met, and give the next committee the preparation this one did not get.
+
+Awards are one output of a weekend. Being able to say what you actually learned is the other, and it lasts longer.`
+  },
+  {
+    id: "a-committee-you-have-never-heard-of",
+    title: "How to prepare for a committee you have never heard of",
+    summary: "Assigned to a body you cannot place, with a week to go. Five steps that get you from nothing to a defensible first speech, without pretending to know more than you do.",
+    tags: ["preparation", "research", "beginner"],
+    lang: "en",
+    author_name: "MOON",
+    published: true,
+    date: "2027-01-01",
+    published_at: "2027-01-01T09:00:00Z",
+    body: `You get the allocation email and the committee is a body you have never heard of. It happens constantly, and it is not a disadvantage if you spend the week properly.
+
+## Step one: what can this body actually do
+
+Before the topic, the body. Three questions:
+
+What is it? A UN organ, a regional organisation, a national simulation, a fictional crisis body. Each has a different vocabulary and a different idea of what a "resolution" is.
+
+What can it decide, and what can it only recommend? A Security Council resolution binds. A General Assembly resolution does not. A human rights council can create a mandate and appoint someone. An advisory body can only advise. This single fact shapes every operative clause you will write.
+
+Who sits in it, and how does it decide? Consensus, simple majority, two thirds, veto. If you do not know the voting rule, you will write clauses the body cannot pass.
+
+## Step two: its own words
+
+Find the founding text and the last two decisions the body adopted on anything. Not on your topic, on anything: you are looking for how it writes, what verbs it uses, and how long its paragraphs are. Then read the last decision it adopted on your topic, if one exists.
+
+That gives you the register. A delegate who writes in the body's own register sounds prepared even when they are not, and it buys you the first thirty seconds of credibility you need to be listened to at all.
+
+## Step three: the powers test
+
+Take your topic and put it through the body's powers. Which parts of the problem can this body actually touch? If it cannot fund anything, do not propose funding. If it cannot monitor, do not propose monitors. If it can only recommend, then your clauses should recommend to the body that can act.
+
+This is where most delegates in unfamiliar committees fail: they write a good clause for the wrong institution.
+
+## Step four: your country, in this body
+
+Your country's position may be different in this body from the one you know from UNGA. A state that supports a norm in general may oppose the specific mechanism being proposed. Find one statement your country made in this body, or in a comparable one, and quote it with its date.
+
+## Step five: the first speech
+
+Ninety seconds, three sentences you can defend, and one thing you do not know. That last part is not a weakness: saying "my delegation is still studying the financing question and will come back to it in caucus" is more credible than inventing a number, and it leaves you a second speech.
+
+## What to do in the room
+
+Ask the chair one question at the start about the body's procedure, not about the topic. It signals that you are taking the institution seriously, and chairs answer that question happily. Then use the first unmoderated caucus to listen more than you talk: in an unfamiliar committee, the fastest way to catch up is to find the two delegates who know it and ask them what the fight is.
+
+Nobody expects you to have known the body a week ago. They will notice whether you know it now.`
+  },
+  {
+    id: "online-mun-what-changes",
+    title: "Online MUN: what changes and what does not",
+    summary: "The rules of procedure are the same. The room is not. What to prepare differently for a committee that meets through a screen, and what online committees reward.",
+    tags: ["preparation", "procedure"],
+    lang: "en",
+    author_name: "MOON",
+    published: true,
+    date: "2027-01-01",
+    published_at: "2027-01-01T09:00:00Z",
+    body: `Online committees are cheaper, more accessible, and harder in ways nobody warns you about. The rules do not change. Almost everything else does.
+
+## What stays the same
+
+Procedure. Motions, points, yields, the speakers list, voting. A well-run online committee follows the same rules of procedure as a physical one, and a delegate who knows them has an advantage, because online sessions drift and the person who can name the motion that gets the room back on track becomes useful immediately.
+
+Preparation. Research, the position paper, the one-page sheet. If anything, preparation matters more: there is no corridor and no lunch to catch up in.
+
+## What changes
+
+**The room is silent.** In a physical committee you can read the room: who is drafting, who is annoyed, who is about to move something. Online, all of that is invisible unless you build it deliberately. The chat becomes the corridor, and the delegates who use it well are the ones who end up in the drafting group.
+
+**Your voice carries differently.** A microphone rewards slower speech and shorter sentences. Ninety seconds typed into a script reads as two minutes out loud. Practise once with a timer and your own ears.
+
+**Time zones are a real cost.** A committee that starts at 6pm in Rabat may start at 1am somewhere else. If your delegation is the one at 1am, say so early and ask for your speaking slots before the last hour, while you can still think.
+
+**The chair has less control.** Side conversations move into private messages, and a chair cannot see them. That means the dais relies more on the speakers list and on delegates who ask to be recognised. Put your placard up early and often.
+
+**Everything is recorded, or can be.** Assume the session is being noted. It usually is.
+
+## What online committees reward
+
+Preparation over charisma. In a physical room, presence and timing carry a mediocre delegate a long way. Through a screen, the delegate with three sourced facts and a written clause wins the exchange, because there is nothing else to be impressed by.
+
+Written clarity. A clause posted in the chat that everyone can read and quote spreads faster than a spoken idea. Learn to write the clause before the caucus, not during it.
+
+Reliability. Being on time, audible, and awake is a genuine competitive advantage in a room where half the delegates joined from a bed.
+
+## Practical setup, briefly
+
+Wired headphones if you have them. A name that matches your placard, with your country in it. Your camera on if the committee asks for it, and your background boring. Your notes in a second window, not on your phone. A glass of water. The mute button, used.
+
+## The honest summary
+
+An online committee is a real committee. It is not a lesser version, and it is not an easier one. It is a version where the things that cannot be faked, preparation and procedure, matter more than the things that can, a good suit and a loud voice. For a delegate who has been told the room is not for them, that is not a small thing.`
   }
 ];

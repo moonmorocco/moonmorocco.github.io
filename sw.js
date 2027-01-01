@@ -5,13 +5,15 @@
    fallback, which is what keeps the site working in a room with no connection.
 
    The version below still matters: bump it to drop every older cache at once. */
-var VERSION = 'moon-v11';
+var VERSION = 'moon-v12';
 var CACHE = VERSION + '-all';
 var SHELL = [
   './', 'index.html', '404.html',
   'calendar.html', 'conference.html', 'season.html', 'people.html',
   'academy.html', 'country.html', 'country-view.js', 'toolkit.html', 'resources.html', 'articles.html', 'article.html',
   'chair.html', 'login.html', 'profile.html', 'submit-conference.html',
+  'settings.html', 'search.html', 'privacy.html', 'contact.html',
+  'langs.js', 'search.js', 'search-index.json',
   'review-conferences.html', 'write.html',
   'committee-au.html', 'committee-eu.html', 'committee-mps.html', 'committee-mps-en.html',
   'committee-unep.html', 'committee-unesco.html', 'committee-unga.html', 'committee-unhrc.html',
@@ -29,7 +31,9 @@ var SHELL = [
      connection, the same as the English page */
   'fr/boite-a-outils.html', 'fr/fr-toolkit.js', 'fr/fr.css', 'fr/fr-nav.js',
   'fr/calendrier.html', 'fr/fr-calendrier.js', 'fr/fr-conferences.js', 'fr/fr-conf-list.js', 'fr/academie.html', 'fr/articles.html',
-  'fr/positions-pays.html'
+  'fr/positions-pays.html',
+  'fr/reglages.html', 'fr/recherche.html', 'fr/confidentialite.html', 'fr/contact.html',
+  'fr/ressources.html', 'fr/search-index.json'
 ];
 
 self.addEventListener('install', function (e) {

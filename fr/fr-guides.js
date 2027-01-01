@@ -832,5 +832,286 @@ Choisissez les deux résolutions que votre comité citera le plus probablement. 
 ## Là où le règlement tranche
 
 Rien de tout cela n’est une règle de procédure, mais la façon dont les votes sont enregistrés varie. Certains organes enregistrent le consensus sans comptage, et certains publient les relevés de vote des mois après la session. Si un relevé n’est pas disponible, dites-le, et ne comblez pas le trou avec ce qu’un pays a probablement fait. Le délégué qui dit « je n’ai pas trouvé le vote » est plus utile que celui qui l’invente, et bien plus difficile à prendre en défaut.`
+  },
+  {
+    id: "fr-ce-que-paie-les-frais",
+    title: "Ce que paient vraiment les frais d’inscription",
+    summary: "Des frais, c’est un prix pour un ensemble de choses, et la plupart des délégués ne savent jamais lesquelles. Les questions à poser avant de payer, et comment comparer deux conférences sans comparer deux nombres.",
+    tags: ["preparation", "money"],
+    lang: "fr",
+    author_name: "MOON",
+    published: true,
+    date: "2027-01-01",
+    published_at: "2027-01-01T09:00:00Z",
+    body: `Au Maroc, les frais d’une conférence se situent en général entre 400 et 800 dirhams par délégué. C’est le chiffre que tout le monde cite et que personne n’explique. Ce n’est pas un prix de billet : c’est une part d’un budget, et ce qu’il contient change d’une conférence à l’autre.
+
+## Ce que l’argent paie d’habitude
+
+D’après les conférences que MOON a examinées, des frais de délégué couvrent généralement la salle pour deux ou trois jours, les badges et les documents imprimés, le déplacement des présidents et du secrétariat, les prix, et souvent un déjeuner ou une pause-café. Ils ne couvrent presque jamais votre transport, votre hébergement ou la soirée, et jamais le temps de ceux qui ont organisé, qui sont le plus souvent des étudiants bénévoles.
+
+Ce n’est pas un scandale. C’est la forme de la chose, et la connaître transforme des frais mystérieux en une liste.
+
+## Les six questions
+
+Posez-les par e-mail avant de payer, et gardez la réponse. Une conférence qui refuse de répondre par écrit vous dit déjà quelque chose.
+
+1. Les frais sont-ils par délégué ou par délégation ? Une école qui envoie six élèves paie parfois des frais pour l’établissement, plus une somme plus petite par élève, et le chiffre de l’affiche est souvent la petite somme.
+2. Quels repas sont inclus, et quels jours ? « Déjeuner inclus » sur deux jours peut vouloir dire un seul déjeuner.
+3. Y a-t-il des frais séparés pour la soirée, la cérémonie ou la photo de délégation ? Ils apparaissent à l’inscription plus souvent que sur l’affiche.
+4. Quelle est la politique d’annulation, et que devient votre argent si la conférence est annulée ou reportée ? C’est la question que presque personne ne pose et celle qui compte le plus.
+5. Y a-t-il des frais d’école ou de faculté en plus des frais de délégué ?
+6. Les notes de position sont-elles obligatoires, et leur absence change-t-elle l’éligibilité aux prix ?
+
+## Ce que des frais ne disent pas
+
+Deux conférences à 600 dirhams ne sont pas le même achat. L’une peut faire tourner quatre comités sur trois jours avec un bureau formé et une salle au centre-ville ; l’autre peut faire tourner deux comités dans une bibliothèque scolaire avec un déjeuner qui arrive à quatre heures. Le prix est identique, la chose ne l’est pas.
+
+Comparez donc les inclusions, pas le nombre : heures de comité, repas, salle, taille du bureau, expérience réelle des présidents. C’est ce qu’un délégué reçoit.
+
+## Là où des frais deviennent un avertissement
+
+Des frais « à confirmer » deux semaines avant la conférence sont un avertissement. Des frais qui changent entre l’annonce et le formulaire en sont un pire. Des frais en espèces sans reçu, ou versés sur un compte personnel sans organisation nommée, ne sont pas un avertissement : c’est une raison d’arrêter.
+
+L’inverse existe aussi : une conférence qui se présente comme gratuite et dont les frais réapparaissent en « contribution » à l’entrée. Gratuit est un état réel, et il doit survivre au contact du bureau d’inscription.
+
+## Ce que MOON en fait
+
+Le calendrier marque chaque frais avec sa provenance : l’organisateur, une annonce, ou personne. Quand un frais manque, il est signalé comme manquant plutôt que laissé vide, parce qu’une ligne vide ressemble à zéro.
+
+Un calculateur de frais existe dans ce projet et n’est volontairement pas publié. La raison est simple : un calculateur qui classerait les conférences par prix pousserait les délégués vers l’option la moins chère, et la moins chère est parfois celle qui apprend le moins. Ce qui compte, c’est le rapport entre ce que vous payez et ce que vous recevez, et ce rapport demande les six réponses ci-dessus, pas un seul nombre.`
+  },
+  {
+    id: "fr-verifier-une-conference",
+    title: "Vérifier une conférence avant de payer",
+    summary: "Six choses vérifiables depuis votre téléphone en dix minutes, et les trois qui doivent vous arrêter net. Écrit pour un délégué qui n’a jamais entendu parler de la conférence qu’il vient de trouver.",
+    tags: ["preparation", "money"],
+    lang: "fr",
+    author_name: "MOON",
+    published: true,
+    date: "2027-01-01",
+    published_at: "2027-01-01T09:00:00Z",
+    body: `La plupart des délégués découvrent une conférence par Instagram, par un ami, ou par une affiche transférée. Rien de tout cela ne dit si la chose est réelle, bien menée, ou vaut les frais. Dix minutes de vérification suffisent, et elles ne coûtent rien.
+
+## Commencez par l’organisateur, pas par l’affiche
+
+Derrière chaque conférence, il y a quelqu’un : un club scolaire, une association universitaire, une société privée, ou un groupe d’amis qui a créé une page le mois dernier. Trouvez le nom et regardez s’il existe en dehors de l’affiche. Un club dont la page montre l’édition précédente, ses comités et des photos d’une salle pleine n’est pas la même proposition qu’un compte créé il y a trois semaines avec un logo et aucun historique.
+
+Si aucun organisateur n’est nommé, c’est la réponse. Pas un drapeau jaune : la réponse.
+
+## Les cinq vérifications
+
+**La salle.** Une salle nommée avec une adresse vaut mieux qu’une ville. Si le lieu n’est toujours pas annoncé un mois avant, demandez où il sera et si c’est confirmé avec la salle elle-même.
+
+**L’édition précédente.** Cherchez l’ordre du jour, la liste des comités et les prix de l’année dernière. Une conférence à sa deuxième ou troisième édition a un historique ; une première édition n’a qu’un projet. Ni l’un ni l’autre n’est disqualifiant, mais vous devez savoir ce que vous achetez.
+
+**Le bureau.** Qui préside les comités, et l’ont-ils déjà fait ? Une conférence qui ne peut pas nommer ses présidents deux semaines avant risque de faire mener la séance par qui est disponible ce matin-là.
+
+**Les dates.** Confirmez-les avec l’organisateur, pas seulement avec l’annonce. Un site d’annonces est un bon index et une mauvaise autorité, et les dates bougent.
+
+**L’argent.** Demandez ce que couvrent les frais et qui les reçoit. Une organisation avec un compte à son nom n’est pas la même chose qu’un numéro de téléphone qui demande un virement.
+
+## Les trois qui doivent vous arrêter
+
+1. Aucun organisateur nommé, et aucun moyen de joindre quelqu’un sauf un message privé.
+2. Des frais versés sur un compte personnel, sans reçu et sans organisation nommée.
+3. Des dates qui bougent alors que la date limite de paiement ne bouge pas.
+
+## Posez deux questions par écrit
+
+Envoyez un seul e-mail avec deux questions : que couvrent les frais, et que devient l’argent si la conférence est annulée. Un organisateur sérieux répond aux deux en une journée, parce qu’il a pensé aux deux. Celui qui ne répond qu’à la première n’a pas pensé à la seconde, et c’est une information.
+
+## Pourquoi c’est sur MOON
+
+Chaque ligne du calendrier porte la source de ses dates et de ses frais, et dit clairement quand la source est une annonce et non l’organisateur. Ce n’est pas de la prudence gratuite. Un délégué qui se déplace pour une conférence jamais confirmée a perdu de l’argent, un week-end, et un peu de confiance dans l’idée même du MUN ; et la communauté perd quelqu’un qui serait peut-être resté.
+
+Alors vérifiez. Cela prend dix minutes, et ces dix minutes sont la partie la moins chère du week-end.`
+  },
+  {
+    id: "fr-lire-un-guide-de-fond",
+    title: "Lire un guide de fond",
+    summary: "Le guide d’étude, c’est le bureau qui vous dit ce qu’il pense du comité. Lisez-le deux fois, de deux façons, et vous en saurez plus que la plupart de la salle.",
+    tags: ["research", "beginner"],
+    lang: "fr",
+    author_name: "MOON",
+    published: true,
+    date: "2027-01-01",
+    published_at: "2027-01-01T09:00:00Z",
+    body: `Chaque comité distribue un guide de fond, et la plupart des délégués le lisent une fois, mal, dans le bus. C’est pourtant le document le plus utile que vous recevrez, parce que c’est le seul écrit par ceux qui décideront si le comité avance ou non.
+
+## La première lecture : le cadre
+
+Lisez-le une fois sans stylo, pour savoir ce que le bureau pense du sujet. Tout guide a une forme : une histoire, des acteurs, quelques paragraphes sur la situation actuelle, et une liste de questions à la fin. Cette forme dit ce que les présidents croient important, et cette croyance organisera la séance.
+
+Regardez à quoi le guide consacre ses pages. Si quatre pages sur douze portent sur les droits sur l’eau dans un bassin fluvial, ce n’est pas du contexte, c’est le centre de gravité du comité.
+
+## La seconde lecture : les questions
+
+Les questions de la fin sont l’ordre du jour déguisé. Les présidents les écrivent pour pointer les affrontements qu’ils veulent voir. Prenez chaque question et demandez-vous quels en sont les deux camps : qui veut quoi, qui paie, qui refuse.
+
+Puis faites ce que presque personne ne fait : répondez-y pour votre pays, en une phrase chacune, avec une source. Cette page, c’est votre comité.
+
+## Vérifiez les sources, au moins deux
+
+Un guide cite des documents. Ouvrez-en deux. Non pour vérifier les présidents, mais parce que le guide compresse, et que la compression fait disparaître le détail intéressant : une résolution qui « invite les États » n’est pas la même qu’une résolution qui « décide », et le guide ne gardera pas toujours la différence.
+
+Si une source est morte ou un lien cassé, cela vous dit à quand remonte la rédaction, ce qui est déjà une information.
+
+## Ce que le guide laisse de côté
+
+Le trou est un signal. Un guide qui traite d’un conflit sans nommer un pays, ou d’un sujet sans mentionner l’organisation qui le gouverne, est soit diplomate, soit prudent, et les deux méritent d’être remarqués. En comité, ce que le guide a évité est souvent ce dont la salle débat.
+
+## Les solutions suggérées ne sont pas neutres
+
+Les guides finissent souvent par une liste de « solutions possibles ». Lisez-les comme les préférences du bureau, pas comme un menu de bonnes réponses. En utiliser une est très bien, mais un délégué qui arrive avec une solution que le guide ne mentionnait pas, et sait la défendre, reste dans les mémoires.
+
+## Construisez votre feuille depuis sa structure
+
+Prenez les sections du guide et transformez-les en votre page : l’enjeu en une phrase, cinq faits avec sources, la position de votre pays, deux lignes rouges, deux choses que vous pouvez offrir, et une clause. Si une section du guide reste vide chez vous, c’est votre lecture du soir.
+
+Une dernière chose : le guide n’est pas le règlement. La procédure est dans le règlement intérieur de la conférence, et les deux documents se contredisent plus souvent qu’on ne l’admet. Lisez le guide pour le fond et le règlement pour la mécanique.`
+  },
+  {
+    id: "fr-quand-le-comite-deraille",
+    title: "Que faire quand le comité déraille",
+    summary: "Vous n’avez pas parlé depuis une heure, votre bloc vous ignore, et la résolution s’écrit sans vous. Quatre gestes qui marchent, trois qui ne marchent pas, et que faire du reste de la journée.",
+    tags: ["strategy", "speaking"],
+    lang: "fr",
+    author_name: "MOON",
+    published: true,
+    date: "2027-01-01",
+    published_at: "2027-01-01T09:00:00Z",
+    body: `Cela arrive à presque tout le monde, souvent à la deuxième séance : vous levez les yeux et le comité s’est organisé sans vous. Ceux qui s’en sortent ne sont pas les plus bruyants. Ce sont ceux qui changent ce qu’ils font au lieu de le faire plus fort.
+
+## Nommez d’abord le problème honnêtement
+
+Il y a trois échecs différents et ils demandent trois remèdes différents.
+
+Vous n’avez pas parlé. Le problème est la liste des orateurs, pas vos idées.
+Vous avez parlé et personne n’a réagi. Le problème est ce que vous avez dit, ou à qui.
+Vous êtes dans le bloc mais vos clauses disparaissent. Le problème est que vous avez rejoint un bloc au lieu d’en construire un.
+
+Décidez lequel vous avez. La plupart des gens diagnostiquent le premier quand c’est le troisième.
+
+## Quatre gestes qui marchent
+
+**Inscrivez-vous tôt, pour une petite chose.** Un discours de trente secondes sur un obstacle précis est plus facile à donner et à contrer qu’un discours de quatre-vingt-dix secondes sur tout le sujet. Petit, concret et terminé vaut mieux que large et inachevé.
+
+**Demandez le caucus dont vous avez besoin.** Une motion de caucus modéré sur la sous-question exacte où votre pays a quelque chose à dire est l’outil le plus sous-utilisé de la salle. Écrivez la ligne du sujet avant de lever votre pancarte.
+
+**Échangez une clause, pas une opinion.** Allez au bloc qui rédige, demandez ce que dit son troisième paragraphe opératif, et proposez une phrase qui le renforce pour ses parrains. Ceux qui apportent du texte sont traités comme des auteurs ; ceux qui apportent des positions comme un public.
+
+**Parlez au président, correctement.** À la pause, pas pendant la séance : dites ce que votre délégation cherche à obtenir et demandez quelle partie du débat manque selon le bureau. Les présidents retiennent le délégué qui pose une question utile, et ils vous donneront la parole quand un trou apparaîtra.
+
+## Trois qui ne marchent pas
+
+La perturbation. Les rappels au règlement utilisés comme interruptions coûtent la patience de la salle et la bienveillance du président, et ils ne créent pas de temps de parole.
+
+La répétition. Redire sa position, plus fort, aux mêmes personnes, ne produit rien d’autre qu’une réputation.
+
+L’attaque personnelle. Elle se lit comme une faiblesse, elle fait de vous le sujet au lieu de l’enjeu, et les présidents la notent.
+
+## La seconde moitié
+
+Les comités se décident dans la seconde moitié de la dernière séance, quand les documents de travail deviennent des projets et les projets des votes. Si vous avez été invisible jusque-là, il vous reste un rôle : être le délégué qui lit le projet attentivement et trouve la clause qui contredit une autre clause. Cette intervention prend quarante secondes, elle est bienvenue, et elle change le texte.
+
+## Quand cela ne peut pas être sauvé
+
+Certains comités sont mal présidés, certaines salles sont jouées d’avance, et certaines séances ne tournent simplement pas en votre faveur. Avoir une mauvaise conférence est permis. Partir avec rien ne l’est pas : notez ce que vous feriez autrement, gardez les deux personnes rencontrées, et donnez au prochain comité la préparation que celui-ci n’a pas eue.
+
+Les prix sont une sortie d’un week-end. Pouvoir dire ce qu’on y a appris est l’autre, et elle dure plus longtemps.`
+  },
+  {
+    id: "fr-un-comite-inconnu",
+    title: "Préparer un comité dont vous n’avez jamais entendu parler",
+    summary: "On vous a attribué un organe que vous ne savez pas situer, et il reste une semaine. Cinq étapes pour passer de rien à un premier discours défendable, sans prétendre en savoir plus que vous n’en savez.",
+    tags: ["preparation", "research", "beginner"],
+    lang: "fr",
+    author_name: "MOON",
+    published: true,
+    date: "2027-01-01",
+    published_at: "2027-01-01T09:00:00Z",
+    body: `Le mail d’attribution arrive et le comité est un organe que vous n’avez jamais entendu nommer. Cela arrive constamment, et ce n’est pas un désavantage si vous passez la semaine correctement.
+
+## Étape un : que peut faire cet organe
+
+Avant le sujet, l’organe. Trois questions.
+
+Qu’est-ce que c’est ? Un organe de l’ONU, une organisation régionale, une simulation nationale, un organe de crise fictif. Chacun a son vocabulaire et sa propre idée de ce qu’est une « résolution ».
+
+Que peut-il décider, et que peut-il seulement recommander ? Une résolution du Conseil de sécurité lie. Une résolution de l’Assemblée générale ne lie pas. Un conseil des droits de l’homme peut créer un mandat et nommer quelqu’un. Un organe consultatif ne peut que conseiller. Ce seul fait façonne chaque clause opérative que vous écrirez.
+
+Qui y siège, et comment décide-t-il ? Consensus, majorité simple, deux tiers, veto. Si vous ignorez la règle de vote, vous écrirez des clauses que l’organe ne peut pas adopter.
+
+## Étape deux : ses propres mots
+
+Trouvez le texte fondateur et les deux dernières décisions adoptées par l’organe, sur n’importe quel sujet. Pas sur votre sujet : vous cherchez sa manière d’écrire, ses verbes, la longueur de ses paragraphes. Puis lisez la dernière décision adoptée sur votre sujet, s’il en existe une.
+
+Cela vous donne le registre. Un délégué qui écrit dans le registre de l’organe a l’air préparé même quand il ne l’est pas, et cela lui achète les trente premières secondes de crédibilité nécessaires pour être écouté.
+
+## Étape trois : le test des pouvoirs
+
+Prenez votre sujet et passez-le au crible des pouvoirs de l’organe. Quelles parties du problème cet organe peut-il réellement toucher ? S’il ne peut rien financer, ne proposez pas de financement. S’il ne peut pas surveiller, ne proposez pas de surveillants. S’il ne peut que recommander, vos clauses doivent recommander à l’organe qui peut agir.
+
+C’est là que la plupart des délégués échouent dans un comité inconnu : ils écrivent une bonne clause pour la mauvaise institution.
+
+## Étape quatre : votre pays, dans cet organe
+
+La position de votre pays peut différer ici de celle que vous connaissez à l’Assemblée générale. Un État qui soutient une norme en général peut s’opposer au mécanisme précis proposé. Trouvez une déclaration de votre pays dans cet organe, ou dans un organe comparable, et citez-la avec sa date.
+
+## Étape cinq : le premier discours
+
+Quatre-vingt-dix secondes, trois phrases défendables, et une chose que vous ignorez. Cette dernière partie n’est pas une faiblesse : dire « ma délégation étudie encore la question du financement et reviendra dessus en caucus » est plus crédible qu’inventer un chiffre, et cela vous laisse un deuxième discours.
+
+## Dans la salle
+
+Posez au président une question de procédure au début, pas une question de fond. Cela signale que vous prenez l’institution au sérieux, et les présidents y répondent volontiers. Puis servez-vous du premier caucus non modéré pour écouter plus que parler : dans un comité inconnu, le moyen le plus rapide de rattraper son retard est de trouver les deux délégués qui le connaissent et de leur demander quel est l’enjeu.
+
+Personne ne s’attend à ce que vous connaissiez l’organe il y a une semaine. On remarquera si vous le connaissez maintenant.`
+  },
+  {
+    id: "fr-mun-en-ligne",
+    title: "Le MUN en ligne : ce qui change",
+    summary: "Le règlement est le même. La salle ne l’est pas. Ce qu’il faut préparer autrement pour un comité qui se réunit derrière un écran, et ce que le format en ligne récompense.",
+    tags: ["preparation", "procedure"],
+    lang: "fr",
+    author_name: "MOON",
+    published: true,
+    date: "2027-01-01",
+    published_at: "2027-01-01T09:00:00Z",
+    body: `Les comités en ligne sont moins chers, plus accessibles, et plus difficiles de façons dont personne ne prévient. Le règlement ne change pas. Presque tout le reste, si.
+
+## Ce qui ne change pas
+
+La procédure. Motions, points, cessions de temps, liste des orateurs, votes. Un comité en ligne bien mené suit le même règlement qu’un comité en présentiel, et un délégué qui le connaît a un avantage, parce que les séances en ligne dérivent et que celui qui sait nommer la motion qui remet la salle sur les rails devient immédiatement utile.
+
+La préparation. Recherche, note de position, feuille d’une page. Elle compte même davantage : il n’y a pas de couloir ni de déjeuner pour rattraper.
+
+## Ce qui change
+
+**La salle est silencieuse.** En présentiel, vous lisez la salle : qui rédige, qui est agacé, qui va proposer quelque chose. En ligne, tout cela est invisible sauf si vous le construisez. Le fil de discussion devient le couloir, et les délégués qui l’utilisent bien finissent dans le groupe de rédaction.
+
+**Votre voix porte autrement.** Un micro récompense un débit plus lent et des phrases plus courtes. Quatre-vingt-dix secondes écrites se lisent comme deux minutes à voix haute. Entraînez-vous une fois avec un chronomètre et vos propres oreilles.
+
+**Les fuseaux horaires coûtent vraiment.** Un comité qui commence à 18 h à Rabat peut commencer à 1 h du matin ailleurs. Si votre délégation est celle de 1 h du matin, dites-le tôt et demandez vos temps de parole avant la dernière heure, pendant que vous pouvez encore réfléchir.
+
+**Le président contrôle moins.** Les conversations parallèles passent en messages privés, et un président ne les voit pas. Le bureau s’appuie donc davantage sur la liste des orateurs et sur les délégués qui demandent la parole. Levez la pancarte tôt et souvent.
+
+**Tout est noté, ou peut l’être.** Partez du principe que la séance est consignée. Elle l’est en général.
+
+## Ce que le format en ligne récompense
+
+La préparation plutôt que le charisme. Dans une salle, la présence et le timing portent loin un délégué moyen. Derrière un écran, le délégué qui a trois faits sourcés et une clause écrite gagne l’échange, parce qu’il n’y a rien d’autre pour impressionner.
+
+La clarté écrite. Une clause publiée dans le fil, que tout le monde peut lire et citer, circule plus vite qu’une idée dite à voix haute. Apprenez à écrire la clause avant le caucus, pas pendant.
+
+La fiabilité. Être à l’heure, audible et réveillé est un vrai avantage dans une salle où la moitié des délégués se sont connectés depuis un lit.
+
+## Le nécessaire, en bref
+
+Un casque filaire si vous en avez un. Un nom qui correspond à votre pancarte, avec votre pays. La caméra allumée si le comité le demande, et un fond ennuyeux. Vos notes dans une seconde fenêtre, pas sur votre téléphone. Un verre d’eau. Le bouton muet, utilisé.
+
+## Le résumé honnête
+
+Un comité en ligne est un vrai comité. Ce n’est pas une version au rabais, et ce n’est pas une version plus facile. C’est une version où ce qui ne se triche pas, la préparation et la procédure, compte plus que ce qui se triche, un beau costume et une voix forte. Pour un délégué à qui on a dit que la salle n’était pas pour lui, ce n’est pas rien.`
   }
 ];
