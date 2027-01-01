@@ -1582,3 +1582,11 @@ button.tag-chip.on{background:none;border-color:var(--accent);color:var(--accent
 .console-points strong{display:block;font:700 16px var(--font)}
 .console-points small{display:block;font-size:14px;color:var(--muted);line-height:1.6;margin-top:4px}
 @media(max-width:760px){.console-points{grid-template-columns:1fr;gap:0}}
+
+/* The NB convention: a short aside, set apart by a rule rather than by a box,
+   an icon or a colour block. One per section at most, and it has to be worth
+   interrupting the prose for. */
+.nb{font-size:14px;line-height:1.7;color:var(--muted);margin:18px 0 0;padding-left:14px;border-left:2px solid var(--line);max-width:64ch}
+.nb b{color:var(--accent);font-weight:700;letter-spacing:.4px;margin-right:6px}
+.contact-address{font:800 clamp(20px,2.6vw,30px) var(--font);letter-spacing:-.3px;margin:0 0 8px;word-break:break-word}
+.contact-address a:hover{color:var(--accent)}

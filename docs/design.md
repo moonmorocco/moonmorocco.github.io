@@ -60,6 +60,9 @@ Two families: Manrope for headings, DM Sans for text. Weight and size do the wor
 - No "not just X, it's Y".
 - If a number is on the page, it came from `conferences-2026-27.json` and it carries its
   source.
+- A short aside is an NB: `<p class="nb"><b>NB</b> ...</p>`, one line where possible, at
+  most one per section, and only when the remark would otherwise interrupt a paragraph.
+  It is a rule and a small label, never a box, an icon or a coloured panel.
 
 ## Motion
 

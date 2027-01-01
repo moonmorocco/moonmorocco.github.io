@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08050f">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <meta name="description" content="What MOON stores: the theme and season list in your browser, a cookieless visitor counter, and what an account holds. How to have it removed.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MOON - MUN Morocco">
+  <meta property="og:title" content="Privacy — MOON MUN Morocco">
+  <meta property="og:description" content="What MOON stores: the theme and season list in your browser, a cookieless visitor counter, and what an account holds.">
+  <meta property="og:url" content="https://moonmorocco.github.io/privacy.html">
+  <meta property="og:image" content="https://moonmorocco.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://moonmorocco.github.io/privacy.html">
+  <link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/privacy.html">
+  <link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/confidentialite.html">
+  <link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/privacy.html">
+  <title>Privacy — MOON MUN Morocco</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js"></script>
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="MOON home"><span class="brand-copy"><strong>MOON</strong></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" focusable="false"><line x1="3" y1="6" x2="17" y2="6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><line x1="3" y1="10" x2="17" y2="10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><line x1="3" y1="14" x2="17" y2="14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    <form class="hdr-search" role="search" action="search.html" method="get"><span class="hdr-search-icon" aria-hidden="true"><svg viewBox="0 0 20 20" width="16" height="16" focusable="false"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.7"/><line x1="12.7" y1="12.7" x2="17" y2="17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span><input type="search" name="q" placeholder="Search the site" aria-label="Search the site" autocomplete="off"></form>
+    <div class="header-actions"><a class="button button-small button-outline" href="index.html#join">Join the community</a></div>
+  </header>
+  <main>
+    <section class="section-wrap page-hero">
+      <h1 class="page-title">Privacy.</h1>
+      <p class="section-lede">What MOON stores, where it goes, and how to have it removed. Plain language, written by the people who built the site, not by a lawyer.</p>
+    </section>
+    <section class="section-wrap section-block tight-top">
+      <div class="section-heading"><div><h2>In your browser.</h2></div><p class="heading-note">Last updated 1 January 2027.</p></div>
+      <dl class="set-list">
+        <div><dt>Theme</dt><dd>The theme you choose, saved in this browser on this device. Clear your browser data and it is gone.</dd></div>
+        <div><dt>Your season</dt><dd>The conferences you mark, saved in this browser only. It never leaves the device, and it does not follow you to another one.</dd></div>
+        <div><dt>Cookies</dt><dd>None for advertising, none for tracking, none from other companies. There is no consent banner because there is nothing to consent to.</dd></div>
+      </dl>
+      <p class="nb"><b>NB</b> Clearing your browser data removes both the theme and your season list, and there is no copy anywhere to restore them from.</p>
+    </section>
+    <section class="section-wrap section-block tight-top">
+      <div class="section-heading"><div><h2>The visitor <span>counter.</span></h2></div></div>
+      <p class="section-lede">MOON counts page views so the team knows which pages are used. One row is written per view, and it holds only this: the page address, the site the visit came from, a random id for that browser tab, whether the device is a phone, a tablet or a desktop, and the time.</p>
+      <p class="section-lede">It holds no IP address, no user agent, no cookie and no fingerprint, and the tab id disappears when the tab closes, so a row cannot be traced back to a person. If your browser sends a Do Not Track request, you are not counted at all.</p>
+    </section>
+    <section class="section-wrap section-block tight-top">
+      <div class="section-heading"><div><h2>If you create <span>an account.</span></h2></div></div>
+      <dl class="set-list">
+        <div><dt>What is stored</dt><dd>Your email address, your username, your password, and whatever you add to your profile: a photo, a short bio, and the MUN experience you list.</dd></div>
+        <div><dt>Where</dt><dd>In the site's backend, Supabase, which stores the accounts for MOON. MOON has no server of its own. Your password is stored hashed, which means nobody, including the team, can read it.</dd></div>
+        <div><dt>Deleting it</dt><dd>Your profile page has a delete option. It removes your account, your profile and your photo. Nothing is kept afterwards.</dd></div>
+        <div><dt>Under 18</dt><dd>Most people here are students. If you are under 18, ask a parent or guardian before you create an account.</dd></div>
+      </dl>
+    </section>
+    <section class="section-wrap section-block tight-top">
+      <div class="section-heading"><div><h2>What MOON does <span>not do.</span></h2></div></div>
+      <ul class="console-points">
+        <li><strong>No advertising</strong><small>No ads, no sponsored placements, no paid ranking of any conference.</small></li>
+        <li><strong>No tracking from other companies</strong><small>No analytics from a third party, no social pixels, no advertising identifiers.</small></li>
+        <li><strong>No selling or sharing</strong><small>Nothing about you is sold, rented or handed to anyone. The site has no business model that needs it.</small></li>
+        <li><strong>No newsletter</strong><small>There is no mailing list, so there is nothing to unsubscribe from.</small></li>
+      </ul>
+    </section>
+    <section class="section-wrap section-block tight-top">
+      <div class="section-heading"><div><h2>Asking about <span>your data.</span></h2></div></div>
+      <p class="section-lede">Write to <a class="text-link" href="mailto:moonmoroccoofficial@gmail.com">moonmoroccoofficial@gmail.com</a> and ask what is stored about you, ask for a copy, or ask for it to be deleted. Moroccan law 09-08 gives you that right; that address is the practical route to it, and a person reads it.</p>
+      <p class="nb"><b>NB</b> This page describes what the site actually does today. If something changes, the date at the top changes with it.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-top"><a class="brand" href="index.html" aria-label="MOON home"><span class="brand-mark" aria-hidden="true"><svg viewBox="6 2 60 60" xmlns="http://www.w3.org/2000/svg" focusable="false"><circle class="lg" cx="30" cy="36" r="22" fill="none" stroke-width="2.5"/><ellipse class="lg" cx="30" cy="36" rx="9" ry="22" fill="none" stroke-width="2.5"/><line class="lg" x1="8" y1="36" x2="52" y2="36" stroke-width="2.5"/><path class="lg2" d="M12,27 Q30,32 48,27 M12,45 Q30,40 48,45" fill="none" stroke-width="2"/><g transform="translate(10.5,-2.6) scale(0.3)"><path class="lm" d="M155,29 A34 34 0 1 0 155,95 A40 40 0 0 1 155,29 Z"/></g></svg></span><span class="brand-copy"><strong>MOON</strong><small>MUN MOROCCO</small></span></a></div><nav class="footer-nav" aria-label="Footer"><a href="index.html">Home</a><a href="conference.html">Conferences</a><a href="academy.html">Academy</a><a href="toolkit.html">Session command</a><a href="resources.html">Resources</a><a href="settings.html">Settings</a><a href="submit-conference.html">Submit a conference</a><a href="contact.html">Contact the team</a><a href="privacy.html">Privacy</a></nav><div class="footer-bottom"><span>© <span id="year"></span> MOON — MUN Morocco. Independent community project.</span></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="langs.js"></script>
+  <script src="nav.js"></script>
+  <script src="script.js"></script><script src="supabase-config.js"></script><script src="auth.js"></script>
+  <script src="egg.js"></script>
+  <script src="views.js"></script>
+</body>
+</html>
