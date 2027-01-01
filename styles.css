@@ -1536,3 +1536,41 @@ button.tag-chip.on{background:none;border-color:var(--accent);color:var(--accent
   .lang-tag,.lang-row .text-link{justify-self:start}
   .set-list div{grid-template-columns:1fr;gap:5px}
 }
+
+/* The header search field. No button beside it: Enter is the action, and a
+   button would be a second target for the same thing. Below 1080px the field
+   goes and the magnifier in the header opens the menu's search instead, which
+   is the same search. */
+.hdr-search{display:flex;align-items:center;gap:9px;height:40px;padding:0 12px;margin:0 26px;flex:1 1 240px;max-width:360px;min-width:0;border:1px solid var(--line);border-radius:var(--r-control);background:var(--panel);transition:border-color .15s}
+.hdr-search:focus-within{border-color:var(--violet)}
+.hdr-search-icon{display:grid;place-items:center;color:var(--muted);flex:none}
+.hdr-search input{width:100%;min-width:0;background:none;border:0;outline:0;color:var(--white);font-size:13px}
+.hdr-search input::placeholder{color:var(--muted)}
+.hdr-search input::-webkit-search-cancel-button{display:none}
+@media(max-width:1080px){.hdr-search{display:none}}
+
+/* The search page. A result is a row with its kind in a fixed column, so a
+   list of mixed kinds still lines up and the kind is read before the title. */
+.search-form{display:flex;align-items:center;gap:10px;margin-top:26px;max-width:640px;height:52px;padding:0 8px 0 16px;border:1px solid var(--line);border-radius:var(--r-surface);background:var(--panel)}
+.search-form:focus-within{border-color:var(--violet)}
+.search-form .search-icon{display:grid;place-items:center;color:var(--muted);flex:none}
+.search-form input{flex:1;min-width:0;background:none;border:0;outline:0;color:var(--white);font-size:16px}
+.search-form input::placeholder{color:var(--muted)}
+.search-count{font-size:13px;color:var(--muted);margin:0 0 20px}
+.sres-group{margin-bottom:36px}
+.sres-group h2{font-size:20px;margin:0 0 10px;display:flex;align-items:baseline;gap:10px}
+.sres-group h2 span{font:400 13px 'DM Sans',sans-serif;color:var(--muted)}
+.sres-list{border-top:1px solid var(--line)}
+.sres{display:grid;grid-template-columns:100px minmax(0,1fr);gap:16px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+.sres:hover .sres-body strong{color:var(--accent)}
+.sres-kind{font-size:13px;color:var(--muted)}
+.sres-body strong{display:block;font:700 16px var(--font);transition:color .15s}
+.sres-body small{display:block;font-size:14px;color:var(--muted);line-height:1.6;margin-top:3px}
+.sres-none{font-size:16px;color:var(--muted);line-height:1.7;max-width:62ch;margin:0 0 16px}
+.sres-suggest{display:flex;gap:8px;flex-wrap:wrap;margin:0}
+.sres-more{font-size:13px;color:var(--muted);margin:12px 0 0}
+@media(max-width:700px){
+  .sres{grid-template-columns:1fr;gap:4px}
+  .search-form{height:auto;padding:8px;flex-wrap:wrap}
+  .search-form input{height:40px;padding:0 8px;flex:1 1 60%}
+}

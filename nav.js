@@ -73,9 +73,9 @@
   aside.id = 'sideNav';
   aside.setAttribute('aria-label', T.nav);
   aside.innerHTML =
-    '<div class="side-top"><a class="side-brand" href="index.html"><strong>MOON</strong><small>' + (AR ? 'MUN المغرب' : 'MUN MOROCCO') + '</small></a>' +
+    '<div class="side-top"><a class="side-brand" href="index.html"><strong>MOON</strong></a>' +
     '<button type="button" class="side-close" id="sideClose" aria-label="' + T.close + '">×</button></div>' +
-    '<form class="side-search" role="search" action="people.html" method="get">' + searchIcon +
+    '<form class="side-search" role="search" action="search.html" method="get">' + searchIcon +
     '<input type="search" name="q" id="sideSearch" placeholder="' + T.search + '" aria-label="' + T.search + '" autocomplete="off">' +
     '<button type="submit" class="side-search-go" aria-label="' + T.searchBtn + '">↵</button></form>' +
     '<nav class="side-links">' + linksHtml() + '</nav>' +
