@@ -14,10 +14,16 @@
   function url(c) {
     return c.dbId ? 'conference.html?id=' + encodeURIComponent(c.dbId) : 'conference.html?name=' + encodeURIComponent(c.name);
   }
+  /* The home page does not promote PULSEMUN (Malak, 1 January: no free
+     promoting). The row stays in the data and on the Conferences page; it is
+     the home page that carries none of it. build_hero.py applies the same
+     exclusion to the static cards, so the two layers cannot disagree. */
+  var HOME_EXCLUDE = { pulsemun: true };
+
   function paint(list) {
     /* An unverified listing is not a conference anyone can plan around, so it
        is not one of the three cards. The calendar page names it instead. */
-    var next = list.filter(function (c) { return c.listed && c.end >= today; }).sort(function (a, b) { return a.start.localeCompare(b.start); }).slice(0, 3);
+    var next = list.filter(function (c) { return c.listed && c.end >= today && !HOME_EXCLUDE[c.id]; }).sort(function (a, b) { return a.start.localeCompare(b.start); }).slice(0, 3);
     if (!next.length) { grid.innerHTML = '<p class="empty" style="grid-column:1/-1">No upcoming conferences listed yet. <a class="text-link" href="submit-conference.html">Submit one</a>.</p>'; return; }
     grid.innerHTML = next.map(function (c, i) {
       /* Only a real time signal earns the label; the registration state is

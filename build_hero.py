@@ -33,6 +33,11 @@ END = '<!-- hero-board:end -->'
 CARDS_START = '<!-- conference-cards:start -->'
 CARDS_END = '<!-- conference-cards:end -->'
 
+# The home page does not promote PULSEMUN. Malak's instruction on 1 January
+# was "NO FREE PROMOTING": the row stays in the data file and on the Conferences
+# page, where it is one line among ten, and the home page carries none of it.
+HOME_EXCLUDE = {'pulsemun'}
+
 MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July',
           'August', 'September', 'October', 'November', 'December']
 DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
@@ -66,6 +71,16 @@ def card_label(a, b):
         return '%s %s %d' % (day, SHORT_MONTHS[x.month - 1], x.year)
     return '%d %s – %d %s %d' % (x.day, SHORT_MONTHS[x.month - 1],
                                  y.day, SHORT_MONTHS[y.month - 1], y.year)
+
+
+def month_label(a, b):
+    """The prose form the hero board uses: 8\u201310 January 2027."""
+    x, y = parse(a), parse(b)
+    if (x.month, x.year) == (y.month, y.year):
+        day = str(x.day) if x.day == y.day else '%d\u2013%d' % (x.day, y.day)
+        return '%s %s %d' % (day, MONTHS[x.month - 1], x.year)
+    return '%d %s \u2013 %d %s %d' % (x.day, MONTHS[x.month - 1], y.day,
+                                      MONTHS[y.month - 1], y.year)
 
 
 def money(n):
@@ -207,13 +222,30 @@ def stats(coming):
     }
 
 
+def open_to_individual(row):
+    """Can a delegate apply today, without going through a school or a faculty?"""
+    r = row.get('registration') or {}
+    if r.get('state') != 'open':
+        return False
+    if r.get('closes') and parse(r['closes']) < datetime.date.today():
+        return False
+    who = (r.get('who') or '').lower()
+    return not ('institution' in who or 'school' in who or 'universit' in who)
+
+
 def pick(rows, today):
-    """The next conference you can act on, and how many are still ahead."""
+    """The next conference a delegate can act on, and how many are still ahead.
+
+    A row on HOME_EXCLUDE is never picked: it is on the calendar, not on the
+    home page. A conference open only to institutions is not something a
+    visitor reading the home page can act on either."""
     coming = ahead(rows, today)
     for r in coming:
-        if (r.get('registration') or {}).get('state') == 'open':
+        if r.get('id') in HOME_EXCLUDE:
+            continue
+        if open_to_individual(r):
             return r, len(coming)
-    return (coming[0] if coming else None), len(coming)
+    return None, len(coming)
 
 
 def esc(s):
@@ -262,23 +294,58 @@ def desc_en(st, checked_label):
     return out
 
 
-def build(row, ahead_count, checked, st):
-    if not row:
-        return (START + '\n'
-                '      <aside class="hero-board">\n'
-                '        <p class="hb-label">No conference is open for registration yet</p>\n'
-                '        <p class="hb-foot">Dates and fees come from the organiser or from a listing, '
-                'and each line says which. <a class="text-link" href="conference.html?view=calendar">Open the calendar</a>.</p>\n'
-                '      </aside>\n'
-                '      ' + END)
-    name = row.get('name') or ''
-    city = row.get('city') or ''
-    venue = row.get('venue') or ''
-    where = city + (' \u00b7\u00a0' + venue if venue else '')
+def season_board_en(st, next_row, checked_label):
+    """The hero when no conference on the home page is open to a delegate.
+
+    It carries the idea instead of a conference: what the season looks like,
+    counted from the same data every other page reads, with the gaps named.
+    Nothing here is a claim about who can apply today, so it stays true
+    whichever way the registration states move."""
+    n = st['n']
+    sub = []
+    if st['listing']:
+        sub.append('%d from a listing' % st['listing'])
+    if st.get('unverified'):
+        sub.append('%d announced but not listed' % st['unverified'])
+    dates_sub = ', '.join(sub)
+    unpublished = n - st['fee']
+    facts = [('Dates', '%d confirmed by the organiser' % st['confirmed'], dates_sub),
+             ('Fees', '%d published' % st['fee'],
+              ('%d the organiser has not published' % unpublished) if unpublished else '')]
+    if next_row:
+        facts.append(('Next', '%s \u00b7 %s' % (next_row.get('name') or '',
+                                                 month_label(next_row['start'], next_row['end'])),
+                      '%s \u00b7 registration %s' % (next_row.get('city') or '',
+                                                      reg_short(next_row).lower())))
+    out = [START,
+           '      <aside class="hero-board" aria-label="The season, counted from the data">',
+           '        <p class="hb-label">The season, counted from the data</p>',
+           '        <a class="hb-name" href="conference.html?view=calendar">%d conference%s ahead</a>' % (
+               n, '' if n == 1 else 's'),
+           '        <dl class="hb-facts">']
+    for key, value, note in facts:
+        out.append('          <div><dt>%s</dt><dd>%s%s</dd></div>' % (
+            key, esc(value), (' <span>%s</span>' % esc(note)) if note else ''))
+    out.append('        </dl>')
+    out.append('        <p class="hb-foot">Every row on the calendar says who confirmed its dates and its fee, '
+               'and every fee the organiser has not published is marked as missing rather than left blank. '
+               'Checked %s.</p>' % checked_label)
+    out.append('      </aside>')
+    out.append('      ' + END)
+    return '\n'.join(out)
+
+
+def build(row, ahead_count, checked, st, next_row=None):
     checked_label = None
     if checked:
         d = parse(checked)
         checked_label = '%d %s %d' % (d.day, MONTHS[d.month - 1], d.year)
+    if not row:
+        return season_board_en(st, next_row, checked_label)
+    name = row.get('name') or ''
+    city = row.get('city') or ''
+    venue = row.get('venue') or ''
+    where = city + (' \u00b7\u00a0' + venue if venue else '')
     facts = [('When', when_label(row['start'], row['end']), dates_note(row)),
              ('Fee', fee_text(row), fee_note(row)),
              ('Where', where, 'venue not stated' if not venue else '')]
@@ -312,7 +379,8 @@ def cards(rows, today):
     # Same three cards home-events.js draws once the page has loaded: a row
     # nobody has dated is not one anyone can plan around, so it stays out of
     # this grid and the hero sentence accounts for it instead.
-    coming = [r for r in ahead(rows, today) if r.get('dates_state') != 'unverified'][:3]
+    coming = [r for r in ahead(rows, today)
+              if r.get('dates_state') != 'unverified' and r.get('id') not in HOME_EXCLUDE][:3]
     out = [CARDS_START]
     if not coming:
         out.append('        <p class="demo-note">No upcoming conference is listed yet. '
@@ -365,6 +433,41 @@ def fr_when_label(a, b):
         return '%s %d – %s %d %s %d' % (FR_DAYS[x.weekday()], x.day, FR_DAYS[y.weekday()],
                                         y.day, FR_MONTHS[y.month - 1], y.year)
     return '%s – %s' % (fr_day_label(x), fr_day_label(y))
+
+
+def fr_reg_short(row, today=None):
+    """L'état des inscriptions, en français, pour la phrase du bandeau."""
+    r = row.get('registration') or {}
+    state = r.get('state')
+    today = today or datetime.date.today()
+    if r.get('closes') and parse(r['closes']) < today and state in ('open', 'opens', 'restricted'):
+        return 'fermée'
+    return {
+        'open': 'ouverte',
+        'closed': 'fermée',
+        'restricted': 'sur invitation',
+        'not-open': 'pas encore ouverte',
+        'over': 'terminée',
+    }.get(state, 'non indiquée')
+
+
+def fr_month_label(a, b):
+    x, y = parse(a), parse(b)
+    if (x.month, x.year) == (y.month, y.year):
+        day = str(x.day) if x.day == y.day else '%d\u2013%d' % (x.day, y.day)
+        return '%s %s %d' % (day, FR_MONTHS[x.month - 1], x.year)
+    return '%d %s \u2013 %d %s %d' % (x.day, FR_MONTHS[x.month - 1], y.day,
+                                      FR_MONTHS[y.month - 1], y.year)
+
+
+def fr_card_label(a, b):
+    """La forme courte de la carte : 8\u201310 janv. 2027."""
+    x, y = parse(a), parse(b)
+    if (x.month, x.year) == (y.month, y.year):
+        day = str(x.day) if x.day == y.day else '%d\u2013%d' % (x.day, y.day)
+        return '%s %s %d' % (day, FR_MONTHS[x.month - 1][:4] + '.', x.year)
+    return '%d %s \u2013 %d %s %d' % (x.day, FR_MONTHS[x.month - 1][:4] + '.',
+                                      y.day, FR_MONTHS[y.month - 1][:4] + '.', y.year)
 
 
 def fr_fee_note(row):
@@ -421,31 +524,61 @@ def desc_fr(st, checked_label):
     return out
 
 
-def build_fr(row, ahead_count, checked, st):
-    if not row:
-        return (START + '\n'
-                '      <aside class="hero-board">\n'
-                '        <p class="hb-label">Aucune conférence ouverte aux inscriptions</p>\n'
-                '        <p class="hb-foot">Les dates et les frais viennent de l\u2019organisateur ou d\u2019une '
-                'annonce, et chaque ligne dit lequel. <a class="text-link" href="calendrier.html">Ouvrir le calendrier</a>.</p>\n'
-                '      </aside>\n'
-                '      ' + END)
-    name = row.get('name') or ''
-    city = row.get('city') or ''
-    venue = row.get('venue') or ''
-    where = city + (' \u00b7\u00a0' + venue if venue else '')
+def season_board_fr(st, next_row, checked_label):
+    n = st['n']
+    sub = []
+    if st['listing']:
+        sub.append('%d d\u2019apr\u00e8s une annonce' % st['listing'])
+    if st.get('unverified'):
+        sub.append(('1 annonc\u00e9e mais pas encore list\u00e9e' if st['unverified'] == 1
+                    else '%d annonc\u00e9es mais pas encore list\u00e9es' % st['unverified']))
+    dates_sub = ', '.join(sub)
+    unpublished = n - st['fee']
+    facts = [('Dates', '%d confirm\u00e9es par l\u2019organisateur' % st['confirmed'], dates_sub),
+             ('Frais', '%d publi\u00e9s' % st['fee'],
+              ('%d que l\u2019organisateur n\u2019a pas publi\u00e9s' % unpublished) if unpublished else '')]
+    if next_row:
+        facts.append(('Prochaine', '%s \u00b7 %s' % (next_row.get('name') or '',
+                                                     fr_month_label(next_row['start'], next_row['end'])),
+                      '%s \u00b7 inscriptions : %s' % (next_row.get('city') or '',
+                                                       fr_reg_short(next_row))))
+    out = [START,
+           '      <aside class="hero-board" aria-label="La saison, compt\u00e9e depuis les donn\u00e9es">',
+           '        <p class="hb-label">La saison, compt\u00e9e depuis les donn\u00e9es</p>',
+           '        <a class="hb-name" href="calendrier.html">%d conf\u00e9rence%s \u00e0 venir</a>' % (
+               n, '' if n == 1 else 's'),
+           '        <dl class="hb-facts">']
+    for key, value, note in facts:
+        out.append('          <div><dt>%s</dt><dd>%s%s</dd></div>' % (
+            key, esc(value), (' <span>%s</span>' % esc(note)) if note else ''))
+    out.append('        </dl>')
+    out.append('        <p class="hb-foot">Chaque ligne du calendrier dit qui a confirm\u00e9 ses dates et ses frais, '
+               'et des frais non publi\u00e9s sont signal\u00e9s comme manquants plut\u00f4t que laiss\u00e9s vides. '
+               'V\u00e9rifi\u00e9 le %s.</p>' % checked_label)
+    out.append('      </aside>')
+    out.append('      ' + END)
+    return '\n'.join(out)
+
+
+def build_fr(row, ahead_count, checked, st, next_row=None):
     checked_label = None
     if checked:
         d = parse(checked)
         checked_label = '%d %s %d' % (d.day, FR_MONTHS[d.month - 1], d.year)
+    if not row:
+        return season_board_fr(st, next_row, checked_label)
+    name = row.get('name') or ''
+    city = row.get('city') or ''
+    venue = row.get('venue') or ''
+    where = city + (' \u00b7\u00a0' + venue if venue else '')
     facts = [('Quand', fr_when_label(row['start'], row['end']), fr_dates_note(row)),
              ('Frais', fee_text(row), fr_fee_note(row)),
-             ('Lieu', where, 'lieu non précisé' if not venue else '')]
+             ('Lieu', where, 'lieu non pr\u00e9cis\u00e9' if not venue else '')]
     listing_reg = ((row.get('registration') or {}).get('source') == 'listing')
-    label = ('Ouverte aux inscriptions, d’après une annonce' if listing_reg
+    label = ('Ouverte aux inscriptions, d\u2019apr\u00e8s une annonce' if listing_reg
              else 'Ouverte aux inscriptions')
-    aria = ('La prochaine conférence qui prend les inscriptions' if listing_reg
-            else 'La prochaine conférence où l’on peut s’inscrire')
+    aria = ('La prochaine conf\u00e9rence qui prend les inscriptions' if listing_reg
+            else 'La prochaine conf\u00e9rence o\u00f9 l\u2019on peut s\u2019inscrire')
     out = [START,
            '      <aside class="hero-board" aria-label="%s">' % aria,
            '        <p class="hb-label">%s</p>' % label,
@@ -504,18 +637,20 @@ def main():
     rows = data.get('conferences') or []
     today = datetime.date.today()
     row, count = pick(rows, today)
-    st = stats(ahead(rows, today))
+    coming = ahead(rows, today)
+    st = stats(coming)
+    next_row = coming[0] if coming else None
     checked = data.get('checked')
     with open(INDEX, encoding='utf-8') as fh:
         page = fh.read()
-    page = replace_block(page, START, END, build(row, count, checked, st))
+    page = replace_block(page, START, END, build(row, count, checked, st, next_row))
     page = replace_desc(page, desc_en(st, checked_label_en(checked)))
     page = replace_block(page, CARDS_START, CARDS_END, cards(rows, today))
     with open(INDEX, 'w', encoding='utf-8') as fh:
         fh.write(page)
     with open(INDEX_FR, encoding='utf-8') as fh:
         page_fr = fh.read()
-    page_fr = replace_block(page_fr, START, END, build_fr(row, count, checked, st))
+    page_fr = replace_block(page_fr, START, END, build_fr(row, count, checked, st, next_row))
     page_fr = replace_desc(page_fr, desc_fr(st, checked_label_fr(checked)))
     with open(INDEX_FR, 'w', encoding='utf-8') as fh:
         fh.write(page_fr)
