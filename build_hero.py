@@ -112,9 +112,14 @@ def reg_note(row):
     return ''
 
 
-def reg_short(row):
+def reg_short(row, today=None):
     r = row.get('registration') or {}
     state = r.get('state')
+    today = today or datetime.date.today()
+    # Same rule the pages apply: a closing date that has passed closes the
+    # window, even if the row still says it is open or restricted.
+    if r.get('closes') and parse(r['closes']) < today and state in ('open', 'opens', 'restricted'):
+        return 'Closed'
     if state == 'open':
         return 'Open'
     if state == 'closed':

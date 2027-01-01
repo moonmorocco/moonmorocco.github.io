@@ -79,6 +79,11 @@
 
   function regLabel(e, notes) {
     var r = e.registration || {}, t = todayIso(), who = (notes && notes.who) || r.who;
+    /* Une date de clôture passée ferme la fenêtre, même si la fiche dit encore
+       ouvert ou réservé. */
+    if (r.closes && r.closes < t && (r.state === 'open' || r.state === 'opens' || r.state === 'restricted')) {
+      return 'Fermé depuis le ' + dateShort(r.closes);
+    }
     if (r.state === 'opens') {
       if (!r.opens) return 'Pas encore ouvert';
       if (r.opens > t) return 'Ouvre le ' + dateShort(r.opens);
@@ -94,6 +99,9 @@
   }
   function regShort(e, notes) {
     var r = e.registration || {}, t = todayIso(), who = (notes && notes.who) || r.who;
+    if (r.closes && r.closes < t && (r.state === 'open' || r.state === 'opens' || r.state === 'restricted')) {
+      return 'Fermé';
+    }
     if (r.state === 'opens') {
       if (!r.opens) return 'Pas encore ouvert';
       if (r.opens > t) return 'Ouvre le ' + dateShort(r.opens);

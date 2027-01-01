@@ -228,6 +228,12 @@
   }
   function regLabel(e, today) {
     var r = e.registration || {}, t = today || todayIso();
+    /* A window with a closing date behind it is closed, whatever the row still
+       says. A state left at open, opens or restricted after its own deadline is
+       the same stale claim as a badge nobody re-read. */
+    if (r.closes && r.closes < t && (r.state === 'open' || r.state === 'opens' || r.state === 'restricted')) {
+      return 'Closed since ' + shortDate(r.closes);
+    }
     if (r.state === 'opens') {
       if (!r.opens) return 'Not open yet';
       if (r.opens > t) return 'Opens ' + shortDate(r.opens);
@@ -243,6 +249,9 @@
   }
   function regShort(e, today) {
     var r = e.registration || {}, t = today || todayIso();
+    if (r.closes && r.closes < t && (r.state === 'open' || r.state === 'opens' || r.state === 'restricted')) {
+      return 'Closed';
+    }
     if (r.state === 'opens') {
       if (!r.opens) return 'Not open yet';
       if (r.opens > t) return 'Opens ' + shortDate(r.opens);
