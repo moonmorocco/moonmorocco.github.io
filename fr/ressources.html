@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08050f">
+  <link rel="icon" href="../favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="../icon-192.png">
+  <meta name="description" content="Points de départ pour la recherche MUN : documents de l’ONU, votes, jurisprudence, données et organisations régionales, plus les outils qui servent en séance.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MOON - MUN Morocco">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:title" content="Points de départ pour la recherche MUN — MOON MUN Maroc">
+  <meta property="og:description" content="Points de départ pour la recherche MUN : documents de l’ONU, votes, jurisprudence, données et organisations régionales, plus les outils qui servent en séance.">
+  <meta property="og:url" content="https://moonmorocco.github.io/fr/ressources.html">
+  <meta property="og:image" content="https://moonmorocco.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://moonmorocco.github.io/fr/ressources.html">
+  <link rel="alternate" hreflang="fr" href="https://moonmorocco.github.io/fr/ressources.html">
+  <link rel="alternate" hreflang="en" href="https://moonmorocco.github.io/resources.html">
+  <link rel="alternate" hreflang="x-default" href="https://moonmorocco.github.io/resources.html">
+  <title>Points de départ pour la recherche MUN — MOON MUN Maroc</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="fr.css">
+  <link rel="stylesheet" href="../toolkit-tools.css">
+  <script src="../theme.js"></script>
+  <link rel="manifest" href="../manifest.json">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Accueil MOON"><span class="brand-copy"><strong>MOON</strong></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" focusable="false"><line x1="3" y1="6" x2="17" y2="6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><line x1="3" y1="10" x2="17" y2="10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><line x1="3" y1="14" x2="17" y2="14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    <form class="hdr-search" role="search" action="recherche.html" method="get"><span class="hdr-search-icon" aria-hidden="true"><svg viewBox="0 0 20 20" width="16" height="16" focusable="false"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.7"/><line x1="12.7" y1="12.7" x2="17" y2="17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span><input type="search" name="q" placeholder="Rechercher dans le site" aria-label="Rechercher dans le site" autocomplete="off"></form>
+    <div class="header-actions"><a class="button button-small button-outline" href="index.html#join">Rejoindre la communauté</a></div>
+  </header>
+
+  <main>
+    <section class="section-wrap page-hero">
+      <h1 class="page-title">Points de départ pour <span>la recherche MUN.</span></h1>
+      <p class="section-lede">Résolutions, votes, arrêts, mandats et positions des pays, sur les sites qui les publient. Tout est gratuit, sans compte. En dessous, les outils qui servent en séance.</p>
+    </section>
+    <section class="section-wrap section-block tight-top" id="outils">
+      <div class="section-heading"><div><h2>Les outils de <span>la salle.</span></h2></div><p class="heading-note">Minuteur de parole, guide des motions, constructeur de résolution, glossaire, liste de contrôle et planificateur de note. Tout fonctionne dans ce navigateur.</p></div>
+      <nav class="topic-toc" aria-label="Outils"><a href="#timer">Minuteur</a><a href="#motions">Motions</a><a href="#resolution">Résolution</a><a href="#glossary">Glossaire</a><a href="#checklist">Liste de contrôle</a><a href="#planner">Note de position</a></nav>
+      <div class="toolkit-body">
+      <div class="c-card tt-timer" id="timer">
+        <h2 class="card-title">Minuteur de parole</h2>
+        <p class="section-lede guide-lede">Réglez le temps de parole et lancez. Les chiffres virent à l’ambre à 15 secondes et au rouge à 5.</p>
+        <div class="tt-clock-wrap">
+          <div class="timer-big tt-clock" id="ttClock" role="timer" aria-label="Temps restant">1:00</div>
+          <div class="timer-bar tt-bar"><div id="ttBar" style="width:100%"></div></div>
+          <p class="tt-status" id="ttStatus" aria-live="polite">Prêt</p>
+        </div>
+        <div class="tt-controls">
+          <button type="button" class="button button-primary" id="ttStart">Démarrer</button>
+          <button type="button" class="button button-ghost" id="ttReset">Réinitialiser</button>
+          <button type="button" class="button button-ghost" id="ttPlus">+30 s</button>
+          <button type="button" class="button button-ghost" id="ttFull">Plein écran</button>
+        </div>
+        <div class="tt-set">
+          <label class="tt-len" for="ttLen">Temps de parole
+            <input id="ttLen" type="number" min="5" max="3600" step="5" value="60" inputmode="numeric" aria-label="Temps de parole en secondes">
+            <span>secondes</span>
+          </label>
+          <div class="preset-row tt-presets" id="ttPresets" role="group" aria-label="Durées de parole courantes">
+            <button type="button" data-sec="30">0:30</button>
+            <button type="button" data-sec="45">0:45</button>
+            <button type="button" data-sec="60">1:00</button>
+            <button type="button" data-sec="90">1:30</button>
+            <button type="button" data-sec="120">2:00</button>
+            <button type="button" data-sec="180">3:00</button>
+          </div>
+          <label class="tt-sound" for="ttSound"><input type="checkbox" id="ttSound" checked> Son</label>
+        </div>
+        <p class="demo-note">La barre d’espace lance et met en pause, R réinitialise, tant que le minuteur est à l’écran. Fonctionne sans connexion une fois la page chargée.</p>
+      </div>
+
+      <div class="c-card" id="motions">
+        <h2 class="card-title">Guide des motions</h2>
+        <p class="section-lede guide-lede">Les motions et les points les plus courants. La formulation et l’ordre varient selon la conférence : suivez votre règlement intérieur.</p>
+        <div class="table-wrap"><table class="motion-table"><thead><tr><th>Motion ou point</th><th>Ce qu’elle fait</th><th>Quand l’utiliser</th></tr></thead><tbody><tr><th scope="row">Fixer l’ordre du jour</th><td>Choisit le sujet que le comité débat en premier.</td><td>Au tout début de la séance.</td></tr><tr><th scope="row">Ouvrir la liste des orateurs</th><td>Lance le débat formel, avec des orateurs dans l’ordre.</td><td>Une fois l’ordre du jour fixé.</td></tr><tr><th scope="row">Caucus modéré</th><td>Des discours courts et chronométrés sur un sous-sujet précis. Précisez le sujet, la durée totale et le temps de parole.</td><td>Pendant le débat, pour concentrer la discussion.</td></tr><tr><th scope="row">Caucus non modéré</th><td>Un temps libre pour discuter, négocier et rédiger des textes. Précisez la durée.</td><td>Quand les délégués doivent former des blocs et rédiger.</td></tr><tr><th scope="row">Présenter un document de travail ou un projet de résolution</th><td>Présente des propositions écrites que le comité examine.</td><td>Une fois assez de parrains et de signataires inscrits.</td></tr><tr><th scope="row">Rappel au règlement</th><td>Corrige une erreur de procédure ou un écart aux règles.</td><td>À tout moment, mais seulement sur la procédure.</td></tr><tr><th scope="row">Point de privilège personnel</th><td>Demande un confort matériel : parler plus fort, changer de salle.</td><td>À tout moment ; ne peut pas interrompre un orateur sauf urgence.</td></tr><tr><th scope="row">Question de procédure</th><td>Pose au président une question sur les règles ou sur la suite.</td><td>Quand la parole est ouverte.</td></tr><tr><th scope="row">Point d’information</th><td>Pose une question à l’orateur après son discours.</td><td>Quand l’orateur a cédé son temps aux questions.</td></tr><tr><th scope="row">Droit de réponse</th><td>Répond à une remarque qui a insulté votre pays.</td><td>Juste après la remarque ; le président décide.</td></tr><tr><th scope="row">Clore le débat</th><td>Met fin au débat sur le point en cours et passe au vote.</td><td>Quand la plupart des délégués sont prêts à voter.</td></tr><tr><th scope="row">Lever la séance</th><td>Met fin à la séance jusqu’à la prochaine réunion prévue.</td><td>À la fin d’une séance.</td></tr></tbody></table></div>
+      </div>
+
+      <div class="c-card tt-res" id="resolution">
+        <h2 class="card-title">Projet de résolution et document de travail</h2>
+        <p class="section-lede guide-lede">Écrivez chaque clause une seule fois. Le constructeur pose la ponctuation, numérote les clauses du dispositif et lettre les sous-clauses (a, b, c). Collez le texte dans un document : les mots d’attaque arrivent en italique.</p>
+        <div class="tt-build">
+          <div class="tt-editor">
+            <div class="planner-grid">
+              <label>Comité<input id="rs-committee" placeholder="Conseil des droits de l’homme" autocomplete="off"></label>
+              <label>Sujet<input id="rs-topic" placeholder="Liberté d’expression et droits numériques" autocomplete="off"></label>
+              <label>Parrains<input id="rs-sponsors" placeholder="Maroc, Chili, Indonésie" autocomplete="off"></label>
+              <label>Signataires<input id="rs-signatories" placeholder="12 délégations" autocomplete="off"></label>
+            </div>
+            <div class="tt-clause-head">
+              <h3>Clauses du préambule</h3>
+              <button type="button" class="tt-add" id="rsAddPre">Ajouter une clause</button>
+            </div>
+            <ol class="tt-clauses" id="rsPre"></ol>
+            <div class="tt-clause-head">
+              <h3>Clauses du dispositif</h3>
+              <button type="button" class="tt-add" id="rsAddOp">Ajouter une clause</button>
+            </div>
+            <ol class="tt-clauses" id="rsOp"></ol>
+            <div class="timer-actions tt-res-actions">
+              <button type="button" class="button button-primary" id="rsCopy">Copier la résolution</button>
+              <button type="button" class="button button-ghost" id="rsDownload">Télécharger en .txt</button>
+            </div>
+          </div>
+          <div class="tt-preview">
+            <h3 class="tt-preview-head">Aperçu</h3>
+            <div class="tt-paper" id="rsPreview"></div>
+            <p class="demo-note">Style onusien : une virgule après chaque clause du préambule, un point-virgule après chaque clause du dispositif, un point final à la fin. Un projet qui n’a qu’une seule clause du dispositif n’est pas numéroté. Certaines conférences soulignent les mots d’attaque au lieu de les mettre en italique. Dans d’autres guides, les clauses du dispositif s’appellent clauses opératives.</p>
+          </div>
+        </div>
+        <datalist id="ttPreVerbs"><option>Affirmant</option><option>Alarmé par</option><option>Approuvant</option><option>Ayant adopté</option><option>Ayant entendu</option><option>Ayant examiné</option><option>Ayant reçu</option><option>Ayant étudié</option><option>Cherchant à</option><option>Conscient de</option><option>Considérant</option><option>Convaincu</option><option>Croyant</option><option>Déclarant</option><option>Déplorant</option><option>Désireux de</option><option>Exprimant sa reconnaissance</option><option>Gardant à l’esprit</option><option>Gardant présent à l’esprit</option><option>Guidé par</option><option>Insistant sur</option><option>Mettant l’accent sur</option><option>Notant</option><option>Notant avec préoccupation</option><option>Notant avec reconnaissance</option><option>Notant avec regret</option><option>Notant avec satisfaction</option><option>Observant</option><option>Pleinement conscient</option><option>Prenant conscience de</option><option>Prenant en compte</option><option>Prenant note</option><option>Profondément préoccupé</option><option>Profondément regrettant</option><option>Rappelant</option><option>Reconnaissant</option><option>Regrettant</option><option>Remplissant</option><option>Réaffirmant</option><option>Sachant</option><option>Se félicitant de</option><option>Se référant à</option><option>Soucieux de</option><option>Soulignant</option></datalist>
+        <datalist id="ttOpVerbs"><option>Accepte</option><option>Affirme</option><option>Appelle</option><option>Appelle instamment</option><option>Approuve</option><option>Arrête</option><option>Attire l’attention sur</option><option>Autorise</option><option>Cherche à</option><option>Condamne</option><option>Condamne fermement</option><option>Confirme</option><option>Considère</option><option>Décide</option><option>Déclare</option><option>Déplore</option><option>Désigne</option><option>Encourage</option><option>Entérine</option><option>Exhorte</option><option>Exhorte instamment</option><option>Exprime l’espoir</option><option>Exprime sa reconnaissance</option><option>Félicite</option><option>Invite</option><option>Invite en outre</option><option>Prend note</option><option>Prend note de</option><option>Proclame</option><option>Prie</option><option>Prie en outre</option><option>Rappelle</option><option>Recommande</option><option>Recommande en outre</option><option>Regrette</option><option>Réaffirme</option><option>Souligne</option><option>Soutient</option><option>Suggère</option><option>Transmet</option></datalist>
+      </div>
+
+      <div class="c-card" id="glossary">
+        <h2 class="card-title">Glossaire</h2>
+        <p class="section-lede guide-lede">Ce que vous entendez dans les dix premières minutes, et ce qu’il faut faire quand vous l’entendez.</p>
+        <dl class="tt-gloss">
+          <div class="tt-gloss-item">
+            <dt>Caucus modéré</dt>
+            <dd><p>Un temps de séance découpé en discours courts sur un seul sous-sujet précis. La motion précise le sujet, la durée totale et le temps de parole.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Levez votre pancarte quand le président ouvre la parole, et faites un seul point sur le sous-sujet au lieu de reprendre toute votre position.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Caucus non modéré</dt>
+            <dd><p>Un temps libre, sans liste d’orateurs. Les délégués circulent dans la salle pour négocier et rédiger.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Allez d’abord vers les délégations les plus proches de votre position. Repartez avec le nom de votre pays sur un projet ou sur une clause.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Rappel au règlement</dt>
+            <dd><p>Vous dites que le président ou le comité a enfreint une règle de procédure.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Dites « Rappel au règlement » pour interrompre, puis attendez d’avoir la parole. Nommez la règle en une phrase. Ce n’est pas un moyen de contester ce qu’un orateur a dit.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Question de procédure</dt>
+            <dd><p>Une question posée au président sur les règles, ou sur ce qui va suivre.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Levez votre pancarte et posez une question courte : « Cette motion doit-elle être appuyée ? »</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Motion de prolongation</dt>
+            <dd><p>Demande plus de temps pour un caucus, ou un temps de parole plus long, avant la fin du temps imparti.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Dites quoi et combien de temps : « Motion de prolongation du caucus modéré de cinq minutes. » La plupart des règlements exigent la majorité simple, et certains limitent la prolongation à la durée du caucus d’origine.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Signataire</dt>
+            <dd><p>Une délégation qui signe un projet pour qu’il puisse être présenté. Signer ne veut pas dire soutenir.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Signez les projets que vous voulez voir débattus, même ceux contre lesquels vous voterez. Le président annonce combien de signatures un texte doit réunir pour être présenté.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Parrain</dt>
+            <dd><p>Un auteur du projet. Un parrain est censé le défendre et voter pour.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Ne parrainez que ce que vous défendrez à la tribune. Quand un texte est présenté, le président lit la liste des parrains à voix haute.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Division de la question</dt>
+            <dd><p>Une motion pour voter séparément sur des parties d’un projet, plutôt que sur le texte entier.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Le délégué qui la présente dit comment découper le texte, clause par clause. Si elle passe, chaque partie est votée et les parties rejetées sont retirées du projet.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Vote par appel nominal</dt>
+            <dd><p>Le président appelle le rôle et chaque délégation répond à son nom, au lieu de lever la pancarte.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Répondez oui, non, abstention, ou « passage ». Si vous passez, vous votez au second tour et vous ne pouvez pas vous abstenir. Si vous votez contre la position annoncée de votre pays, demandez à expliquer votre vote, puis faites-le.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Pancarte</dt>
+            <dd><p>La carte au nom de votre pays, parfois appelée carton. C’est en la levant que vous obtenez la parole, soulevez un point ou votez.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Gardez-la face visible devant vous. Levez-la haut et tenez-la immobile jusqu’à ce que le président la voie.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Bureau</dt>
+            <dd><p>La table à l’avant du comité, où siègent le président, le vice-président et le secrétariat.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Adressez-vous au président, pas à la salle. Les notes, les projets et les demandes vont au bureau, pas au délégué d’à côté.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Bloc</dt>
+            <dd><p>Un groupe de délégations aux positions proches, qui se concertent et rédigent ensemble.</p><p class="tt-do"><strong>Quand vous l’entendez</strong>Rejoignez le bloc le plus proche de la position de votre pays dès le premier caucus non modéré. Arrivez avec une clause que vous savez défendre : c’est ainsi qu’on entre sur une liste de parrains.</p></dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="c-card" id="checklist">
+        <h2 class="card-title">Liste de contrôle de la première conférence</h2>
+        <p class="section-lede guide-lede">Les cases cochées restent dans ce navigateur. Vous retrouvez la liste là où vous l’avez laissée.</p>
+        <div class="tt-check">
+          <div class="tt-check-group">
+            <h3>Ce qu’il faut apporter</h3>
+            <ul>
+              <li><label><input type="checkbox" data-k="bring-rules"> Votre règlement intérieur, imprimé ou enregistré hors ligne.</label></li>
+              <li><label><input type="checkbox" data-k="bring-paper"> Votre note de position et vos recherches, lisibles sans connexion.</label></li>
+              <li><label><input type="checkbox" data-k="bring-notes"> Un carnet et deux stylos.</label></li>
+              <li><label><input type="checkbox" data-k="bring-laptop"> Un ordinateur portable ou une tablette avec son chargeur, et un adaptateur si vous voyagez.</label></li>
+              <li><label><input type="checkbox" data-k="bring-schedule"> Le programme de la conférence et la salle de votre comité.</label></li>
+              <li><label><input type="checkbox" data-k="bring-water"> De l’eau et de quoi manger entre les séances.</label></li>
+              <li><label><input type="checkbox" data-k="bring-clothes"> Des vêtements conformes au code vestimentaire, et une couche que vous pouvez retirer.</label></li>
+            </ul>
+          </div>
+          <div class="tt-check-group">
+            <h3>La veille</h3>
+            <ul>
+              <li><label><input type="checkbox" data-k="night-read"> Lisez votre note de position à voix haute une fois, en vous chronométrant. Ramenez-la au temps de parole de votre comité.</label></li>
+              <li><label><input type="checkbox" data-k="night-speech"> Écrivez le discours d’ouverture : une accroche, la position de votre pays, une proposition concrète, une demande d’appui.</label></li>
+              <li><label><input type="checkbox" data-k="night-clauses"> Rédigez deux ou trois clauses que vous pouvez poser sur la table dès le premier caucus non modéré.</label></li>
+              <li><label><input type="checkbox" data-k="night-redlines"> Fixez vos lignes rouges : ce que vous n’accepterez pas dans un texte, et ce que vous pouvez négocier.</label></li>
+              <li><label><input type="checkbox" data-k="night-allies"> Listez les cinq délégations à qui parler en premier, et pourquoi chacune.</label></li>
+              <li><label><input type="checkbox" data-k="night-agenda"> Sachez quel sujet votre pays veut débattre en premier, pour savoir comment voter sur l’ordre du jour.</label></li>
+              <li><label><input type="checkbox" data-k="night-charge"> Chargez tout et téléchargez ce qu’il vous faut. Partez du principe qu’il n’y aura pas de wifi.</label></li>
+            </ul>
+          </div>
+          <div class="tt-check-group">
+            <h3>Les cinq premières minutes</h3>
+            <ul>
+              <li><label><input type="checkbox" data-k="five-seat"> Asseyez-vous là où vous voyez le bureau et l’écran, et posez votre pancarte avant l’appel.</label></li>
+              <li><label><input type="checkbox" data-k="five-roll"> Répondez clairement à l’appel : « présent », ou « présent et votant » si vous ne comptez vous abstenir sur aucun vote de fond.</label></li>
+              <li><label><input type="checkbox" data-k="five-times"> Notez le temps de parole et les règles de caucus annoncés par le président. Ils changent d’une conférence à l’autre.</label></li>
+              <li><label><input type="checkbox" data-k="five-agenda"> Notez l’ordre du jour proposé par le président, et comment vous allez voter.</label></li>
+              <li><label><input type="checkbox" data-k="five-list"> Levez votre pancarte à l’ouverture de la liste des orateurs. Parler tôt donne le ton pour votre délégation.</label></li>
+              <li><label><input type="checkbox" data-k="five-allies"> Avant le premier caucus non modéré, trouvez les deux délégations les plus proches de votre position.</label></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="c-card planner" id="planner">
+        <h2 class="card-title">Planificateur de note de position</h2>
+        <p class="section-lede guide-lede">Remplissez chaque partie, puis copiez ou téléchargez votre plan. Tout reste dans votre navigateur.</p>
+        <div class="planner-grid">
+          <label>Pays ou délégation<input id="pp-country" placeholder="ex. Maroc"></label>
+          <label>Comité<input id="pp-committee" placeholder="ex. CDH"></label>
+          <label class="wide">Sujet<input id="pp-topic" placeholder="ex. Liberté d’expression et droits numériques"></label>
+          <label class="wide">1. Contexte : quel est le problème, et pourquoi compte-t-il ?<textarea id="pp-bg" rows="4"></textarea></label>
+          <label class="wide">2. Action internationale passée : traités, résolutions, programmes<textarea id="pp-past" rows="4"></textarea></label>
+          <label class="wide">3. Position de votre pays : déclarations, lois, votes<textarea id="pp-pos" rows="4"></textarea></label>
+          <label class="wide">4. Solutions proposées : précises, financées et mesurables<textarea id="pp-sol" rows="4"></textarea></label>
+          <label class="wide">5. Sources : liens et documents utilisés<textarea id="pp-src" rows="3"></textarea></label>
+        </div>
+        <div class="timer-actions"><button type="button" class="button button-primary" id="ppCopy">Copier le plan</button><button type="button" class="button button-ghost" id="ppDownload">Télécharger en .txt</button><button type="button" class="button button-ghost" id="ppClear">Effacer</button></div>
+      </div>
+
+      
+      </div>
+      <p class="demo-note">Vous présidez plutôt que de représenter un pays ? La séance se mène sur la <a class="text-link" href="../chair.html" hreflang="en">console de présidence</a> : appel, liste des orateurs, motions, votes et journal de séance.</p>
+    </section>
+    <section class="section-wrap section-block tight-top">
+      <h2 class="sr-only">Sources de recherche</h2>
+      <div class="res-section"><h3>Nations Unies</h3><div class="res-grid">
+        <a class="res-card" href="https://www.un.org/en/" target="_blank" rel="noopener"><strong>ONU</strong><small>Actualités, documents et informations officiels</small></a>
+        <a class="res-card" href="https://digitallibrary.un.org/" target="_blank" rel="noopener"><strong>Bibliothèque numérique de l’ONU</strong><small>Résolutions, votes et documents</small></a>
+        <a class="res-card" href="https://news.un.org/en/" target="_blank" rel="noopener"><strong>ONU Info</strong><small>L’actualité quotidienne du système des Nations Unies</small></a>
+        <a class="res-card" href="https://webtv.un.org/en" target="_blank" rel="noopener"><strong>ONU Web TV</strong><small>Séances en direct et archives</small></a>
+        <a class="res-card" href="https://www.un.org/en/about-us/un-charter" target="_blank" rel="noopener"><strong>Charte des Nations Unies</strong><small>Le texte fondateur de l’ONU</small></a>
+        <a class="res-card" href="https://gadebate.un.org/en" target="_blank" rel="noopener"><strong>Débat général</strong><small>Le discours annuel de chaque pays à l’Assemblée générale</small></a>
+      </div></div>
+      <div class="res-section"><h3>Paix, sécurité et droit</h3><div class="res-grid">
+        <a class="res-card" href="https://www.un.org/securitycouncil/" target="_blank" rel="noopener"><strong>Conseil de sécurité</strong><small>Mandats, séances et résolutions</small></a>
+        <a class="res-card" href="https://www.securitycouncilreport.org/" target="_blank" rel="noopener"><strong>Security Council Report</strong><small>Prévisions et analyses indépendantes, chaque mois</small></a>
+        <a class="res-card" href="https://www.icj-cij.org/" target="_blank" rel="noopener"><strong>Cour internationale de Justice</strong><small>Affaires, arrêts et avis consultatifs</small></a>
+        <a class="res-card" href="https://www.crisisgroup.org/" target="_blank" rel="noopener"><strong>International Crisis Group</strong><small>Analyse des conflits et CrisisWatch</small></a>
+        <a class="res-card" href="https://peacekeeping.un.org/en" target="_blank" rel="noopener"><strong>Maintien de la paix</strong><small>Missions, mandats et réforme</small></a>
+        <a class="res-card" href="https://reliefweb.int/" target="_blank" rel="noopener"><strong>ReliefWeb</strong><small>Rapports et mises à jour humanitaires</small></a>
+      </div></div>
+      <div class="res-section"><h3>Droits humains et action humanitaire</h3><div class="res-grid">
+        <a class="res-card" href="https://www.ohchr.org/" target="_blank" rel="noopener"><strong>HCDH</strong><small>Le bureau des droits de l’homme et les organes de traités</small></a>
+        <a class="res-card" href="https://www.hrw.org/" target="_blank" rel="noopener"><strong>Human Rights Watch</strong><small>Rapports sur les droits dans le monde</small></a>
+        <a class="res-card" href="https://www.amnesty.org/en/" target="_blank" rel="noopener"><strong>Amnesty International</strong><small>Enquêtes et campagnes</small></a>
+        <a class="res-card" href="https://www.unhcr.org/" target="_blank" rel="noopener"><strong>HCR</strong><small>Données et rapports sur les réfugiés</small></a>
+        <a class="res-card" href="https://www.unocha.org/" target="_blank" rel="noopener"><strong>OCHA</strong><small>Coordination et appels humanitaires</small></a>
+        <a class="res-card" href="https://www.unwomen.org/en" target="_blank" rel="noopener"><strong>ONU Femmes</strong><small>Recherche et données sur l’égalité</small></a>
+      </div></div>
+      <div class="res-section"><h3>Données et statistiques</h3><div class="res-grid">
+        <a class="res-card" href="https://data.worldbank.org/" target="_blank" rel="noopener"><strong>Banque mondiale, données ouvertes</strong><small>Indicateurs économiques et de développement</small></a>
+        <a class="res-card" href="https://ourworldindata.org/" target="_blank" rel="noopener"><strong>Our World in Data</strong><small>Graphiques et explications sur les enjeux mondiaux</small></a>
+        <a class="res-card" href="https://data.who.int/" target="_blank" rel="noopener"><strong>Données de l’OMS</strong><small>Statistiques sanitaires mondiales</small></a>
+        <a class="res-card" href="https://data.un.org/" target="_blank" rel="noopener"><strong>Données de l’ONU</strong><small>Statistiques de tout le système onusien</small></a>
+        <a class="res-card" href="https://unstats.un.org/sdgs/" target="_blank" rel="noopener"><strong>Indicateurs des ODD</strong><small>Les progrès sur chaque objectif de développement durable</small></a>
+        <a class="res-card" href="https://uis.unesco.org/" target="_blank" rel="noopener"><strong>Institut de statistique de l’UNESCO</strong><small>Données sur l’éducation, la science et la culture</small></a>
+      </div></div>
+      <div class="res-section"><h3>Organisations régionales</h3><div class="res-grid">
+        <a class="res-card" href="https://au.int/" target="_blank" rel="noopener"><strong>Union africaine</strong><small>Décisions, Agenda 2063 et Conseil de paix et de sécurité</small></a>
+        <a class="res-card" href="https://european-union.europa.eu/" target="_blank" rel="noopener"><strong>Union européenne</strong><small>Institutions, droit et politiques</small></a>
+        <a class="res-card" href="https://www.lasportal.org/" target="_blank" rel="noopener"><strong>Ligue des États arabes</strong><small>Coopération régionale arabe</small></a>
+        <a class="res-card" href="https://www.oic-oci.org/" target="_blank" rel="noopener"><strong>Organisation de la coopération islamique</strong><small>La voix collective du monde musulman</small></a>
+        <a class="res-card" href="https://www.ecowas.int/" target="_blank" rel="noopener"><strong>CEDEAO</strong><small>Communauté économique ouest-africaine</small></a>
+        <a class="res-card" href="https://www.afdb.org/" target="_blank" rel="noopener"><strong>Banque africaine de développement</strong><small>Financement du développement en Afrique</small></a>
+      </div></div>
+      <div class="res-section"><h3>Compétences MUN et guides</h3><div class="res-grid">
+        <a class="res-card" href="https://outreach.un.org/mun/" target="_blank" rel="noopener"><strong>Ressources Model UN de l’ONU</strong><small>Le programme officiel de l’ONU pour le Model UN</small></a>
+        <a class="res-card" href="https://unausa.org/model-un/" target="_blank" rel="noopener"><strong>UNA-USA Model UN</strong><small>Guides sur le règlement, la recherche et la rédaction</small></a>
+        <a class="res-card" href="https://bestdelegate.com/" target="_blank" rel="noopener"><strong>Best Delegate</strong><small>Conseils sur les discours, les résolutions et la stratégie</small></a>
+        <a class="res-card" href="https://www.cfr.org/" target="_blank" rel="noopener"><strong>Council on Foreign Relations</strong><small>Notes de contexte sur les enjeux mondiaux</small></a>
+        <a class="res-card" href="https://www.chathamhouse.org/" target="_blank" rel="noopener"><strong>Chatham House</strong><small>Analyse de politiques et recherche d’experts</small></a>
+        <a class="res-card" href="academie.html"><strong>Académie MOON</strong><small>Les guides de comité sur ce site</small></a>
+      </div></div>
+      <p class="demo-note">Les liens ouvrent des sites externes que MOON ne contrôle pas. Vérifiez qu’une source est à jour et crédible avant de la citer.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-top"><a class="brand" href="index.html" aria-label="Accueil MOON"><span class="brand-mark" aria-hidden="true"><svg viewBox="6 2 60 60" xmlns="http://www.w3.org/2000/svg" focusable="false"><circle class="lg" cx="30" cy="36" r="22" fill="none" stroke-width="2.5"/><ellipse class="lg" cx="30" cy="36" rx="9" ry="22" fill="none" stroke-width="2.5"/><line class="lg" x1="8" y1="36" x2="52" y2="36" stroke-width="2.5"/><path class="lg2" d="M12,27 Q30,32 48,27 M12,45 Q30,40 48,45" fill="none" stroke-width="2"/><g transform="translate(10.5,-2.6) scale(0.3)"><path class="lm" d="M155,29 A34 34 0 1 0 155,95 A40 40 0 0 1 155,29 Z"/></g></svg></span><span class="brand-copy"><strong>MOON</strong><small>MUN MOROCCO</small></span></a></div>
+    
+    <nav class="footer-nav" aria-label="Pied de page"><a href="index.html">Accueil</a><a href="calendrier.html">Conférences</a><a href="academie.html">Académie</a><a href="boite-a-outils.html">Commandes de séance</a><a href="ressources.html">Ressources</a><a href="reglages.html">Réglages</a><a href="contact.html">Contacter l’équipe</a><a href="confidentialite.html">Confidentialité</a></nav>
+    <div class="footer-bottom"><span>© <span id="year"></span> MOON — MUN Morocco. Projet communautaire indépendant. <a href="../index.html" hreflang="en">Édition anglaise</a></span></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="fr-nav.js"></script>
+  <script src="fr-toolkit.js"></script>
+  <script src="../supabase-config.js"></script>
+  <script src="../views.js"></script>
+</body>
+</html>

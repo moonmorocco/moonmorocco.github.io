@@ -40,6 +40,7 @@
     'committee-unesco.html': 'fr/comite-unesco.html',
     'committee-unep.html': 'fr/comite-pnue.html',
     'settings.html': 'fr/reglages.html',
+    'resources.html': 'fr/ressources.html',
     'search.html': 'fr/recherche.html',
     'privacy.html': 'fr/confidentialite.html',
     'contact.html': 'fr/contact.html'
@@ -176,7 +177,7 @@
     { label: T.learn, items: [
       { href: 'academie.html', label: T.academy },
       { href: 'boite-a-outils.html', label: T.toolkit },
-      { href: '../resources.html', label: T.resources, en: true }
+      { href: 'ressources.html', label: T.resources }
     ] },
     { label: null, items: [
       { href: 'reglages.html', label: T.settings }
@@ -192,6 +193,7 @@
     if (name === 'academie.html') return file === 'academie.html' || file === 'articles.html' ||
       /^comite-/.test(file) || file === 'positions-pays.html';
     if (name === 'boite-a-outils.html') return file === 'boite-a-outils.html';
+    if (name === 'ressources.html') return file === 'ressources.html';
     if (name === 'reglages.html') return file === 'reglages.html' || file === 'confidentialite.html' || file === 'contact.html';
     if (name === 'calendrier.html') return file === 'calendrier.html' || file === 'conference.html';
     return file === name;

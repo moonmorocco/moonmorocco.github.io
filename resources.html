@@ -6,24 +6,25 @@
   <meta name="theme-color" content="#08050f">
   <link rel="icon" href="favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="icon-192.png">
-  <meta name="description" content="Curated research sources for Model United Nations: UN documents, data, law and MUN guides.">
+  <meta name="description" content="Starting points for MUN research: UN documents, voting records, court cases, data and regional bodies, plus the tools that do the work in the room.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MOON - MUN Morocco">
-  <meta property="og:title" content="Resources — MOON MUN Morocco">
-  <meta property="og:description" content="Curated research sources for Model United Nations: UN documents, data, law and MUN guides.">
+  <meta property="og:title" content="Starting points for MUN research — MOON MUN Morocco">
+  <meta property="og:description" content="Starting points for MUN research: UN documents, voting records, court cases, data and regional bodies, plus the tools that do the work in the room.">
   <meta property="og:url" content="https://moonmorocco.github.io/resources.html">
   <meta property="og:image" content="https://moonmorocco.github.io/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://moonmorocco.github.io/resources.html">
-  <title>Resources — MOON MUN Morocco</title>
+  <title>Starting points for MUN research — MOON MUN Morocco</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap">
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="toolkit-tools.css">
   <script src="theme.js"></script>
   <link rel="manifest" href="manifest.json">
 </head>
@@ -35,14 +36,210 @@
     <div class="header-actions"><a class="button button-small button-outline" href="index.html#join">Join the community</a></div>
   </header>
   <main>
-<section class="section-wrap page-hero"><h1 class="page-title">The sources delegates actually <span>cite.</span></h1><p class="section-lede">Resolutions, voting records, court cases, mandates and country positions, on the sites that publish them. All free, no account needed.</p></section>
-    <section class="section-wrap section-block tight-top">
+<section class="section-wrap page-hero"><h1 class="page-title">Starting points for <span>MUN research.</span></h1><p class="section-lede">Resolutions, voting records, court cases, mandates and country positions, on the sites that publish them. All free, no account needed. Under them, the tools that do the work in the room.</p></section>
+    <section class="section-wrap section-block tight-top" id="tools">
+      <div class="section-heading"><div><h2>Tools for <span>the room.</span></h2></div><p class="heading-note">A speech timer, the motion guide, a clause builder, the glossary, the checklist and the paper planner. Everything runs in this browser.</p></div>
+      <nav class="topic-toc" aria-label="Tools"><a href="#timer">Speech timer</a><a href="#motions">Motions</a><a href="#resolution">Resolution builder</a><a href="#glossary">Glossary</a><a href="#checklist">Checklist</a><a href="#planner">Position paper</a></nav>
+      <div class="toolkit-body">
+      <div class="c-card tt-timer" id="timer">
+        <h2 class="card-title">Speech timer</h2>
+        <p class="section-lede guide-lede">Set the speaking time and start. The digits turn amber at 15 seconds and red at 5.</p>
+        <div class="tt-clock-wrap">
+          <div class="timer-big tt-clock" id="ttClock" role="timer" aria-label="Time remaining">1:00</div>
+          <div class="timer-bar tt-bar"><div id="ttBar" style="width:100%"></div></div>
+          <p class="tt-status" id="ttStatus" aria-live="polite">Ready</p>
+        </div>
+        <div class="tt-controls">
+          <button type="button" class="button button-primary" id="ttStart">Start</button>
+          <button type="button" class="button button-ghost" id="ttReset">Reset</button>
+          <button type="button" class="button button-ghost" id="ttPlus">+30s</button>
+          <button type="button" class="button button-ghost" id="ttFull">Full screen</button>
+        </div>
+        <div class="tt-set">
+          <label class="tt-len" for="ttLen">Speaking time
+            <input id="ttLen" type="number" min="5" max="3600" step="5" value="60" inputmode="numeric" aria-label="Speaking time in seconds">
+            <span>seconds</span>
+          </label>
+          <div class="preset-row tt-presets" id="ttPresets" role="group" aria-label="Speaking time presets">
+            <button type="button" data-sec="30">0:30</button>
+            <button type="button" data-sec="45">0:45</button>
+            <button type="button" data-sec="60">1:00</button>
+            <button type="button" data-sec="90">1:30</button>
+            <button type="button" data-sec="120">2:00</button>
+            <button type="button" data-sec="180">3:00</button>
+          </div>
+          <label class="tt-sound" for="ttSound"><input type="checkbox" id="ttSound" checked> Sound</label>
+        </div>
+        <p class="demo-note">Space starts and pauses, R resets, while the timer is on screen. Works with no connection once the page has loaded.</p>
+      </div>
+
+      <div class="c-card" id="motions">
+        <h2 class="card-title">Motion guide</h2>
+        <p class="section-lede guide-lede">Common motions and points. Wording and order vary by conference, so follow your rules of procedure.</p>
+        <div class="table-wrap"><table class="motion-table"><thead><tr><th>Motion / point</th><th>What it does</th><th>When to use it</th></tr></thead><tbody><tr><th scope="row">Set the agenda</th><td>Chooses which topic the committee debates first.</td><td>At the very start of the session.</td></tr><tr><th scope="row">Open the speakers&#x27; list</th><td>Starts formal debate with speakers in order.</td><td>After the agenda is set.</td></tr><tr><th scope="row">Moderated caucus</th><td>Short, timed speeches on a narrow sub-topic. State the topic, total time and speaking time.</td><td>During debate, to focus discussion.</td></tr><tr><th scope="row">Unmoderated caucus</th><td>Free-form time to talk, negotiate and write papers. State the duration.</td><td>When delegates need to form blocs and draft.</td></tr><tr><th scope="row">Introduce a working paper or draft resolution</th><td>Presents written proposals for the committee to consider.</td><td>After enough sponsors and signatories have signed on.</td></tr><tr><th scope="row">Point of order</th><td>Corrects a procedural error or a break from the rules.</td><td>Any time, but only about procedure.</td></tr><tr><th scope="row">Point of personal privilege</th><td>Asks for a comfort fix, such as louder speaking or a room change.</td><td>Any time; may not interrupt a speaker unless urgent.</td></tr><tr><th scope="row">Point of parliamentary inquiry</th><td>Asks the Chair a question about the rules or what comes next.</td><td>When the floor is open.</td></tr><tr><th scope="row">Point of information</th><td>Asks the speaker a question after their speech.</td><td>When the speaker has yielded to questions.</td></tr><tr><th scope="row">Right of reply</th><td>Responds to a remark that insulted your country.</td><td>Straight after the remark; the Chair decides.</td></tr><tr><th scope="row">Close debate</th><td>Ends debate on the current item and moves to voting.</td><td>When most delegates are ready to vote.</td></tr><tr><th scope="row">Adjourn the meeting</th><td>Ends the session until the next scheduled meeting.</td><td>At the end of a session.</td></tr></tbody></table></div>
+      </div>
+
+      <div class="c-card tt-res" id="resolution">
+        <h2 class="card-title">Resolution and working paper</h2>
+        <p class="section-lede guide-lede">Write the clause once. The builder sets the punctuation, numbers the operative clauses and letters the sub-clauses. Copy it into a document and the opening words paste in italic.</p>
+        <div class="tt-build">
+          <div class="tt-editor">
+            <div class="planner-grid">
+              <label>Committee<input id="rs-committee" placeholder="United Nations Human Rights Council" autocomplete="off"></label>
+              <label>Topic<input id="rs-topic" placeholder="Freedom of expression and digital rights" autocomplete="off"></label>
+              <label>Sponsors<input id="rs-sponsors" placeholder="Morocco, Chile, Indonesia" autocomplete="off"></label>
+              <label>Signatories<input id="rs-signatories" placeholder="12 delegations" autocomplete="off"></label>
+            </div>
+            <div class="tt-clause-head">
+              <h3>Preambular clauses</h3>
+              <button type="button" class="tt-add" id="rsAddPre">Add clause</button>
+            </div>
+            <ol class="tt-clauses" id="rsPre"></ol>
+            <div class="tt-clause-head">
+              <h3>Operative clauses</h3>
+              <button type="button" class="tt-add" id="rsAddOp">Add clause</button>
+            </div>
+            <ol class="tt-clauses" id="rsOp"></ol>
+            <div class="timer-actions tt-res-actions">
+              <button type="button" class="button button-primary" id="rsCopy">Copy resolution</button>
+              <button type="button" class="button button-ghost" id="rsDownload">Download .txt</button>
+            </div>
+          </div>
+          <div class="tt-preview">
+            <h3 class="tt-preview-head">Preview</h3>
+            <div class="tt-paper" id="rsPreview"></div>
+            <p class="demo-note">UN style: a comma after every preambular clause, a semicolon after every operative clause, one full stop at the end. A draft with a single operative clause is not numbered. Some conferences underline the opening words instead of italicising them.</p>
+          </div>
+        </div>
+        <datalist id="ttPreVerbs"><option>Affirming</option><option>Alarmed by</option><option>Approving</option><option>Aware of</option><option>Bearing in mind</option><option>Believing</option><option>Cognizant of</option><option>Concerned by</option><option>Confident</option><option>Conscious of</option><option>Considering</option><option>Convinced</option><option>Declaring</option><option>Deeply concerned</option><option>Deeply regretting</option><option>Deploring</option><option>Desiring</option><option>Emphasizing</option><option>Expressing its appreciation</option><option>Fulfilling</option><option>Fully aware</option><option>Guided by</option><option>Having adopted</option><option>Having considered</option><option>Having examined</option><option>Having heard</option><option>Having received</option><option>Keeping in mind</option><option>Mindful of</option><option>Noting</option><option>Noting with appreciation</option><option>Noting with concern</option><option>Noting with regret</option><option>Noting with satisfaction</option><option>Observing</option><option>Reaffirming</option><option>Realizing</option><option>Recalling</option><option>Recognizing</option><option>Referring</option><option>Regretting</option><option>Seeking</option><option>Stressing</option><option>Taking into account</option><option>Taking note</option><option>Underlining</option><option>Welcoming</option></datalist>
+        <datalist id="ttOpVerbs"><option>Accepts</option><option>Affirms</option><option>Approves</option><option>Authorizes</option><option>Calls</option><option>Calls upon</option><option>Condemns</option><option>Confirms</option><option>Congratulates</option><option>Considers</option><option>Decides</option><option>Declares accordingly</option><option>Deplores</option><option>Designates</option><option>Draws the attention</option><option>Emphasizes</option><option>Encourages</option><option>Endorses</option><option>Expresses its appreciation</option><option>Expresses its hope</option><option>Further invites</option><option>Further recommends</option><option>Further requests</option><option>Invites</option><option>Notes</option><option>Proclaims</option><option>Reaffirms</option><option>Recommends</option><option>Regrets</option><option>Reminds</option><option>Requests</option><option>Resolves</option><option>Seeks</option><option>Strongly condemns</option><option>Strongly urges</option><option>Suggests</option><option>Supports</option><option>Takes note of</option><option>Transmits</option><option>Urges</option></datalist>
+      </div>
+
+      <div class="c-card" id="glossary">
+        <h2 class="card-title">Glossary</h2>
+        <p class="section-lede guide-lede">What you will hear in the first ten minutes, and what to do when you hear it.</p>
+        <dl class="tt-gloss">
+          <div class="tt-gloss-item">
+            <dt>Moderated caucus</dt>
+            <dd><p>A block of time cut into short speeches on one narrow sub-topic. The motion names the topic, the total time and the speaking time.</p><p class="tt-do"><strong>When you hear it</strong>Raise your placard when the chair takes speakers, and make one point on the sub-topic rather than restating your whole position.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Unmoderated caucus</dt>
+            <dd><p>Free time with no speakers' list. Delegates walk the room to negotiate and draft.</p><p class="tt-do"><strong>When you hear it</strong>Go to the delegations closest to your position first. Leave with your country’s name on a draft or on a clause.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Point of order</dt>
+            <dd><p>You are saying that the chair or the committee has broken a rule of procedure.</p><p class="tt-do"><strong>When you hear it</strong>Say "Point of order" to interrupt, and wait to be recognised. Name the rule in one sentence. It is not a way to argue with what a speaker said.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Point of parliamentary inquiry</dt>
+            <dd><p>A question to the chair about the rules, or about what happens next.</p><p class="tt-do"><strong>When you hear it</strong>Raise your placard and ask one short question: "Is a second required for this motion?"</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Motion to extend</dt>
+            <dd><p>Asks for more time on a caucus, or more speaking time, before it runs out.</p><p class="tt-do"><strong>When you hear it</strong>Say what and how long: "Motion to extend the moderated caucus by five minutes." Most rules need a simple majority, and some cap an extension at the length of the original caucus.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Signatory</dt>
+            <dd><p>A delegation that signs a draft so it can be introduced. Signing does not mean you support it.</p><p class="tt-do"><strong>When you hear it</strong>Sign the drafts you want debated, even the ones you will vote against. The chair announces how many signatures a paper needs to be introduced.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Sponsor</dt>
+            <dd><p>An author of the draft. Sponsors are expected to defend it and vote for it.</p><p class="tt-do"><strong>When you hear it</strong>Sponsor only what you will defend from the floor. When a paper is introduced, the chair reads the sponsor list aloud.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Division of the question</dt>
+            <dd><p>A motion to vote on parts of a draft separately, instead of as one whole.</p><p class="tt-do"><strong>When you hear it</strong>The delegate who moves it says how to split it, by operative clause. If it passes, each part is voted on, and the parts that fail are removed from the draft.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Roll-call vote</dt>
+            <dd><p>The chair reads the roll and each delegation answers by name, instead of raising a placard.</p><p class="tt-do"><strong>When you hear it</strong>Answer yes, no, abstain, or pass. If you pass, you vote in the second round and cannot abstain. If you vote against your country’s stated policy, ask to vote "with rights" and explain why.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Placard</dt>
+            <dd><p>The card with your country’s name on it. Raising it is how you get the floor, raise a point or vote.</p><p class="tt-do"><strong>When you hear it</strong>Keep it face up in front of you. Raise it high and hold it still until the chair sees it.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Dais</dt>
+            <dd><p>The table at the front where the chair, the co-chair and the committee staff sit.</p><p class="tt-do"><strong>When you hear it</strong>Address the chair, not the room. Notes, drafts and requests go to the dais, not to the delegate beside you.</p></dd>
+          </div>
+          <div class="tt-gloss-item">
+            <dt>Bloc</dt>
+            <dd><p>A group of delegations with similar positions that caucus and draft together.</p><p class="tt-do"><strong>When you hear it</strong>Join the bloc nearest your country’s position in the first unmoderated caucus. Bring a clause you can defend; that is how you get onto a sponsor list.</p></dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="c-card" id="checklist">
+        <h2 class="card-title">First conference checklist</h2>
+        <p class="section-lede guide-lede">Ticks stay in this browser, so the list is where you left it.</p>
+        <div class="tt-check">
+          <div class="tt-check-group">
+            <h3>What to bring</h3>
+            <ul>
+              <li><label><input type="checkbox" data-k="bring-rules"> Your rules of procedure, printed or saved offline.</label></li>
+              <li><label><input type="checkbox" data-k="bring-paper"> Your position paper and your research, readable with no connection.</label></li>
+              <li><label><input type="checkbox" data-k="bring-notes"> A notebook and two pens.</label></li>
+              <li><label><input type="checkbox" data-k="bring-laptop"> A laptop or tablet with its charger, and a plug adapter if you are travelling.</label></li>
+              <li><label><input type="checkbox" data-k="bring-schedule"> The conference schedule and your committee room.</label></li>
+              <li><label><input type="checkbox" data-k="bring-water"> Water and something to eat between sessions.</label></li>
+              <li><label><input type="checkbox" data-k="bring-clothes"> Clothes that meet the dress code, plus a layer you can take off.</label></li>
+            </ul>
+          </div>
+          <div class="tt-check-group">
+            <h3>The night before</h3>
+            <ul>
+              <li><label><input type="checkbox" data-k="night-read"> Read your position paper aloud once, timed. Cut it to the speaking time your committee uses.</label></li>
+              <li><label><input type="checkbox" data-k="night-speech"> Write the opening speech: a hook, your country’s position, one concrete proposal, one ask for support.</label></li>
+              <li><label><input type="checkbox" data-k="night-clauses"> Draft two or three clauses you can put on the table in the first unmoderated caucus.</label></li>
+              <li><label><input type="checkbox" data-k="night-redlines"> Decide your red lines: what you will not accept in a draft, and what you can trade.</label></li>
+              <li><label><input type="checkbox" data-k="night-allies"> List the five delegations you want to talk to first, and why each one.</label></li>
+              <li><label><input type="checkbox" data-k="night-agenda"> Know which topic your country wants debated first, so you know how to vote on setting the agenda.</label></li>
+              <li><label><input type="checkbox" data-k="night-charge"> Charge everything and download what you need. Assume the room has no wifi.</label></li>
+            </ul>
+          </div>
+          <div class="tt-check-group">
+            <h3>The first five minutes</h3>
+            <ul>
+              <li><label><input type="checkbox" data-k="five-seat"> Sit where you can see the dais and the screen, and put your placard up before roll call.</label></li>
+              <li><label><input type="checkbox" data-k="five-roll"> Answer roll call clearly: "present", or "present and voting" if you will not abstain on any substantive vote.</label></li>
+              <li><label><input type="checkbox" data-k="five-times"> Write down the speaking time and the caucus rules the chair announces. They differ between conferences.</label></li>
+              <li><label><input type="checkbox" data-k="five-agenda"> Note the agenda order the chair proposes, and how you will vote on it.</label></li>
+              <li><label><input type="checkbox" data-k="five-list"> Raise your placard when the speakers' list opens. Speaking early sets the tone for your delegation.</label></li>
+              <li><label><input type="checkbox" data-k="five-allies"> Before the first unmoderated caucus, find the two delegations closest to your position.</label></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="c-card planner" id="planner">
+        <h2 class="card-title">Position paper planner</h2>
+        <p class="section-lede guide-lede">Fill in each part, then copy or download your outline. Everything stays in your browser.</p>
+        <div class="planner-grid">
+          <label>Country or delegation<input id="pp-country" placeholder="e.g. Morocco"></label>
+          <label>Committee<input id="pp-committee" placeholder="e.g. UNHRC"></label>
+          <label class="wide">Topic<input id="pp-topic" placeholder="e.g. Freedom of expression and digital rights"></label>
+          <label class="wide">1. Background: what is the problem, and why does it matter?<textarea id="pp-bg" rows="4"></textarea></label>
+          <label class="wide">2. Past international action: treaties, resolutions, programs<textarea id="pp-past" rows="4"></textarea></label>
+          <label class="wide">3. Your country’s position: statements, laws, votes<textarea id="pp-pos" rows="4"></textarea></label>
+          <label class="wide">4. Proposed solutions: specific, funded and measurable<textarea id="pp-sol" rows="4"></textarea></label>
+          <label class="wide">5. Sources: links and documents you used<textarea id="pp-src" rows="3"></textarea></label>
+        </div>
+        <div class="timer-actions"><button type="button" class="button button-primary" id="ppCopy">Copy outline</button><button type="button" class="button button-ghost" id="ppDownload">Download .txt</button><button type="button" class="button button-ghost" id="ppClear">Clear</button></div>
+      </div>
+
+      
+      </div>
+      <p class="demo-note">Chairing rather than delegating? The session runs on the <a class="text-link" href="chair.html">chair console</a>: roll call, speakers list, motions, votes and the session log.</p>
+    </section>
+<section class="section-wrap section-block tight-top">
       <h2 class="sr-only">Research sources</h2><div class="res-section"><h3>United Nations</h3><div class="res-grid"><a class="res-card" href="https://www.un.org/en/" target="_blank" rel="noopener"><strong>UN.org</strong><small>Official UN news, documents and information</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://digitallibrary.un.org/" target="_blank" rel="noopener"><strong>UN Digital Library</strong><small>Resolutions, voting records and documents</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://news.un.org/en/" target="_blank" rel="noopener"><strong>UN News</strong><small>Daily news from across the UN system</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://webtv.un.org/en" target="_blank" rel="noopener"><strong>UN Web TV</strong><small>Live and archived meetings</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://www.un.org/en/about-us/un-charter" target="_blank" rel="noopener"><strong>UN Charter</strong><small>The founding document of the UN</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://gadebate.un.org/en" target="_blank" rel="noopener"><strong>General Debate statements</strong><small>Every country&#x27;s annual speech to the General Assembly</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a></div></div><div class="res-section"><h3>Peace, security and law</h3><div class="res-grid"><a class="res-card" href="https://www.un.org/securitycouncil/" target="_blank" rel="noopener"><strong>UN Security Council</strong><small>Mandates, meetings and resolutions</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://www.securitycouncilreport.org/" target="_blank" rel="noopener"><strong>Security Council Report</strong><small>Independent monthly forecasts and analysis</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://www.icj-cij.org/" target="_blank" rel="noopener"><strong>International Court of Justice</strong><small>Cases, judgments and advisory opinions</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://www.crisisgroup.org/" target="_blank" rel="noopener"><strong>International Crisis Group</strong><small>Conflict analysis and CrisisWatch</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://peacekeeping.un.org/en" target="_blank" rel="noopener"><strong>UN Peacekeeping</strong><small>Missions, mandates and reform</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://reliefweb.int/" target="_blank" rel="noopener"><strong>ReliefWeb</strong><small>Humanitarian reports and updates</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a></div></div><div class="res-section"><h3>Human rights and humanitarian</h3><div class="res-grid"><a class="res-card" href="https://www.ohchr.org/" target="_blank" rel="noopener"><strong>OHCHR</strong><small>UN human rights office and treaty bodies</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://www.hrw.org/" target="_blank" rel="noopener"><strong>Human Rights Watch</strong><small>Reports on rights issues worldwide</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://www.amnesty.org/en/" target="_blank" rel="noopener"><strong>Amnesty International</strong><small>Research and campaigns</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://www.unhcr.org/" target="_blank" rel="noopener"><strong>UNHCR</strong><small>Refugee data and reports</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://www.unocha.org/" target="_blank" rel="noopener"><strong>OCHA</strong><small>Humanitarian coordination and appeals</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://www.unwomen.org/en" target="_blank" rel="noopener"><strong>UN Women</strong><small>Gender equality research and data</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a></div></div><div class="res-section"><h3>Data and statistics</h3><div class="res-grid"><a class="res-card" href="https://data.worldbank.org/" target="_blank" rel="noopener"><strong>World Bank Open Data</strong><small>Economic and development indicators</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://ourworldindata.org/" target="_blank" rel="noopener"><strong>Our World in Data</strong><small>Charts and explanations on global issues</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://data.who.int/" target="_blank" rel="noopener"><strong>WHO data</strong><small>Global health statistics</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://data.un.org/" target="_blank" rel="noopener"><strong>UN Data</strong><small>Statistics from across the UN system</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://unstats.un.org/sdgs/" target="_blank" rel="noopener"><strong>SDG Indicators</strong><small>Progress on every Sustainable Development Goal</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://uis.unesco.org/" target="_blank" rel="noopener"><strong>UNESCO Institute for Statistics</strong><small>Education, science and culture data</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a></div></div><div class="res-section"><h3>Regional bodies</h3><div class="res-grid"><a class="res-card" href="https://au.int/" target="_blank" rel="noopener"><strong>African Union</strong><small>Decisions, Agenda 2063 and the Peace and Security Council</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://european-union.europa.eu/" target="_blank" rel="noopener"><strong>European Union</strong><small>Institutions, law and policy</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://www.lasportal.org/" target="_blank" rel="noopener"><strong>League of Arab States</strong><small>Arab regional cooperation</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://www.oic-oci.org/" target="_blank" rel="noopener"><strong>Organisation of Islamic Cooperation</strong><small>Collective voice of the Muslim world</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://www.ecowas.int/" target="_blank" rel="noopener"><strong>ECOWAS</strong><small>West African economic community</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://www.afdb.org/" target="_blank" rel="noopener"><strong>African Development Bank</strong><small>Development finance in Africa</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a></div></div><div class="res-section"><h3>MUN skills and guides</h3><div class="res-grid"><a class="res-card" href="https://outreach.un.org/mun/" target="_blank" rel="noopener"><strong>UN Model UN resources</strong><small>Official UN outreach for Model UN</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://unausa.org/model-un/" target="_blank" rel="noopener"><strong>UNA-USA Model UN</strong><small>Guides on rules, research and writing</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://bestdelegate.com/" target="_blank" rel="noopener"><strong>Best Delegate</strong><small>Tips on speeches, resolutions and strategy</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://www.cfr.org/" target="_blank" rel="noopener"><strong>Council on Foreign Relations</strong><small>Backgrounders on global issues</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="https://www.chathamhouse.org/" target="_blank" rel="noopener"><strong>Chatham House</strong><small>Policy analysis and expert research</small><b aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a><a class="res-card" href="academy.html"><strong>MOON Academy</strong><small>Committee guides on this site</small></a></div></div><p class="demo-note">Links open external sites that MOON does not control. Check that a source is current and credible before citing it.</p></section>
+
   </main>
   <footer class="site-footer"><div class="footer-top"><a class="brand" href="index.html" aria-label="MOON home"><span class="brand-mark" aria-hidden="true"><svg viewBox="6 2 60 60" xmlns="http://www.w3.org/2000/svg" focusable="false"><circle class="lg" cx="30" cy="36" r="22" fill="none" stroke-width="2.5"/><ellipse class="lg" cx="30" cy="36" rx="9" ry="22" fill="none" stroke-width="2.5"/><line class="lg" x1="8" y1="36" x2="52" y2="36" stroke-width="2.5"/><path class="lg2" d="M12,27 Q30,32 48,27 M12,45 Q30,40 48,45" fill="none" stroke-width="2"/><g transform="translate(10.5,-2.6) scale(0.3)"><path class="lm" d="M155,29 A34 34 0 1 0 155,95 A40 40 0 0 1 155,29 Z"/></g></svg></span><span class="brand-copy"><strong>MOON</strong><small>MUN MOROCCO</small></span></a></div><nav class="footer-nav" aria-label="Footer"><a href="index.html">Home</a><a href="conference.html">Conferences</a><a href="academy.html">Academy</a><a href="toolkit.html">Session command</a><a href="resources.html">Resources</a><a href="settings.html">Settings</a><a href="submit-conference.html">Submit a conference</a><a href="contact.html">Contact the team</a><a href="privacy.html">Privacy</a></nav><div class="footer-bottom"><span>© <span id="year"></span> MOON — MUN Morocco. Independent community project.</span></div></footer>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="nav.js"></script>
-  <script src="script.js"></script><script src="supabase-config.js"></script><script src="auth.js"></script>
+  <script src="script.js"></script><script src="toolkit.js"></script><script src="supabase-config.js"></script><script src="auth.js"></script>
   <script src="egg.js"></script>
   <script src="views.js"></script>
 </body>

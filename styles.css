@@ -1574,3 +1574,11 @@ button.tag-chip.on{background:none;border-color:var(--accent);color:var(--accent
   .search-form{height:auto;padding:8px;flex-wrap:wrap}
   .search-form input{height:40px;padding:0 8px;flex:1 1 60%}
 }
+
+/* Session command: what the console holds, as a two-column list of facts.
+   Not numbered: the tabs are a set, not a sequence. */
+.console-points{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 44px;border-top:1px solid var(--line)}
+.console-points li{padding:16px 0;border-bottom:1px solid var(--line)}
+.console-points strong{display:block;font:700 16px var(--font)}
+.console-points small{display:block;font-size:14px;color:var(--muted);line-height:1.6;margin-top:4px}
+@media(max-width:760px){.console-points{grid-template-columns:1fr;gap:0}}
