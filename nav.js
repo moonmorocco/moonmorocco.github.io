@@ -8,35 +8,38 @@
   'use strict';
   var AR = document.documentElement.lang === 'ar';
   var T = AR ? {
-    home: 'الرئيسية', conferences: 'المؤتمرات', season: 'موسمي', people: 'الأعضاء',
+    home: 'الرئيسية', conferences: 'المؤتمرات',
     academy: 'الأكاديمية', toolkit: 'أوامر الجلسة', resources: 'المصادر',
-    community: 'المجتمع', learn: 'التعلّم',
-    search: 'ابحث عن مندوب أو رئيس لجنة', close: 'إغلاق القائمة', open: 'فتح القائمة',
-    searchBtn: 'بحث عن الأعضاء', login: 'تسجيل الدخول', profile: 'ملفي', nav: 'التنقل الرئيسي'
+    learn: 'التعلّم', settings: 'الإعدادات',
+    search: 'ابحث في الموقع', close: 'إغلاق القائمة', open: 'فتح القائمة',
+    searchBtn: 'بحث', login: 'تسجيل الدخول', profile: 'ملفي', nav: 'التنقل الرئيسي'
   } : {
-    home: 'Home', conferences: 'Conferences', season: 'My season', people: 'People',
+    home: 'Home', conferences: 'Conferences',
     academy: 'Academy', toolkit: 'Session command', resources: 'Resources',
-    community: 'Community', learn: 'Learn',
-    search: 'Search delegates & chairs', close: 'Close menu', open: 'Open navigation',
-    searchBtn: 'Search people', login: 'Log in', profile: 'My profile', nav: 'Main navigation'
+    learn: 'Learn', settings: 'Settings',
+    search: 'Search the site', close: 'Close menu', open: 'Open navigation',
+    searchBtn: 'Search', login: 'Log in', profile: 'My profile', nav: 'Main navigation'
   };
 
-  /* Two groups, and Home standing on its own above them: Home is not a
-     community, and a group holding one link is a label doing nothing. The
-     Library is inside the Academy, so it is not a link of its own. */
+  /* Home and Conferences stand on their own, then the Learn group, then
+     Settings at the bottom. The Library is inside the Academy, so it is not a
+     link of its own.
+
+     My season and People left the menu on 1 January: the directory held one
+     profile, and a visitor's own list is reached from a conference page. The
+     pages still exist and still work; nothing links to them from here. */
   var GROUPS = [
     { label: null, items: [
-      { href: 'index.html', label: T.home }
-    ] },
-    { label: T.community, items: [
-      { href: 'conference.html', label: T.conferences },
-      { href: 'season.html', label: T.season },
-      { href: 'people.html', label: T.people }
+      { href: 'index.html', label: T.home },
+      { href: 'conference.html', label: T.conferences }
     ] },
     { label: T.learn, items: [
       { href: 'academy.html', label: T.academy },
       { href: 'toolkit.html', label: T.toolkit },
       { href: 'resources.html', label: T.resources }
+    ] },
+    { label: null, items: [
+      { href: 'settings.html', label: T.settings }
     ] }
   ];
 
@@ -48,7 +51,7 @@
     if (href === 'academy.html') return file === 'academy.html' || file === 'articles.html' ||
       /^committee-/.test(file) || /-stances\.html$/.test(file) || file === 'country.html';
     if (href === 'toolkit.html') return file === 'toolkit.html' || file === 'chair.html';
-    if (href === 'people.html') return file === 'people.html' || file === 'profile.html' || file === 'login.html';
+    if (href === 'settings.html') return file === 'settings.html' || file === 'privacy.html' || file === 'contact.html';
     /* One Conferences page carries the calendar and the profiles. */
     if (href === 'conference.html') return file === 'conference.html' || file === 'calendar.html' || file === 'submit-conference.html';
     return file === href;
@@ -76,7 +79,7 @@
     '<input type="search" name="q" id="sideSearch" placeholder="' + T.search + '" aria-label="' + T.search + '" autocomplete="off">' +
     '<button type="submit" class="side-search-go" aria-label="' + T.searchBtn + '">↵</button></form>' +
     '<nav class="side-links">' + linksHtml() + '</nav>' +
-    '<div class="side-foot"><a href="people.html">' + (AR ? 'دليل الأعضاء' : 'Member directory') + '</a><a href="profile.html">' + T.profile + '</a></div>';
+    '<div class="side-foot"><a href="profile.html">' + T.profile + '</a></div>';
 
   var scrim = document.createElement('div');
   scrim.className = 'nav-scrim';

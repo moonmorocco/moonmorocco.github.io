@@ -1,8 +1,11 @@
-/* MOON — navigation française et sélecteur de langue.
+/* MOON — navigation française et changement de langue.
    Le pendant de nav.js pour les pages sous /fr/. Il construit le même menu
-   latéral, avec ses propres libellés et ses propres liens, et il porte le
-   sélecteur de langue. nav.js et les en-têtes des pages anglaises ne sont pas
-   modifiés : sur une page anglaise, ce fichier n'ajoute que le sélecteur.
+   latéral, avec ses propres libellés et ses propres liens.
+
+   Depuis le 1er janvier, le sélecteur de langue n'est plus dans l'en-tête : les
+   langues se choisissent sur la page Réglages (reglages.html, settings.html).
+   Ce fichier garde donc la correspondance entre les deux éditions, exposée par
+   window.MoonI18n, et plus rien ne l'affiche tout seul.
 
    Ce qu'il expose, pour le jour où le sélecteur entre dans le menu partagé :
 
@@ -35,7 +38,11 @@
     'committee-au.html': 'fr/comite-ua.html',
     'committee-eu.html': 'fr/comite-ue.html',
     'committee-unesco.html': 'fr/comite-unesco.html',
-    'committee-unep.html': 'fr/comite-pnue.html'
+    'committee-unep.html': 'fr/comite-pnue.html',
+    'settings.html': 'fr/reglages.html',
+    'search.html': 'fr/recherche.html',
+    'privacy.html': 'fr/confidentialite.html',
+    'contact.html': 'fr/contact.html'
   };
   var REVERSE = {};
   Object.keys(PAIRS).forEach(function (en) { REVERSE[PAIRS[en]] = en; });
@@ -147,32 +154,32 @@
   /* ---------- le menu français ---------- */
   var FR = document.documentElement.lang === 'fr';
   var T = {
-    home: 'Accueil', conferences: 'Conférences', people: 'Annuaire',
+    home: 'Accueil', conferences: 'Conférences',
     academy: 'Académie', toolkit: 'Commandes de séance', resources: 'Ressources',
-    community: 'Communauté', learn: 'Apprendre',
-    search: 'Rechercher un délégué ou un président', searchBtn: 'Rechercher dans l\u2019annuaire',
+    learn: 'Apprendre', settings: 'Réglages',
+    search: 'Rechercher dans le site', searchBtn: 'Rechercher',
     close: 'Fermer le menu', open: 'Ouvrir le menu', nav: 'Navigation principale',
-    directory: 'Annuaire des membres', profile: 'Mon profil', en: 'Cette page est en anglais',
-    onlyEnglish: 'L\u2019annuaire des membres est en anglais pour l\u2019instant.'
+    profile: 'Mon profil', en: 'Cette page est en anglais'
   };
 
   /* `en: true` marque une page qui n'existe qu'en anglais. */
-  /* Deux groupes, et l'accueil seul au-dessus : l'accueil n'est pas une
-     communauté, et un groupe d'un seul lien n'est qu'une étiquette. La
-     bibliothèque est dans l'académie, donc elle n'a plus de lien à elle.
-     Les conférences ont leur page française, calendrier et liste comprises. */
+  /* L'accueil et les conférences seuls, puis le groupe Apprendre, puis les
+     réglages en bas. La bibliothèque est dans l'académie, donc elle n'a pas de
+     lien à elle. « Ma saison » et l'annuaire ont quitté le menu le 1er janvier :
+     l'annuaire ne contenait qu'un profil, et une liste personnelle se rejoint
+     depuis une page de conférence. Les pages existent toujours et marchent. */
   var GROUPS = [
     { label: null, items: [
-      { href: 'index.html', label: T.home }
-    ] },
-    { label: T.community, items: [
-      { href: 'calendrier.html', label: T.conferences },
-      { href: '../people.html', label: T.people, en: true }
+      { href: 'index.html', label: T.home },
+      { href: 'calendrier.html', label: T.conferences }
     ] },
     { label: T.learn, items: [
       { href: 'academie.html', label: T.academy },
       { href: 'boite-a-outils.html', label: T.toolkit },
       { href: '../resources.html', label: T.resources, en: true }
+    ] },
+    { label: null, items: [
+      { href: 'reglages.html', label: T.settings }
     ] }
   ];
 
@@ -185,7 +192,7 @@
     if (name === 'academie.html') return file === 'academie.html' || file === 'articles.html' ||
       /^comite-/.test(file) || file === 'positions-pays.html';
     if (name === 'boite-a-outils.html') return file === 'boite-a-outils.html';
-    if (name === 'people.html') return file === 'people.html' || file === 'profile.html' || file === 'login.html';
+    if (name === 'reglages.html') return file === 'reglages.html' || file === 'confidentialite.html' || file === 'contact.html';
     if (name === 'calendrier.html') return file === 'calendrier.html' || file === 'conference.html';
     return file === name;
   }
@@ -214,9 +221,7 @@
       '<input type="search" name="q" id="sideSearch" placeholder="' + T.search + '" aria-label="' + T.search + '" autocomplete="off">' +
       '<button type="submit" class="side-search-go" aria-label="' + T.searchBtn + '">↵</button></form>' +
       '<nav class="side-links">' + linksHtml() + '</nav>' +
-      '<div class="side-lang" id="sideLang"></div>' +
-      '<div class="side-foot"><a href="../people.html" hreflang="en">' + T.directory + ' <span class="nav-en">EN</span></a><a href="../profile.html" hreflang="en">' + T.profile + ' <span class="nav-en">EN</span></a></div>' +
-      '<p class="side-lang-note">' + T.onlyEnglish + '</p>';
+      '<div class="side-foot"><a href="../profile.html" hreflang="en">' + T.profile + ' <span class="nav-en">EN</span></a></div>';
 
     var scrim = document.createElement('div');
     scrim.className = 'nav-scrim';
@@ -332,22 +337,6 @@
     if (y && !y.textContent) y.textContent = new Date().getFullYear();
   }
 
-  /* ---------- le sélecteur de langue dans l'en-tête ----------
-     Sur une page française, il est ajouté ici. Sur une page anglaise, il
-     n'apparaît que si l'appelant le demande (voir MoonI18n.mount) : c'est au
-     menu partagé de le poser, et il ne doit pas y en avoir deux. */
-  function headerSwitch() {
-    var actions = document.querySelector('.header-actions');
-    if (!actions || actions.querySelector('.lang-switch')) return;
-    var join = actions.querySelector('a.button');
-    var html = markup();
-    if (!html) return;
-    var tpl = document.createElement('span');
-    tpl.innerHTML = html;
-    var node = tpl.firstChild;
-    if (join) actions.insertBefore(node, join); else actions.appendChild(node);
-  }
-
   /* ---------- le sélecteur de thème, en français ----------
      theme.js écrit ses libellés en anglais. Plutôt que de le modifier, on
      retraduit son bouton et son panneau après coup, et on recommence quand
@@ -383,14 +372,7 @@
 
   function boot() {
     year();
-    if (FR) {
-      /* Le sélecteur, dans le menu et dans l'en-tête. Il est posé ici, après
-         le chargement des scripts : sur une page d'article il lui faut
-         guides.js et fr-guides.js pour retrouver le pendant de l'article. */
-      mount(document.getElementById('sideLang'));
-      frenchTheme();
-    }
-    headerSwitch();
+    if (FR) frenchTheme();
     if (!FR) return;
     /* theme.js redessine son bouton à chaque changement de thème. */
     var panel = document.getElementById('themePanel');
